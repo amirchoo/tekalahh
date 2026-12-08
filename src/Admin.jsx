@@ -1,13 +1,21 @@
-// Dev-only review page (npm run dev, then /admin). Each change is written to
-// scripts/overrides.json and public/data is rebuilt from scripts/base straight away.
-// Push with git to put fixes live.
+// Review page at /admin. Same page, two backends:
+//   npm run dev  scripts/adminPlugin.js writes scripts/overrides.json and rebuilds public/data
+//                at once; push with git to put fixes live.
+//   live site    api/admin/* asks for the admin password and commits overrides.json to GitHub;
+//                Vercel rebuilds and the fix is live in ~1-2 min. git pull before editing locally.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { buildIndex, findAnswer } from './lib/match.js'
 import { MODES, PER_DAY, promptsForDay, todayNumber } from './lib/game.js'
 import './admin.css'
 
 const TIERS = [10, 30, 60, 85, 100]
-const HEADERS = { 'x-tekalahh-admin': '1' }
+const DEV = import.meta.env.DEV
+const API = DEV ? '/__admin' : '/api/admin'
+const KEY = 'tekalahh-admin-key'
+const apiHeaders = (extra) => ({ 'x-tekalahh-admin': '1', ...(DEV ? {} : { 'x-admin-key': localStorage.getItem(KEY) || '' }), ...extra })
+// Live only: the GitHub version of overrides.json this page last read or wrote. A save names it,
+// so a page that is out of date (another device saved since) gets a 409 instead of overwriting.
+let version = ''
 const SMALL = 15 // same as MIN_ANSWERS in scripts/overrides.py: fewer = hidden from the daily list
 const PAGE = 80
 const tierName = (t) => MODES.naik.tiers[t]?.name || t
@@ -18,9 +26,19 @@ const familyOf = (id) => id.split('-')[0]
 
 async function fetchJSON(url, opts) {
   const r = await fetch(url, { cache: 'no-store', ...opts })
-  if (!r.ok) throw new Error(`${r.status} ${await r.text()}`)
+  if (!r.ok) throw Object.assign(new Error(`${r.status} ${await r.text()}`), { status: r.status })
+  const v = r.headers.get('x-version')
+  if (v) version = v
   return r.json()
 }
+
+const getOverrides = () => fetchJSON(`${API}/overrides`, { headers: apiHeaders() })
+const putOverrides = (next, msg) =>
+  fetchJSON(`${API}/overrides`, {
+    method: 'POST',
+    headers: apiHeaders({ 'Content-Type': 'application/json', 'x-version': version, 'x-admin-msg': encodeURIComponent(msg) }),
+    body: JSON.stringify(next),
+  })
 
 const clone = (x) => JSON.parse(JSON.stringify(x))
 const splitAliases = (s) => s.split(',').map((x) => x.trim()).filter(Boolean)
@@ -43,6 +61,40 @@ function stats(d) {
 }
 
 export default function Admin() {
+  const [unlocked, setUnlocked] = useState(() => DEV || !!localStorage.getItem(KEY))
+  const [why, setWhy] = useState('')
+  const lock = useCallback((msg) => {
+    localStorage.removeItem(KEY)
+    setWhy(msg)
+    setUnlocked(false)
+  }, [])
+  if (!unlocked) return <Login why={why} onDone={() => setUnlocked(true)} />
+  return <AdminApp onLocked={lock} />
+}
+
+function Login({ why, onDone }) {
+  const [pw, setPw] = useState('')
+  return (
+    <div className="adm">
+      <form
+        className="adm-login"
+        onSubmit={(e) => {
+          e.preventDefault()
+          if (!pw) return
+          localStorage.setItem(KEY, pw)
+          onDone()
+        }}
+      >
+        <strong>Tekalahh Admin</strong>
+        {why && <p className="adm-login-err">{why}</p>}
+        <input type="password" autoComplete="current-password" autoFocus placeholder="Kata laluan" value={pw} onChange={(e) => setPw(e.target.value)} />
+        <button type="submit">Masuk</button>
+      </form>
+    </div>
+  )
+}
+
+function AdminApp({ onLocked }) {
   const [all, setAll] = useState(null) // id -> prompt data (local, ~1 MB)
   const [order, setOrder] = useState([]) // every prompt id, hidden ones included
   const [visible, setVisible] = useState([]) // ids in the daily list
@@ -52,6 +104,8 @@ export default function Admin() {
   const [busy, setBusy] = useState(false)
   const [toast, setToast] = useState(null) // {msg, err}
   const toastTimer = useRef(0)
+  const pending = useRef(new Map()) // live only: prompt id -> {before, saves, left} waiting for a deploy
+  const [waiting, setWaiting] = useState(0)
 
   const say = useCallback((msg, err = false) => {
     clearTimeout(toastTimer.current)
@@ -61,30 +115,67 @@ export default function Admin() {
 
   useEffect(() => {
     ;(async () => {
-      const [idx, o] = await Promise.all([fetchJSON('/data/index.json'), fetchJSON('/__admin/overrides', { headers: HEADERS })])
+      const [idx, o] = await Promise.all([fetchJSON('/data/index.json'), getOverrides()])
       const every = [...idx.prompts, ...(idx.hidden || [])].sort((a, b) => a.id.localeCompare(b.id))
       const data = await Promise.all(every.map((p) => fetchJSON(`/data/p/${p.id}.json`)))
       setOrder(every.map((p) => p.id))
       setVisible(idx.prompts.map((p) => p.id))
       setAll(Object.fromEntries(data.map((d) => [d.id, d])))
       setOv(o)
-    })().catch((e) => say(`Tak dapat load: ${e.message}`, true))
+    })().catch((e) => (e.status === 401 ? onLocked('Kata laluan salah.') : say(`Tak dapat load: ${e.message}`, true)))
+  }, [say, onLocked])
+
+  // Live only: after a save, poll the changed prompts until the new deploy serves them.
+  useEffect(() => {
+    if (DEV) return
+    const t = setInterval(async () => {
+      for (const [pid, w] of pending.current) {
+        if (--w.left < 0) {
+          pending.current.delete(pid)
+          continue
+        }
+        try {
+          const fresh = await fetchJSON(`/data/p/${pid}.json?v=${Date.now()}`)
+          if (JSON.stringify(fresh) === w.before) continue
+          const idx = await fetchJSON(`/data/index.json?v=${Date.now()}`)
+          setAll((a) => ({ ...a, [pid]: fresh }))
+          setVisible(idx.prompts.map((p) => p.id))
+          w.before = JSON.stringify(fresh)
+          if (--w.saves <= 0) pending.current.delete(pid)
+          say(`Live: ${fresh.q}`)
+        } catch {
+          // keep trying until w.left runs out
+        }
+      }
+      setWaiting(pending.current.size)
+    }, 10000)
+    return () => clearInterval(t)
   }, [say])
 
   const open = (id) => { setSel(id); setTab('soalan') }
 
-  // Write the whole overrides object, rebuild, reload the changed prompt. Resolves true on success.
+  // Write the whole overrides object. Dev: rebuilt at once, reload the changed prompt.
+  // Live: committed to GitHub, the prompt updates when the deploy lands. Resolves true on success.
   const save = async (next, msg, pid = sel) => {
     setBusy(true)
     try {
-      const r = await fetchJSON('/__admin/overrides', {
-        method: 'POST',
-        headers: { ...HEADERS, 'Content-Type': 'application/json' },
-        body: JSON.stringify(next),
-      })
+      const r = await putOverrides(next, msg)
       if (!r.ok) throw new Error(r.log)
+      if (!DEV) {
+        setOv(clone(next))
+        const w = pending.current.get(pid)
+        if (w) {
+          w.saves += 1
+          w.left = 30
+        } else {
+          pending.current.set(pid, { before: JSON.stringify(all[pid]), saves: 1, left: 30 })
+        }
+        setWaiting(pending.current.size)
+        say(`✓ ${msg} · live dalam ~2 minit`)
+        return true
+      }
       const [o, fresh, idx] = await Promise.all([
-        fetchJSON('/__admin/overrides', { headers: HEADERS }),
+        getOverrides(),
         fetchJSON(`/data/p/${pid}.json`),
         fetchJSON('/data/index.json'),
       ])
@@ -94,6 +185,7 @@ export default function Admin() {
       say(`✓ ${msg}`)
       return true
     } catch (e) {
+      if (e.status === 401) onLocked('Kata laluan salah atau dah ditukar.')
       say(`Gagal simpan: ${e.message}`, true)
       return false
     } finally {
@@ -129,7 +221,8 @@ export default function Admin() {
           ))}
         </nav>
         <span className="adm-top-note">
-          {visible.length} dalam jadual · {order.length - visible.length} tersembunyi · {totalFixes ? `${totalFixes} fix` : 'tiada fix'} · dev sahaja
+          {visible.length} dalam jadual · {order.length - visible.length} tersembunyi · {totalFixes ? `${totalFixes} fix` : 'tiada fix'} · {DEV ? 'dev' : 'live'}
+          {waiting > 0 && ` · ${waiting} menunggu deploy`}
         </span>
       </header>
 
@@ -607,9 +700,9 @@ function FixList({ fixes, busy, commit }) {
 /* ---------- AI suggestions ---------- */
 
 async function review(body) {
-  const r = await fetch('/__admin/review', {
+  const r = await fetch(`${API}/review`, {
     method: 'POST',
-    headers: { ...HEADERS, 'Content-Type': 'application/json' },
+    headers: apiHeaders({ 'Content-Type': 'application/json' }),
     body: JSON.stringify(body),
   })
   const txt = await r.text()

@@ -18,18 +18,18 @@ Static Vite + React app, no backend yet.
 - `norm()`/`keyify()` exist in both the Python builder and `src/lib/match.js` — change them together.
 
 ## Admin (review and fix answers)
-    npm run dev        # then open http://localhost:5173/admin
+Two ways in, same page:
 
-- Local only: the page and its save endpoint exist only under `npm run dev` and are not in production builds.
-- Browse every prompt, filter answers, type a guess to see what it matches, change name / tier / aliases / fact, remove or add answers, edit the question text, preview the next 14 days.
-- Each change saves to `scripts/overrides.json` and rebuilds `public/data` at once. Every fix has an Undo.
-- To go live: commit `scripts/overrides.json` + `public/data` and push to `main`.
+- **Live:** https://tekalahh.vercel.app/admin, asks for `ADMIN_PASSWORD`. Each change is committed to `scripts/overrides.json` on `main` through the GitHub API (`api/admin/overrides.js`); Vercel rebuilds (the build runs `scripts/overrides.py` first, see `vercel.json`) and the fix is live in ~1–2 min. The page polls and shows "Live" when the deploy lands. Saves name the version they started from, so a stale page (another device saved since) gets a "reload" error instead of overwriting. **`git pull` before editing locally.**
+- **Local:** `npm run dev`, then http://localhost:5173/admin. Saves to `scripts/overrides.json` and rebuilds `public/data` at once; commit and push to put it live.
+- Vercel env (production, never in git): `ADMIN_PASSWORD` (20+ chars), `GITHUB_TOKEN` (fine-grained, this repo only, Contents read and write), `REVIEW_SECRET`. Input checks shared by both backends live in `scripts/adminRules.js`.
+- Browse every prompt, filter answers, type a guess to see what it matches, change name / tier / aliases / fact, remove or add answers, edit the question text, preview the next 14 days. Every fix has an Undo.
 - Prompts with fewer than 15 answers (`MIN_ANSWERS` in `scripts/overrides.py`) are left out of the daily list but still built; add answers in admin and they come back.
 - Adding or removing whole prompts (including crossing the 15-answer line) reshuffles the future schedule; other answer fixes do not.
 
 ## AI review of wrong guesses
 
-Every night the `review-guesses` edge function takes new wrong guesses from `answer_log` and asks Gemini (free tier), one call per prompt (up to 40 guesses each), whether each one is a missing answer, a different spelling of an answer we already have, or wrong. Its suggestions show up in admin under **Cadangan AI**. Nothing goes live unless you click Terima (which writes a normal fix to `overrides.json`) and push.
+Every night the `review-guesses` edge function takes new wrong guesses from `answer_log` and asks Gemini (free tier), one call per prompt (up to 40 guesses each), whether each one is a missing answer, a different spelling of an answer we already have, or wrong. Its suggestions show up in admin under **Cadangan AI**. Nothing goes live unless you click Terima (which writes a normal fix to `overrides.json`; on the live admin that also deploys it).
 
 - Each guess is reviewed only once (`unique (prompt_id, guess)`), and at most `REVIEW_MAX_GUESSES` (default 150) go to Gemini per night. That keeps you inside the free-tier limits, because anyone can log junk guesses.
 - Models are tried in order (`REVIEW_MODELS`, default `gemini-3.8-flash,gemini-3.5-flash-lite,gemini-2.5-flash-lite`). Free-tier Flash models often answer 503 "high demand", and the next one is used instead. The run summary lists any skips under `notes`.
