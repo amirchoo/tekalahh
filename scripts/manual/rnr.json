@@ -1,0 +1,286 @@
+{
+ "id": "rnr",
+ "q": "Namakan satu R&R atau hentian rehat di lebuh raya Malaysia",
+ "strip": [
+  "r",
+  "and",
+  "rnr",
+  "rr",
+  "hentian",
+  "rehat",
+  "rawat",
+  "sebelah",
+  "jejantas",
+  "restoran",
+  "obr",
+  "rsa",
+  "lb",
+  "layby",
+  "lay",
+  "by",
+  "arah",
+  "utara",
+  "selatan"
+ ],
+ "answers": [
+  {
+   "n": "R&R Tapah",
+   "a": [
+    "Tapah"
+   ],
+   "t": 10,
+   "f": "Di Lebuhraya Utara-Selatan, Perak. Ramai singgah di sini sebab dekat dengan simpang ke Cameron Highlands."
+  },
+  {
+   "n": "R&R Ayer Keroh",
+   "a": [
+    "Ayer Keroh",
+    "Air Keroh"
+   ],
+   "t": 10,
+   "f": "Di Melaka. Selain R&R biasa di kedua-dua arah, ada juga restoran jejantas yang dibina melintang atas lebuh raya."
+  },
+  {
+   "n": "R&R Pagoh",
+   "a": [
+    "Pagoh"
+   ],
+   "t": 10,
+   "f": "Di Muar, Johor, laluan selatan Lebuhraya Utara-Selatan. Ada R&R untuk kedua-dua arah."
+  },
+  {
+   "n": "R&R Gunung Semanggol",
+   "a": [
+    "Gunung Semanggol",
+    "Semanggol"
+   ],
+   "t": 30,
+   "f": "Di daerah Kerian, Perak, dibuka untuk kedua-dua arah. Gunung Semanggol sendiri terkenal dalam sejarah gerakan politik Melayu 1940-an."
+  },
+  {
+   "n": "R&R Seremban",
+   "a": [
+    "Seremban"
+   ],
+   "t": 30,
+   "f": "Di Negeri Sembilan, laluan selatan. Hentian penuh pertama yang besar selepas keluar dari Lembah Klang ke arah selatan."
+  },
+  {
+   "n": "R&R Sungai Buloh",
+   "a": [
+    "Sungai Buloh",
+    "Sg Buloh"
+   ],
+   "t": 30,
+   "f": "Di Selangor. Satu-satunya restoran jejantas (atas lebuh raya) di laluan utara Lebuhraya Utara-Selatan."
+  },
+  {
+   "n": "R&R Rawang",
+   "a": [
+    "Rawang"
+   ],
+   "t": 30,
+   "f": "Di Selangor, laluan utara. Selalu penuh masa musim balik kampung sebab dekat dengan Kuala Lumpur."
+  },
+  {
+   "n": "R&R Juru",
+   "a": [
+    "Juru",
+    "Sungai Juru"
+   ],
+   "t": 30,
+   "f": "Di Seberang Perai, Pulau Pinang, laluan utara. Kawasan Juru juga terkenal dengan Auto-City, pusat kereta dan makan."
+  },
+  {
+   "n": "R&R Genting Sempah",
+   "a": [
+    "Genting Sempah"
+   ],
+   "t": 30,
+   "f": "Di Lebuhraya Karak, sempadan Selangor-Pahang. Tempat ramai berhenti sebelum naik ke Genting Highlands."
+  },
+  {
+   "n": "R&R Temerloh",
+   "a": [
+    "Temerloh"
+   ],
+   "t": 30,
+   "f": "Di Lebuhraya Pantai Timur, Pahang. Hentian popular dalam perjalanan dari KL ke Kuantan."
+  },
+  {
+   "n": "R&R Ulu Bernam",
+   "a": [
+    "Ulu Bernam",
+    "Hulu Bernam"
+   ],
+   "t": 60,
+   "f": "Di laluan utara berhampiran sempadan Selangor-Perak, yang dipisahkan oleh Sungai Bernam."
+  },
+  {
+   "n": "R&R Sungai Perak",
+   "a": [
+    "Sungai Perak",
+    "Sg Perak"
+   ],
+   "t": 60,
+   "f": "Di Perak, berhampiran Kuala Kangsar. Dinamakan sempena Sungai Perak, sungai kedua terpanjang di Semenanjung."
+  },
+  {
+   "n": "R&R Gurun",
+   "a": [
+    "Gurun"
+   ],
+   "t": 60,
+   "f": "Di Kuala Muda, Kedah, berhampiran Gunung Jerai. Hentian penuh utama di bahagian utara lebuh raya."
+  },
+  {
+   "n": "R&R Machap",
+   "a": [
+    "Machap"
+   ],
+   "t": 60,
+   "f": "Di daerah Kluang, Johor, laluan selatan, dibuka untuk kedua-dua arah."
+  },
+  {
+   "n": "R&R Dengkil",
+   "a": [
+    "Dengkil"
+   ],
+   "t": 60,
+   "f": "Di Lebuhraya ELITE (Penghubung Tengah), Selangor. Ramai guna sebab laluan ini menghubungkan ke KLIA dan Putrajaya."
+  },
+  {
+   "n": "R&R USJ",
+   "a": [
+    "USJ",
+    "Subang Jaya"
+   ],
+   "t": 60,
+   "f": "Di Lebuhraya ELITE. Ada restoran jejantas dan PLUS Speedway, litar go-kart lebuh raya pertama di Malaysia."
+  },
+  {
+   "n": "R&R Gambang",
+   "a": [
+    "Gambang"
+   ],
+   "t": 60,
+   "f": "Di Lebuhraya Pantai Timur, Pahang, dekat Kuantan. Dibuka untuk kedua-dua arah."
+  },
+  {
+   "n": "R&R Bukit Gantang",
+   "a": [
+    "Bukit Gantang"
+   ],
+   "t": 60,
+   "f": "Di Perak, berhampiran Taiping. PLUS menutupnya pada 2026 untuk dibina semula, dijangka dibuka semula hujung 2027 atau awal 2028."
+  },
+  {
+   "n": "R&R Gopeng",
+   "a": [
+    "Gopeng",
+    "RTC Gopeng"
+   ],
+   "t": 85,
+   "f": "Di Perak. Hentian rehat pertama di lebuh raya yang digabungkan dengan Pusat Transformasi Luar Bandar (RTC)."
+  },
+  {
+   "n": "R&R Skudai",
+   "a": [
+    "Skudai"
+   ],
+   "t": 85,
+   "f": "Di Johor, hujung selatan Lebuhraya Utara-Selatan, tidak jauh dari Johor Bahru."
+  },
+  {
+   "n": "R&R Paka",
+   "a": [
+    "Paka"
+   ],
+   "t": 85,
+   "f": "Di Lebuhraya Pantai Timur 2, Dungun, Terengganu. Paka terkenal dengan stesen janakuasa elektriknya."
+  },
+  {
+   "n": "R&R Pedas Linggi",
+   "a": [
+    "Pedas Linggi",
+    "Pedas"
+   ],
+   "t": 85,
+   "f": "Di Negeri Sembilan, laluan selatan. Ditutup pada 2026 untuk dibina semula, bersama R&R Bukit Gantang."
+  },
+  {
+   "n": "Hentian Taiping",
+   "a": [
+    "Taiping"
+   ],
+   "t": 85,
+   "f": "Hentian sebelah di Perak. Taiping ialah bandar paling banyak hujan di Semenanjung Malaysia."
+  },
+  {
+   "n": "Hentian Tangkak",
+   "a": [
+    "Tangkak"
+   ],
+   "t": 85,
+   "f": "Hentian sebelah di Johor, dekat Gunung Ledang. Tangkak terkenal sebagai pusat jualan kain."
+  },
+  {
+   "n": "R&R Ajil",
+   "a": [
+    "Ajil"
+   ],
+   "t": 85,
+   "f": "Di Lebuhraya Pantai Timur 2, Hulu Terengganu. Antara hentian terakhir sebelum sampai Kuala Terengganu."
+  },
+  {
+   "n": "R&R Perasing",
+   "a": [
+    "Perasing"
+   ],
+   "t": 100,
+   "f": "Di Lebuhraya Pantai Timur dekat Kuantan. Satu R&R yang melayan kedua-dua arah melalui persimpangan khas."
+  },
+  {
+   "n": "Hentian Sungai Bakap",
+   "a": [
+    "Sungai Bakap",
+    "Sg Bakap"
+   ],
+   "t": 100,
+   "f": "Hentian sebelah di Seberang Perai Selatan, Pulau Pinang. Ada untuk kedua-dua arah."
+  },
+  {
+   "n": "Hentian Alor Pongsu",
+   "a": [
+    "Alor Pongsu"
+   ],
+   "t": 100,
+   "f": "Hentian sebelah di daerah Kerian, Perak, di kawasan sawah padi."
+  },
+  {
+   "n": "Hentian Kampung Bemban",
+   "a": [
+    "Kampung Bemban",
+    "Bemban"
+   ],
+   "t": 100,
+   "f": "Hentian sebelah di Melaka, laluan selatan, selepas Ayer Keroh."
+  },
+  {
+   "n": "Hentian Bukit Besi",
+   "a": [
+    "Bukit Besi"
+   ],
+   "t": 100,
+   "f": "Hentian sebelah di Lebuhraya Pantai Timur 2, Terengganu. Bukit Besi dulu terkenal dengan lombong bijih besi."
+  },
+  {
+   "n": "Hentian Kijal",
+   "a": [
+    "Kijal"
+   ],
+   "t": 100,
+   "f": "Hentian sebelah di Kemaman, Terengganu. Kijal terkenal dengan pantai dan resort di tepi Laut China Selatan."
+  }
+ ]
+}

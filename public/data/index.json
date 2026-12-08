@@ -7,6 +7,11 @@
    "count": 62
   },
   {
+   "id": "app",
+   "q": "Namakan satu app yang ramai orang Malaysia guna",
+   "count": 45
+  },
+  {
    "id": "badminton",
    "q": "Namakan satu pemain badminton Malaysia",
    "count": 213
@@ -17,9 +22,19 @@
    "count": 28
   },
   {
+   "id": "bas",
+   "q": "Namakan satu syarikat atau perkhidmatan bas di Malaysia",
+   "count": 35
+  },
+  {
    "id": "bola",
    "q": "Namakan satu pemain bola yang pernah main untuk Harimau Malaya",
    "count": 390
+  },
+  {
+   "id": "brand",
+   "q": "Namakan satu brand yang asal dari Malaysia",
+   "count": 41
   },
   {
    "id": "daerah-sabah",
@@ -222,9 +237,24 @@
    "count": 29
   },
   {
+   "id": "restoran-francais",
+   "q": "Namakan satu rangkaian kedai makan yang asal dari Malaysia",
+   "count": 25
+  },
+  {
+   "id": "restoran-kafe",
+   "q": "Namakan satu rangkaian kedai kopi atau minuman di Malaysia",
+   "count": 27
+  },
+  {
    "id": "restoran",
    "q": "Namakan satu rangkaian restoran atau kafe di Malaysia",
    "count": 18
+  },
+  {
+   "id": "rnr",
+   "q": "Namakan satu R&R atau hentian rehat di lebuh raya Malaysia",
+   "count": 31
   },
   {
    "id": "seram",
