@@ -27,3 +27,4 @@ dist-ssr
 scripts/.cache
 .vercel
 .env*
+!.env.example

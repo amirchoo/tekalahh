@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import World, { CAMERA } from './World'
 import { buildIndex, findAnswer } from './lib/match'
+import { logAnswer } from './lib/log'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, SECONDS, isDone, loadDay, loadStats, msToNextDay, promptsForDay,
   randomPrompts, recordFinish, saveDay, shareText, todayNumber, total,
@@ -24,6 +25,7 @@ export default function App() {
   const [mode, setMode] = useState('naik')
   const [practice, setPractice] = useState(null) // { ids, results }
   const [live, setLive] = useState(0) // running score, drives the camera
+  const [burst, setBurst] = useState(null) // fireworks on a great answer
   const [dayIds, setDayIds] = useState([]) // locked when a daily mode is opened
   const day = todayNumber()
   const [saved, setSaved] = useState(() => ({ naik: loadDay('naik', day), turun: loadDay('turun', day) }))
@@ -63,9 +65,11 @@ export default function App() {
       <Play
         key={`daily-${mode}`}
         mode={mode}
+        logDay={day}
         ids={dayIds}
         initial={(s?.results || []).filter((r) => r && !r.pending)}
         onScore={setLive}
+        onCelebrate={(t) => setBurst({ t, id: Date.now() })}
         onProgress={(results) => {
           const next = { ids: dayIds, results }
           saveDay(mode, day, next)
@@ -94,6 +98,7 @@ export default function App() {
         ids={practice.ids}
         initial={[]}
         onScore={setLive}
+        onCelebrate={(t) => setBurst({ t, id: Date.now() })}
         onProgress={() => {}}
         onDone={(results) => { setPractice((p) => ({ ...p, results })); setScreen('result') }}
         onQuit={goHome}
@@ -118,7 +123,7 @@ export default function App() {
 
   return (
     <>
-      <World target={camera} />
+      <World target={camera} burst={burst} />
       <div className="shell">
         <header className="top">
           {screen === 'play' ? <span className="logo">TEKALAHH</span> : <button className="logo" onClick={goHome}>TEKALAHH</button>}
@@ -180,7 +185,7 @@ function Countdown() {
   return <p className="note panel">Set baru dalam {pad(h)}:{pad(m)}:{pad(s)}</p>
 }
 
-function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit }) {
+function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCelebrate, logDay = null }) {
   const M = MODES[mode]
   const [results, setResults] = useState(initial) // finished prompts only
   const idx = results.length
@@ -228,7 +233,13 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [phase])
 
+  const triedRef = useRef(new Set())
+  const log = (kind, extra = {}) => logAnswer({ day: logDay, mode, promptId: ids[idx], kind, ...extra })
+
   function finish(r) {
+    log(r.n ? 'hit' : 'miss', r.n ? { answer: r.n, tier: r.t, score: r.s } : {})
+    triedRef.current = new Set()
+    if (r.s >= 85) onCelebrate?.(r.s)
     setLast(r)
     setPhase('reveal')
     onProgress([...results, r])
@@ -240,6 +251,11 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit }) {
     if (phase !== 'asking' || !input.trim()) return
     const a = findAnswer(input, indexRef.current)
     if (!a) {
+      const guess = input.trim().toLowerCase()
+      if (!triedRef.current.has(guess)) {
+        triedRef.current.add(guess)
+        log('wrong', { answer: guess })
+      }
       setShake((s) => s + 1)
       return
     }

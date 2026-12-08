@@ -208,6 +208,14 @@ function buildWorld(W) {
     R(x + 1, 4, 6, 4, '#2a2320')
   }
 
+  // ---- elevated LRT guideway over the street ----
+  R(0, 22, W, 2, '#a3acb6')
+  R(0, 20, W, 1, '#6b7280')
+  for (let x = 5; x < W; x += 22) {
+    R(x, 20, 2, 20, '#8b939c')
+    R(x - 1, 20, 4, 1, '#6b7280')
+  }
+
   // ---- street ----
   R(0, 0, W, 1, '#bdb5a4')
   R(0, -1, W, 6, '#3b3b3e')
@@ -287,10 +295,23 @@ function makeCrowd(W) {
   return people
 }
 
-export default function World({ target }) {
+// Fireworks palette: KL New Year's Eve, but pixel.
+const SPARKS = ['#ffd166', '#ff5d8f', '#7ae0ff', '#ffffff', '#b8f35b', '#ff9f43']
+
+export default function World({ target, burst }) {
   const ref = useRef(null)
   const targetRef = useRef(target)
+  const burstsRef = useRef([]) // pending firework requests {t, at}
   useEffect(() => { targetRef.current = target }, [target])
+  useEffect(() => {
+    if (burst) burstsRef.current.push({ t: burst.t, at: performance.now() / 1000 })
+  }, [burst])
+  // dev-only handle for eyeballing camera spots and fireworks; stripped from prod builds
+  useEffect(() => {
+    if (!import.meta.env.DEV) return
+    window.__world = { cam: (v) => { targetRef.current = v }, burst: (t) => burstsRef.current.push({ t }) }
+    return () => { delete window.__world }
+  }, [])
 
   useEffect(() => {
     const cv = ref.current
@@ -298,6 +319,7 @@ export default function World({ target }) {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     let W, H, world, crowd, raf, cam = targetRef.current, last = performance.now(), acc = 0
     const r = rng(3)
+    const sparks = [] // live firework particles in world coords
     const clouds = Array.from({ length: 8 }, (_, i) => ({ x: r() * 200, y: 30 + i * 32 + r() * 14, w: 8 + Math.floor(r() * 12), v: 0.8 + r() * 1.8 }))
 
     function resize() {
@@ -359,15 +381,110 @@ export default function World({ target }) {
         P(L.pet + 26, 98, '#ff3b3b')
       }
 
+      // KL Tower pod: a light running round the observation deck
+      if (visible(63)) P(L.kl - 5 + (Math.floor(t * 8) % 11), 63, '#ffe08a')
+
+      if (!reduce) {
+        // shooting star now and then, high up
+        const ss = t % 11
+        if (ss < 0.6 && visible(270)) {
+          const sx = (Math.floor(t / 11) * 37) % W
+          for (let k = 0; k < 5; k++) P(sx + ss * 60 - k, 280 - ss * 20 + k * 0.4, k ? 'rgba(255,255,255,0.5)' : '#fff')
+        }
+        // plane with blinking nav lights
+        const pl = t % 28
+        if (pl < 16 && visible(232)) {
+          const x = -12 + (pl / 16) * (W + 24)
+          RR(x, 232, 7, 1, '#d7dde6')
+          RR(x + 1, 233, 2, 1, '#d7dde6')
+          RR(x + 3, 231, 2, 1, '#b8c0cc')
+          if (Math.floor(t * 3) % 2) { P(x + 6, 232, '#ff4d4d'); P(x, 232, '#5dff8a') }
+        }
+        // flock of birds heading home
+        const bf = t % 19
+        if (bf < 10 && visible(118)) {
+          const flap = Math.floor(t * 5) % 2
+          for (let k = 0; k < 5; k++) {
+            const x = W + 10 - (bf / 10) * (W + 30) + k * 4 + (k % 2) * 2
+            const y = 118 + Math.abs(2 - k) * 2 + Math.sin(t * 2 + k) * 1
+            if (flap) { P(x, y, '#1c1530'); P(x + 1, y + 1, '#1c1530'); P(x + 2, y, '#1c1530') }
+            else RR(x, y, 3, 1, '#1c1530')
+          }
+        }
+      }
+
+      // LRT train gliding along the guideway
+      if (visible(24)) {
+        const lp = reduce ? 4 : t % 16
+        if (lp < 9) {
+          const x = -30 + (lp / 9) * (W + 40)
+          RR(x, 27, 26, 5, '#f1f5f9')
+          RR(x, 24, 26, 1, '#1d4ed8')
+          for (let wx = 2; wx < 24; wx += 4) RR(x + wx, 26, 2, 2, '#1f2a3a')
+          RR(x + 12, 27, 1, 5, '#9aa3ad') // gap between the two cars
+        }
+      }
+
+      // street traffic: back lane (right to left) then front lane (left to right)
       if (visible(0)) {
-        const bx = ((reduce ? 30 : t * 10) % (W + 24)) - 18
-        RR(bx, 0, 14, 4, '#e11d48')
-        RR(bx + 2, -1, 10, 1, '#bfe3ff')
-        RR(bx + 2, -4, 2, 1, '#111')
-        RR(bx + 10, -4, 2, 1, '#111')
-        const cxr = W - (((reduce ? 60 : t * 16) + 40) % (W + 16))
-        RR(cxr, -2, 7, 2, '#fbbf24')
-        RR(cxr + 2, -1, 3, 1, '#fbbf24')
+        const lane = (speed, off, w) => ((reduce ? off : t * speed + off) % (W + w + 20)) - w - 10
+        // y is the top edge, drawn downward; road runs y -1..-6
+        const tx = W - lane(16, 30, 7) // red taxi, back lane
+        RR(tx, -1, 7, 2, '#dc2626'); RR(tx + 2, 0, 3, 1, '#f8fafc')
+        const mx = W - lane(24, 90, 3) // motorbike, back lane
+        RR(mx, -2, 3, 1, '#111827'); P(mx + 1, -1, '#f59e0b')
+        const bx = lane(10, 0, 14) // bus, front lane
+        RR(bx, -1, 14, 4, '#e11d48'); RR(bx + 2, -2, 10, 1, '#bfe3ff')
+        RR(bx + 2, -5, 2, 1, '#111'); RR(bx + 10, -5, 2, 1, '#111')
+        const gx = lane(10, (W + 44) / 2, 14) // green e-hailing car, front lane: same pace as the bus, half a lap behind
+        RR(gx, -4, 7, 2, '#16a34a'); RR(gx + 2, -3, 3, 1, '#bbf7d0')
+        const m2 = lane(27, 140, 3)
+        RR(m2, -5, 3, 1, '#1f2937'); P(m2 + 1, -4, '#38bdf8')
+      }
+
+      // basement: ceiling lights, one of them dying (every KL car park has one)
+      for (const [li, lv] of B_LEVELS.entries()) {
+        if (!visible(lv.top - 5, 4)) continue
+        for (let x = 14, k = 0; x < W; x += 24, k++) {
+          const dying = li === 1 && k === 1 && !reduce && (Math.sin(t * 23) > 0.6 || Math.sin(t * 3.1) > 0.85)
+          RR(x, lv.top - 5, 6, 1, dying ? '#5b5f63' : '#fdf6d0')
+        }
+      }
+      // escalator steps moving down
+      if (visible(CONCOURSE.bottom - 8, 20)) {
+        const step = reduce ? 0 : Math.floor(t * 6)
+        for (let i = 0; i < 16; i++) if ((i + step) % 4 === 0) RR(W - 26 + i, CONCOURSE.bottom - i, 3, 1, '#e5e7eb')
+      }
+
+      // fireworks: spawn from requests, then simulate
+      while (burstsRef.current.length) {
+        const req = burstsRef.current.shift()
+        const big = req.t >= 100
+        const shots = reduce ? 0 : big ? 4 : 1
+        for (let b = 0; b < shots; b++) {
+          const cxw = big ? L.cx + (b - 1.5) * W * 0.22 : L.pet + 17
+          const cyw = cam + H * (0.18 + 0.08 * (b % 2)) // upper part of whatever is on screen
+          const col = SPARKS[(b + Math.floor(t)) % SPARKS.length]
+          const n = big ? 34 : 22
+          for (let k = 0; k < n; k++) {
+            const a = (k / n) * Math.PI * 2
+            const v = (big ? 26 : 18) * (0.6 + 0.4 * ((k * 7) % 5) / 4)
+            sparks.push({ x: cxw, y: cyw, vx: Math.cos(a) * v, vy: Math.sin(a) * v, born: t + b * 0.4, life: 2.4, col })
+          }
+        }
+      }
+      for (let i = sparks.length - 1; i >= 0; i--) {
+        const sp = sparks[i]
+        const age = t - sp.born
+        if (age < 0) continue
+        if (age > sp.life) { sparks.splice(i, 1); continue }
+        const x = sp.x + sp.vx * age
+        const y = sp.y + sp.vy * age - 6 * age * age // gravity pulls down (y is up)
+        ctx.globalAlpha = 1 - (age / sp.life) ** 2
+        const px = age < 0.8 ? 2 : 1 // fat sparks first, fine embers after
+        ctx.fillStyle = age < 0.15 ? '#ffffff' : sp.col
+        ctx.fillRect(Math.round(x), Math.round(toScreen(y)), px, px)
+        ctx.globalAlpha = 1
       }
 
       if (visible(PLATFORM.floor, 50)) {
