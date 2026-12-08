@@ -14,8 +14,17 @@ Static Vite + React app, no backend yet.
 - Prompts are defined in `PROMPTS` in `scripts/build_data.py` (Wikipedia categories + words to ignore when matching).
 - Answers come from category members. Aliases come from redirects and the Malay/English interlanguage title.
 - Rarity is a proxy: 60-day Wikipedia pageviews. Most viewed 15% = Basi (10), then Biasa (30), Boleh Tahan (60), Jarang (85), least viewed ~3% = Satu dalam Sejuta (100).
-- Output: `public/data/index.json` + `public/data/p/<id>.json`. API responses are cached in `scripts/.cache` (gitignored).
+- Builders write untouched output to `scripts/base/<id>.json`, then `scripts/overrides.py` applies your fixes from `scripts/overrides.json` and writes `public/data/index.json` + `public/data/p/<id>.json`. Never edit `public/data` by hand: it is regenerated. API responses are cached in `scripts/.cache` (gitignored).
 - `norm()`/`keyify()` exist in both the Python builder and `src/lib/match.js` — change them together.
+
+## Admin (review and fix answers)
+    npm run dev        # then open http://localhost:5173/admin
+
+- Local only: the page and its save endpoint exist only under `npm run dev` and are not in production builds.
+- Browse every prompt, filter answers, type a guess to see what it matches, change name / tier / aliases / fact, remove or add answers, edit the question text, preview the next 14 days.
+- Each change saves to `scripts/overrides.json` and rebuilds `public/data` at once. Every fix has an Undo.
+- To go live: commit `scripts/overrides.json` + `public/data` and push to `main`.
+- Adding or removing whole prompts reshuffles the future schedule; fixing answers does not.
 
 ## Game rules in code
 - `src/lib/game.js`: day number (Malaysia time, day 1 = 8 Dec 2026), daily prompt schedule (seeded, all prompts used before repeats), tiers, share text, localStorage.

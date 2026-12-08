@@ -5,8 +5,8 @@ For each prompt: crawl Wikipedia categories -> answer titles, then fetch
 60-day pageviews (rarity proxy), redirects (aliases) and the Malay/English
 interlanguage title (display name + alias). Writes:
 
-  public/data/index.json        prompt list (no answers)
-  public/data/p/<id>.json       answers for one prompt
+  scripts/base/<id>.json        answers for one prompt (untouched)
+then runs scripts/overrides.py, which applies your fixes and writes public/data.
 
 Stdlib only. Responses are cached in scripts/.cache so re-runs are fast and
 don't hammer Wikipedia (it rate-limits anonymous clients hard).
@@ -27,7 +27,7 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "scripts", ".cache")
-OUT = os.path.join(ROOT, "public", "data")
+OUT = os.path.join(ROOT, "scripts", "base")  # raw output; overrides.py makes public/data
 UA = "SejutaDataBuilder/0.1 (educational trivia game)"
 MIN_ANSWERS = 15
 
@@ -489,7 +489,7 @@ def add_facts(items):
 
 def main():
     os.makedirs(CACHE, exist_ok=True)
-    pdir = os.path.join(OUT, "p")
+    pdir = OUT
     os.makedirs(pdir, exist_ok=True)
     only = set(sys.argv[1:])
     for p in PROMPTS:
@@ -504,15 +504,8 @@ def main():
             with open(os.path.join(pdir, data["id"] + ".json"), "w") as f:
                 json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
             print(f"  {data['id']}: {len(data['answers'])} answers", file=sys.stderr)
-    index = []
-    for f in sorted(os.listdir(pdir)):
-        if f.endswith(".json"):
-            with open(os.path.join(pdir, f)) as fh:
-                d = json.load(fh)
-            index.append({"id": d["id"], "q": d["q"], "count": len(d["answers"])})
-    with open(os.path.join(OUT, "index.json"), "w") as f:
-        json.dump({"source": "Wikipedia (CC BY-SA 4.0)", "prompts": index}, f, ensure_ascii=False, indent=1)
-    print(f"index: {len(index)} prompts", file=sys.stderr)
+    import overrides  # here, not at the top: overrides imports keyify from this file
+    overrides.build_all()
 
 
 if __name__ == "__main__":

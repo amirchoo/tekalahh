@@ -1,0 +1,623 @@
+// Dev-only review page (npm run dev, then /admin). Each change is written to
+// scripts/overrides.json and public/data is rebuilt from scripts/base straight away.
+// Push with git to put fixes live.
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { buildIndex, findAnswer } from './lib/match.js'
+import { MODES, PER_DAY, promptsForDay, todayNumber } from './lib/game.js'
+import './admin.css'
+
+const TIERS = [10, 30, 60, 85, 100]
+const HEADERS = { 'x-tekalahh-admin': '1' }
+const SMALL = 12 // fewer answers than this = rarity tiers mean little
+const PAGE = 80
+const tierName = (t) => MODES.naik.tiers[t]?.name || t
+const LAUNCH = Date.UTC(2026, 11, 8)
+const dateOf = (day) =>
+  new Date(LAUNCH + (day - 1) * 86400000).toLocaleDateString('ms-MY', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })
+const familyOf = (id) => id.split('-')[0]
+
+async function fetchJSON(url, opts) {
+  const r = await fetch(url, { cache: 'no-store', ...opts })
+  if (!r.ok) throw new Error(`${r.status} ${await r.text()}`)
+  return r.json()
+}
+
+const clone = (x) => JSON.parse(JSON.stringify(x))
+const splitAliases = (s) => s.split(',').map((x) => x.trim()).filter(Boolean)
+const hasFact = (a) => !!(a.f || a.e)
+const fixCountOf = (p) =>
+  p ? (p.q ? 1 : 0) + Object.keys(p.edit || {}).length + (p.remove || []).length + (p.add || []).length : 0
+
+function stats(d) {
+  const dist = TIERS.map((t) => d.answers.filter((a) => a.t === t).length)
+  const factless = d.answers.filter((a) => !hasFact(a)).length
+  return { n: d.answers.length, dist, factless }
+}
+
+export default function Admin() {
+  const [all, setAll] = useState(null) // id -> prompt data (local, ~1 MB)
+  const [order, setOrder] = useState([]) // ids in index order
+  const [ov, setOv] = useState({})
+  const [sel, setSel] = useState(null)
+  const [tab, setTab] = useState('ringkasan')
+  const [busy, setBusy] = useState(false)
+  const [toast, setToast] = useState(null) // {msg, err}
+  const toastTimer = useRef(0)
+
+  const say = useCallback((msg, err = false) => {
+    clearTimeout(toastTimer.current)
+    setToast({ msg, err })
+    if (!err) toastTimer.current = setTimeout(() => setToast(null), 2500)
+  }, [])
+
+  useEffect(() => {
+    ;(async () => {
+      const [idx, o] = await Promise.all([fetchJSON('/data/index.json'), fetchJSON('/__admin/overrides', { headers: HEADERS })])
+      const data = await Promise.all(idx.prompts.map((p) => fetchJSON(`/data/p/${p.id}.json`)))
+      setOrder(idx.prompts.map((p) => p.id))
+      setAll(Object.fromEntries(data.map((d) => [d.id, d])))
+      setOv(o)
+    })().catch((e) => say(`Tak dapat load: ${e.message}`, true))
+  }, [say])
+
+  const open = (id) => { setSel(id); setTab('soalan') }
+
+  // Write the whole overrides object, rebuild, reload the prompt on screen.
+  const save = async (next, msg) => {
+    setBusy(true)
+    try {
+      const r = await fetchJSON('/__admin/overrides', {
+        method: 'POST',
+        headers: { ...HEADERS, 'Content-Type': 'application/json' },
+        body: JSON.stringify(next),
+      })
+      if (!r.ok) throw new Error(r.log)
+      const [o, fresh] = await Promise.all([fetchJSON('/__admin/overrides', { headers: HEADERS }), fetchJSON(`/data/p/${sel}.json`)])
+      setOv(o)
+      setAll((a) => ({ ...a, [sel]: fresh }))
+      say(`✓ ${msg}`)
+    } catch (e) {
+      say(`Gagal simpan: ${e.message}`, true)
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  if (!all) {
+    return (
+      <div className="adm">
+        <p className="adm-loading">{toast?.msg || 'Loading 78 soalan…'}</p>
+      </div>
+    )
+  }
+
+  const totalFixes = Object.values(ov).reduce((s, p) => s + fixCountOf(p), 0)
+
+  return (
+    <div className="adm">
+      <header className="adm-top">
+        <div className="adm-brand">
+          <strong>Tekalahh</strong>
+          <span>Admin</span>
+        </div>
+        <nav>
+          {[
+            ['ringkasan', 'Ringkasan'],
+            ['soalan', 'Soalan'],
+            ['jadual', 'Jadual'],
+          ].map(([k, label]) => (
+            <button key={k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{label}</button>
+          ))}
+        </nav>
+        <span className="adm-top-note">
+          {totalFixes ? `${totalFixes} fix dalam overrides.json` : 'Tiada fix'} · dev sahaja
+        </span>
+      </header>
+
+      {tab === 'ringkasan' && <Overview all={all} order={order} ov={ov} onOpen={open} />}
+      {tab === 'jadual' && <Schedule all={all} order={order} onOpen={open} />}
+      {tab === 'soalan' && (
+        <div className="adm-split">
+          <Sidebar all={all} order={order} ov={ov} sel={sel} onSel={setSel} />
+          {sel && all[sel] ? (
+            <Editor key={sel} prompt={all[sel]} fixes={ov[sel] || {}} ov={ov} busy={busy} save={save} />
+          ) : (
+            <section className="adm-empty">Pilih soalan di kiri, atau buka dari Ringkasan.</section>
+          )}
+        </div>
+      )}
+
+      {toast && (
+        <div className={`adm-toast ${toast.err ? 'err' : ''}`} role="status">
+          <span>{toast.msg}</span>
+          {toast.err && <button onClick={() => setToast(null)}>Tutup</button>}
+        </div>
+      )}
+    </div>
+  )
+}
+
+/* ---------- overview ---------- */
+
+const COLS = [
+  ['q', 'Soalan'],
+  ['n', 'Jawapan'],
+  ['factless', 'Tiada fakta'],
+  ['dist', 'Taburan tahap'],
+  ['fixes', 'Fix'],
+]
+
+function Overview({ all, order, ov, onOpen }) {
+  const [sort, setSort] = useState({ k: 'q', dir: 1 })
+  const [filter, setFilter] = useState('')
+  const [only, setOnly] = useState(null) // 'small' | 'factless' | 'fixed'
+
+  const rows = order.map((id) => ({ id, q: all[id].q, fixes: fixCountOf(ov[id]), ...stats(all[id]) }))
+  const sum = {
+    prompts: rows.length,
+    answers: rows.reduce((s, r) => s + r.n, 0),
+    factless: rows.reduce((s, r) => s + r.factless, 0),
+    small: rows.filter((r) => r.n < SMALL).length,
+    fixed: rows.filter((r) => r.fixes).length,
+  }
+
+  const f = filter.trim().toLowerCase()
+  const shown = rows
+    .filter((r) => !f || r.id.includes(f) || r.q.toLowerCase().includes(f))
+    .filter((r) => !only || (only === 'small' ? r.n < SMALL : only === 'factless' ? r.factless : r.fixes))
+    .sort((a, b) => {
+      const k = sort.k
+      const va = k === 'q' ? a.id : k === 'dist' ? a.dist[4] / (a.n || 1) : a[k]
+      const vb = k === 'q' ? b.id : k === 'dist' ? b.dist[4] / (b.n || 1) : b[k]
+      return (va < vb ? -1 : va > vb ? 1 : 0) * sort.dir
+    })
+
+  const card = (key, value, label, hint) => (
+    <button className={`adm-stat ${key && only === key ? 'on' : ''}`} onClick={() => key && setOnly(only === key ? null : key)} disabled={!key}>
+      <b>{value}</b>
+      <span>{label}</span>
+      {hint && <small>{hint}</small>}
+    </button>
+  )
+
+  return (
+    <main className="adm-page">
+      <div className="adm-stats">
+        {card(null, sum.prompts, 'soalan')}
+        {card(null, sum.answers.toLocaleString(), 'jawapan')}
+        {card('factless', sum.factless, 'tiada fakta', 'klik untuk tapis')}
+        {card('small', sum.small, `soalan kecil (<${SMALL})`, 'tahap kurang bermakna')}
+        {card('fixed', sum.fixed, 'soalan ada fix')}
+      </div>
+
+      <div className="adm-bar">
+        <input className="adm-input" placeholder="Cari soalan…" value={filter} onChange={(e) => setFilter(e.target.value)} />
+        <span className="adm-muted">{shown.length} soalan</span>
+      </div>
+
+      <div className="adm-table-wrap">
+        <table className="adm-table">
+          <thead>
+            <tr>
+              {COLS.map(([k, label]) => (
+                <th key={k} className={k === 'q' ? '' : 'num'}>
+                  <button onClick={() => setSort({ k, dir: sort.k === k ? -sort.dir : k === 'q' ? 1 : -1 })}>
+                    {label}{sort.k === k ? (sort.dir === 1 ? ' ↑' : ' ↓') : ''}
+                  </button>
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {shown.map((r) => (
+              <tr key={r.id} onClick={() => onOpen(r.id)}>
+                <td>
+                  <div className="adm-cell-q">{r.q}</div>
+                  <div className="adm-mono">{r.id}</div>
+                </td>
+                <td className="num">
+                  {r.n}
+                  {r.n < SMALL && <span className="adm-flag warn">kecil</span>}
+                </td>
+                <td className="num">{r.factless || <span className="adm-muted">0</span>}</td>
+                <td className="num"><TierBar dist={r.dist} /></td>
+                <td className="num">{r.fixes ? <span className="adm-flag fix">{r.fixes}</span> : <span className="adm-muted">–</span>}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </main>
+  )
+}
+
+function TierBar({ dist }) {
+  const n = dist.reduce((a, b) => a + b, 0) || 1
+  return (
+    <span className="adm-tierbar" title={TIERS.map((t, i) => `${t}: ${dist[i]}`).join(' · ')}>
+      {TIERS.map((t, i) => (dist[i] ? <i key={t} className={`bg${t}`} style={{ width: `${(dist[i] / n) * 100}%` }} /> : null))}
+    </span>
+  )
+}
+
+/* ---------- sidebar ---------- */
+
+function Sidebar({ all, order, ov, sel, onSel }) {
+  const [q, setQ] = useState('')
+  const [closed, setClosed] = useState({})
+  const groups = useMemo(() => {
+    const g = new Map()
+    for (const id of order) {
+      const fam = familyOf(id)
+      if (!g.has(fam)) g.set(fam, [])
+      g.get(fam).push(id)
+    }
+    return [...g.entries()]
+  }, [order])
+
+  const f = q.trim().toLowerCase()
+  return (
+    <aside className="adm-side">
+      <input className="adm-input" placeholder={`Cari ${order.length} soalan…`} value={q} onChange={(e) => setQ(e.target.value)} />
+      <div className="adm-groups">
+        {groups.map(([fam, ids]) => {
+          const hits = ids.filter((id) => !f || id.includes(f) || all[id].q.toLowerCase().includes(f))
+          if (!hits.length) return null
+          const isClosed = closed[fam] && !f
+          const fixes = ids.reduce((s, id) => s + fixCountOf(ov[id]), 0)
+          return (
+            <section key={fam}>
+              {ids.length > 1 && (
+                <button className="adm-group" onClick={() => setClosed({ ...closed, [fam]: !closed[fam] })}>
+                  <span className="caret">{isClosed ? '▸' : '▾'}</span>
+                  {fam}
+                  <span className="adm-muted"> {ids.length}</span>
+                  {fixes ? <span className="adm-flag fix">{fixes}</span> : null}
+                </button>
+              )}
+              {!isClosed &&
+                hits.map((id) => {
+                  const d = all[id]
+                  const fx = fixCountOf(ov[id])
+                  return (
+                    <button key={id} className={`adm-item ${id === sel ? 'on' : ''} ${ids.length > 1 ? 'nested' : ''}`} onClick={() => onSel(id)}>
+                      <span className="adm-item-q">{d.q.replace(/^Namakan satu /, '')}</span>
+                      <span className="adm-item-meta">
+                        {d.answers.length}
+                        {d.answers.length < SMALL && <span className="dot warn" title="soalan kecil" />}
+                        {fx ? <span className="dot fix" title={`${fx} fix`} /> : null}
+                      </span>
+                    </button>
+                  )
+                })}
+            </section>
+          )
+        })}
+      </div>
+    </aside>
+  )
+}
+
+/* ---------- editor ---------- */
+
+function Editor({ prompt, fixes, ov, busy, save }) {
+  const id = prompt.id
+  const [qText, setQText] = useState(prompt.q)
+  const [find, setFind] = useState('')
+  const [tierF, setTierF] = useState(null)
+  const [onlyFactless, setOnlyFactless] = useState(false)
+  const [openRow, setOpenRow] = useState(null)
+  const [editing, setEditing] = useState(null)
+  const [adding, setAdding] = useState(false)
+  const [tryText, setTryText] = useState('')
+  const [limit, setLimit] = useState(PAGE)
+
+  const matchIndex = useMemo(() => buildIndex(prompt), [prompt])
+  const tried = tryText.trim() ? findAnswer(tryText, matchIndex) : undefined
+  const { n: total, dist, factless } = stats(prompt)
+
+  // where a displayed answer lives in the overrides: an added entry, or an edit keyed by its base name
+  const locate = (name) => {
+    const ai = (fixes.add || []).findIndex((a) => a.n === name)
+    if (ai !== -1) return { kind: 'add', at: ai }
+    const key = Object.keys(fixes.edit || {}).find((k) => (fixes.edit[k].n || k) === name)
+    return { kind: 'edit', key: key || name }
+  }
+
+  const commit = (mutate, msg) => {
+    const next = clone(ov)
+    next[id] = next[id] || {}
+    mutate(next[id])
+    save(next, msg)
+  }
+
+  const f = find.trim().toLowerCase()
+  const filtered = prompt.answers.filter((a) => {
+    if (tierF && a.t !== tierF) return false
+    if (onlyFactless && hasFact(a)) return false
+    return !f || a.n.toLowerCase().includes(f) || a.k.some((k) => k.includes(f))
+  })
+  const shown = filtered.slice(0, limit)
+
+  return (
+    <section className="adm-edit">
+      <div className="adm-head">
+        <div className="adm-mono">{id}{total < SMALL && <span className="adm-flag warn">soalan kecil</span>}</div>
+        <div className="adm-qrow">
+          <input className="adm-title" value={qText} onChange={(e) => setQText(e.target.value)} aria-label="Teks soalan" />
+          {qText.trim() !== prompt.q && (
+            <>
+              <button className="primary" disabled={busy} onClick={() => commit((p) => { p.q = qText.trim() }, 'Soalan ditukar')}>Simpan</button>
+              <button onClick={() => setQText(prompt.q)}>Batal</button>
+            </>
+          )}
+        </div>
+        <div className="adm-headstats">
+          <span><b>{total}</b> jawapan</span>
+          <span><b>{factless}</b> tiada fakta</span>
+          <TierBar dist={dist} />
+        </div>
+      </div>
+
+      <div className="adm-try">
+        <span className="adm-label">Uji jawapan</span>
+        <input className="adm-input" placeholder="Taip macam pemain, cth: tiomen" value={tryText} onChange={(e) => setTryText(e.target.value)} />
+        {tried === undefined ? (
+          <span className="adm-muted">Tunjuk jawapan mana yang diterima, termasuk salah eja</span>
+        ) : tried ? (
+          <span className={`adm-tier t${tried.t}`}>✓ {tried.n} · {tried.t} {tierName(tried.t)}</span>
+        ) : (
+          <span className="adm-bad">✗ Tak diterima</span>
+        )}
+      </div>
+
+      <FixList fixes={fixes} busy={busy} commit={commit} />
+
+      <div className="adm-toolbar">
+        <input className="adm-input" placeholder={`Tapis ${total} jawapan…`} value={find} onChange={(e) => { setFind(e.target.value); setLimit(PAGE) }} />
+        <div className="adm-chips">
+          {TIERS.map((t, i) => (
+            <button key={t} className={`adm-chip t${t} ${tierF === t ? 'on' : ''}`} onClick={() => { setTierF(tierF === t ? null : t); setLimit(PAGE) }} title={tierName(t)}>
+              {t} <span>{dist[i]}</span>
+            </button>
+          ))}
+          <button className={`adm-chip plain ${onlyFactless ? 'on' : ''}`} onClick={() => setOnlyFactless(!onlyFactless)}>
+            Tiada fakta <span>{factless}</span>
+          </button>
+        </div>
+        <button className="primary" onClick={() => setAdding(!adding)}>{adding ? 'Tutup' : '+ Tambah'}</button>
+      </div>
+
+      {adding && (
+        <AnswerForm
+          busy={busy}
+          init={{ n: '', t: 100, a: '', f: '' }}
+          title="Jawapan baru"
+          submitLabel="Tambah"
+          onCancel={() => setAdding(false)}
+          onSubmit={(v) => {
+            if (prompt.answers.some((a) => a.n.toLowerCase() === v.n.toLowerCase())) return 'Nama ni dah ada'
+            commit((p) => { p.add = [...(p.add || []), { n: v.n, t: v.t, a: splitAliases(v.a), ...(v.f ? { f: v.f } : {}) }] }, `Ditambah: ${v.n}`)
+            setAdding(false)
+          }}
+        />
+      )}
+
+      {filtered.length !== total && <p className="adm-muted adm-count">{filtered.length} daripada {total}</p>}
+
+      <ul className="adm-rows">
+        {shown.map((a) => {
+          const where = locate(a.n)
+          const isNew = where.kind === 'add'
+          const isEdited = !isNew && !!fixes.edit?.[where.key]
+          const isOpen = openRow === a.n
+          if (editing === a.n) {
+            const cur = isNew ? fixes.add[where.at] : fixes.edit?.[where.key] || {}
+            return (
+              <li key={a.n} className="adm-row editing">
+                <AnswerForm
+                  busy={busy}
+                  title={`Edit ${a.n}`}
+                  init={{ n: a.n, t: a.t, a: (cur.a || []).join(', '), f: a.f || '' }}
+                  keys={a.k}
+                  example={a.e}
+                  submitLabel="Simpan"
+                  onCancel={() => setEditing(null)}
+                  onSubmit={(v) => {
+                    commit((p) => {
+                      const aliases = splitAliases(v.a)
+                      if (isNew) {
+                        p.add[where.at] = { n: v.n, t: v.t, a: aliases, ...(v.f ? { f: v.f } : {}) }
+                        return
+                      }
+                      // keep only what differs from what's on screen now (which already includes older fixes)
+                      const entry = { ...cur }
+                      if (v.n !== where.key) entry.n = v.n
+                      else delete entry.n
+                      if (v.t !== a.t) entry.t = v.t
+                      if (aliases.length) entry.a = aliases
+                      else delete entry.a
+                      if (!a.e && v.f !== (a.f || '')) entry.f = v.f // '' = remove the fact
+                      p.edit = p.edit || {}
+                      if (Object.keys(entry).length) p.edit[where.key] = entry
+                      else delete p.edit[where.key]
+                    }, `Disimpan: ${v.n}`)
+                    setEditing(null)
+                  }}
+                />
+              </li>
+            )
+          }
+          return (
+            <li key={a.n} className={`adm-row ${isOpen ? 'open' : ''}`}>
+              <button className="adm-row-main" onClick={() => setOpenRow(isOpen ? null : a.n)} aria-expanded={isOpen}>
+                <span className={`adm-tier t${a.t}`}>{a.t}</span>
+                <span className="adm-row-name">
+                  {a.n}
+                  {isNew && <span className="adm-flag fix">baru</span>}
+                  {isEdited && <span className="adm-flag fix">diubah</span>}
+                </span>
+                <span className="adm-row-fact">
+                  {a.f || (a.e ? `Peribahasa: ${a.e}` : <span className="adm-flag warn">tiada fakta</span>)}
+                </span>
+                <span className="adm-row-caret">{isOpen ? '−' : '+'}</span>
+              </button>
+              {isOpen && (
+                <div className="adm-row-detail">
+                  <Aliases keys={a.k} />
+                  {a.f && <p>{a.f}</p>}
+                  {a.e && <p>Peribahasa: {a.e}</p>}
+                  <div className="adm-actions">
+                    <button className="primary" disabled={busy} onClick={() => setEditing(a.n)}>Edit</button>
+                    <button
+                      className="danger"
+                      disabled={busy}
+                      onClick={() =>
+                        commit((p) => {
+                          if (isNew) p.add.splice(where.at, 1)
+                          else p.remove = [...new Set([...(p.remove || []), a.n])]
+                        }, `Dibuang: ${a.n}`)
+                      }
+                    >Buang jawapan</button>
+                  </div>
+                </div>
+              )}
+            </li>
+          )
+        })}
+      </ul>
+      {filtered.length > limit && (
+        <button className="adm-more" onClick={() => setLimit(limit + PAGE)}>
+          Tunjuk lagi ({filtered.length - limit} lagi)
+        </button>
+      )}
+    </section>
+  )
+}
+
+function Aliases({ keys }) {
+  const [all, setAll] = useState(false)
+  const shown = all ? keys : keys.slice(0, 4)
+  return (
+    <div className="adm-aliases">
+      <span className="adm-label">Diterima sebagai</span>
+      {shown.map((k) => <code key={k}>{k}</code>)}
+      {keys.length > 4 && (
+        <button className="adm-link" onClick={() => setAll(!all)}>{all ? 'kurangkan' : `+${keys.length - 4} lagi`}</button>
+      )}
+    </div>
+  )
+}
+
+function AnswerForm({ init, keys, example, title, submitLabel, onSubmit, onCancel, busy }) {
+  const [v, setV] = useState(init)
+  const [err, setErr] = useState('')
+  const set = (k) => (e) => setV({ ...v, [k]: k === 't' ? Number(e.target.value) : e.target.value })
+  return (
+    <form
+      className="adm-form"
+      onSubmit={(e) => {
+        e.preventDefault()
+        if (!v.n.trim()) return setErr('Nama kosong')
+        const r = onSubmit({ ...v, n: v.n.trim(), f: v.f.trim() })
+        if (typeof r === 'string') setErr(r)
+      }}
+      onKeyDown={(e) => e.key === 'Escape' && onCancel()}
+    >
+      <h4>{title}</h4>
+      <label>
+        <span>Nama dipapar</span>
+        <input className="adm-input" value={v.n} onChange={set('n')} autoFocus />
+      </label>
+      <div className="wide">
+        <span className="adm-label">Tahap</span>
+        <div className="adm-chips">
+          {TIERS.map((t) => (
+            <button type="button" key={t} className={`adm-chip t${t} ${v.t === t ? 'on' : ''}`} onClick={() => setV({ ...v, t })}>
+              {t} <span>{tierName(t)}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+      <label className="wide">
+        <span>Alias tambahan · pisah dengan koma (BM, English, ejaan lain)</span>
+        <input className="adm-input" value={v.a} onChange={set('a')} placeholder="cth: Tioman, Tioman Island" />
+      </label>
+      {keys && <div className="wide"><Aliases keys={keys} /></div>}
+      {example ? (
+        <p className="wide adm-muted">Peribahasa: {example}</p>
+      ) : (
+        <label className="wide">
+          <span>Fakta · {v.f.length}/230</span>
+          <textarea className="adm-input" rows={3} maxLength={230} value={v.f} onChange={set('f')} />
+        </label>
+      )}
+      {err && <p className="wide adm-bad">{err}</p>}
+      <div className="wide adm-actions">
+        <button type="submit" className="primary" disabled={busy}>{submitLabel}</button>
+        <button type="button" onClick={onCancel}>Batal</button>
+        <span className="adm-muted">Esc untuk batal</span>
+      </div>
+    </form>
+  )
+}
+
+function FixList({ fixes, busy, commit }) {
+  const items = []
+  if (fixes.q) items.push({ kind: 'Soalan', label: `“${fixes.q}”`, undo: (p) => { delete p.q } })
+  for (const [k, e] of Object.entries(fixes.edit || {})) {
+    const bits = [e.n && `nama → ${e.n}`, e.t && `tahap ${e.t}`, e.a?.length && `alias: ${e.a.join(', ')}`, e.f !== undefined && (e.f ? 'fakta baru' : 'fakta dibuang')].filter(Boolean)
+    items.push({ kind: 'Ubah', label: `${k}: ${bits.join(' · ')}`, undo: (p) => { delete p.edit[k] } })
+  }
+  for (const n of fixes.remove || []) items.push({ kind: 'Buang', label: n, undo: (p) => { p.remove = p.remove.filter((x) => x !== n) } })
+  for (const a of fixes.add || []) items.push({ kind: 'Tambah', label: `${a.n} (${a.t})`, undo: (p) => { p.add = p.add.filter((x) => x.n !== a.n) } })
+  if (!items.length) return null
+  return (
+    <details className="adm-fixes">
+      <summary>{items.length} fix untuk soalan ni <span className="adm-muted">· belum live sampai push</span></summary>
+      <ul>
+        {items.map((it, i) => (
+          <li key={i}>
+            <span className={`adm-kind k-${it.kind}`}>{it.kind}</span>
+            <span className="label">{it.label}</span>
+            <button disabled={busy} onClick={() => commit(it.undo, `Undo: ${it.kind} ${it.label}`)}>Undo</button>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )
+}
+
+/* ---------- schedule ---------- */
+
+function Schedule({ all, order, onOpen }) {
+  const today = todayNumber()
+  const days = Array.from({ length: 14 }, (_, i) => today + i)
+  return (
+    <main className="adm-page">
+      <p className="adm-muted">
+        {PER_DAY} soalan sehari. Tambah atau buang soalan (bukan jawapan) akan rombak jadual hari-hari akan datang.
+      </p>
+      <div className="adm-days">
+        {days.map((d) => (
+          <section key={d} className={`adm-day ${d === today ? 'today' : ''}`}>
+            <h3>
+              Hari #{d}
+              <span>{dateOf(d)}{d === today ? ' · hari ni' : ''}</span>
+            </h3>
+            <ol>
+              {promptsForDay(order, d, 'naik').map((id) => (
+                <li key={id}>
+                  <button onClick={() => onOpen(id)}>
+                    <span>{all[id]?.q.replace(/^Namakan satu /, '')}</span>
+                    <em className={all[id]?.answers.length < SMALL ? 'warn' : ''}>{all[id]?.answers.length}</em>
+                  </button>
+                </li>
+              ))}
+            </ol>
+          </section>
+        ))}
+      </div>
+    </main>
+  )
+}

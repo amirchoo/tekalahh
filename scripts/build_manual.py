@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hand-made prompts (scripts/manual/*.json) -> public/data/p/<id>.json
+"""Hand-made prompts (scripts/manual/*.json) -> scripts/base/<id>.json, then overrides.py -> public/data
 
 Source format: {"id", "q", "strip": [...], "answers": [{"n": name, "a": [aliases], "t": tier, "f": fact}]}
 Tiers here are judgment calls, not measured. Replace with player-answer counts once there's a backend.
@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_data import keyify  # same normalisation as the Wikipedia prompts
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "public", "data", "p")
+OUT = os.path.join(ROOT, "scripts", "base")
 
 for path in sorted(glob.glob(os.path.join(ROOT, "scripts", "manual", "*.json"))):
     with open(path) as f:
@@ -30,3 +30,6 @@ for path in sorted(glob.glob(os.path.join(ROOT, "scripts", "manual", "*.json")))
     with open(os.path.join(OUT, src["id"] + ".json"), "w") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
     print(f"- {src['id']}: {len(answers)} answers", file=sys.stderr)
+
+import overrides  # noqa: E402
+overrides.build_all()

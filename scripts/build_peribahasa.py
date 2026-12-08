@@ -15,7 +15,7 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "scripts", ".cache")
-OUT = os.path.join(ROOT, "public", "data", "p")
+OUT = os.path.join(ROOT, "scripts", "base")
 BASE = "https://huggingface.co/datasets/mesolitica/peribahasa-instructions/resolve/main/"
 UA = "SejutaDataBuilder/0.1 (educational trivia game)"
 MIN_COUNT = 1
@@ -147,6 +147,9 @@ def main():
         top = ", ".join(f"{a['n']}({a['c']})" for a in out[:6])
         rare = ", ".join(f"{a['n']}({a['c']})" for a in out if a["t"] == 100)
         print(f"- {data['id']}: {len(out)} answers | basi: {top} | sejuta: {rare}", file=sys.stderr)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import overrides
+    overrides.build_all()
 
 
 if __name__ == "__main__":
