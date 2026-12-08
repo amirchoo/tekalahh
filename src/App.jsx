@@ -1,5 +1,7 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import World, { CAMERA } from './World'
+import { SignArrow, Sound, Share } from './Icons'
+import { isMuted, onMuteChange, setMuted, sfx } from './lib/sfx'
 import { buildIndex, findAnswer } from './lib/match'
 import { logAnswer } from './lib/log'
 import {
@@ -121,28 +123,51 @@ export default function App() {
     body = <Home day={day} saved={saved} promptCount={ids.length} onOpen={openMode} />
   }
 
+  const playing = screen === 'play' || screen === 'practice'
   return (
     <>
-      <World target={camera} burst={burst} />
-      <div className="shell">
+      {!playing && <World target={camera} burst={burst} />}
+      <div className={`shell ${playing ? 'on-road' : ''}`}>
         <header className="top">
-          {screen === 'play' ? <span className="logo">TEKALAHH</span> : <button className="logo" onClick={goHome}>TEKALAHH</button>}
-          {screen !== 'home' && <span className={`route ${mode}`}>{MODES[mode].arrow} {MODES[mode].name}</span>}
+          {playing ? <span className="logo">Tekalahh</span> : <button className="logo" onClick={goHome}>Tekalahh</button>}
+          <div className="top-right">
+            {screen !== 'home' && (
+              <span className={`route ${mode}`}><SignArrow dir={MODES[mode].dir} size={14} />{MODES[mode].name}</span>
+            )}
+            <MuteButton />
+          </div>
         </header>
         <main>{body}</main>
-        <footer className="foot">Jawapan & tahap jarang dari Wikipedia (CC BY-SA). Versi awal.</footer>
+        {!playing && <footer className="foot">Jawapan & tahap jarang dari Wikipedia (CC BY-SA). Versi awal.</footer>}
       </div>
     </>
+  )
+}
+
+function MuteButton() {
+  const [m, setM] = useState(isMuted)
+  useEffect(() => onMuteChange(setM), [])
+  return (
+    <button
+      className="icon-btn"
+      onClick={() => { setMuted(!m); if (m) sfx.tap() }}
+      aria-label={m ? 'Hidupkan bunyi' : 'Senyapkan bunyi'}
+      aria-pressed={!m}
+    >
+      <Sound on={!m} />
+    </button>
   )
 }
 
 function Home({ day, saved, promptCount, onOpen }) {
   return (
     <section className="home">
-      <div className="sign big">
-        <div className="sign-sub">Hari #{day}</div>
+      <div className="sign big home-sign">
+        <span className="shield">Hari {day}</span>
         <h1>Tekalahh</h1>
-        <div className="sign-sub">Trivia harian Malaysia · {PER_DAY} soalan · {SECONDS} saat</div>
+        <div className="sign-sub">Trivia harian Malaysia</div>
+        <div className="sign-rule" />
+        <div className="sign-facts"><span>{PER_DAY} soalan</span><span>{SECONDS} saat setiap satu</span></div>
       </div>
 
       {ACTIVE_MODES.map((m) => {
@@ -152,14 +177,15 @@ function Home({ day, saved, promptCount, onOpen }) {
         const started = !!s && s.results.length > 0 && !done
         const stats = loadStats(m)
         return (
-          <button key={m} className={`mode-card ${m}`} onClick={() => onOpen(m)}>
-            <span className="mode-arrow">{M.arrow}</span>
+          <button key={m} className={`mode-card ${m}`} onClick={() => { sfx.tap(); onOpen(m) }}>
+            <span className="mode-arrow"><SignArrow dir={M.dir} size={34} /></span>
             <span className="mode-body">
-              <span className="mode-name">{M.name} <small>· {M.tagline}</small></span>
+              <span className="mode-name">{M.name}</span>
+              <span className="mode-tag">{M.tagline}</span>
               <span className="mode-goal">{M.goal}</span>
               <span className="mode-meta">
-                {done ? `Siap · ${total(s.results)}/${MAX}` : started ? 'Sambung' : 'Main'}
-                {stats.streak > 0 && ` · 🔥 ${stats.streak} hari`}
+                <span className="mode-cta">{done ? `Siap  ${total(s.results)}/${MAX}` : started ? 'Sambung' : 'Main'}</span>
+                {stats.streak > 0 && <span className="streak">{stats.streak} hari berturut</span>}
               </span>
             </span>
           </button>
@@ -194,10 +220,13 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
   const [last, setLast] = useState(null)
   const [left, setLeft] = useState(SECONDS)
   const [input, setInput] = useState('')
-  const [shake, setShake] = useState(0)
+  const [wrong, setWrong] = useState(null) // last rejected guess
   const deadline = useRef(0)
   const inputRef = useRef(null)
+  const textRef = useRef(null)
+  const plateRef = useRef(null)
   const indexRef = useRef(null)
+  const lastSecond = useRef(SECONDS)
 
   useEffect(() => { ids.forEach((id) => loadPrompt(id).catch(() => {})) }, [ids])
   useEffect(() => { onScore(total(results)) }, [results, onScore])
@@ -211,8 +240,9 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
       indexRef.current = buildIndex(p)
       setPrompt(p)
       setInput('')
-      setShake(0)
+      setWrong(null)
       setLeft(SECONDS)
+      lastSecond.current = SECONDS
       onProgress([...results, { pending: true }])
       deadline.current = performance.now() + SECONDS * 1000
       setPhase('asking')
@@ -227,6 +257,11 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
     const t = setInterval(() => {
       const l = Math.max(0, (deadline.current - performance.now()) / 1000)
       setLeft(l)
+      const sec = Math.ceil(l)
+      if (sec !== lastSecond.current) {
+        lastSecond.current = sec
+        if (sec > 0 && sec <= 5) sfx.tick(sec <= 3)
+      }
       if (l <= 0) finish({ t: 0, s: 0, n: null, input: '' })
     }, 100)
     return () => clearInterval(t)
@@ -240,6 +275,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
     log(r.n ? 'hit' : 'miss', r.n ? { answer: r.n, tier: r.t, score: r.s } : {})
     triedRef.current = new Set()
     if (r.s >= 85) onCelebrate?.(r.s)
+    sfx.hit(r.s)
     setLast(r)
     setPhase('reveal')
     onProgress([...results, r])
@@ -256,13 +292,37 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
         triedRef.current.add(guess)
         log('wrong', { answer: guess })
       }
-      setShake((s) => s + 1)
+      setWrong(input.trim())
+      sfx.wrong()
+      shakePlate()
       return
     }
     finish({ t: a.t, s: M.score(a.t), n: a.n, e: a.e, f: a.f, input: input.trim() })
   }
 
+  function shakePlate() {
+    const el = plateRef.current
+    if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    el.animate(
+      [{ transform: 'translateX(0)' }, { transform: 'translateX(-10px) rotate(-1deg)' }, { transform: 'translateX(9px) rotate(1deg)' },
+        { transform: 'translateX(-6px)' }, { transform: 'translateX(4px)' }, { transform: 'translateX(0)' }],
+      { duration: 360, easing: 'cubic-bezier(.3,.7,.4,1)' },
+    )
+  }
+
+  function type(v) {
+    if (v.length > input.length) sfx.key(v.length)
+    else if (v.length < input.length) sfx.del()
+    if (wrong) setWrong(null)
+    setInput(v)
+  }
+
+  // Keep the drawn letters scrolled with the real (transparent) input.
+  const syncScroll = () => { if (textRef.current && inputRef.current) textRef.current.scrollLeft = inputRef.current.scrollLeft }
+  useLayoutEffect(syncScroll, [input])
+
   function next() {
+    sfx.tap()
     const r = [...results, last]
     setPhase('loading')
     if (r.length >= ids.length) onDone(r)
@@ -273,17 +333,20 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
 
   return (
     <section className="play">
-      <div className="progress">
+      <div className="progress" aria-label={`Soalan ${idx + 1} daripada ${ids.length}`}>
         {ids.map((_, i) => {
           const r = i < idx ? results[i] : i === idx && phase === 'reveal' ? last : null
           return <span key={i} className={`pip ${r ? M.tiers[r.s].cls : ''} ${i === idx ? 'now' : ''}`} />
         })}
       </div>
 
-      <div className="sign">
-        <span className="shield">E{idx + 1}</span>
+      <div className="sign" key={idx}>
+        <span className="shield">{idx + 1}/{ids.length}</span>
         <h2>{prompt.q}</h2>
-        <div className="sign-sub goal">{mode === 'naik' ? '⬆️ Cari jawapan paling jarang' : '⬇️ Cari jawapan paling biasa'}</div>
+        <div className="sign-sub goal">
+          <SignArrow dir={M.dir} size={13} />
+          {mode === 'naik' ? 'Cari jawapan paling jarang' : 'Cari jawapan paling biasa'}
+        </div>
       </div>
 
       {phase === 'asking' && (
@@ -293,23 +356,32 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
             <span>{Math.ceil(left)}</span>
           </div>
           <form onSubmit={submit} className="answer">
-            <input
-              key={shake}
-              ref={inputRef}
-              autoFocus
-              className={shake ? 'shake' : ''}
-              value={input}
-              onChange={(e) => setInput(e.target.value)}
-              placeholder="Taip jawapan…"
-              autoComplete="off"
-              autoCorrect="off"
-              autoCapitalize="off"
-              spellCheck="false"
-              enterKeyHint="send"
-            />
+            <div ref={plateRef} className={`plate ${wrong ? 'is-wrong' : ''}`} onClick={() => inputRef.current?.focus()}>
+              <div ref={textRef} className="plate-text" aria-hidden="true">
+                {input
+                  ? [...input].map((ch, i) => <span key={i} className="ch">{ch === ' ' ? '\u00a0' : ch}</span>)
+                  : <span className="ph">Taip jawapan</span>}
+              </div>
+              <input
+                ref={inputRef}
+                autoFocus
+                aria-label="Jawapan"
+                value={input}
+                onChange={(e) => type(e.target.value)}
+                onScroll={syncScroll}
+                onSelect={syncScroll}
+                autoComplete="off"
+                autoCorrect="off"
+                autoCapitalize="off"
+                spellCheck="false"
+                enterKeyHint="send"
+              />
+            </div>
             <button className="btn primary" type="submit">Hantar</button>
           </form>
-          {shake > 0 && <p className="wrong panel">Tak jumpa “{input.trim()}”. Cuba lain.</p>}
+          <p className={`wrong ${wrong ? 'show' : ''}`} aria-live="polite">
+            {wrong ? <>Tak jumpa “{wrong}”. Cuba lain.</> : '\u00a0'}
+          </p>
         </>
       )}
 
@@ -317,7 +389,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
         <Reveal mode={mode} prompt={prompt} r={last} onNext={next} lastOne={idx === ids.length - 1} />
       )}
 
-      {phase === 'asking' && <button className="btn ghost small" onClick={onQuit}>Keluar (soalan ni dikira terlepas)</button>}
+      {phase === 'asking' && <button className="btn ghost small" onClick={onQuit}>Keluar. Soalan ni dikira terlepas.</button>}
     </section>
   )
 }
@@ -333,21 +405,21 @@ function Reveal({ mode, prompt, r, onNext, lastOne }) {
   useEffect(() => { btn.current?.focus() }, [])
   return (
     <div className="reveal">
-      <div className={`verdict ${tier.cls}`}>
+      <div className={`verdict ${tier.cls} ${r.s >= 100 ? 'top' : ''}`}>
         <span className="pts">+{r.s}</span>
         <div>
-          <div className="tname">{tier.emoji} {tier.name}</div>
+          <div className="tname">{tier.name}</div>
           <div className="yours">{r.n || 'Masa tamat'}</div>
         </div>
       </div>
       {r.n && (r.f || r.e) && (
         <div className="fact">
-          <span className="fact-tag">Tahukah kau?</span>
+          <span className="fact-tag">Tahukah kau</span>
           {r.e ? <p>Ada dalam peribahasa: <i>“{r.e}”</i></p> : <p>{r.f}</p>}
         </div>
       )}
       <div className="lift">
-        <span className="lift-arrow">{M.arrow}</span>
+        <SignArrow dir={M.dir} size={16} className="lift-arrow" />
         <span>{tier.where}</span>
       </div>
       <div className="lists">
@@ -376,6 +448,7 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
       .then((ps) => setPrompts(Object.fromEntries(ps.filter(Boolean).map((p) => [p.id, p]))))
   }, [ids])
   const text = shareText(mode, day, results)
+  const shown = useCountUp(sum)
 
   async function share() {
     if (navigator.share) {
@@ -388,11 +461,13 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
   return (
     <section className="result">
       <div className="sign big">
-        <div className="sign-sub">{practice ? 'Latihan' : `Hari #${day}`} · {M.arrow} {M.name}</div>
-        <div className="total">{sum}<small>/{MAX}</small></div>
+        <span className="shield">{practice ? 'Latihan' : `Hari ${day}`}</span>
+        <div className="total">{shown}<small>/{MAX}</small></div>
         <h1>{M.band(sum)}</h1>
         <div className="sign-sub">{M.reach(sum)}</div>
-        <div className="emojis">{results.map((r, i) => <span key={i}>{M.tiers[r?.s || 0].emoji}</span>)}</div>
+        <div className="squares" aria-hidden="true">
+          {results.map((r, i) => <span key={i} className={`sq ${M.tiers[r?.s || 0].cls}`} style={{ animationDelay: `${0.9 + i * 0.07}s` }} />)}
+        </div>
       </div>
 
       <ul className="recap">
@@ -413,11 +488,34 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
       {!practice && (
         <>
           <a className="btn wa" href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noreferrer">Share ke WhatsApp</a>
-          <button className="btn" onClick={share}>{copied ? 'Dah copy!' : 'Share / copy'}</button>
+          <button className="btn with-icon" onClick={share}><Share size={18} />{copied ? 'Dah copy' : 'Share atau copy'}</button>
         </>
       )}
-      <button className="btn" onClick={onPractice}>Main latihan {M.name}</button>
+      <button className="btn" onClick={() => { sfx.tap(); onPractice() }}>Main latihan {M.name}</button>
       <button className="btn ghost" onClick={onHome}>Balik</button>
     </section>
   )
+}
+
+// Result total ticks up from 0 with a counter click, then settles. Skipped for reduced motion.
+function useCountUp(target, ms = 900) {
+  const reduce = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
+  const [v, setV] = useState(reduce ? target : 0)
+  useEffect(() => {
+    if (reduce || !target) { setV(target); return }
+    const t0 = performance.now()
+    let raf, last = -1
+    const step = (t) => {
+      const p = Math.min(1, (t - t0) / ms)
+      const n = Math.round(target * (1 - Math.pow(1 - p, 3)))
+      setV(n)
+      const bucket = Math.floor(n / 25)
+      if (bucket !== last) { last = bucket; sfx.count() }
+      if (p < 1) raf = requestAnimationFrame(step)
+      else sfx.hit(target >= 450 ? 100 : target >= 300 ? 85 : 30)
+    }
+    raf = requestAnimationFrame(step)
+    return () => cancelAnimationFrame(raf)
+  }, [target, ms, reduce])
+  return v
 }

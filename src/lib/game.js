@@ -11,19 +11,19 @@ const FLIP = { 0: 0, 10: 100, 30: 85, 60: 60, 85: 30, 100: 10 }
 export const MODES = {
   naik: {
     id: 'naik',
-    arrow: '⬆️',
+    dir: 'up',
     name: 'Naik',
     tagline: 'Satu dalam Sejuta',
     goal: 'Jawab benda yang orang lain tak terfikir. Makin jarang, makin tinggi kau naik.',
     score: (t) => t,
     // keyed by score
     tiers: {
-      0: { name: 'Terlepas', emoji: '❌', cls: 'miss', where: 'B2 · tak naik pun' },
-      10: { name: 'Basi', emoji: '🥱', cls: 'basi', where: 'Tkt 3 · Rumah Kedai' },
-      30: { name: 'Biasa', emoji: '🙂', cls: 'biasa', where: 'Menara KL' },
-      60: { name: 'Boleh Tahan', emoji: '👀', cls: 'boleh', where: 'Exchange 106' },
-      85: { name: 'Jarang', emoji: '🔥', cls: 'jarang', where: 'Tkt 88 · Petronas' },
-      100: { name: 'Satu dalam Sejuta', emoji: '💎', cls: 'sejuta', where: 'Tkt 118 · Puncak Merdeka 118' },
+      0: { name: 'Terlepas', sq: '🟥', cls: 'miss', where: 'B2 · tak naik pun' },
+      10: { name: 'Basi', sq: '⬛', cls: 'basi', where: 'Tkt 3 · Rumah Kedai' },
+      30: { name: 'Biasa', sq: '⬜', cls: 'biasa', where: 'Menara KL' },
+      60: { name: 'Boleh Tahan', sq: '🟩', cls: 'boleh', where: 'Exchange 106' },
+      85: { name: 'Jarang', sq: '🟦', cls: 'jarang', where: 'Tkt 88 · Petronas' },
+      100: { name: 'Satu dalam Sejuta', sq: '🟨', cls: 'sejuta', where: 'Tkt 118 · Puncak Merdeka 118' },
     },
     band(total) {
       if (total >= 450) return 'Otak Sejuta'
@@ -35,18 +35,18 @@ export const MODES = {
   },
   turun: {
     id: 'turun',
-    arrow: '⬇️',
+    dir: 'down',
     name: 'Turun',
     tagline: 'Ikut Ramai',
     goal: 'Jawab apa yang semua orang jawab. Makin biasa, makin dalam kau turun ke MRT.',
     score: (t) => FLIP[t] ?? 0,
     tiers: {
-      0: { name: 'Terlepas', emoji: '❌', cls: 'miss', where: 'Kaki lima · tak turun pun' },
-      10: { name: 'Pelik Gila', emoji: '🤡', cls: 'basi', where: 'Tangga masuk' },
-      30: { name: 'Lain Macam', emoji: '🤨', cls: 'biasa', where: 'B1 Parking' },
-      60: { name: 'Boleh La', emoji: '🙂', cls: 'boleh', where: 'B3 Parking' },
-      85: { name: 'Waktu Puncak', emoji: '🚇', cls: 'jarang', where: 'Concourse MRT' },
-      100: { name: 'Sardin MRT', emoji: '🥫', cls: 'sejuta', where: 'Platform MRT, 6 petang' },
+      0: { name: 'Terlepas', sq: '🟥', cls: 'miss', where: 'Kaki lima · tak turun pun' },
+      10: { name: 'Pelik Gila', sq: '⬛', cls: 'basi', where: 'Tangga masuk' },
+      30: { name: 'Lain Macam', sq: '⬜', cls: 'biasa', where: 'B1 Parking' },
+      60: { name: 'Boleh La', sq: '🟩', cls: 'boleh', where: 'B3 Parking' },
+      85: { name: 'Waktu Puncak', sq: '🟦', cls: 'jarang', where: 'Concourse MRT' },
+      100: { name: 'Sardin MRT', sq: '🟨', cls: 'sejuta', where: 'Platform MRT, 6 petang' },
     },
     band(total) {
       if (total >= 450) return 'Otak Sardin'
@@ -144,8 +144,9 @@ export const total = (rs) => rs.reduce((a, r) => a + (r?.s || 0), 0)
 export function shareText(mode, day, results) {
   const m = MODES[mode]
   const sum = total(results)
-  const emojis = results.map((r) => m.tiers[r?.s || 0].emoji).join('')
-  return `Tekalahh #${day} ${m.arrow} ${m.name} · ${sum}/${MAX}\n${m.reach(sum)}\n${emojis}\n${location.origin}`
+  // Square grid like other daily games: the one place colour blocks stay, because it's plain text in WhatsApp.
+  const grid = results.map((r) => m.tiers[r?.s || 0].sq).join('')
+  return `Tekalahh #${day} · ${m.name} · ${sum}/${MAX}\n${m.reach(sum)}\n${grid}\n${location.origin}`
 }
 
 // ---- storage ----
