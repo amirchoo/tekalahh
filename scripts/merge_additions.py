@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Merge a bulk additions file (see additions_food.py) into overrides.json, skipping any answer
+"""Merge a bulk additions file (additions_food.py, additions_hidden.py, ...) into overrides.json, skipping any answer
 or alias whose key another answer already owns. Run python3 scripts/overrides.py afterwards.
 
-  python3 scripts/merge_additions.py [--dry]
+  python3 scripts/merge_additions.py [additions_module] [--dry]   (default additions_food)
 """
-import json, os, sys
+import importlib, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_data import keyify
-from additions_food import ADD
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OV = os.path.join(ROOT, "scripts", "overrides.json")
 sq = lambda k: k.replace(" ", "")
 dry = "--dry" in sys.argv
+mods = [a for a in sys.argv[1:] if not a.startswith("--")]
+ADD = importlib.import_module(mods[0] if mods else "additions_food").ADD
 ov = json.load(open(OV))
 
 for pid, spec in ADD.items():

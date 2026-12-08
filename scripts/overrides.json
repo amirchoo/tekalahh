@@ -1775,6 +1775,12 @@
       },
       "Electra House": {
         "t": 100
+      },
+      "Pavilion Kuala Lumpur": {
+        "a": [
+          "Pavilion",
+          "Pavilion KL"
+        ]
       }
     },
     "add": [
@@ -4015,6 +4021,1314 @@
       "Stesen kereta api Batang Kali",
       "Stesen kereta api Kuala Lumpur",
       "Stesen kereta api Rawang"
+    ]
+  },
+  "realiti": {
+    "add": [
+      {
+        "n": "Gegar Vaganza",
+        "t": 30,
+        "a": [
+          "GV"
+        ],
+        "f": "Pertandingan nyanyian Astro untuk penyanyi veteran dan selebriti. Bermula 2014."
+      },
+      {
+        "n": "Big Stage",
+        "t": 30,
+        "a": [],
+        "f": "Pertandingan nyanyian Astro yang menampilkan penyanyi baharu dan penyanyi yang mahu bangkit semula."
+      },
+      {
+        "n": "Mentor",
+        "t": 30,
+        "a": [
+          "Mentor Legend",
+          "Mentor Milenia"
+        ],
+        "f": "Rancangan TV3 di mana penyanyi terkenal membimbing peserta baharu."
+      },
+      {
+        "n": "Maharaja Lawak Mega",
+        "t": 30,
+        "a": [
+          "MLM",
+          "Maharaja Lawak"
+        ],
+        "f": "Pertandingan lawak Astro yang menggabungkan juara-juara Raja Lawak dan pelawak lain."
+      },
+      {
+        "n": "Super Spontan",
+        "t": 30,
+        "a": [],
+        "f": "Pertandingan lawak spontan Astro: pelawak diberi situasi dan perlu buat lawak tanpa skrip."
+      },
+      {
+        "n": "Lawak Ke Der",
+        "t": 60,
+        "a": [],
+        "f": "Pertandingan lawak berkumpulan di Astro Warna."
+      },
+      {
+        "n": "Ceria Popstar",
+        "t": 30,
+        "a": [],
+        "f": "Pertandingan nyanyian kanak-kanak di saluran Astro Ceria."
+      },
+      {
+        "n": "Bintang RTM",
+        "t": 60,
+        "a": [],
+        "f": "Pertandingan nyanyian RTM yang paling lama di Malaysia. Pernah melahirkan Sudirman dan Jamal Abdillah."
+      },
+      {
+        "n": "Ustazah Pilihan",
+        "t": 60,
+        "a": [],
+        "f": "Pertandingan realiti Astro Oasis untuk mencari pendakwah wanita muda."
+      },
+      {
+        "n": "Pencetus Ummah",
+        "t": 30,
+        "a": [
+          "PU"
+        ],
+        "f": "Pertandingan realiti Astro Oasis untuk mencari pendakwah lelaki muda. Asal gelaran 'PU' untuk ustaz selebriti."
+      },
+      {
+        "n": "Da'i",
+        "t": 60,
+        "a": [
+          "Dai",
+          "Da'i Pendakwah Nusantara"
+        ],
+        "f": "Pertandingan pendakwah TV AlHijrah dengan peserta dari seluruh Nusantara."
+      },
+      {
+        "n": "Hafiz",
+        "t": 85,
+        "a": [
+          "Hafiz Al-Quran"
+        ],
+        "f": "Pertandingan hafazan al-Quran untuk kanak-kanak di Astro Oasis."
+      },
+      {
+        "n": "Vokal Bukan Sekadar Rupa",
+        "t": 60,
+        "a": [
+          "VBSR"
+        ],
+        "f": "Pertandingan nyanyian yang menilai suara, bukan rupa."
+      },
+      {
+        "n": "I Can See Your Voice Malaysia",
+        "t": 60,
+        "a": [
+          "I Can See Your Voice"
+        ],
+        "f": "Peserta meneka siapa yang betul-betul pandai menyanyi tanpa mendengar suaranya."
+      },
+      {
+        "n": "MasterChef Selebriti Malaysia",
+        "t": 60,
+        "a": [
+          "MasterChef Selebriti"
+        ],
+        "f": "Versi selebriti MasterChef Malaysia di Astro."
+      },
+      {
+        "n": "Dewi Remaja",
+        "t": 60,
+        "a": [],
+        "f": "Pertandingan mencari model dan bintang remaja wanita anjuran majalah Remaja."
+      }
+    ],
+    "edit": {
+      "Akademi Fantasia": {
+        "a": [
+          "AF"
+        ]
+      }
+    }
+  },
+  "manual-kuihraya": {
+    "add": [
+      {
+        "n": "Biskut Nestum",
+        "t": 30,
+        "a": [
+          "Nestum"
+        ],
+        "f": "Biskut rangup bersalut bijirin Nestum. Antara biskut raya paling laku sejak 2010-an."
+      },
+      {
+        "n": "Biskut Milo",
+        "t": 60,
+        "a": [
+          "Milo"
+        ],
+        "f": "Biskut coklat berperisa Milo, selalu ditabur serbuk Milo di atasnya."
+      },
+      {
+        "n": "Biskut red velvet",
+        "t": 60,
+        "a": [
+          "Red velvet"
+        ],
+        "f": "Biskut merah berperisa koko dengan inti atau tompok krim keju."
+      },
+      {
+        "n": "Biskut Florentine",
+        "t": 60,
+        "a": [
+          "Florentine"
+        ],
+        "f": "Kepingan nipis badam dan kacang bercaramel yang rangup."
+      },
+      {
+        "n": "Biskut coklat rice",
+        "t": 60,
+        "a": [
+          "Chocolate rice",
+          "Biskut coklat rice"
+        ],
+        "f": "Biskut mentega bersalut meses coklat."
+      },
+      {
+        "n": "Biskut bunga cengkih",
+        "t": 85,
+        "a": [
+          "Bunga cengkih"
+        ],
+        "f": "Biskut kecil berbentuk bunga dengan sebiji cengkih di tengahnya."
+      },
+      {
+        "n": "Biskut lidah kucing",
+        "t": 60,
+        "a": [
+          "Lidah kucing"
+        ],
+        "f": "Biskut nipis panjang yang rangup, bentuknya macam lidah kucing."
+      },
+      {
+        "n": "Biskut cheese",
+        "t": 60,
+        "a": [
+          "Biskut keju",
+          "Cheese"
+        ],
+        "f": "Biskut rangup berperisa keju cheddar."
+      },
+      {
+        "n": "Kek buah",
+        "t": 60,
+        "a": [
+          "Fruit cake"
+        ],
+        "f": "Kek padat penuh buah kering dan kacang, tahan lama untuk musim raya."
+      },
+      {
+        "n": "Kek batik",
+        "t": 30,
+        "a": [
+          "Batik"
+        ],
+        "f": "Biskut Marie dilapis coklat tanpa dibakar. Wajib ada di meja raya."
+      },
+      {
+        "n": "Kek gula hangus",
+        "t": 60,
+        "a": [
+          "Kek sarang semut",
+          "Sarang semut"
+        ],
+        "f": "Kek karamel yang penuh lubang di dalam seperti sarang semut."
+      },
+      {
+        "n": "Kek lapis legit",
+        "t": 60,
+        "a": [
+          "Lapis legit"
+        ],
+        "f": "Kek berlapis-lapis yang dibakar satu lapis demi satu lapis, kaya dengan telur dan mentega."
+      },
+      {
+        "n": "Wajik",
+        "t": 60,
+        "a": [],
+        "f": "Pulut dimasak dengan gula melaka dan santan sampai pekat dan berkilat."
+      },
+      {
+        "n": "Kuih koya",
+        "t": 85,
+        "a": [
+          "Koya"
+        ],
+        "f": "Kuih kering daripada tepung kacang hijau dan gula yang ditekan dalam acuan. Popular di Pantai Timur."
+      },
+      {
+        "n": "Rengginang",
+        "t": 60,
+        "a": [],
+        "f": "Pulut dikeringkan berbentuk bulat lalu digoreng sampai mengembang. Biasa di rumah orang Jawa."
+      },
+      {
+        "n": "Murukku",
+        "t": 60,
+        "a": [
+          "Muruku",
+          "Kuih muruku"
+        ],
+        "f": "Snek rangup berpintal dari tepung beras, kini biasa juga di meja raya."
+      }
+    ]
+  },
+  "mall-kuala-lumpur": {
+    "add": [
+      {
+        "n": "Nu Sentral",
+        "t": 30,
+        "a": [
+          "NU Sentral"
+        ],
+        "f": "Mall yang bersambung terus dengan stesen KL Sentral."
+      },
+      {
+        "n": "MyTown",
+        "t": 30,
+        "a": [
+          "MyTown Shopping Centre"
+        ],
+        "f": "Mall di Cheras bersebelahan IKEA Cheras."
+      },
+      {
+        "n": "Bangsar Shopping Centre",
+        "t": 60,
+        "a": [
+          "BSC"
+        ],
+        "f": "Mall di Bangsar yang terkenal dengan kafe dan restoran."
+      },
+      {
+        "n": "Bangsar Village",
+        "t": 60,
+        "a": [
+          "Bangsar Village I",
+          "Bangsar Village II"
+        ],
+        "f": "Dua bangunan mall di Bangsar yang disambung jejantas."
+      },
+      {
+        "n": "Sogo",
+        "t": 30,
+        "a": [
+          "Sogo KL",
+          "Sogo Kuala Lumpur"
+        ],
+        "f": "Gedung beli-belah di Jalan Tuanku Abdul Rahman, popular untuk membeli baju raya."
+      },
+      {
+        "n": "Pertama Complex",
+        "t": 60,
+        "a": [
+          "Kompleks Pertama"
+        ],
+        "f": "Kompleks lama di Jalan TAR, terkenal dengan kedai kasut, jeans dan barang murah."
+      },
+      {
+        "n": "Campbell Complex",
+        "t": 85,
+        "a": [
+          "Kompleks Campbell"
+        ],
+        "f": "Kompleks beli-belah lama di Jalan Dang Wangi."
+      },
+      {
+        "n": "Maju Junction",
+        "t": 85,
+        "a": [],
+        "f": "Mall di Jalan Sultan Ismail, berhampiran stesen Monorel Medan Tuanku."
+      },
+      {
+        "n": "Semua House",
+        "t": 60,
+        "a": [],
+        "f": "Kompleks di Masjid India, pusat kain, tudung dan barang raya."
+      },
+      {
+        "n": "KL East Mall",
+        "t": 60,
+        "a": [],
+        "f": "Mall di Setiawangsa, Kuala Lumpur."
+      },
+      {
+        "n": "Wangsa Walk Mall",
+        "t": 60,
+        "a": [
+          "Wangsa Walk"
+        ],
+        "f": "Mall di Wangsa Maju."
+      },
+      {
+        "n": "Melawati Mall",
+        "t": 60,
+        "a": [],
+        "f": "Mall di Taman Melawati, Hulu Klang."
+      },
+      {
+        "n": "Avenue K",
+        "t": 60,
+        "a": [],
+        "f": "Mall di Jalan Ampang yang bersambung dengan stesen LRT KLCC."
+      },
+      {
+        "n": "The Intermark",
+        "t": 85,
+        "a": [
+          "Intermark",
+          "Intermark Mall"
+        ],
+        "f": "Mall dan menara pejabat di simpang Jalan Tun Razak dan Jalan Ampang."
+      },
+      {
+        "n": "Publika",
+        "t": 60,
+        "a": [
+          "Publika Shopping Gallery"
+        ],
+        "f": "Mall di Solaris Dutamas, terkenal dengan galeri seni dan acara komuniti."
+      },
+      {
+        "n": "Plaza Damas",
+        "t": 85,
+        "a": [],
+        "f": "Kompleks kedai dan pejabat di Sri Hartamas."
+      },
+      {
+        "n": "163 Retail Park",
+        "t": 85,
+        "a": [
+          "163 Mall"
+        ],
+        "f": "Mall di Mont Kiara."
+      },
+      {
+        "n": "The Waterfront ParkCity",
+        "t": 85,
+        "a": [
+          "Waterfront ParkCity",
+          "Waterfront Desa ParkCity"
+        ],
+        "f": "Kompleks kedai tepi tasik di Desa ParkCity."
+      },
+      {
+        "n": "AEON Taman Maluri",
+        "t": 60,
+        "a": [
+          "AEON Maluri",
+          "Jusco Maluri"
+        ],
+        "f": "Mall AEON di Cheras, bersebelahan stesen MRT Maluri."
+      },
+      {
+        "n": "Endah Parade",
+        "t": 85,
+        "a": [],
+        "f": "Mall di Sri Petaling."
+      },
+      {
+        "n": "Leisure Mall",
+        "t": 85,
+        "a": [],
+        "f": "Mall di Cheras, berhampiran Taman Connaught."
+      },
+      {
+        "n": "EkoCheras Mall",
+        "t": 60,
+        "a": [
+          "EkoCheras"
+        ],
+        "f": "Mall di Cheras yang bersambung dengan stesen MRT Taman Mutiara."
+      },
+      {
+        "n": "Cheras Sentral",
+        "t": 85,
+        "a": [
+          "Cheras Sentral Mall"
+        ],
+        "f": "Mall di Cheras, Kuala Lumpur."
+      },
+      {
+        "n": "Brem Mall",
+        "t": 85,
+        "a": [],
+        "f": "Mall di Kepong."
+      },
+      {
+        "n": "KL Gateway Mall",
+        "t": 85,
+        "a": [
+          "KL Gateway"
+        ],
+        "f": "Mall di Kerinchi, bersambung dengan stesen LRT Universiti."
+      }
+    ],
+    "edit": {
+      "Pavilion Kuala Lumpur": {
+        "a": [
+          "Pavilion",
+          "Pavilion KL"
+        ]
+      }
+    }
+  },
+  "restoran-kafe": {
+    "add": [
+      {
+        "n": "Richiamo Coffee",
+        "t": 85,
+        "a": [
+          "Richiamo"
+        ],
+        "f": "Rangkaian kedai kopi dari Malaysia."
+      },
+      {
+        "n": "Daboba",
+        "t": 60,
+        "a": [],
+        "f": "Rangkaian minuman boba gula perang dari Malaysia."
+      },
+      {
+        "n": "Bober Tea",
+        "t": 60,
+        "a": [
+          "Bober"
+        ],
+        "f": "Rangkaian bubble tea dari Malaysia."
+      },
+      {
+        "n": "Each A Cup",
+        "t": 60,
+        "a": [
+          "Each-A-Cup"
+        ],
+        "f": "Rangkaian bubble tea yang banyak di kawasan Lembah Klang."
+      },
+      {
+        "n": "Presotea",
+        "t": 85,
+        "a": [],
+        "f": "Rangkaian teh Taiwan yang membancuh teh secara espresso."
+      },
+      {
+        "n": "Machi Machi",
+        "t": 85,
+        "a": [],
+        "f": "Jenama bubble tea Taiwan yang terkenal dengan minuman berasaskan susu."
+      },
+      {
+        "n": "Sharetea",
+        "t": 85,
+        "a": [],
+        "f": "Rangkaian bubble tea dari Taiwan."
+      },
+      {
+        "n": "Yi Fang",
+        "t": 85,
+        "a": [
+          "Yifang",
+          "Yi Fang Taiwan Fruit Tea"
+        ],
+        "f": "Rangkaian teh buah dari Taiwan."
+      },
+      {
+        "n": "R&B Tea",
+        "t": 85,
+        "a": [
+          "RB Tea"
+        ],
+        "f": "Rangkaian bubble tea dari Taiwan."
+      },
+      {
+        "n": "Coolblog",
+        "t": 60,
+        "a": [
+          "Cool Blog"
+        ],
+        "f": "Rangkaian minuman sejuk dari Malaysia yang banyak di mall dan pasar raya."
+      },
+      {
+        "n": "Killiney Kopitiam",
+        "t": 85,
+        "a": [
+          "Killiney"
+        ],
+        "f": "Kopitiam dari Singapura yang terkenal dengan roti bakar kaya."
+      },
+      {
+        "n": "Ya Kun Kaya Toast",
+        "t": 85,
+        "a": [
+          "Ya Kun"
+        ],
+        "f": "Rangkaian roti kaya dan kopi dari Singapura, bermula 1944."
+      },
+      {
+        "n": "Hock Kee Kopitiam",
+        "t": 85,
+        "a": [
+          "Hock Kee"
+        ],
+        "f": "Rangkaian kopitiam Malaysia."
+      }
+    ]
+  },
+  "restoran-francais": {
+    "add": [
+      {
+        "n": "Richiamo Coffee",
+        "t": 85,
+        "a": [
+          "Richiamo"
+        ],
+        "f": "Rangkaian kedai kopi dari Malaysia."
+      },
+      {
+        "n": "Coolblog",
+        "t": 60,
+        "a": [
+          "Cool Blog"
+        ],
+        "f": "Rangkaian minuman sejuk Malaysia yang banyak di mall dan pasar raya."
+      },
+      {
+        "n": "Bober Tea",
+        "t": 60,
+        "a": [
+          "Bober"
+        ],
+        "f": "Rangkaian bubble tea dari Malaysia."
+      },
+      {
+        "n": "Daboba",
+        "t": 60,
+        "a": [],
+        "f": "Rangkaian minuman boba gula perang dari Malaysia."
+      },
+      {
+        "n": "Ali, Muthu & Ah Hock",
+        "t": 85,
+        "a": [
+          "Ali Muthu Ah Hock",
+          "Ali Muthu dan Ah Hock"
+        ],
+        "f": "Kafe gaya kopitiam yang menggabungkan menu Melayu, India dan Cina."
+      },
+      {
+        "n": "Mohd Chan",
+        "t": 85,
+        "a": [
+          "Mohd Chan Restaurant"
+        ],
+        "f": "Rangkaian restoran masakan Cina Muslim dari Malaysia."
+      },
+      {
+        "n": "Dolly Dim Sum",
+        "t": 60,
+        "a": [
+          "Dolly"
+        ],
+        "f": "Rangkaian restoran dim sum halal dari Malaysia."
+      },
+      {
+        "n": "Nyonya Colors",
+        "t": 85,
+        "a": [],
+        "f": "Rangkaian kedai kuih dan makanan Nyonya dari Malaysia."
+      },
+      {
+        "n": "Go Noodle House",
+        "t": 60,
+        "a": [
+          "Go Noodle"
+        ],
+        "f": "Rangkaian kedai mi dari Malaysia yang terkenal dengan mi dalam mangkuk tanah."
+      },
+      {
+        "n": "Little Penang Kafe",
+        "t": 85,
+        "a": [
+          "Little Penang"
+        ],
+        "f": "Rangkaian kafe masakan Pulau Pinang di mall-mall Lembah Klang."
+      },
+      {
+        "n": "Uncle Don's",
+        "t": 85,
+        "a": [
+          "Uncle Dons"
+        ],
+        "f": "Rangkaian restoran dan bar santai dari Malaysia."
+      },
+      {
+        "n": "Ayamas",
+        "t": 60,
+        "a": [],
+        "f": "Jenama ayam goreng dan ayam panggang dari Malaysia."
+      },
+      {
+        "n": "1901 Hot Dogs",
+        "t": 85,
+        "a": [
+          "1901"
+        ],
+        "f": "Rangkaian kiosk hot dog dari Malaysia yang banyak di mall."
+      },
+      {
+        "n": "Rasamas",
+        "t": 85,
+        "a": [],
+        "f": "Rangkaian restoran makanan Melayu dan mamak dari Malaysia."
+      },
+      {
+        "n": "Stuff'd",
+        "t": 85,
+        "a": [
+          "Stuffd"
+        ],
+        "f": "Rangkaian kebab dan burrito dari Malaysia."
+      },
+      {
+        "n": "Johnny's Restaurant",
+        "t": 85,
+        "a": [
+          "Johnny's",
+          "Johnnys"
+        ],
+        "f": "Rangkaian restoran stimbot dan masakan Thai dari Malaysia."
+      }
+    ]
+  },
+  "tasik": {
+    "add": [
+      {
+        "n": "Tasik Bukit Merah",
+        "t": 30,
+        "a": [
+          "Bukit Merah"
+        ],
+        "f": "Tasik empangan tertua di Malaysia, di Kerian, Perak. Terkenal dengan pulau orang utan."
+      },
+      {
+        "n": "Tasik Raban",
+        "t": 60,
+        "a": [],
+        "f": "Tasik empangan di Lenggong, Perak."
+      },
+      {
+        "n": "Tasik Banding",
+        "t": 60,
+        "a": [
+          "Pulau Banding"
+        ],
+        "f": "Kawasan tasik di Temenggor, Perak, laluan Lebuhraya Timur-Barat."
+      },
+      {
+        "n": "Tasik Timah Tasoh",
+        "t": 60,
+        "a": [
+          "Timah Tasoh"
+        ],
+        "f": "Tasik empangan terbesar di Perlis."
+      },
+      {
+        "n": "Tasik Muda",
+        "t": 85,
+        "a": [
+          "Empangan Muda"
+        ],
+        "f": "Tasik empangan di Kedah yang membekalkan air untuk sawah padi MADA."
+      },
+      {
+        "n": "Empangan Batang Ai",
+        "t": 60,
+        "a": [
+          "Batang Ai"
+        ],
+        "f": "Empangan hidroelektrik di Sri Aman, Sarawak, dengan rumah panjang di tepi tasiknya."
+      },
+      {
+        "n": "Empangan Bakun",
+        "t": 30,
+        "a": [
+          "Bakun"
+        ],
+        "f": "Empangan hidroelektrik terbesar di Malaysia, di Sungai Balui, Sarawak."
+      },
+      {
+        "n": "Empangan Murum",
+        "t": 85,
+        "a": [
+          "Murum"
+        ],
+        "f": "Empangan hidroelektrik di Belaga, Sarawak, hulu Empangan Bakun."
+      },
+      {
+        "n": "Tasik Dayang Bunting",
+        "t": 30,
+        "a": [
+          "Dayang Bunting"
+        ],
+        "f": "Tasik air tawar di Pulau Dayang Bunting, Langkawi, dengan lagenda puteri mengandung."
+      },
+      {
+        "n": "Tasik Cermin",
+        "t": 60,
+        "a": [],
+        "f": "Tasik di dalam gua batu kapur di Ipoh yang airnya sejernih cermin."
+      },
+      {
+        "n": "Taman Tasik Perdana",
+        "t": 60,
+        "a": [
+          "Tasik Perdana",
+          "Lake Gardens KL"
+        ],
+        "f": "Taman tasik tertua di Kuala Lumpur, kini sebahagian Taman Botani Perdana."
+      },
+      {
+        "n": "Taman Tasik Taiping",
+        "t": 30,
+        "a": [
+          "Tasik Taiping",
+          "Taiping Lake Gardens"
+        ],
+        "f": "Taman tasik awam pertama di Malaysia, dibina pada 1880 di atas bekas lombong bijih timah."
+      },
+      {
+        "n": "Tasik Cempaka",
+        "t": 85,
+        "a": [
+          "Taman Tasik Cempaka"
+        ],
+        "f": "Taman tasik di Bandar Baru Bangi."
+      },
+      {
+        "n": "Taman Tasik Metropolitan Kepong",
+        "t": 85,
+        "a": [
+          "Tasik Kepong",
+          "Tasik Metropolitan Kepong"
+        ],
+        "f": "Taman tasik besar di Kepong, Kuala Lumpur."
+      },
+      {
+        "n": "Empangan Semenyih",
+        "t": 85,
+        "a": [
+          "Semenyih"
+        ],
+        "f": "Empangan bekalan air di Hulu Langat, Selangor."
+      },
+      {
+        "n": "Empangan Klang Gates",
+        "t": 85,
+        "a": [
+          "Klang Gates"
+        ],
+        "f": "Empangan bekalan air di Gombak, berhampiran Bukit Tabur."
+      },
+      {
+        "n": "Empangan Batu",
+        "t": 85,
+        "a": [],
+        "f": "Empangan bekalan air di Gombak, Selangor."
+      },
+      {
+        "n": "Empangan Sungai Selangor",
+        "t": 85,
+        "a": [],
+        "f": "Empangan bekalan air terbesar untuk Lembah Klang, di Kuala Kubu Bharu."
+      },
+      {
+        "n": "Empangan Pergau",
+        "t": 85,
+        "a": [
+          "Pergau"
+        ],
+        "f": "Empangan hidroelektrik di Jeli, Kelantan."
+      },
+      {
+        "n": "Empangan Mengkuang",
+        "t": 85,
+        "a": [
+          "Mengkuang"
+        ],
+        "f": "Empangan bekalan air terbesar di Pulau Pinang."
+      },
+      {
+        "n": "Empangan Air Itam",
+        "t": 85,
+        "a": [],
+        "f": "Empangan bekalan air di bukit Air Itam, Pulau Pinang."
+      },
+      {
+        "n": "Empangan Teluk Bahang",
+        "t": 85,
+        "a": [],
+        "f": "Empangan di Teluk Bahang, Pulau Pinang."
+      },
+      {
+        "n": "Empangan Linggiu",
+        "t": 85,
+        "a": [
+          "Linggiu"
+        ],
+        "f": "Empangan di Kota Tinggi, Johor, yang membekalkan air ke Singapura."
+      },
+      {
+        "n": "Tasik Ringlet",
+        "t": 85,
+        "a": [
+          "Ringlet",
+          "Empangan Sultan Abu Bakar"
+        ],
+        "f": "Tasik empangan di Cameron Highlands."
+      },
+      {
+        "n": "Air Terjun Telaga Tujuh",
+        "t": 30,
+        "a": [
+          "Telaga Tujuh",
+          "Seven Wells"
+        ],
+        "f": "Air terjun tujuh kolam di Langkawi, berhampiran Oriental Village."
+      },
+      {
+        "n": "Air Terjun Temurun",
+        "t": 60,
+        "a": [
+          "Temurun"
+        ],
+        "f": "Air terjun tiga tingkat di Datai, Langkawi."
+      },
+      {
+        "n": "Air Terjun Durian Perangin",
+        "t": 60,
+        "a": [
+          "Durian Perangin"
+        ],
+        "f": "Air terjun 14 tingkat di Langkawi."
+      },
+      {
+        "n": "Air Terjun Lata Kinjang",
+        "t": 30,
+        "a": [
+          "Lata Kinjang"
+        ],
+        "f": "Air terjun di Chenderiang, Perak, boleh dilihat dari Lebuhraya Utara-Selatan."
+      },
+      {
+        "n": "Air Terjun Lata Iskandar",
+        "t": 30,
+        "a": [
+          "Lata Iskandar"
+        ],
+        "f": "Air terjun di tepi jalan ke Cameron Highlands."
+      },
+      {
+        "n": "Lata Kekabu",
+        "t": 60,
+        "a": [
+          "Air Terjun Lata Kekabu"
+        ],
+        "f": "Air terjun dan kawasan rekreasi di Lawin, Perak."
+      },
+      {
+        "n": "Air Terjun Sekayu",
+        "t": 60,
+        "a": [
+          "Sekayu"
+        ],
+        "f": "Air terjun dan taman rekreasi di Hulu Terengganu."
+      },
+      {
+        "n": "Air Terjun Lata Tembakah",
+        "t": 85,
+        "a": [
+          "Lata Tembakah"
+        ],
+        "f": "Air terjun di Besut, Terengganu."
+      },
+      {
+        "n": "Air Terjun Jeram Pasu",
+        "t": 85,
+        "a": [
+          "Jeram Pasu"
+        ],
+        "f": "Air terjun di Pasir Puteh, Kelantan."
+      },
+      {
+        "n": "Air Terjun Jeram Linang",
+        "t": 85,
+        "a": [
+          "Jeram Linang"
+        ],
+        "f": "Kawasan air terjun dan rekreasi di Machang, Kelantan."
+      },
+      {
+        "n": "Air Terjun Ulu Bendul",
+        "t": 60,
+        "a": [
+          "Ulu Bendul"
+        ],
+        "f": "Kawasan rekreasi air terjun di Kuala Pilah, Negeri Sembilan."
+      },
+      {
+        "n": "Air Terjun Jeram Toi",
+        "t": 60,
+        "a": [
+          "Jeram Toi"
+        ],
+        "f": "Air terjun di Jelebu, Negeri Sembilan."
+      },
+      {
+        "n": "Air Terjun Gunung Pulai",
+        "t": 85,
+        "a": [],
+        "f": "Air terjun di kaki Gunung Pulai, Kulai, Johor."
+      },
+      {
+        "n": "Air Terjun Titi Kerawang",
+        "t": 85,
+        "a": [
+          "Titi Kerawang"
+        ],
+        "f": "Air terjun di tepi jalan Teluk Bahang-Balik Pulau, Pulau Pinang."
+      },
+      {
+        "n": "Air Terjun Bukit Hijau",
+        "t": 85,
+        "a": [
+          "Bukit Hijau"
+        ],
+        "f": "Air terjun dan hutan lipur di Baling, Kedah."
+      },
+      {
+        "n": "Air Terjun Chamang",
+        "t": 60,
+        "a": [
+          "Chamang"
+        ],
+        "f": "Air terjun di Bentong, Pahang."
+      },
+      {
+        "n": "Air Terjun Sungai Tekala",
+        "t": 85,
+        "a": [
+          "Sungai Tekala"
+        ],
+        "f": "Hutan lipur dan air terjun di Hulu Langat, Selangor."
+      },
+      {
+        "n": "Imbak Falls",
+        "t": 85,
+        "a": [
+          "Air Terjun Imbak"
+        ],
+        "f": "Air terjun lebar di Imbak Canyon, Sabah."
+      },
+      {
+        "n": "Air Terjun Julan",
+        "t": 85,
+        "a": [
+          "Julan Falls"
+        ],
+        "f": "Air terjun di pedalaman Baram, Sarawak, antara yang tertinggi di Malaysia."
+      }
+    ]
+  },
+  "restoran": {
+    "add": [
+      {
+        "n": "McDonald's",
+        "t": 30,
+        "a": [
+          "McD",
+          "Mekdi",
+          "McDonalds",
+          "Mcdonald"
+        ],
+        "f": "Cawangan pertama di Malaysia dibuka pada 1982 di Jalan Bukit Bintang, Kuala Lumpur."
+      },
+      {
+        "n": "KFC",
+        "t": 30,
+        "a": [
+          "Kentucky Fried Chicken",
+          "Kentucky"
+        ],
+        "f": "Cawangan pertama di Malaysia dibuka pada 1973 di Jalan Tuanku Abdul Rahman, Kuala Lumpur."
+      },
+      {
+        "n": "Pizza Hut",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Domino's",
+        "t": 30,
+        "a": [
+          "Dominos",
+          "Domino's Pizza"
+        ]
+      },
+      {
+        "n": "Burger King",
+        "t": 30,
+        "a": [
+          "BK"
+        ]
+      },
+      {
+        "n": "Texas Chicken",
+        "t": 30,
+        "a": [
+          "Texas"
+        ]
+      },
+      {
+        "n": "A&W",
+        "t": 30,
+        "a": [
+          "AW",
+          "A and W"
+        ],
+        "f": "Restoran makanan segera pertama di Malaysia, dibuka pada 1963. Terkenal dengan root beer float."
+      },
+      {
+        "n": "Subway",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Nando's",
+        "t": 60,
+        "a": [
+          "Nandos"
+        ]
+      },
+      {
+        "n": "Starbucks",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Tealive",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "PappaRich",
+        "t": 60,
+        "a": [
+          "Pappa Rich"
+        ]
+      },
+      {
+        "n": "Chatime",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Mixue",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Coffee Bean",
+        "t": 60,
+        "a": [
+          "The Coffee Bean & Tea Leaf"
+        ]
+      },
+      {
+        "n": "Dunkin'",
+        "t": 60,
+        "a": [
+          "Dunkin",
+          "Dunkin Donuts"
+        ]
+      },
+      {
+        "n": "Carl's Jr.",
+        "t": 85,
+        "a": [
+          "Carls Jr",
+          "Carl's Jr"
+        ]
+      },
+      {
+        "n": "4Fingers",
+        "t": 60,
+        "a": [
+          "4 Fingers",
+          "Four Fingers"
+        ]
+      },
+      {
+        "n": "Sushi Zanmai",
+        "t": 60,
+        "a": [
+          "Zanmai"
+        ]
+      },
+      {
+        "n": "Sukiya",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Sakae Sushi",
+        "t": 85,
+        "a": [
+          "Sakae"
+        ]
+      },
+      {
+        "n": "Pepper Lunch",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Ippudo",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Seoul Garden",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Din Tai Fung",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Haidilao",
+        "t": 60,
+        "a": [
+          "Hai Di Lao"
+        ]
+      },
+      {
+        "n": "Kim Gary",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Paradise Dynasty",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "The Manhattan Fish Market",
+        "t": 60,
+        "a": [
+          "Manhattan Fish Market",
+          "Manhattan"
+        ]
+      },
+      {
+        "n": "Fish & Co.",
+        "t": 85,
+        "a": [
+          "Fish and Co",
+          "Fish & Co"
+        ]
+      },
+      {
+        "n": "Chili's",
+        "t": 85,
+        "a": [
+          "Chilis"
+        ]
+      },
+      {
+        "n": "TGI Fridays",
+        "t": 85,
+        "a": [
+          "TGI Friday's",
+          "TGIF"
+        ]
+      },
+      {
+        "n": "Madam Kwan's",
+        "t": 85,
+        "a": [
+          "Madam Kwan"
+        ]
+      },
+      {
+        "n": "Mohd Chan",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Ayamas",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Ramly Burger",
+        "t": 30,
+        "a": [
+          "Ramly",
+          "Burger Ramly"
+        ]
+      },
+      {
+        "n": "Kayu Nasi Kandar",
+        "t": 85,
+        "a": [
+          "Kayu"
+        ]
+      },
+      {
+        "n": "Gigi Coffee",
+        "t": 60,
+        "a": [
+          "Gigi"
+        ]
+      },
+      {
+        "n": "Bask Bear Coffee",
+        "t": 60,
+        "a": [
+          "Bask Bear"
+        ]
+      },
+      {
+        "n": "Kenangan Coffee",
+        "t": 60,
+        "a": [
+          "Kopi Kenangan",
+          "Kenangan"
+        ]
+      },
+      {
+        "n": "Luckin Coffee",
+        "t": 60,
+        "a": [
+          "Luckin"
+        ]
+      },
+      {
+        "n": "Chagee",
+        "t": 60,
+        "a": []
+      }
     ]
   }
 }

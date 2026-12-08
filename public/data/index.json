@@ -97,6 +97,11 @@
    "count": 78
   },
   {
+   "id": "mall-kuala-lumpur",
+   "q": "Namakan satu shopping mall di Kuala Lumpur",
+   "count": 52
+  },
+  {
    "id": "mall",
    "q": "Namakan satu shopping mall di Malaysia",
    "count": 125
@@ -110,6 +115,11 @@
    "id": "manual-kenduri",
    "q": "Namakan satu makanan yang biasa ada kat kenduri kahwin",
    "count": 59
+  },
+  {
+   "id": "manual-kuihraya",
+   "q": "Namakan satu kuih raya",
+   "count": 44
   },
   {
    "id": "manual-mamak",
@@ -187,6 +197,26 @@
    "count": 110
   },
   {
+   "id": "realiti",
+   "q": "Namakan satu rancangan realiti TV Malaysia",
+   "count": 45
+  },
+  {
+   "id": "restoran-francais",
+   "q": "Namakan satu rangkaian kedai makan yang asal dari Malaysia",
+   "count": 41
+  },
+  {
+   "id": "restoran-kafe",
+   "q": "Namakan satu rangkaian kedai kopi atau minuman di Malaysia",
+   "count": 40
+  },
+  {
+   "id": "restoran",
+   "q": "Namakan satu rangkaian restoran atau kafe di Malaysia",
+   "count": 60
+  },
+  {
    "id": "rnr",
    "q": "Namakan satu R&R atau hentian rehat di lebuh raya Malaysia",
    "count": 31
@@ -215,6 +245,11 @@
    "id": "sungai",
    "q": "Namakan satu sungai di Malaysia",
    "count": 80
+  },
+  {
+   "id": "tasik",
+   "q": "Namakan satu tasik, empangan atau air terjun di Malaysia",
+   "count": 68
   },
   {
    "id": "uni",
@@ -314,11 +349,6 @@
    "count": 19
   },
   {
-   "id": "mall-kuala-lumpur",
-   "q": "Namakan satu shopping mall di Kuala Lumpur",
-   "count": 27
-  },
-  {
    "id": "mall-pulau-pinang",
    "q": "Namakan satu shopping mall di Pulau Pinang",
    "count": 17
@@ -337,11 +367,6 @@
    "id": "mall-selangor",
    "q": "Namakan satu shopping mall di Selangor",
    "count": 19
-  },
-  {
-   "id": "manual-kuihraya",
-   "q": "Namakan satu kuih raya",
-   "count": 28
   },
   {
    "id": "masjid-johor-bahru",
@@ -374,26 +399,6 @@
    "count": 8
   },
   {
-   "id": "realiti",
-   "q": "Namakan satu rancangan realiti TV Malaysia",
-   "count": 29
-  },
-  {
-   "id": "restoran-francais",
-   "q": "Namakan satu rangkaian kedai makan yang asal dari Malaysia",
-   "count": 25
-  },
-  {
-   "id": "restoran-kafe",
-   "q": "Namakan satu rangkaian kedai kopi atau minuman di Malaysia",
-   "count": 27
-  },
-  {
-   "id": "restoran",
-   "q": "Namakan satu rangkaian restoran atau kafe di Malaysia",
-   "count": 18
-  },
-  {
    "id": "sungai-johor",
    "q": "Namakan satu sungai di Johor",
    "count": 17
@@ -417,11 +422,6 @@
    "id": "sungai-selangor",
    "q": "Namakan satu sungai di Selangor",
    "count": 10
-  },
-  {
-   "id": "tasik",
-   "q": "Namakan satu tasik, empangan atau air terjun di Malaysia",
-   "count": 25
   }
  ]
 }
