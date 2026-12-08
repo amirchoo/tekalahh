@@ -1,0 +1,395 @@
+import { useEffect, useRef } from 'react'
+
+// Pixel-art KL, drawn in code at low resolution and scaled up with crisp pixels.
+// World coordinates: y = 0 is street level, positive is up (sky), negative is underground.
+// Skyline uses chunky pixel-art proportions (towers ~5-6x taller than wide), heights still
+// in real order: Merdeka 118 > Petronas > Exchange 106 > Menara KL.
+const SKY_TOP = 300
+const BOTTOM = -300
+const WORLD_H = SKY_TOP - BOTTOM
+
+const B_LEVELS = [
+  { name: 'B1', top: -16 },
+  { name: 'B2', top: -52 },
+  { name: 'B3', top: -88 },
+]
+const LEVEL_H = 34
+const CONCOURSE = { top: -132, bottom: -176 }
+const PLATFORM = { top: -190, floor: -236, pit: -252 }
+
+export const CAMERA = {
+  home: 105,
+  naik: (p) => 50 + p * 150,
+  turun: (p) => 40 - p * 255,
+}
+
+function rng(seed) {
+  let s = seed >>> 0
+  return () => {
+    s = (s + 0x6d2b79f5) >>> 0
+    let t = s
+    t = Math.imul(t ^ (t >>> 15), t | 1)
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61)
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }
+}
+
+// 3x5 pixel font, just what the signs need.
+const FONT = {
+  B: ['110', '101', '110', '101', '110'],
+  M: ['101', '111', '111', '101', '101'],
+  R: ['110', '101', '110', '101', '101'],
+  T: ['111', '010', '010', '010', '010'],
+  1: ['010', '110', '010', '010', '111'],
+  2: ['110', '001', '010', '100', '111'],
+  3: ['110', '001', '010', '001', '110'],
+}
+
+// Landmark x positions, shared with the animation layer.
+function layout(W) {
+  const cx = Math.floor(W / 2)
+  return { cx, kl: cx - 41, pet: cx - 33, ex: cx + 5, mer: cx + 36 }
+}
+
+function buildWorld(W) {
+  const c = document.createElement('canvas')
+  c.width = W
+  c.height = WORLD_H
+  const g = c.getContext('2d')
+  const r = rng(118)
+  const row = (y) => SKY_TOP - y
+  // fill a rect whose TOP edge is at world y, extending h pixels downward
+  const R = (x, yTop, w, h, col) => {
+    g.fillStyle = col
+    g.fillRect(Math.round(x), row(yTop), Math.round(w), Math.round(h))
+  }
+  const P = (x, y, col) => R(x, y, 1, 1, col)
+  const text = (str, x, yTop, col) => {
+    let tx = x
+    for (const ch of str) {
+      const f = FONT[ch]
+      if (f) f.forEach((line, j) => [...line].forEach((b, i) => b === '1' && P(tx + i, yTop - j, col)))
+      tx += 4
+    }
+  }
+  const windows = []
+  const L = layout(W)
+
+  // ---- sky: dusk bands with dithered edges ----
+  const bands = [
+    [0, '#f7a24b'], [16, '#ef8350'], [34, '#d8655e'], [56, '#a94f6f'], [82, '#74427a'],
+    [112, '#4b3672'], [148, '#2e2b63'], [190, '#1c2150'], [238, '#121838'],
+  ]
+  for (let i = 0; i < bands.length; i++) {
+    const [y0, col] = bands[i]
+    const y1 = i + 1 < bands.length ? bands[i + 1][0] : SKY_TOP
+    R(0, y1, W, y1 - y0, col)
+    if (i > 0) {
+      const below = bands[i - 1][1]
+      for (let x = 0; x < W; x += 2) P(x + 1, y0, below)
+      for (let x = 0; x < W; x += 2) P(x, y0 - 2, col)
+    }
+  }
+  for (let i = 0; i < W * 0.9; i++) {
+    const y = 140 + r() * (SKY_TOP - 140)
+    P(r() * W, y, r() < 0.2 ? '#ffffff' : '#9aa6d8')
+  }
+
+  // ---- background filler buildings ----
+  for (let x = -3; x < W; ) {
+    const w = 7 + Math.floor(r() * 9)
+    const h = 12 + Math.floor(r() * (r() < 0.2 ? 38 : 20))
+    const col = ['#2b2f4a', '#33375a', '#282b40', '#3a3556'][Math.floor(r() * 4)]
+    R(x, h, w, h, col)
+    R(x, h, w, 1, '#4a4f74')
+    for (let wy = 4; wy < h - 2; wy += 3) {
+      for (let wx = 1; wx < w - 1; wx += 2) {
+        if (r() < 0.3) {
+          P(x + wx, wy, '#ffd27a')
+          if (r() < 0.15) windows.push([x + wx, wy])
+        }
+      }
+    }
+    x += w + Math.floor(r() * 2)
+  }
+
+  // ---- Menara KL on Bukit Nanas ----
+  {
+    const x = L.kl
+    for (let y = 0; y < 10; y++) {
+      const half = Math.round(Math.sqrt(Math.max(0, 1 - (y / 10) ** 2)) * 13)
+      R(x - half, y + 1, half * 2, 1, '#2e6b3c')
+      for (let i = -half; i < half; i += 2) if (r() < 0.4) P(x + i, y + 1, '#3f8a4c')
+    }
+    R(x - 1, 58, 3, 48, '#d9d6cc') // shaft
+    R(x - 1, 58, 1, 48, '#f4f1e8')
+    // the pod
+    R(x - 2, 58, 5, 2, '#d9d6cc')
+    R(x - 4, 60, 9, 2, '#ece6d6')
+    R(x - 5, 64, 11, 4, '#ece6d6')
+    R(x - 5, 63, 11, 2, '#5e86b0')
+    R(x - 3, 66, 7, 2, '#ece6d6')
+    R(x, 84, 1, 18, '#e8e8e8') // antenna
+  }
+
+  // ---- Petronas Twin Towers ----
+  const tower = (x) => {
+    // [from y, to y, width] stepped setbacks, then pinnacle
+    const steps = [[0, 60, 14], [60, 70, 12], [70, 77, 10], [77, 81, 8], [81, 84, 6]]
+    for (const [y0, y1, w] of steps) {
+      const ox = x + (14 - w) / 2
+      R(ox, y1, w, y1 - y0, '#c4ccd6')
+      for (let sx = 1; sx < w; sx += 2) R(ox + sx, y1, 1, y1 - y0, '#8f9bab')
+      R(ox, y1, 1, y1 - y0, '#e9eef4')
+      for (let wy = y0 + 4; wy < y1 - 1; wy += 4) R(ox, wy, w, 1, '#aeb8c4') // floor bands
+      for (let wy = y0 + 5; wy < y1 - 2; wy += 6) windows.push([ox + 2 + Math.floor(r() * (w - 3)), wy])
+    }
+    R(x + 6, 97, 2, 13, '#dfe5ec') // pinnacle
+    R(x + 5, 90, 4, 2, '#dfe5ec')
+  }
+  tower(L.pet)
+  tower(L.pet + 20)
+  R(L.pet + 14, 36, 6, 2, '#aab4c0') // skybridge
+  for (let i = 0; i < 3; i++) { P(L.pet + 14 + i, 32 + i, '#8f9bab'); P(L.pet + 19 - i, 32 + i, '#8f9bab') }
+
+  // ---- Exchange 106 ----
+  {
+    const x = L.ex
+    R(x, 88, 16, 88, '#1f3b57')
+    R(x, 88, 2, 88, '#3d6488')
+    for (let y = 4; y < 85; y += 3) for (let i = 3; i < 15; i += 2) if (r() < 0.3) { P(x + i, y, '#9cc7ee'); if (r() < 0.1) windows.push([x + i, y]) }
+    R(x + 2, 92, 12, 4, '#2c4d6d')
+    R(x + 7, 98, 2, 6, '#2c4d6d')
+  }
+
+  // ---- Merdeka 118: faceted taper + spire ----
+  {
+    const x = L.mer
+    const bodyH = 126
+    for (let y = 0; y < bodyH; y++) {
+      const t = y / bodyH
+      const w = Math.max(2, Math.round(26 - 22 * Math.pow(t, 1.25)))
+      const x0 = x - Math.floor(w / 2)
+      for (let i = 0; i < w; i++) {
+        const a = ((i + Math.floor(y / 2)) & 7) < 4
+        const b = ((i - Math.floor(y / 2)) & 7) < 4
+        P(x0 + i, y + 1, a !== b ? '#5f84ad' : '#41628a')
+      }
+      P(x0, y + 1, '#a8c4e2')
+      if (y % 5 === 0 && r() < 0.5) windows.push([x0 + 1 + Math.floor(r() * Math.max(1, w - 2)), y + 1])
+    }
+    R(x, 147, 1, 21, '#e6edf3') // spire
+  }
+
+  // ---- shophouses at street level ----
+  const facades = ['#e9c46a', '#f4a261', '#8ecae6', '#e5989b', '#b5e48c', '#fdf0d5', '#cdb4db']
+  for (let x = 0; x < W; x += 8) {
+    const col = facades[Math.floor(r() * facades.length)]
+    R(x, 12, 8, 12, col)
+    R(x, 13, 8, 2, '#8a4a32')
+    R(x + 2, 9, 1, 2, '#3b4a5a')
+    R(x + 5, 9, 1, 2, '#3b4a5a')
+    R(x + 1, 4, 6, 4, '#2a2320')
+  }
+
+  // ---- street ----
+  R(0, 0, W, 1, '#bdb5a4')
+  R(0, -1, W, 6, '#3b3b3e')
+  for (let x = 0; x < W; x += 6) R(x, -4, 3, 1, '#f2d16b')
+  R(0, -7, W, 1, '#bdb5a4')
+
+  // ---- earth ----
+  R(0, -8, W, -BOTTOM - 8, '#4a3628')
+  for (let i = 0; i < W * 50; i++) {
+    const y = -8 - r() * (-BOTTOM - 8)
+    P(r() * W, y, y < -120 ? '#3a332e' : '#3d2c20')
+  }
+
+  // ---- basement parking ----
+  const carCols = ['#d62828', '#f1faee', '#457b9d', '#2a2a2a', '#c0c0c0', '#e9c46a', '#6a994e']
+  for (const lv of B_LEVELS) {
+    const fy = lv.top - LEVEL_H // floor
+    R(0, lv.top, W, 4, '#8b8d8f')
+    R(0, lv.top - 4, W, LEVEL_H - 4, '#565b60')
+    R(0, fy + 2, W, 2, '#7c8084')
+    for (let x = 4; x < W; x += 24) {
+      R(x, lv.top - 4, 3, LEVEL_H - 6, '#9a9c9e')
+      R(x, lv.top - 16, 3, 2, '#e6b800')
+      R(x, lv.top - 18, 3, 1, '#1d1d1d')
+    }
+    for (let x = 10; x < W - 10; x += 12) {
+      if (r() < 0.75) {
+        const col = carCols[Math.floor(r() * carCols.length)]
+        R(x + 2, fy + 8, 6, 2, col)
+        R(x, fy + 6, 10, 3, col)
+        R(x + 3, fy + 8, 1, 1, '#9ad1f0')
+        R(x + 6, fy + 8, 1, 1, '#9ad1f0')
+        P(x + 2, fy + 3, '#111')
+        P(x + 7, fy + 3, '#111')
+      }
+      R(x - 1, fy + 3, 1, 2, '#f2d16b')
+    }
+    R(L.cx - 7, lv.top - 7, 13, 9, '#1d4ed8')
+    text(lv.name, L.cx - 4, lv.top - 9, '#ffffff')
+  }
+
+  // ---- MRT concourse ----
+  R(0, CONCOURSE.top, W, 4, '#8b8d8f')
+  R(0, CONCOURSE.top - 4, W, CONCOURSE.top - CONCOURSE.bottom - 4, '#ddd6c6')
+  for (let x = 0; x < W; x += 5) for (let y = CONCOURSE.top - 6; y > CONCOURSE.bottom; y -= 5) P(x, y, '#c9c1ae')
+  R(0, CONCOURSE.top - 10, W, 3, '#0b8a4a')
+  R(0, CONCOURSE.bottom + 2, W, 2, '#9b9384')
+  for (let x = 8; x < W - 8; x += 10) {
+    R(x, CONCOURSE.bottom + 9, 2, 7, '#6b7280')
+    R(x + 2, CONCOURSE.bottom + 7, 3, 1, '#ef4444')
+  }
+  R(L.cx - 8, CONCOURSE.top - 14, 15, 9, '#0b8a4a')
+  text('MRT', L.cx - 6, CONCOURSE.top - 16, '#ffffff')
+  for (let i = 0; i < 16; i++) R(W - 26 + i, CONCOURSE.bottom - i, 3, 2, i % 2 ? '#9ca3af' : '#6b7280')
+
+  // ---- MRT platform ----
+  R(0, PLATFORM.top, W, PLATFORM.top - PLATFORM.pit, '#cfc8b6')
+  R(0, PLATFORM.top - 6, W, 3, '#0b8a4a')
+  for (let x = 3; x < W; x += 16) R(x, PLATFORM.top - 14, 10, 5, '#f5f5f4')
+  R(0, PLATFORM.floor, W, 4, '#9a9384')
+  R(0, PLATFORM.floor - 4, W, PLATFORM.floor - PLATFORM.pit - 4, '#1b1b1d')
+  R(0, PLATFORM.pit + 3, W, 1, '#8d8d8d')
+  R(0, PLATFORM.pit + 1, W, 1, '#8d8d8d')
+
+  return { canvas: c, windows }
+}
+
+// Crowd on the platform (that's where "everyone" is).
+function makeCrowd(W) {
+  const r = rng(7)
+  const people = []
+  const shirts = ['#e63946', '#f1faee', '#457b9d', '#1d3557', '#ffb703', '#2a9d8f', '#e76f51', '#8338ec']
+  const skins = ['#f1c27d', '#c68642', '#8d5524', '#e0ac69']
+  for (let x = 1; x < W - 1; x += 2) {
+    if (r() < 0.6) people.push({ x, shirt: shirts[Math.floor(r() * 8)], skin: skins[Math.floor(r() * 4)], ph: r() * 6 })
+  }
+  return people
+}
+
+export default function World({ target }) {
+  const ref = useRef(null)
+  const targetRef = useRef(target)
+  useEffect(() => { targetRef.current = target }, [target])
+
+  useEffect(() => {
+    const cv = ref.current
+    const ctx = cv.getContext('2d')
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    let W, H, world, crowd, raf, cam = targetRef.current, last = performance.now(), acc = 0
+    const r = rng(3)
+    const clouds = Array.from({ length: 8 }, (_, i) => ({ x: r() * 200, y: 30 + i * 32 + r() * 14, w: 8 + Math.floor(r() * 12), v: 0.8 + r() * 1.8 }))
+
+    function resize() {
+      // ~100 art pixels across a phone: chunky, readable pixel art
+      const s = Math.min(8, Math.max(3, Math.round(Math.min(window.innerWidth, 900) / 100)))
+      W = Math.ceil(window.innerWidth / s)
+      H = Math.ceil(window.innerHeight / s)
+      cv.width = W
+      cv.height = H
+      world = buildWorld(W)
+      crowd = makeCrowd(W)
+      ctx.imageSmoothingEnabled = false
+    }
+    resize()
+    window.addEventListener('resize', resize)
+
+    const anchor = () => Math.round(H * 0.5)
+    const toScreen = (y) => anchor() - (y - cam)
+
+    function frame(now) {
+      raf = requestAnimationFrame(frame)
+      const dt = Math.min(0.1, (now - last) / 1000)
+      last = now
+      acc += dt
+      if (acc < 1 / 30 && !reduce) return
+      const step = acc
+      acc = 0
+      const t = now / 1000
+      const tgt = targetRef.current
+      cam = reduce ? tgt : cam + (tgt - cam) * Math.min(1, step * 2.2)
+      const topRow = Math.round(SKY_TOP - cam - anchor())
+      ctx.fillStyle = '#121838'
+      ctx.fillRect(0, 0, W, H)
+      ctx.drawImage(world.canvas, 0, topRow, W, H, 0, 0, W, H)
+
+      const P = (x, y, col) => { ctx.fillStyle = col; ctx.fillRect(Math.round(x), Math.round(toScreen(y)), 1, 1) }
+      const RR = (x, yTop, w, h, col) => { ctx.fillStyle = col; ctx.fillRect(Math.round(x), Math.round(toScreen(yTop)), w, h) }
+      const visible = (y, pad = 30) => toScreen(y) > -pad && toScreen(y) < H + pad
+      const L = layout(W)
+
+      for (const c of clouds) {
+        if (!visible(c.y)) continue
+        const x = ((c.x + (reduce ? 0 : t * c.v)) % (W + 40)) - 20
+        RR(x, c.y, c.w, 2, 'rgba(255,214,190,0.55)')
+        RR(x + 2, c.y + 1, c.w - 5, 1, 'rgba(255,230,210,0.6)')
+      }
+
+      const tick = Math.floor(t * 1.5)
+      world.windows.forEach(([x, y], i) => {
+        if (!visible(y, 2)) return
+        if (((i * 7919 + tick * 104729) % 11) === 0) P(x, y, '#3a3556')
+        else if (((i * 31 + tick * 17) % 13) === 0) P(x, y, '#fff6c8')
+      })
+
+      if (Math.floor(t * 1.2) % 2 === 0) {
+        P(L.mer, 148, '#ff3b3b')
+        P(L.kl, 85, '#ff3b3b')
+        P(L.pet + 6, 98, '#ff3b3b')
+        P(L.pet + 26, 98, '#ff3b3b')
+      }
+
+      if (visible(0)) {
+        const bx = ((reduce ? 30 : t * 10) % (W + 24)) - 18
+        RR(bx, 0, 14, 4, '#e11d48')
+        RR(bx + 2, -1, 10, 1, '#bfe3ff')
+        RR(bx + 2, -4, 2, 1, '#111')
+        RR(bx + 10, -4, 2, 1, '#111')
+        const cxr = W - (((reduce ? 60 : t * 16) + 40) % (W + 16))
+        RR(cxr, -2, 7, 2, '#fbbf24')
+        RR(cxr + 2, -1, 3, 1, '#fbbf24')
+      }
+
+      if (visible(PLATFORM.floor, 50)) {
+        const cycle = 12
+        const ph = reduce ? 4 : t % cycle
+        const len = Math.max(W + 20, 110)
+        let tx
+        if (ph < 3) tx = W - (1 - (1 - ph / 3) ** 2) * (W + 10) // slows into the station
+        else if (ph < 7) tx = -10
+        else if (ph < 9) tx = -10 - ((ph - 7) / 2) ** 2 * (len + 20)
+        else tx = W + 20
+        if (tx < W) {
+          const ty = PLATFORM.floor + 18
+          RR(tx, ty, len, 34, '#e5e7eb')
+          RR(tx, ty - 2, len, 2, '#0b8a4a')
+          for (let wx = tx + 3; wx < tx + len - 5; wx += 8) RR(wx, ty - 5, 5, 6, '#2b3a4a')
+          RR(tx, ty - 20, len, 2, '#0b8a4a')
+        }
+        RR(0, PLATFORM.floor, W, 4, '#9a9384')
+        RR(0, PLATFORM.floor, W, 1, '#f2d16b')
+        for (const p of crowd) {
+          const bob = reduce ? 0 : Math.floor((t * 2 + p.ph) % 4) === 0 ? 1 : 0
+          const fy = PLATFORM.floor + 1
+          RR(p.x, fy + 7 + bob, 1, 2, p.skin)
+          RR(p.x, fy + 5 + bob, 1, 3, p.shirt)
+          RR(p.x, fy + 2 + bob, 1, 3, '#1f2937')
+        }
+      }
+    }
+    raf = requestAnimationFrame(frame)
+    const onVis = () => { if (document.hidden) cancelAnimationFrame(raf); else { last = performance.now(); raf = requestAnimationFrame(frame) } }
+    document.addEventListener('visibilitychange', onVis)
+    return () => {
+      cancelAnimationFrame(raf)
+      window.removeEventListener('resize', resize)
+      document.removeEventListener('visibilitychange', onVis)
+    }
+  }, [])
+
+  return <canvas ref={ref} className="world" aria-hidden="true" />
+}

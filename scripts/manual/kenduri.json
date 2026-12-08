@@ -1,0 +1,249 @@
+{
+ "id": "manual-kenduri",
+ "q": "Namakan satu makanan yang biasa ada kat kenduri kahwin",
+ "strip": [
+  "masak"
+ ],
+ "answers": [
+  {
+   "n": "Nasi minyak",
+   "a": [
+    "nasi minyak"
+   ],
+   "t": 10,
+   "f": "Nasi dimasak dengan minyak sapi dan rempah. Bintang utama hampir semua kenduri kahwin Melayu."
+  },
+  {
+   "n": "Ayam masak merah",
+   "a": [
+    "ayam merah"
+   ],
+   "t": 10,
+   "f": "Ayam dimasak dengan sos tomato dan cili yang merah pekat. Pasangan wajib nasi minyak."
+  },
+  {
+   "n": "Dalca",
+   "a": [
+    "dalca sayur",
+    "dalca kambing"
+   ],
+   "t": 10,
+   "f": "Kari kacang dal dengan sayur seperti terung, kacang panjang dan kentang."
+  },
+  {
+   "n": "Acar buah",
+   "a": [
+    "acar",
+    "acar timun"
+   ],
+   "t": 10,
+   "f": "Jeruk manis masam dari buah-buahan kering, timun dan lobak. Selalu jadi rebutan."
+  },
+  {
+   "n": "Air sirap",
+   "a": [
+    "sirap",
+    "air sirap"
+   ],
+   "t": 10,
+   "f": "Sirap mawar merah yang dibancuh dalam kawah besar."
+  },
+  {
+   "n": "Daging masak hitam",
+   "a": [
+    "daging hitam",
+    "masak hitam"
+   ],
+   "t": 30,
+   "f": "Daging dimasak dengan kicap dan rempah sampai kehitaman dan berkilat."
+  },
+  {
+   "n": "Gulai kawah",
+   "a": [
+    "gulai daging",
+    "gulai"
+   ],
+   "t": 30,
+   "f": "Gulai dimasak dalam kawah besar untuk ratusan tetamu, selalunya dikacau secara gotong-royong."
+  },
+  {
+   "n": "Nasi beriani",
+   "a": [
+    "beriani",
+    "briyani",
+    "nasi briyani"
+   ],
+   "t": 30,
+   "f": "Nasi berempah yang dimasak bersama ayam atau daging. Ramai tuan rumah pilih beriani sebagai ganti nasi minyak."
+  },
+  {
+   "n": "Air bandung",
+   "a": [
+    "bandung",
+    "sirap bandung"
+   ],
+   "t": 30,
+   "f": "Sirap bercampur susu yang berwarna merah jambu."
+  },
+  {
+   "n": "Pajeri nanas",
+   "a": [
+    "pajeri nenas",
+    "pajeri"
+   ],
+   "t": 30,
+   "f": "Nanas dimasak dalam kuah kari pekat yang manis pedas."
+  },
+  {
+   "n": "Rendang",
+   "a": [
+    "rendang daging",
+    "rendang ayam"
+   ],
+   "t": 30,
+   "f": "Daging dimasak perlahan dengan santan dan rempah sampai kering."
+  },
+  {
+   "n": "Sayur campur",
+   "a": [
+    "sayur",
+    "chop suey"
+   ],
+   "t": 30,
+   "f": "Sayur goreng bercampur yang menyeimbangkan lauk berlemak."
+  },
+  {
+   "n": "Kuzi ayam",
+   "a": [
+    "kuzi"
+   ],
+   "t": 60,
+   "f": "Ayam dimasak dengan rempah, susu dan buah kering. Masakan Kelantan berpengaruh India Muslim."
+  },
+  {
+   "n": "Ayam goreng berempah",
+   "a": [
+    "ayam goreng"
+   ],
+   "t": 60,
+   "f": "Ayam diperap rempah dan digoreng garing."
+  },
+  {
+   "n": "Kari ayam",
+   "a": [
+    "kari",
+    "kari daging"
+   ],
+   "t": 60,
+   "f": "Kari pekat untuk dicicah dengan nasi minyak."
+  },
+  {
+   "n": "Bunga telur",
+   "a": [
+    "telur rebus"
+   ],
+   "t": 60,
+   "f": "Telur rebus yang dihias dengan bunga. Cenderamata tradisional kenduri yang melambangkan kesuburan."
+  },
+  {
+   "n": "Agar-agar",
+   "a": [
+    "agar agar",
+    "jelly"
+   ],
+   "t": 60,
+   "f": "Pencuci mulut berwarna-warni dari serbuk agar-agar rumpai laut."
+  },
+  {
+   "n": "Puding roti",
+   "a": [
+    "puding"
+   ],
+   "t": 60,
+   "f": "Roti dibakar dengan susu dan telur. Pencuci mulut kenduri yang mudah dibuat banyak."
+  },
+  {
+   "n": "Sambal goreng jawa",
+   "a": [
+    "sambal goreng"
+   ],
+   "t": 85,
+   "f": "Tempe, tauhu, kacang dan bihun digoreng dengan cili. Asalnya dari masakan Jawa."
+  },
+  {
+   "n": "Gulai nangka",
+   "a": [
+    "nangka muda"
+   ],
+   "t": 85,
+   "f": "Nangka muda dimasak lemak cili api."
+  },
+  {
+   "n": "Bubur kacang",
+   "a": [
+    "bubur kacang hijau"
+   ],
+   "t": 85,
+   "f": "Kacang hijau dengan santan dan gula, pencuci mulut kenduri dan majlis tahlil."
+  },
+  {
+   "n": "Pengat pisang",
+   "a": [
+    "pengat"
+   ],
+   "t": 85,
+   "f": "Pisang dimasak dalam santan dan gula melaka."
+  },
+  {
+   "n": "Kerabu",
+   "a": [
+    "kerabu mangga",
+    "kerabu perut"
+   ],
+   "t": 85,
+   "f": "Salad Melayu yang masam pedas, dari mangga muda, perut lembu atau taugeh."
+  },
+  {
+   "n": "Nasi tomato",
+   "a": [
+    "nasi tomato"
+   ],
+   "t": 85,
+   "f": "Nasi dimasak dengan sos tomato dan rempah, warnanya merah jingga."
+  },
+  {
+   "n": "Ulam",
+   "a": [
+    "ulam-ulaman"
+   ],
+   "t": 100,
+   "f": "Daun dan pucuk segar seperti pegaga dan ulam raja, dimakan mentah dengan sambal."
+  },
+  {
+   "n": "Air kotak",
+   "a": [
+    "air kotak",
+    "minuman kotak"
+   ],
+   "t": 100,
+   "f": "Air dalam kotak kecil yang selalu dibawa balik dalam beg doorgift."
+  },
+  {
+   "n": "Kek pengantin",
+   "a": [
+    "kek kahwin",
+    "kek"
+   ],
+   "t": 100,
+   "f": "Kek bertingkat yang dipotong oleh raja sehari di atas pelamin."
+  },
+  {
+   "n": "Sup tulang",
+   "a": [
+    "sup"
+   ],
+   "t": 100,
+   "f": "Sup tulang lembu yang dimasak lama sampai sumsumnya keluar."
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+export const PER_DAY = 7
+export const SECONDS = 25
+export const MAX = PER_DAY * 100
+const LAUNCH_UTC = Date.UTC(2026, 11, 8) // Day 1 = 8 Dec 2026, Malaysia time
+const MYT_OFFSET = 8 * 3600 * 1000
+
+// Answers carry a rarity tier t (10 = most obvious ... 100 = rarest).
+// Naik scores rarity as-is; Turun flips it so the most common answer wins.
+const FLIP = { 0: 0, 10: 100, 30: 85, 60: 60, 85: 30, 100: 10 }
+
+export const MODES = {
+  naik: {
+    id: 'naik',
+    arrow: '⬆️',
+    name: 'Naik',
+    tagline: 'Satu dalam Sejuta',
+    goal: 'Jawab benda yang orang lain tak terfikir. Makin jarang, makin tinggi kau naik.',
+    score: (t) => t,
+    // keyed by score
+    tiers: {
+      0: { name: 'Terlepas', emoji: '❌', cls: 'miss', where: 'B2 · tak naik pun' },
+      10: { name: 'Basi', emoji: '🥱', cls: 'basi', where: 'Tkt 3 · Rumah Kedai' },
+      30: { name: 'Biasa', emoji: '🙂', cls: 'biasa', where: 'Menara KL' },
+      60: { name: 'Boleh Tahan', emoji: '👀', cls: 'boleh', where: 'Exchange 106' },
+      85: { name: 'Jarang', emoji: '🔥', cls: 'jarang', where: 'Tkt 88 · Petronas' },
+      100: { name: 'Satu dalam Sejuta', emoji: '💎', cls: 'sejuta', where: 'Tkt 118 · Puncak Merdeka 118' },
+    },
+    band(total) {
+      if (total >= 450) return 'Otak Sejuta'
+      if (total >= 300) return 'Terer'
+      if (total >= 150) return 'Boleh La'
+      return 'Basi Gila'
+    },
+    reach: (total) => `Sampai tingkat ${Math.round((total / MAX) * 118)}`,
+  },
+  turun: {
+    id: 'turun',
+    arrow: '⬇️',
+    name: 'Turun',
+    tagline: 'Ikut Ramai',
+    goal: 'Jawab apa yang semua orang jawab. Makin biasa, makin dalam kau turun ke MRT.',
+    score: (t) => FLIP[t] ?? 0,
+    tiers: {
+      0: { name: 'Terlepas', emoji: '❌', cls: 'miss', where: 'Kaki lima · tak turun pun' },
+      10: { name: 'Pelik Gila', emoji: '🤡', cls: 'basi', where: 'Tangga masuk' },
+      30: { name: 'Lain Macam', emoji: '🤨', cls: 'biasa', where: 'B1 Parking' },
+      60: { name: 'Boleh La', emoji: '🙂', cls: 'boleh', where: 'B3 Parking' },
+      85: { name: 'Waktu Puncak', emoji: '🚇', cls: 'jarang', where: 'Concourse MRT' },
+      100: { name: 'Sardin MRT', emoji: '🥫', cls: 'sejuta', where: 'Platform MRT, 6 petang' },
+    },
+    band(total) {
+      if (total >= 450) return 'Otak Sardin'
+      if (total >= 300) return 'Ikut Arus'
+      if (total >= 150) return 'Separuh Jalan'
+      return 'Lain Sorang'
+    },
+    reach: (total) => `Turun ${Math.round((total / MAX) * 40)}m bawah tanah`,
+  },
+}
+
+// Day number in Malaysia time (1-based).
+export function todayNumber(now = Date.now()) {
+  return Math.floor((now + MYT_OFFSET - LAUNCH_UTC) / 86400000) + 1
+}
+
+export function msToNextDay(now = Date.now()) {
+  return 86400000 - ((now + MYT_OFFSET) % 86400000)
+}
+
+function rng(seed) {
+  let s = seed >>> 0
+  return () => {
+    s = (s + 0x6d2b79f5) >>> 0
+    let t = s
+    t = Math.imul(t ^ (t >>> 15), t | 1)
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61)
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }
+}
+
+function shuffled(arr, seed) {
+  const a = [...arr]
+  const r = rng(seed)
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(r() * (i + 1))
+    ;[a[i], a[j]] = [a[j], a[i]]
+  }
+  return a
+}
+
+// Turun ("most common answer wins") is built but not released yet. Flip this to launch it;
+// the schedule then gives each mode its own 7 prompts a day so the reveal can't spoil the other.
+export const TURUN_ENABLED = false
+export const ACTIVE_MODES = TURUN_ENABLED ? ['naik', 'turun'] : ['naik']
+
+// Walk the schedule forward from day 1 so it's the same for everyone: every prompt is used once
+// before any repeats (shuffled per cycle), and a day never has two prompts from one topic family
+// ("daerah" and "daerah-johor" share answers). With Turun on, each mode gets its own 7.
+const familyOf = (id) => id.split('-')[0]
+const scheduleCache = new Map()
+
+export function promptsForDay(ids, day, mode) {
+  const sorted = [...ids].sort()
+  const key = sorted.join()
+  if (!scheduleCache.has(key)) scheduleCache.set(key, [])
+  const days = scheduleCache.get(key)
+  const n = sorted.length
+  const perDay = Math.min(PER_DAY, n) * ACTIVE_MODES.length
+  let cycle = days.cycle || 0
+  let queue = days.queue || shuffled(sorted, 9173 + cycle)
+  while (days.length < day) {
+    const today = []
+    let tries = 0
+    while (today.length < perDay && tries++ < n * 4) {
+      if (!queue.length) queue = shuffled(sorted, 9173 + ++cycle)
+      const yesterday = days[days.length - 1] || []
+      const ok = (id) => !today.includes(id) && !today.some((t) => familyOf(t) === familyOf(id))
+      let take = queue.findIndex((id) => ok(id) && !yesterday.includes(id))
+      if (take === -1 && queue.length < n) {
+        // end of a cycle: pull the next cycle in rather than break the rules
+        queue = queue.concat(shuffled(sorted, 9173 + ++cycle))
+        continue
+      }
+      if (take === -1) take = queue.findIndex(ok)
+      if (take === -1) take = queue.findIndex((id) => !today.includes(id))
+      if (take === -1) { queue = []; continue }
+      today.push(queue.splice(take, 1)[0])
+    }
+    days.push(today)
+  }
+  days.cycle = cycle
+  days.queue = queue
+  const today = days[day - 1]
+  const at = ACTIVE_MODES.indexOf(mode)
+  return at === -1 ? [] : today.slice(at * PER_DAY, (at + 1) * PER_DAY)
+}
+
+export function randomPrompts(ids) {
+  return shuffled(ids, Math.floor(Math.random() * 1e9)).slice(0, PER_DAY)
+}
+
+export const total = (rs) => rs.reduce((a, r) => a + (r?.s || 0), 0)
+
+export function shareText(mode, day, results) {
+  const m = MODES[mode]
+  const sum = total(results)
+  const emojis = results.map((r) => m.tiers[r?.s || 0].emoji).join('')
+  return `Tekalahh #${day} ${m.arrow} ${m.name} · ${sum}/${MAX}\n${m.reach(sum)}\n${emojis}\n${location.origin}`
+}
+
+// ---- storage ----
+const dayKey = (mode, day) => `tekalahh:${mode}:day:${day}`
+const statsKey = (mode) => `tekalahh:${mode}:stats`
+const EMPTY_STATS = { played: 0, streak: 0, best: 0, lastDay: 0 }
+
+export function loadDay(mode, day) {
+  try {
+    const s = JSON.parse(localStorage.getItem(dayKey(mode, day)))
+    if (!s) return null
+    // A prompt left mid-timer (refresh/close) counts as a miss.
+    s.results = s.results.map((r) => (r && r.pending ? { t: 0, s: 0, input: '', n: null } : r))
+    return s
+  } catch {
+    return null
+  }
+}
+
+export function saveDay(mode, day, state) {
+  localStorage.setItem(dayKey(mode, day), JSON.stringify(state))
+}
+
+export function loadStats(mode) {
+  try {
+    return JSON.parse(localStorage.getItem(statsKey(mode))) || EMPTY_STATS
+  } catch {
+    return EMPTY_STATS
+  }
+}
+
+export function recordFinish(mode, day, sum) {
+  const s = loadStats(mode)
+  if (s.lastDay === day) return s
+  const next = {
+    played: s.played + 1,
+    streak: s.lastDay === day - 1 ? s.streak + 1 : 1,
+    best: Math.max(s.best, sum),
+    lastDay: day,
+  }
+  localStorage.setItem(statsKey(mode), JSON.stringify(next))
+  return next
+}
+
+export function isDone(saved) {
+  return !!saved && saved.results.length === PER_DAY && saved.results.every((r) => r && !r.pending)
+}
