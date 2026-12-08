@@ -24,7 +24,8 @@ Static Vite + React app, no backend yet.
 - Browse every prompt, filter answers, type a guess to see what it matches, change name / tier / aliases / fact, remove or add answers, edit the question text, preview the next 14 days.
 - Each change saves to `scripts/overrides.json` and rebuilds `public/data` at once. Every fix has an Undo.
 - To go live: commit `scripts/overrides.json` + `public/data` and push to `main`.
-- Adding or removing whole prompts reshuffles the future schedule; fixing answers does not.
+- Prompts with fewer than 15 answers (`MIN_ANSWERS` in `scripts/overrides.py`) are left out of the daily list but still built; add answers in admin and they come back.
+- Adding or removing whole prompts (including crossing the 15-answer line) reshuffles the future schedule; other answer fixes do not.
 
 ## Game rules in code
 - `src/lib/game.js`: day number (Malaysia time, day 1 = 8 Dec 2026), daily prompt schedule (seeded, all prompts used before repeats), tiers, share text, localStorage.

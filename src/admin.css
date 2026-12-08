@@ -108,6 +108,8 @@ textarea.adm-input { resize: vertical; line-height: 1.45; }
 .adm-table tbody tr:hover { background: var(--s2); }
 .adm-table tbody tr:last-child td { border-bottom: 0; }
 .adm-cell-q { font-weight: 600; }
+.adm-table tbody tr.hidden td { opacity: 0.55; }
+.adm-table tbody tr.hidden:hover td { opacity: 1; }
 
 /* ---------- questions: sidebar ---------- */
 .adm-split { display: grid; grid-template-columns: 290px minmax(0, 1fr); }

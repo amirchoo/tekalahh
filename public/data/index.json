@@ -22,31 +22,6 @@
    "count": 390
   },
   {
-   "id": "daerah-johor",
-   "q": "Namakan satu daerah di Johor",
-   "count": 10
-  },
-  {
-   "id": "daerah-kedah",
-   "q": "Namakan satu daerah di Kedah",
-   "count": 12
-  },
-  {
-   "id": "daerah-kelantan",
-   "q": "Namakan satu daerah di Kelantan",
-   "count": 10
-  },
-  {
-   "id": "daerah-pahang",
-   "q": "Namakan satu daerah di Pahang",
-   "count": 11
-  },
-  {
-   "id": "daerah-perak",
-   "q": "Namakan satu daerah di Perak",
-   "count": 12
-  },
-  {
    "id": "daerah-sabah",
    "q": "Namakan satu daerah di Sabah",
    "count": 29
@@ -57,16 +32,6 @@
    "count": 42
   },
   {
-   "id": "daerah-selangor",
-   "q": "Namakan satu daerah di Selangor",
-   "count": 9
-  },
-  {
-   "id": "daerah-terengganu",
-   "q": "Namakan satu daerah di Terengganu",
-   "count": 8
-  },
-  {
    "id": "daerah",
    "q": "Namakan satu daerah di Malaysia",
    "count": 159
@@ -75,11 +40,6 @@
    "id": "drama",
    "q": "Namakan satu drama TV Melayu",
    "count": 98
-  },
-  {
-   "id": "gunung-perak",
-   "q": "Namakan satu gunung atau bukit di Perak",
-   "count": 9
   },
   {
    "id": "gunung-sabah",
@@ -102,39 +62,9 @@
    "count": 28
   },
   {
-   "id": "hospital-kuala-lumpur",
-   "q": "Namakan satu hospital di Kuala Lumpur",
-   "count": 9
-  },
-  {
-   "id": "hospital-pulau-pinang",
-   "q": "Namakan satu hospital di Pulau Pinang",
-   "count": 12
-  },
-  {
    "id": "hospital",
    "q": "Namakan satu hospital di Malaysia",
    "count": 51
-  },
-  {
-   "id": "jambatan-johor",
-   "q": "Namakan satu jambatan di Johor",
-   "count": 12
-  },
-  {
-   "id": "jambatan-kelantan",
-   "q": "Namakan satu jambatan di Kelantan",
-   "count": 8
-  },
-  {
-   "id": "jambatan-perak",
-   "q": "Namakan satu jambatan di Perak",
-   "count": 10
-  },
-  {
-   "id": "jambatan-putrajaya",
-   "q": "Namakan satu jambatan di Putrajaya",
-   "count": 9
   },
   {
    "id": "jambatan-sarawak",
@@ -182,16 +112,6 @@
    "count": 17
   },
   {
-   "id": "mall-sabah",
-   "q": "Namakan satu shopping mall di Sabah",
-   "count": 10
-  },
-  {
-   "id": "mall-sarawak",
-   "q": "Namakan satu shopping mall di Sarawak",
-   "count": 11
-  },
-  {
    "id": "mall-selangor",
    "q": "Namakan satu shopping mall di Selangor",
    "count": 19
@@ -225,16 +145,6 @@
    "id": "manual-slang",
    "q": "Namakan satu slang yang orang Malaysia selalu guna",
    "count": 32
-  },
-  {
-   "id": "masjid-johor-bahru",
-   "q": "Namakan satu masjid di Johor Bahru",
-   "count": 8
-  },
-  {
-   "id": "masjid-kuala-lumpur",
-   "q": "Namakan satu masjid di Kuala Lumpur",
-   "count": 14
   },
   {
    "id": "masjid-selangor",
@@ -297,24 +207,9 @@
    "count": 81
   },
   {
-   "id": "pulau-johor",
-   "q": "Namakan satu pulau di Johor",
-   "count": 13
-  },
-  {
-   "id": "pulau-pulau-pinang",
-   "q": "Namakan satu pulau di Pulau Pinang",
-   "count": 13
-  },
-  {
    "id": "pulau-sabah",
    "q": "Namakan satu pulau di Sabah",
    "count": 52
-  },
-  {
-   "id": "pulau-terengganu",
-   "q": "Namakan satu pulau di Terengganu",
-   "count": 8
   },
   {
    "id": "pulau",
@@ -357,24 +252,9 @@
    "count": 17
   },
   {
-   "id": "sungai-pahang",
-   "q": "Namakan satu sungai di Pahang",
-   "count": 9
-  },
-  {
-   "id": "sungai-sabah",
-   "q": "Namakan satu sungai di Sabah",
-   "count": 10
-  },
-  {
    "id": "sungai-sarawak",
    "q": "Namakan satu sungai di Sarawak",
    "count": 16
-  },
-  {
-   "id": "sungai-selangor",
-   "q": "Namakan satu sungai di Selangor",
-   "count": 10
   },
   {
    "id": "sungai",
@@ -390,6 +270,128 @@
    "id": "uni",
    "q": "Namakan satu universiti di Malaysia",
    "count": 80
+  }
+ ],
+ "hidden": [
+  {
+   "id": "daerah-johor",
+   "q": "Namakan satu daerah di Johor",
+   "count": 10
+  },
+  {
+   "id": "daerah-kedah",
+   "q": "Namakan satu daerah di Kedah",
+   "count": 12
+  },
+  {
+   "id": "daerah-kelantan",
+   "q": "Namakan satu daerah di Kelantan",
+   "count": 10
+  },
+  {
+   "id": "daerah-pahang",
+   "q": "Namakan satu daerah di Pahang",
+   "count": 11
+  },
+  {
+   "id": "daerah-perak",
+   "q": "Namakan satu daerah di Perak",
+   "count": 12
+  },
+  {
+   "id": "daerah-selangor",
+   "q": "Namakan satu daerah di Selangor",
+   "count": 9
+  },
+  {
+   "id": "daerah-terengganu",
+   "q": "Namakan satu daerah di Terengganu",
+   "count": 8
+  },
+  {
+   "id": "gunung-perak",
+   "q": "Namakan satu gunung atau bukit di Perak",
+   "count": 9
+  },
+  {
+   "id": "hospital-kuala-lumpur",
+   "q": "Namakan satu hospital di Kuala Lumpur",
+   "count": 9
+  },
+  {
+   "id": "hospital-pulau-pinang",
+   "q": "Namakan satu hospital di Pulau Pinang",
+   "count": 12
+  },
+  {
+   "id": "jambatan-johor",
+   "q": "Namakan satu jambatan di Johor",
+   "count": 12
+  },
+  {
+   "id": "jambatan-kelantan",
+   "q": "Namakan satu jambatan di Kelantan",
+   "count": 8
+  },
+  {
+   "id": "jambatan-perak",
+   "q": "Namakan satu jambatan di Perak",
+   "count": 10
+  },
+  {
+   "id": "jambatan-putrajaya",
+   "q": "Namakan satu jambatan di Putrajaya",
+   "count": 9
+  },
+  {
+   "id": "mall-sabah",
+   "q": "Namakan satu shopping mall di Sabah",
+   "count": 10
+  },
+  {
+   "id": "mall-sarawak",
+   "q": "Namakan satu shopping mall di Sarawak",
+   "count": 11
+  },
+  {
+   "id": "masjid-johor-bahru",
+   "q": "Namakan satu masjid di Johor Bahru",
+   "count": 8
+  },
+  {
+   "id": "masjid-kuala-lumpur",
+   "q": "Namakan satu masjid di Kuala Lumpur",
+   "count": 14
+  },
+  {
+   "id": "pulau-johor",
+   "q": "Namakan satu pulau di Johor",
+   "count": 13
+  },
+  {
+   "id": "pulau-pulau-pinang",
+   "q": "Namakan satu pulau di Pulau Pinang",
+   "count": 13
+  },
+  {
+   "id": "pulau-terengganu",
+   "q": "Namakan satu pulau di Terengganu",
+   "count": 8
+  },
+  {
+   "id": "sungai-pahang",
+   "q": "Namakan satu sungai di Pahang",
+   "count": 9
+  },
+  {
+   "id": "sungai-sabah",
+   "q": "Namakan satu sungai di Sabah",
+   "count": 10
+  },
+  {
+   "id": "sungai-selangor",
+   "q": "Namakan satu sungai di Selangor",
+   "count": 10
   }
  ]
 }

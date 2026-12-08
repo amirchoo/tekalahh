@@ -31,6 +31,10 @@ BASE = os.path.join(ROOT, "scripts", "base")
 OVERRIDES = os.path.join(ROOT, "scripts", "overrides.json")
 OUT = os.path.join(ROOT, "public", "data")
 TIERS = (10, 30, 60, 85, 100)
+# Prompts with fewer answers than this stay out of the daily list: with ~8 answers, "rare"
+# just means "knows the list". Their files are still written (players mid-round keep working)
+# and they come back on their own once fixes push them over the line. Cho's call, 2026-12-08.
+MIN_ANSWERS = 15
 
 
 def load_overrides():
@@ -101,19 +105,22 @@ def build_all():
     for f in os.listdir(pdir):
         if f.endswith(".json") and f[:-5] not in ids:
             os.remove(os.path.join(pdir, f))
-    index = []
+    index, hidden = [], []
     for pid in ids:
         with open(os.path.join(BASE, pid + ".json")) as fh:
             data = apply(json.load(fh), overrides.get(pid))
         with open(os.path.join(pdir, pid + ".json"), "w") as fh:
             json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
-        index.append({"id": pid, "q": data["q"], "count": len(data["answers"])})
+        entry = {"id": pid, "q": data["q"], "count": len(data["answers"])}
+        (index if entry["count"] >= MIN_ANSWERS else hidden).append(entry)
     with open(os.path.join(OUT, "index.json"), "w") as f:
-        json.dump({"source": "Wikipedia (CC BY-SA 4.0)", "prompts": index}, f, ensure_ascii=False, indent=1)
+        # the game reads "prompts" only; "hidden" is for the admin page
+        json.dump({"source": "Wikipedia (CC BY-SA 4.0)", "prompts": index, "hidden": hidden}, f, ensure_ascii=False, indent=1)
     unknown = sorted(set(overrides) - set(ids))
     if unknown:
         print(f"overrides for missing prompts (ignored): {', '.join(unknown)}", file=sys.stderr)
-    print(f"public data: {len(index)} prompts, {len(overrides)} with fixes", file=sys.stderr)
+    print(f"public data: {len(index)} prompts in play, {len(hidden)} hidden (<{MIN_ANSWERS} answers), "
+          f"{len(overrides)} with fixes", file=sys.stderr)
 
 
 if __name__ == "__main__":

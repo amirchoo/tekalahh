@@ -8,7 +8,7 @@ import './admin.css'
 
 const TIERS = [10, 30, 60, 85, 100]
 const HEADERS = { 'x-tekalahh-admin': '1' }
-const SMALL = 12 // fewer answers than this = rarity tiers mean little
+const SMALL = 15 // same as MIN_ANSWERS in scripts/overrides.py: fewer = hidden from the daily list
 const PAGE = 80
 const tierName = (t) => MODES.naik.tiers[t]?.name || t
 const LAUNCH = Date.UTC(2026, 11, 8)
@@ -36,7 +36,8 @@ function stats(d) {
 
 export default function Admin() {
   const [all, setAll] = useState(null) // id -> prompt data (local, ~1 MB)
-  const [order, setOrder] = useState([]) // ids in index order
+  const [order, setOrder] = useState([]) // every prompt id, hidden ones included
+  const [visible, setVisible] = useState([]) // ids in the daily list
   const [ov, setOv] = useState({})
   const [sel, setSel] = useState(null)
   const [tab, setTab] = useState('ringkasan')
@@ -53,8 +54,10 @@ export default function Admin() {
   useEffect(() => {
     ;(async () => {
       const [idx, o] = await Promise.all([fetchJSON('/data/index.json'), fetchJSON('/__admin/overrides', { headers: HEADERS })])
-      const data = await Promise.all(idx.prompts.map((p) => fetchJSON(`/data/p/${p.id}.json`)))
-      setOrder(idx.prompts.map((p) => p.id))
+      const every = [...idx.prompts, ...(idx.hidden || [])].sort((a, b) => a.id.localeCompare(b.id))
+      const data = await Promise.all(every.map((p) => fetchJSON(`/data/p/${p.id}.json`)))
+      setOrder(every.map((p) => p.id))
+      setVisible(idx.prompts.map((p) => p.id))
       setAll(Object.fromEntries(data.map((d) => [d.id, d])))
       setOv(o)
     })().catch((e) => say(`Tak dapat load: ${e.message}`, true))
@@ -72,8 +75,13 @@ export default function Admin() {
         body: JSON.stringify(next),
       })
       if (!r.ok) throw new Error(r.log)
-      const [o, fresh] = await Promise.all([fetchJSON('/__admin/overrides', { headers: HEADERS }), fetchJSON(`/data/p/${sel}.json`)])
+      const [o, fresh, idx] = await Promise.all([
+        fetchJSON('/__admin/overrides', { headers: HEADERS }),
+        fetchJSON(`/data/p/${sel}.json`),
+        fetchJSON('/data/index.json'),
+      ])
       setOv(o)
+      setVisible(idx.prompts.map((p) => p.id))
       setAll((a) => ({ ...a, [sel]: fresh }))
       say(`✓ ${msg}`)
     } catch (e) {
@@ -110,12 +118,12 @@ export default function Admin() {
           ))}
         </nav>
         <span className="adm-top-note">
-          {totalFixes ? `${totalFixes} fix dalam overrides.json` : 'Tiada fix'} · dev sahaja
+          {visible.length} dalam jadual · {order.length - visible.length} tersembunyi · {totalFixes ? `${totalFixes} fix` : 'tiada fix'} · dev sahaja
         </span>
       </header>
 
       {tab === 'ringkasan' && <Overview all={all} order={order} ov={ov} onOpen={open} />}
-      {tab === 'jadual' && <Schedule all={all} order={order} onOpen={open} />}
+      {tab === 'jadual' && <Schedule all={all} order={visible} onOpen={open} />}
       {tab === 'soalan' && (
         <div className="adm-split">
           <Sidebar all={all} order={order} ov={ov} sel={sel} onSel={setSel} />
@@ -183,10 +191,10 @@ function Overview({ all, order, ov, onOpen }) {
   return (
     <main className="adm-page">
       <div className="adm-stats">
-        {card(null, sum.prompts, 'soalan')}
+        {card(null, sum.prompts - sum.small, 'soalan dalam jadual')}
         {card(null, sum.answers.toLocaleString(), 'jawapan')}
         {card('factless', sum.factless, 'tiada fakta', 'klik untuk tapis')}
-        {card('small', sum.small, `soalan kecil (<${SMALL})`, 'tahap kurang bermakna')}
+        {card('small', sum.small, `tersembunyi (<${SMALL} jawapan)`, 'tambah jawapan untuk hidupkan')}
         {card('fixed', sum.fixed, 'soalan ada fix')}
       </div>
 
@@ -210,14 +218,14 @@ function Overview({ all, order, ov, onOpen }) {
           </thead>
           <tbody>
             {shown.map((r) => (
-              <tr key={r.id} onClick={() => onOpen(r.id)}>
+              <tr key={r.id} className={r.n < SMALL ? 'hidden' : ''} onClick={() => onOpen(r.id)}>
                 <td>
                   <div className="adm-cell-q">{r.q}</div>
                   <div className="adm-mono">{r.id}</div>
                 </td>
                 <td className="num">
                   {r.n}
-                  {r.n < SMALL && <span className="adm-flag warn">kecil</span>}
+                  {r.n < SMALL && <span className="adm-flag warn">tersembunyi</span>}
                 </td>
                 <td className="num">{r.factless || <span className="adm-muted">0</span>}</td>
                 <td className="num"><TierBar dist={r.dist} /></td>
@@ -284,7 +292,7 @@ function Sidebar({ all, order, ov, sel, onSel }) {
                       <span className="adm-item-q">{d.q.replace(/^Namakan satu /, '')}</span>
                       <span className="adm-item-meta">
                         {d.answers.length}
-                        {d.answers.length < SMALL && <span className="dot warn" title="soalan kecil" />}
+                        {d.answers.length < SMALL && <span className="dot warn" title={`tersembunyi: kurang ${SMALL} jawapan`} />}
                         {fx ? <span className="dot fix" title={`${fx} fix`} /> : null}
                       </span>
                     </button>
@@ -342,7 +350,10 @@ function Editor({ prompt, fixes, ov, busy, save }) {
   return (
     <section className="adm-edit">
       <div className="adm-head">
-        <div className="adm-mono">{id}{total < SMALL && <span className="adm-flag warn">soalan kecil</span>}</div>
+        <div className="adm-mono">
+          {id}
+          {total < SMALL && <span className="adm-flag warn">tersembunyi · perlu {SMALL - total} lagi jawapan untuk masuk jadual</span>}
+        </div>
         <div className="adm-qrow">
           <input className="adm-title" value={qText} onChange={(e) => setQText(e.target.value)} aria-label="Teks soalan" />
           {qText.trim() !== prompt.q && (
