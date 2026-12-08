@@ -162,23 +162,39 @@ function buildWorld(W) {
     R(x + 7, 98, 2, 6, '#2c4d6d')
   }
 
-  // ---- Merdeka 118: faceted taper + spire ----
+  // ---- Merdeka 118: slender faceted glass column, crystal crown, long spire ----
   {
     const x = L.mer
-    const bodyH = 126
-    for (let y = 0; y < bodyH; y++) {
-      const t = y / bodyH
-      const w = Math.max(2, Math.round(26 - 22 * Math.pow(t, 1.25)))
-      const x0 = x - Math.floor(w / 2)
-      for (let i = 0; i < w; i++) {
-        const a = ((i + Math.floor(y / 2)) & 7) < 4
-        const b = ((i - Math.floor(y / 2)) & 7) < 4
-        P(x0 + i, y + 1, a !== b ? '#5f84ad' : '#41628a')
-      }
-      P(x0, y + 1, '#a8c4e2')
-      if (y % 5 === 0 && r() < 0.5) windows.push([x0 + 1 + Math.floor(r() * Math.max(1, w - 2)), y + 1])
+    const bodyTop = 96 // straight-ish faceted body
+    const crownTop = 120 // facets converge to a point
+    const halfAt = (y) => {
+      if (y < bodyTop) return 10 - 3 * Math.pow(y / bodyTop, 1.6) // very gentle taper
+      const t = (y - bodyTop) / (crownTop - bodyTop)
+      return Math.max(0.5, 7 * (1 - t))
     }
-    R(x, 147, 1, 21, '#e6edf3') // spire
+    const tri = (v) => Math.abs(((v % 2) + 2) % 2 - 1) // triangle wave 0..1
+    for (let y = 0; y < crownTop; y++) {
+      const half = halfAt(y)
+      const x0 = Math.round(x - half)
+      const x1 = Math.round(x + half)
+      // two long zig-zag seams make the tall diamond facets of the facade
+      const seamA = x - half * 0.15 + (tri(y / 26) - 0.5) * half * 0.9
+      const seamB = x + half * 0.55 + (tri(y / 26 + 0.5) - 0.5) * half * 0.5
+      for (let px = x0; px < x1; px++) {
+        let col
+        if (px < seamA) col = '#6f9ad0' // lit facet (sun side)
+        else if (px < seamB) col = '#3f669c'
+        else col = '#264673' // shaded facet
+        if (Math.abs(px - seamA) < 0.6 || Math.abs(px - seamB) < 0.6) col = '#9cc0ea' // glass seam glint
+        P(px, y + 1, col)
+      }
+      P(x0, y + 1, '#b9d4f2') // left edge highlight
+      if (y < bodyTop && y % 6 === 0 && r() < 0.5) windows.push([x0 + 2 + Math.floor(r() * Math.max(1, x1 - x0 - 3)), y + 1])
+    }
+    // podium
+    R(x - 14, 6, 28, 6, '#2b3f5c')
+    R(x - 14, 6, 28, 1, '#4b6a90')
+    R(x, 148, 1, 28, '#e6edf3') // spire
   }
 
   // ---- shophouses at street level ----
@@ -337,7 +353,7 @@ export default function World({ target }) {
       })
 
       if (Math.floor(t * 1.2) % 2 === 0) {
-        P(L.mer, 148, '#ff3b3b')
+        P(L.mer, 149, '#ff3b3b')
         P(L.kl, 85, '#ff3b3b')
         P(L.pet + 6, 98, '#ff3b3b')
         P(L.pet + 26, 98, '#ff3b3b')
