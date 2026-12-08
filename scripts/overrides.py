@@ -36,8 +36,8 @@ OUT = os.path.join(ROOT, "public", "data")
 TIERS = (10, 30, 60, 85, 100)
 # Prompts with fewer answers than this stay out of the daily list: with ~8 answers, "rare"
 # just means "knows the list". Their files are still written (players mid-round keep working)
-# and they come back on their own once fixes push them over the line. Cho's call, 2026-12-08.
-MIN_ANSWERS = 15
+# and they come back on their own once fixes push them over the line. Cho's call: 15 on 2026-12-08, raised to 30 on 2026-12-09.
+MIN_ANSWERS = 30
 # Tier shape for every prompt (Cho, 2026-12-08): exactly one 100 (the rarest answer), only the
 # 2 most common at 10 (3 when the list has 30+ answers), and the rest split mostly towards
 # Biasa: 45% at 30, 35% at 60, 20% at 85. Rank = current tier, then list order (the builders

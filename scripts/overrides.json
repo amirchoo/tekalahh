@@ -123,6 +123,7 @@
   },
   "daerah": {
     "remove": [
+      "Ampang",
       "Baram District"
     ]
   },
@@ -1179,6 +1180,16 @@
         "a": [
           "Koci Pulut Hitam"
         ]
+      },
+      "Karipap": {
+        "a": [
+          "Karipap pusing"
+        ]
+      },
+      "Bengkang ubi": {
+        "a": [
+          "Kuih bingka"
+        ]
       }
     },
     "add": [
@@ -1249,7 +1260,8 @@
         "a": [
           "Kuih Sapit",
           "Kapit",
-          "Love Letter"
+          "Love Letter",
+          "Kuih sepit"
         ],
         "f": "Kuih raya rangup berlipat empat yang dibakar dalam acuan besi, juga dipanggil love letter."
       },
@@ -1275,7 +1287,9 @@
         "t": 60,
         "a": [
           "Celorot",
-          "Celurut"
+          "Celurut",
+          "Jelurut",
+          "Kuih jelurut"
         ],
         "f": "Kuih Sarawak daripada tepung beras dan gula apong, dikukus dalam gulungan daun nipah."
       },
@@ -1334,6 +1348,114 @@
           "Rempeyek Bilis"
         ],
         "f": "Kerepek tepung beras rangup berisi kacang atau ikan bilis."
+      },
+      {
+        "n": "Kuih gomak",
+        "t": 85,
+        "a": [
+          "Buah gomak",
+          "Tepung gomak"
+        ],
+        "f": "Bebola tepung pulut rebus yang disalut kelapa parut dan gula."
+      },
+      {
+        "n": "Kuih cakar ayam",
+        "t": 60,
+        "a": [
+          "Cakar ayam"
+        ],
+        "f": "Ubi keledek dihiris halus, digoreng dan disalut gula, bentuknya macam cakar ayam."
+      },
+      {
+        "n": "Lepat ubi",
+        "t": 60,
+        "a": [
+          "Lepat ubi kayu"
+        ],
+        "f": "Ubi kayu parut dengan gula dan kelapa, dikukus dalam daun pisang."
+      },
+      {
+        "n": "Lepat labu",
+        "t": 85,
+        "a": [],
+        "f": "Labu kuning dan tepung pulut dikukus dalam daun pisang."
+      },
+      {
+        "n": "Lepat liat",
+        "t": 85,
+        "a": [],
+        "f": "Lepat tepung pulut yang kenyal, berinti kelapa dan dibalut daun pisang."
+      },
+      {
+        "n": "Kuih bakul",
+        "t": 60,
+        "a": [
+          "Nian gao",
+          "Kuih Tahun Baru"
+        ],
+        "f": "Kuih pulut manis berwarna perang yang wajib waktu Tahun Baru Cina. Sedap digoreng dengan keledek."
+      },
+      {
+        "n": "Chai kuih",
+        "t": 85,
+        "a": [
+          "Chai kueh",
+          "Choi kuih",
+          "Kuih sayur"
+        ],
+        "f": "Kuih kukus Teochew bersalut tepung jernih berinti sengkuang."
+      },
+      {
+        "n": "Huat kuih",
+        "t": 85,
+        "a": [
+          "Huat kueh",
+          "Apam merah",
+          "Kuih huat"
+        ],
+        "f": "Apam merah jambu yang mengembang dan pecah di atas, tanda tuah untuk orang Cina."
+      },
+      {
+        "n": "Putu kacang",
+        "t": 85,
+        "a": [],
+        "f": "Tepung kacang hijau dan gula yang ditekan dalam acuan lalu dikeringkan. Rapuh dan cair di mulut."
+      },
+      {
+        "n": "Kuih sagun",
+        "t": 85,
+        "a": [
+          "Sagun"
+        ],
+        "f": "Tepung beras dan kelapa disangai dengan gula. Kuih kering Pantai Timur."
+      },
+      {
+        "n": "Kelupis",
+        "t": 85,
+        "a": [],
+        "f": "Pulut santan dikukus berbalut daun, kuih tradisi Sabah dan Brunei."
+      },
+      {
+        "n": "Puteri mandi",
+        "t": 85,
+        "a": [
+          "Kuih puteri mandi"
+        ],
+        "f": "Kepingan pulut rebus yang 'mandi' dalam kelapa parut bergula."
+      },
+      {
+        "n": "Apam johol",
+        "t": 85,
+        "a": [],
+        "f": "Apam tradisional dari Johol, Negeri Sembilan."
+      },
+      {
+        "n": "Kuih pukis",
+        "t": 85,
+        "a": [
+          "Pukis"
+        ],
+        "f": "Kuih bakar berbentuk bulan sabit daripada acuan khas, asal Jawa."
       }
     ]
   },
@@ -2232,6 +2354,1667 @@
         ],
         "f": "Pantai tersembunyi di utara Langkawi."
       }
+    ]
+  },
+  "mee": {
+    "remove": [
+      "Putu mayam"
+    ],
+    "edit": {
+      "Mi rebus": {
+        "a": [
+          "Mee jawa",
+          "Mi jawa"
+        ]
+      },
+      "Pan Mee": {
+        "a": [
+          "Mee hoon kueh",
+          "Chilli pan mee",
+          "Pan mee kering"
+        ]
+      },
+      "Laksa": {
+        "a": [
+          "Laksa Penang",
+          "Laksa utara",
+          "Laksa kari",
+          "Laksa lemak",
+          "Laksa Nyonya"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Laksa Sarawak",
+        "t": 30,
+        "a": [
+          "Sarawak laksa"
+        ],
+        "f": "Kuah santan dan rempah sambal laksa dengan bihun, udang dan telur dadar hiris. Sarapan wajib di Kuching."
+      },
+      {
+        "n": "Kuey teow sup",
+        "t": 30,
+        "a": [
+          "Kuey teow soup",
+          "Kuey teow th'ng",
+          "Kueh teow sup"
+        ],
+        "f": "Kuey teow dalam sup jernih dengan bebola ikan, hirisan ayam atau daging."
+      },
+      {
+        "n": "Bihun goreng",
+        "t": 30,
+        "a": [
+          "Mihun goreng",
+          "Meehoon goreng",
+          "Bee hoon goreng"
+        ],
+        "f": "Bihun digoreng dengan kicap, sayur dan telur. Lauk sarapan biasa di gerai dan kenduri."
+      },
+      {
+        "n": "Mee sup",
+        "t": 30,
+        "a": [
+          "Mi sup",
+          "Mee soup"
+        ],
+        "f": "Mi kuning dalam sup ayam atau daging yang berempah, dihias daun sup dan bawang goreng."
+      },
+      {
+        "n": "Mee tom yam",
+        "t": 30,
+        "a": [
+          "Mi tomyam",
+          "Mee tomyam",
+          "Bihun tom yam"
+        ],
+        "f": "Mi dalam kuah tom yam yang masam pedas. Menu wajib kedai tomyam Siam."
+      },
+      {
+        "n": "Kuey teow kantonis",
+        "t": 30,
+        "a": [
+          "Wat tan hor",
+          "Kuey teow kungfu",
+          "Kuey teow ladna",
+          "Mee ladna"
+        ],
+        "f": "Kuey teow digoreng kering lalu dicurah kuah telur yang pekat dan berkanji."
+      },
+      {
+        "n": "Mee soto",
+        "t": 60,
+        "a": [
+          "Mi soto"
+        ],
+        "f": "Mi dalam kuah soto ayam berempah dengan begedil dan sambal kicap. Popular di Johor."
+      },
+      {
+        "n": "Mee bakso",
+        "t": 60,
+        "a": [
+          "Mi bakso",
+          "Bakso"
+        ],
+        "f": "Mi dan bebola daging dalam sup jernih. Dibawa oleh masyarakat Jawa, popular di Johor."
+      },
+      {
+        "n": "Mee hailam",
+        "t": 60,
+        "a": [
+          "Mi hailam",
+          "Hailam mee"
+        ],
+        "f": "Mi goreng berkuah pekat cara orang Hainan, dengan sayur, udang dan hirisan daging."
+      },
+      {
+        "n": "Mee udang",
+        "t": 60,
+        "a": [
+          "Mi udang",
+          "Mee udang banjir"
+        ],
+        "f": "Mi berkuah pekat dengan udang galah besar. Terkenal di Kuala Sepetang, Perak."
+      },
+      {
+        "n": "Mee sotong",
+        "t": 60,
+        "a": [
+          "Mi sotong"
+        ],
+        "f": "Mi kuning bersos cili merah dengan sotong rebus. Hidangan terkenal di Padang Kota Lama, Pulau Pinang."
+      },
+      {
+        "n": "Mee rojak",
+        "t": 85,
+        "a": [
+          "Mi rojak",
+          "Mee rojak Penang"
+        ],
+        "f": "Mi kuning dengan kuah kacang manis seperti rojak mamak. Banyak dijual di Pulau Pinang."
+      },
+      {
+        "n": "Kampua mee",
+        "t": 60,
+        "a": [
+          "Kampua",
+          "Mee kampua",
+          "Mi kampua"
+        ],
+        "f": "Mi kering Foochow dari Sibu, digaul minyak dan dimakan dengan hirisan char siew."
+      },
+      {
+        "n": "Hakka mee",
+        "t": 85,
+        "a": [
+          "Mee Hakka",
+          "Mi Hakka"
+        ],
+        "f": "Mi kering ala Hakka dengan daging cincang, ringkas dan sedikit berminyak."
+      },
+      {
+        "n": "Mee sua",
+        "t": 85,
+        "a": [
+          "Mee suah",
+          "Mi sua",
+          "Misua"
+        ],
+        "f": "Mi gandum yang sangat halus, dimasak dalam sup. Dimakan orang Cina untuk panjang umur."
+      },
+      {
+        "n": "Lam mee",
+        "t": 85,
+        "a": [
+          "Mee lam",
+          "Mi lam"
+        ],
+        "f": "Mi kuah Nyonya Pulau Pinang yang dimasak untuk sambutan hari jadi."
+      },
+      {
+        "n": "Chee cheong fun",
+        "t": 60,
+        "a": [
+          "Chee cheong fan",
+          "Cheong fun"
+        ],
+        "f": "Kepingan tepung beras yang digulung, disiram sos manis dan bijan. Versi Ipoh pakai cili jeruk."
+      },
+      {
+        "n": "Sar hor fun",
+        "t": 60,
+        "a": [
+          "Ipoh hor fun",
+          "Kuey teow Ipoh",
+          "Hor fun"
+        ],
+        "f": "Kuey teow halus Ipoh dalam sup ayam dan udang, terkenal kerana air bukit kapur Ipoh."
+      },
+      {
+        "n": "Loh shu fun",
+        "t": 85,
+        "a": [
+          "Lou shu fun",
+          "Lo shi fun",
+          "Mee tikus"
+        ],
+        "f": "Mi pendek gemuk berbentuk ekor tikus, selalu dimasak dalam periuk tanah."
+      },
+      {
+        "n": "Claypot yee mee",
+        "t": 85,
+        "a": [
+          "Yee mee",
+          "Yi mee",
+          "Mee yee"
+        ],
+        "f": "Mi goreng kering dimasak dalam periuk tanah dengan kuah dan telur mentah."
+      },
+      {
+        "n": "Kway chap",
+        "t": 85,
+        "a": [
+          "Kuey chap",
+          "Kuih chap"
+        ],
+        "f": "Kepingan kuey teow lebar dalam kuah kicap berempah dengan isi perut babi. Dari Kuching."
+      },
+      {
+        "n": "Mee bebola ikan",
+        "t": 60,
+        "a": [
+          "Fishball noodle",
+          "Fishball mee",
+          "Mi bebola ikan"
+        ],
+        "f": "Mi dengan bebola ikan dan fishcake dalam sup jernih."
+      },
+      {
+        "n": "Laksa Johor",
+        "t": 60,
+        "a": [
+          "Johor laksa"
+        ],
+        "f": "Laksa yang guna spageti dan kuah ikan bersantan. Kononnya Sultan Abu Bakar bawa spageti dari Itali."
+      },
+      {
+        "n": "Laksam",
+        "t": 60,
+        "a": [
+          "Laksa Kelantan",
+          "Laksa Terengganu"
+        ],
+        "f": "Kepingan tepung beras digulung, dimakan dengan kuah ikan putih bersantan. Hidangan Pantai Timur."
+      },
+      {
+        "n": "Laksa Kedah",
+        "t": 85,
+        "a": [
+          "Kedah laksa"
+        ],
+        "f": "Laksa berkuah asam ikan cara Kedah, dimakan dengan telur rebus dan ulam."
+      },
+      {
+        "n": "Ramen",
+        "t": 30,
+        "a": [
+          "Mee ramen",
+          "Ramen Jepun"
+        ],
+        "f": "Mi gandum Jepun dalam sup panas. Kedai ramen halal makin banyak di Malaysia."
+      },
+      {
+        "n": "Ramyeon",
+        "t": 30,
+        "a": [
+          "Ramyun",
+          "Samyang",
+          "Shin Ramyun",
+          "Mi Korea"
+        ],
+        "f": "Mi segera Korea. Samyang buldak terkenal di Malaysia kerana cabaran pedasnya."
+      },
+      {
+        "n": "Udon",
+        "t": 60,
+        "a": [
+          "Mee udon"
+        ],
+        "f": "Mi gandum Jepun yang tebal dan lembut, dimakan dalam sup atau digoreng."
+      },
+      {
+        "n": "Pad thai",
+        "t": 60,
+        "a": [
+          "Phad thai"
+        ],
+        "f": "Kuey teow goreng Thai dengan asam jawa, kacang tumbuk, telur dan taugeh."
+      },
+      {
+        "n": "Pho",
+        "t": 85,
+        "a": [
+          "Mee pho",
+          "Pho Vietnam"
+        ],
+        "f": "Sup mi beras Vietnam dengan hirisan daging lembu dan daun selasih."
+      },
+      {
+        "n": "Japchae",
+        "t": 85,
+        "a": [
+          "Chapchae"
+        ],
+        "f": "Suun ubi keledek Korea digoreng dengan sayur dan minyak bijan."
+      },
+      {
+        "n": "Jjajangmyeon",
+        "t": 85,
+        "a": [
+          "Jajangmyeon",
+          "Jjajang"
+        ],
+        "f": "Mi Korea bersos taucu hitam. Popular di Malaysia sejak drama Korea."
+      }
+    ]
+  },
+  "nasi": {
+    "remove": [
+      "Apam johol",
+      "Coconut rice",
+      "Putu mayam",
+      "Sinangag"
+    ],
+    "edit": {
+      "Nasi ayam Hainan": {
+        "a": [
+          "Chicken rice"
+        ]
+      },
+      "Nasi goreng Amerika": {
+        "a": [
+          "Nasi goreng USA"
+        ]
+      },
+      "Duck rice": {
+        "a": [
+          "Nasi itik",
+          "Nasi itik panggang"
+        ]
+      },
+      "Nasi lemak": {
+        "a": [
+          "Nasi lemak kukus",
+          "Nasi lemak bungkus"
+        ]
+      },
+      "Nasi kerabu": {
+        "a": [
+          "Nasi kerabu biru"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Nasi briyani",
+        "t": 30,
+        "a": [
+          "Nasi beriani",
+          "Nasi biryani",
+          "Briyani",
+          "Biryani",
+          "Beriani"
+        ],
+        "f": "Nasi basmati dimasak dengan rempah, minyak sapi dan daging. Wajib di kenduri dan kedai mamak."
+      },
+      {
+        "n": "Nasi tomato",
+        "t": 30,
+        "a": [
+          "Nasi tomatoes"
+        ],
+        "f": "Nasi dimasak dengan sos tomato dan rempah, berwarna merah jambu. Biasa dengan ayam masak merah."
+      },
+      {
+        "n": "Nasi goreng kampung",
+        "t": 30,
+        "a": [
+          "Nasi goreng kg"
+        ],
+        "f": "Nasi goreng dengan ikan bilis, kangkung, cili padi dan belacan."
+      },
+      {
+        "n": "Nasi goreng cina",
+        "t": 30,
+        "a": [
+          "Nasi goreng Yong Chow",
+          "Yong chow fried rice"
+        ],
+        "f": "Nasi goreng ringan berwarna putih dengan telur, bawang putih dan sayur."
+      },
+      {
+        "n": "Nasi goreng ikan masin",
+        "t": 60,
+        "a": [
+          "Nasi goreng ikan bilis masin"
+        ],
+        "f": "Nasi goreng dengan ikan masin goreng rangup dicincang halus."
+      },
+      {
+        "n": "Nasi goreng tom yam",
+        "t": 60,
+        "a": [
+          "Nasi goreng tomyam"
+        ],
+        "f": "Nasi goreng dengan pes tom yam yang masam pedas."
+      },
+      {
+        "n": "Nasi goreng belacan",
+        "t": 60,
+        "a": [],
+        "f": "Nasi goreng dengan belacan bakar, biasanya bersama udang kering dan cili padi."
+      },
+      {
+        "n": "Nasi goreng mamak",
+        "t": 60,
+        "a": [],
+        "f": "Nasi goreng kedai mamak yang pedas manis, guna sos cili dan kentang."
+      },
+      {
+        "n": "Nasi campur",
+        "t": 30,
+        "a": [
+          "Nasi campur lauk"
+        ],
+        "f": "Nasi putih dengan lauk pilihan sendiri dari dulang. Makan tengah hari orang Malaysia."
+      },
+      {
+        "n": "Nasi kunyit",
+        "t": 60,
+        "a": [
+          "Pulut kunyit",
+          "Pulut kuning"
+        ],
+        "f": "Pulut dimasak dengan kunyit dan santan. Hidangan majlis, biasa dengan rendang."
+      },
+      {
+        "n": "Nasi impit",
+        "t": 60,
+        "a": [],
+        "f": "Nasi ditekan sampai padat lalu dipotong empat segi. Dimakan dengan kuah kacang dan sate."
+      },
+      {
+        "n": "Nasi kukus",
+        "t": 60,
+        "a": [
+          "Nasi ayam kukus"
+        ],
+        "f": "Nasi kukus dengan ayam goreng berempah dan kuah kari. Popular di Kelantan dan Terengganu."
+      },
+      {
+        "n": "Nasi berlauk",
+        "t": 85,
+        "a": [],
+        "f": "Nasi putih dengan lauk gulai ikan tongkol dan sayur. Sarapan orang Kelantan."
+      },
+      {
+        "n": "Nasi kabsah",
+        "t": 60,
+        "a": [
+          "Nasi kabsa",
+          "Kabsah",
+          "Nasi arab"
+        ],
+        "f": "Nasi Arab berempah dengan daging atau ayam, dibawa oleh masyarakat Arab Malaysia."
+      },
+      {
+        "n": "Nasi mandy",
+        "t": 30,
+        "a": [
+          "Nasi mandi",
+          "Mandy"
+        ],
+        "f": "Nasi Arab dari Yaman, daging atau ayamnya dimasak perlahan. Kedai nasi mandy ada di merata Malaysia."
+      },
+      {
+        "n": "Nasi bukhari",
+        "t": 85,
+        "a": [
+          "Bukhari"
+        ],
+        "f": "Nasi Arab berempah ringan, berwarna kuning keperangan, dengan ayam atau kambing."
+      },
+      {
+        "n": "Nasi kebuli",
+        "t": 85,
+        "a": [
+          "Kebuli"
+        ],
+        "f": "Nasi berempah dimasak dengan kuah kambing. Dibawa oleh komuniti Arab Hadhrami."
+      },
+      {
+        "n": "Nasi ayam penyet",
+        "t": 30,
+        "a": [
+          "Ayam penyet",
+          "Nasi penyet"
+        ],
+        "f": "Ayam goreng ditumbuk lembut, dimakan dengan sambal pedas. Asal Indonesia, ramai peminat di Malaysia."
+      },
+      {
+        "n": "Nasi padang",
+        "t": 60,
+        "a": [],
+        "f": "Nasi dengan pelbagai lauk Minang seperti rendang dan gulai. Asal Sumatera Barat."
+      },
+      {
+        "n": "Nasi ambeng",
+        "t": 85,
+        "a": [],
+        "f": "Nasi dan lauk dihidang dalam dulang besar untuk dikongsi. Tradisi orang Jawa di Johor dan Selangor."
+      },
+      {
+        "n": "Nasi kuning",
+        "t": 85,
+        "a": [],
+        "f": "Nasi kunyit bersantan dengan ikan masak, sarapan biasa di Tawau dan Sabah."
+      },
+      {
+        "n": "Nasi vanggey",
+        "t": 85,
+        "a": [
+          "Nasi kandar vanggey"
+        ],
+        "f": "Nasi kandar terkenal di Alor Setar, Kedah."
+      },
+      {
+        "n": "Nasi hujan panas",
+        "t": 85,
+        "a": [],
+        "f": "Nasi berwarna-warni seperti pelangi, dimasak untuk kenduri orang Melayu."
+      },
+      {
+        "n": "Nasi aruk",
+        "t": 85,
+        "a": [],
+        "f": "Nasi goreng Sarawak yang digoreng tanpa minyak sehingga hangit wangi."
+      },
+      {
+        "n": "Nasi ayam claypot",
+        "t": 60,
+        "a": [
+          "Claypot chicken rice",
+          "Nasi claypot",
+          "Nasi periuk tanah"
+        ],
+        "f": "Nasi dan ayam dimasak dalam periuk tanah atas dapur arang, dengan lap cheong."
+      },
+      {
+        "n": "Nasi char siew",
+        "t": 60,
+        "a": [
+          "Char siew rice",
+          "Nasi char siu",
+          "Nasi siu yuk"
+        ],
+        "f": "Nasi dengan daging panggang Kantonis yang manis bersos madu."
+      },
+      {
+        "n": "Lemang",
+        "t": 60,
+        "a": [],
+        "f": "Pulut dan santan dibakar dalam buluh berlapik daun pisang. Juadah Hari Raya."
+      },
+      {
+        "n": "Nasi beriani gam",
+        "t": 60,
+        "a": [
+          "Beriani gam",
+          "Briyani gam",
+          "Nasi briyani gam"
+        ],
+        "f": "Beriani Johor: nasi dan daging dimasak bersama dalam periuk yang ditutup rapat dengan doh."
+      }
+    ]
+  },
+  "manis": {
+    "remove": [
+      "Pie tee",
+      "Rempah udang"
+    ],
+    "edit": {
+      "Air batu kacang": {
+        "a": [
+          "ABC",
+          "Ais batu campur"
+        ]
+      },
+      "Cendol": {
+        "a": [
+          "Cendol durian"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Bubur kacang hijau",
+        "t": 30,
+        "a": [
+          "Bubur kacang",
+          "Bubur kacang hijau santan"
+        ],
+        "f": "Kacang hijau dimasak dengan santan dan gula, kadang-kadang dengan sagu atau durian."
+      },
+      {
+        "n": "Bubur pulut hitam",
+        "t": 30,
+        "a": [
+          "Pulut hitam",
+          "Bubur pulut hitam santan"
+        ],
+        "f": "Bubur pulut hitam dimasak manis dan dimakan dengan santan."
+      },
+      {
+        "n": "Pengat pisang",
+        "t": 30,
+        "a": [
+          "Pengat"
+        ],
+        "f": "Pisang direbus dalam santan dan gula melaka. Juadah berbuka puasa."
+      },
+      {
+        "n": "Sagu gula melaka",
+        "t": 30,
+        "a": [
+          "Sago gula melaka",
+          "Puding sagu"
+        ],
+        "f": "Sagu dikukus dan disejukkan, dimakan dengan santan dan sirap gula melaka."
+      },
+      {
+        "n": "Puding roti",
+        "t": 30,
+        "a": [
+          "Bread pudding",
+          "Puding roti kastard"
+        ],
+        "f": "Roti lebihan dibakar dengan telur, susu dan kismis."
+      },
+      {
+        "n": "Puding karamel",
+        "t": 30,
+        "a": [
+          "Puding karamel kastard",
+          "Kastard karamel"
+        ],
+        "f": "Kastard telur yang lembut, disiram karamel di atasnya. Antara puding paling popular di majlis."
+      },
+      {
+        "n": "Agar-agar",
+        "t": 30,
+        "a": [
+          "Agar agar",
+          "Jeli"
+        ],
+        "f": "Pencuci mulut daripada rumpai laut, selalu dibuat berlapis-lapis dan berwarna-warni."
+      },
+      {
+        "n": "Kek gula hangus",
+        "t": 60,
+        "a": [
+          "Kek sarang semut",
+          "Kek sarang lebah"
+        ],
+        "f": "Kek karamel yang penuh lubang di dalam seperti sarang semut."
+      },
+      {
+        "n": "Bubur sum-sum",
+        "t": 60,
+        "a": [
+          "Bubur som som",
+          "Bubur sumsum"
+        ],
+        "f": "Bubur tepung beras dan santan yang lembut, dimakan dengan sirap gula melaka."
+      },
+      {
+        "n": "Bubur jagung",
+        "t": 60,
+        "a": [],
+        "f": "Jagung dimasak dengan santan, gula dan sagu."
+      },
+      {
+        "n": "Bubur gandum",
+        "t": 60,
+        "a": [],
+        "f": "Bijirin gandum dimasak dengan santan dan gula melaka. Juadah berbuka."
+      },
+      {
+        "n": "Pengat durian",
+        "t": 60,
+        "a": [
+          "Serawa durian",
+          "Bubur durian"
+        ],
+        "f": "Isi durian dimasak dalam santan dan gula. Dimakan dengan pulut atau roti."
+      },
+      {
+        "n": "Pulut durian",
+        "t": 60,
+        "a": [
+          "Pulut serawa durian"
+        ],
+        "f": "Pulut santan dimakan bersama kuah serawa durian."
+      },
+      {
+        "n": "Puding jagung",
+        "t": 60,
+        "a": [],
+        "f": "Puding jagung manis dan santan yang dipotong empat segi."
+      },
+      {
+        "n": "Puding trifle",
+        "t": 60,
+        "a": [
+          "Trifle"
+        ],
+        "f": "Lapisan kek, jeli, kastard dan buah. Muncul di kenduri dan majlis harijadi."
+      },
+      {
+        "n": "Puding buih",
+        "t": 85,
+        "a": [
+          "Puding buih susu"
+        ],
+        "f": "Puding lembut dengan lapisan buih putih telur yang ringan di atas kastard."
+      },
+      {
+        "n": "Leng chee kang",
+        "t": 60,
+        "a": [
+          "Laici kang",
+          "Lengchikang"
+        ],
+        "f": "Sup manis sejuk dengan laici, longan, kembang semangkuk dan biji teratai."
+      },
+      {
+        "n": "Tau fu fah",
+        "t": 60,
+        "a": [
+          "Tauhu fa",
+          "Taufufa",
+          "Tau foo fah",
+          "Taufu fah",
+          "Tau huay"
+        ],
+        "f": "Tauhu sutera yang sangat lembut, dimakan dengan sirap gula."
+      },
+      {
+        "n": "Bubur kacang merah",
+        "t": 85,
+        "a": [
+          "Red bean soup",
+          "Tong sui kacang merah"
+        ],
+        "f": "Sup kacang merah manis, dimakan panas atau sejuk."
+      },
+      {
+        "n": "Muah chee",
+        "t": 85,
+        "a": [
+          "Muachee",
+          "Mua chee"
+        ],
+        "f": "Kepingan pulut lembut digaul kacang tanah tumbuk dan gula."
+      },
+      {
+        "n": "Aiskrim Malaysia",
+        "t": 30,
+        "a": [
+          "Ais krim Malaysia",
+          "Aiskrim malaysia",
+          "Ice cream malaysia",
+          "Ais malaysia"
+        ],
+        "f": "Air manis dibekukan dalam plastik panjang. Dijual dari peti sejuk rumah dengan harga 20 sen hingga RM1."
+      },
+      {
+        "n": "Aiskrim potong",
+        "t": 30,
+        "a": [
+          "Ais krim potong",
+          "Ais potong"
+        ],
+        "f": "Aiskrim kotak dipotong dan dicucuk batang kayu. Perisa kacang merah dan jagung paling klasik."
+      },
+      {
+        "n": "Ais kepal",
+        "t": 60,
+        "a": [
+          "Ais kepal Milo"
+        ],
+        "f": "Ais serut dikepal jadi bola dan disiram Milo atau sirap."
+      },
+      {
+        "n": "Onde-onde",
+        "t": 30,
+        "a": [
+          "Buah melaka",
+          "Ondeh ondeh"
+        ],
+        "f": "Bebola pulut berinti gula melaka yang meletus dalam mulut, disalut kelapa parut."
+      },
+      {
+        "n": "Kuih lapis",
+        "t": 60,
+        "a": [
+          "Lapis"
+        ],
+        "f": "Kuih kukus berlapis-lapis warna yang dikopek satu demi satu."
+      },
+      {
+        "n": "Tapai",
+        "t": 60,
+        "a": [
+          "Tapai pulut",
+          "Tapai ubi"
+        ],
+        "f": "Pulut atau ubi yang diperam dengan ragi sampai manis dan sedikit masam."
+      },
+      {
+        "n": "Dodol",
+        "t": 60,
+        "a": [],
+        "f": "Manisan pekat daripada santan, tepung pulut dan gula melaka yang dikacau berjam-jam."
+      },
+      {
+        "n": "Halwa maskat",
+        "t": 85,
+        "a": [
+          "Halua maskat"
+        ],
+        "f": "Manisan kenyal berminyak sapi, dibawa pedagang dari Muscat, Oman."
+      },
+      {
+        "n": "Jeli kelapa",
+        "t": 60,
+        "a": [
+          "Agar-agar kelapa",
+          "Puding kelapa"
+        ],
+        "f": "Agar-agar dibuat dengan air dan isi kelapa muda, dihidang dalam tempurung."
+      },
+      {
+        "n": "Air mata kucing",
+        "t": 85,
+        "a": [],
+        "f": "Minuman manis daripada longan kering, buah monk dan kundur. Terkenal di Petaling Street."
+      },
+      {
+        "n": "Kek pisang",
+        "t": 85,
+        "a": [
+          "Banana cake"
+        ],
+        "f": "Kek mentega dengan pisang lenyek, wajib kedai kek kampung."
+      }
+    ]
+  },
+  "snek": {
+    "remove": [
+      "Kuih",
+      "Roti"
+    ],
+    "add": [
+      {
+        "n": "Kacang putih",
+        "t": 30,
+        "a": [],
+        "f": "Kacang dan kekacang goreng atau rebus dalam kon kertas. Kacang putih Buntong, Ipoh paling terkenal."
+      },
+      {
+        "n": "Kerepek ubi",
+        "t": 30,
+        "a": [
+          "Kerepek ubi kayu",
+          "Kerepek ubi pedas"
+        ],
+        "f": "Hirisan ubi kayu digoreng rangup, kadang-kadang disalut sambal manis pedas."
+      },
+      {
+        "n": "Muruku",
+        "t": 30,
+        "a": [
+          "Murukku",
+          "Muruku pedas"
+        ],
+        "f": "Snek rangup berbentuk lingkaran dari tepung beras dan urad dal. Wajib waktu Deepavali."
+      },
+      {
+        "n": "Karipap",
+        "t": 30,
+        "a": [
+          "Kari pap",
+          "Epok-epok",
+          "Curry puff"
+        ],
+        "f": "Pastri berinti kentang kari, digoreng. Snek petang paling biasa di Malaysia."
+      },
+      {
+        "n": "Popia",
+        "t": 30,
+        "a": [
+          "Popiah",
+          "Popia goreng",
+          "Popia basah"
+        ],
+        "f": "Kulit nipis digulung dengan sengkuang, taugeh dan telur, dimakan basah atau digoreng."
+      },
+      {
+        "n": "Cempedak goreng",
+        "t": 30,
+        "a": [
+          "Goreng cempedak"
+        ],
+        "f": "Ulas cempedak disalut tepung dan digoreng. Antara item gerai goreng pisang."
+      },
+      {
+        "n": "Keledek goreng",
+        "t": 60,
+        "a": [
+          "Ubi keledek goreng",
+          "Goreng keledek"
+        ],
+        "f": "Hirisan keledek bersalut tepung yang digoreng."
+      },
+      {
+        "n": "Sukun goreng",
+        "t": 85,
+        "a": [],
+        "f": "Hirisan buah sukun digoreng, rangup di luar dan lembut di dalam."
+      },
+      {
+        "n": "Otak-otak",
+        "t": 30,
+        "a": [
+          "Otak otak"
+        ],
+        "f": "Isi ikan berempah dibalut daun nipah lalu dibakar. Otak-otak Muar paling terkenal."
+      },
+      {
+        "n": "Rojak buah",
+        "t": 30,
+        "a": [
+          "Rojak"
+        ],
+        "f": "Buah-buahan hiris dengan kuah petis udang yang pekat dan kacang tumbuk."
+      },
+      {
+        "n": "Pisang salai",
+        "t": 85,
+        "a": [],
+        "f": "Pisang yang dikeringkan dengan asap. Snek terkenal dari Perak."
+      },
+      {
+        "n": "Jagung bakar",
+        "t": 60,
+        "a": [
+          "Jagung rebus",
+          "Jagung cawan"
+        ],
+        "f": "Jagung dibakar dan disapu mentega, atau dipipil dalam cawan."
+      },
+      {
+        "n": "Sosej bakar",
+        "t": 30,
+        "a": [
+          "Sosej cucuk",
+          "Sosej goreng",
+          "Sosej"
+        ],
+        "f": "Sosej dicucuk lidi lalu dibakar atau digoreng. Snek wajib depan sekolah dan pasar malam."
+      },
+      {
+        "n": "Mamee Monster",
+        "t": 30,
+        "a": [
+          "Mamee",
+          "Mee Mamee"
+        ],
+        "f": "Mi ringan berperisa yang dimakan terus dari paket. Keluaran Mamee-Double Decker dari Melaka."
+      },
+      {
+        "n": "Twisties",
+        "t": 30,
+        "a": [],
+        "f": "Snek jagung berpintal perisa keju atau ayam. Antara snek paket paling dikenali."
+      },
+      {
+        "n": "Super Ring",
+        "t": 30,
+        "a": [
+          "Superring"
+        ],
+        "f": "Snek cincin rangup bersalut serbuk keju, keluaran Oriental Food Industries."
+      },
+      {
+        "n": "Mister Potato",
+        "t": 30,
+        "a": [
+          "Mr Potato"
+        ],
+        "f": "Kerepek kentang dalam tin bulat, jenama Malaysia di bawah Mamee."
+      },
+      {
+        "n": "Choki-choki",
+        "t": 60,
+        "a": [
+          "Choki choki"
+        ],
+        "f": "Coklat lembut dalam tiub panjang yang dihisap. Snek kegemaran budak sekolah."
+      },
+      {
+        "n": "Oat Krunch",
+        "t": 60,
+        "a": [
+          "Oat crunch",
+          "Munchy's"
+        ],
+        "f": "Biskut oat keluaran Munchy's, syarikat biskut dari Batu Pahat."
+      },
+      {
+        "n": "Asam boi",
+        "t": 60,
+        "a": [
+          "Asam boy",
+          "Buah asam boi",
+          "Sour plum"
+        ],
+        "f": "Buah plum kering yang masin, masam dan manis."
+      },
+      {
+        "n": "Jeruk",
+        "t": 60,
+        "a": [
+          "Jeruk mangga",
+          "Jeruk buah",
+          "Jeruk pala"
+        ],
+        "f": "Buah dijeruk dengan gula, garam dan cuka. Jeruk Pulau Pinang paling terkenal."
+      },
+      {
+        "n": "Pisang goreng cheese",
+        "t": 60,
+        "a": [
+          "Goreng pisang cheese",
+          "Pisang cheese"
+        ],
+        "f": "Pisang goreng disiram keju parut dan susu pekat. Trend gerai sejak 2010-an."
+      },
+      {
+        "n": "Kerepek tempe",
+        "t": 85,
+        "a": [],
+        "f": "Hirisan tempe nipis digoreng rangup. Snek orang Jawa di Johor."
+      },
+      {
+        "n": "Cucur udang",
+        "t": 30,
+        "a": [
+          "Cucur"
+        ],
+        "f": "Cucur tepung dengan udang, taugeh dan daun kucai. Dicicah sos cili."
+      },
+      {
+        "n": "Tauhu bakar",
+        "t": 60,
+        "a": [
+          "Tauhu sumbat"
+        ],
+        "f": "Tauhu goreng diisi sayur dan dimakan dengan kuah kacang pedas."
+      }
+    ],
+    "edit": {
+      "Fish cracker": {
+        "a": [
+          "Keropok",
+          "Keropok goreng"
+        ]
+      },
+      "Peyek": {
+        "a": [
+          "Peyek kacang"
+        ]
+      }
+    }
+  },
+  "manual-kenduri": {
+    "add": [
+      {
+        "n": "Kurma ayam",
+        "t": 30,
+        "a": [
+          "Ayam kurma",
+          "Kurma"
+        ],
+        "f": "Ayam dalam kuah kurma berempah lembut dan bersantan atau susu."
+      },
+      {
+        "n": "Kurma daging",
+        "t": 60,
+        "a": [
+          "Daging kurma"
+        ],
+        "f": "Daging dalam kuah kurma yang lembut rempahnya, selalu bersama nasi minyak."
+      },
+      {
+        "n": "Gulai kambing",
+        "t": 60,
+        "a": [
+          "Kambing gulai",
+          "Kari kambing"
+        ],
+        "f": "Daging kambing dimasak gulai pekat dengan rempah kari."
+      },
+      {
+        "n": "Kambing golek",
+        "t": 60,
+        "a": [
+          "Kambing panggang",
+          "Kambing bakar"
+        ],
+        "f": "Kambing sekor dipanggang perlahan atas bara. Tarikan kenduri besar."
+      },
+      {
+        "n": "Ayam masak kicap",
+        "t": 30,
+        "a": [
+          "Ayam kicap"
+        ],
+        "f": "Ayam dimasak dengan kicap manis, bawang dan cili kering."
+      },
+      {
+        "n": "Pajeri terung",
+        "t": 60,
+        "a": [
+          "Terung pajeri"
+        ],
+        "f": "Terung goreng dimasak dalam kuah kari manis. Teman nasi minyak."
+      },
+      {
+        "n": "Jelatah",
+        "t": 60,
+        "a": [
+          "Acar mentah"
+        ],
+        "f": "Hirisan timun, bawang dan cili mentah dengan cuka. Dimakan bersama beriani."
+      },
+      {
+        "n": "Papadom",
+        "t": 60,
+        "a": [
+          "Papadam",
+          "Pappadom"
+        ],
+        "f": "Kepingan kacang dal yang mengembang rangup bila digoreng."
+      },
+      {
+        "n": "Telur pindang",
+        "t": 85,
+        "a": [],
+        "f": "Telur rebus direndam dan direbus lama dengan daun jambu dan rempah. Wajib kenduri Johor dan Jawa."
+      },
+      {
+        "n": "Bihun goreng",
+        "t": 30,
+        "a": [
+          "Mihun goreng",
+          "Meehoon goreng"
+        ],
+        "f": "Bihun goreng ringkas yang selalu ada untuk sarapan kenduri dan majlis."
+      },
+      {
+        "n": "Mee goreng",
+        "t": 60,
+        "a": [
+          "Mi goreng"
+        ]
+      },
+      {
+        "n": "Roti jala",
+        "t": 60,
+        "a": [],
+        "f": "Adunan tepung dituang berpintal seperti jala nelayan, dimakan dengan kari ayam."
+      },
+      {
+        "n": "Sate",
+        "t": 60,
+        "a": [
+          "Satay",
+          "Sate ayam",
+          "Sate daging"
+        ],
+        "f": "Daging bakar bercucuk dengan kuah kacang. Kenduri besar kadang upah tukang sate."
+      },
+      {
+        "n": "Asam pedas",
+        "t": 60,
+        "a": [
+          "Ikan asam pedas",
+          "Asam pedas ikan"
+        ],
+        "f": "Ikan dalam kuah asam jawa dan cili. Lauk kenduri biasa di Melaka dan Johor."
+      },
+      {
+        "n": "Masak lemak cili api",
+        "t": 60,
+        "a": [
+          "Lemak cili api",
+          "Gulai lemak cili api",
+          "Daging salai masak lemak"
+        ],
+        "f": "Kuah santan kuning pedas cili padi, lauk wajib kenduri Negeri Sembilan."
+      },
+      {
+        "n": "Kerutuk daging",
+        "t": 85,
+        "a": [
+          "Daging kerutuk",
+          "Kerutuk"
+        ],
+        "f": "Gulai daging pekat dengan kelapa sangrai. Hidangan kenduri Kelantan."
+      },
+      {
+        "n": "Nasi putih",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Nasi arab",
+        "t": 60,
+        "a": [
+          "Nasi mandy",
+          "Nasi kabsah"
+        ],
+        "f": "Pilihan katering kenduri yang semakin popular sejak 2010-an."
+      },
+      {
+        "n": "Tembikai",
+        "t": 30,
+        "a": [
+          "Buah tembikai",
+          "Semangka"
+        ],
+        "f": "Hirisan tembikai sejuk, pencuci mulut paling murah untuk ratusan tetamu."
+      },
+      {
+        "n": "Bubur pulut hitam",
+        "t": 60,
+        "a": [
+          "Pulut hitam"
+        ]
+      },
+      {
+        "n": "Puding jagung",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Puding karamel",
+        "t": 60,
+        "a": [
+          "Kastard karamel",
+          "Caramel pudding"
+        ]
+      },
+      {
+        "n": "Sambal belacan",
+        "t": 60,
+        "a": [
+          "Belacan"
+        ]
+      },
+      {
+        "n": "Ikan masin",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Air oren",
+        "t": 60,
+        "a": [
+          "Air sunquick",
+          "Sunquick",
+          "Jus oren"
+        ],
+        "f": "Air oren pekat dibancuh dalam tong besar dengan ais."
+      },
+      {
+        "n": "Kopi",
+        "t": 85,
+        "a": [
+          "Air kopi",
+          "Kopi O"
+        ]
+      },
+      {
+        "n": "Teh",
+        "t": 60,
+        "a": [
+          "Air teh",
+          "Teh O"
+        ]
+      },
+      {
+        "n": "Daging masak kicap",
+        "t": 60,
+        "a": [
+          "Daging kicap"
+        ]
+      },
+      {
+        "n": "Ayam masak lemak",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Kek coklat",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Cendol",
+        "t": 60,
+        "a": [],
+        "f": "Kenduri moden kadang ada gerai cendol percuma untuk tetamu."
+      }
+    ]
+  },
+  "manual-mamak": {
+    "add": [
+      {
+        "n": "Roti cheese",
+        "t": 30,
+        "a": [
+          "Roti keju",
+          "Roti cheese telur"
+        ],
+        "f": "Roti canai dengan keju cair. Ramai order dengan kari campur."
+      },
+      {
+        "n": "Roti bawang",
+        "t": 30,
+        "a": [
+          "Roti telur bawang"
+        ],
+        "f": "Roti canai dengan bawang besar hiris di dalamnya."
+      },
+      {
+        "n": "Roti tampal",
+        "t": 60,
+        "a": [
+          "Roti telur tampal"
+        ],
+        "f": "Telur ditampal di luar roti, bukan dibungkus di dalam."
+      },
+      {
+        "n": "Roti sarang burung",
+        "t": 85,
+        "a": [
+          "Roti sarang"
+        ],
+        "f": "Roti canai dengan telur mata diletak di tengah-tengah, seperti telur dalam sarang."
+      },
+      {
+        "n": "Roti banjir",
+        "t": 30,
+        "a": [
+          "Roti canai banjir"
+        ],
+        "f": "Roti canai yang disiram kuah dal dan kari sampai tenggelam."
+      },
+      {
+        "n": "Tosai masala",
+        "t": 60,
+        "a": [
+          "Thosai masala",
+          "Masala dosa",
+          "Tosai kentang"
+        ],
+        "f": "Tosai berinti kentang masala."
+      },
+      {
+        "n": "Tosai telur",
+        "t": 60,
+        "a": [
+          "Thosai telur"
+        ],
+        "f": "Tosai dengan telur dipecah atas kulitnya ketika dimasak."
+      },
+      {
+        "n": "Nasi goreng",
+        "t": 30,
+        "a": [
+          "Nasi goreng ayam",
+          "Nasi goreng mamak"
+        ],
+        "f": "Nasi goreng pedas manis cara mamak, digoreng atas tawa besar."
+      },
+      {
+        "n": "Nasi goreng pattaya",
+        "t": 60,
+        "a": [
+          "Pattaya"
+        ],
+        "f": "Nasi goreng dibungkus telur dadar nipis."
+      },
+      {
+        "n": "Bihun goreng",
+        "t": 30,
+        "a": [
+          "Mihun goreng",
+          "Meehoon goreng",
+          "Bihun goreng mamak"
+        ],
+        "f": "Bihun goreng dengan sos cili, kentang dan sayur."
+      },
+      {
+        "n": "Kuey teow goreng",
+        "t": 60,
+        "a": [
+          "Kuey teow goreng mamak",
+          "Kueh teow goreng"
+        ],
+        "f": "Kuey teow goreng cara mamak dengan sos cili pekat."
+      },
+      {
+        "n": "Mee rebus",
+        "t": 60,
+        "a": [
+          "Mi rebus"
+        ],
+        "f": "Mi kuning dalam kuah keledek yang pekat dan manis."
+      },
+      {
+        "n": "Pasembur",
+        "t": 60,
+        "a": [
+          "Rojak mamak",
+          "Mamak rojak"
+        ],
+        "f": "Cucur, tauhu, sotong dan timun disiram kuah kacang manis pedas."
+      },
+      {
+        "n": "Ayam goreng",
+        "t": 30,
+        "a": [
+          "Ayam goreng mamak",
+          "Ayam goreng berempah"
+        ],
+        "f": "Ayam goreng merah berempah yang sentiasa ada di dulang nasi kandar."
+      },
+      {
+        "n": "Telur separuh masak",
+        "t": 30,
+        "a": [
+          "Half boiled egg",
+          "Telur setengah masak",
+          "Telur rebus separuh masak"
+        ],
+        "f": "Dua biji telur separuh masak dengan kicap dan lada sulah."
+      },
+      {
+        "n": "Kari kepala ikan",
+        "t": 85,
+        "a": [
+          "Kepala ikan",
+          "Fish head curry"
+        ],
+        "f": "Kepala ikan merah besar dimasak dalam kari pekat dengan bendi dan terung."
+      },
+      {
+        "n": "Kari ayam",
+        "t": 60,
+        "a": [
+          "Ayam kari"
+        ]
+      },
+      {
+        "n": "Dhal",
+        "t": 85,
+        "a": [
+          "Kuah dal",
+          "Dal"
+        ],
+        "f": "Kuah kacang dal kuning, teman setia roti canai."
+      },
+      {
+        "n": "Sup ekor",
+        "t": 60,
+        "a": [
+          "Sup buntut"
+        ]
+      },
+      {
+        "n": "Sup ayam",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Teh O",
+        "t": 30,
+        "a": [
+          "Teh O panas",
+          "Teh o ais"
+        ],
+        "f": "Teh tanpa susu, dengan gula."
+      },
+      {
+        "n": "Teh",
+        "t": 30,
+        "a": [
+          "Teh susu",
+          "Teh ais"
+        ]
+      },
+      {
+        "n": "Teh C",
+        "t": 60,
+        "a": [
+          "Teh C special",
+          "Teh si"
+        ],
+        "f": "Teh dengan susu cair, bukan susu pekat manis."
+      },
+      {
+        "n": "Milo godzilla",
+        "t": 85,
+        "a": [
+          "Milo Godzila"
+        ],
+        "f": "Milo dinosaur yang ditambah aiskrim di atasnya."
+      },
+      {
+        "n": "Sirap",
+        "t": 30,
+        "a": [
+          "Sirap ais",
+          "Air sirap"
+        ]
+      },
+      {
+        "n": "Sirap limau",
+        "t": 60,
+        "a": [
+          "Sirap limau ais"
+        ]
+      },
+      {
+        "n": "Limau",
+        "t": 30,
+        "a": [
+          "Air limau",
+          "Limau ais",
+          "Limau suam",
+          "Laimau"
+        ]
+      },
+      {
+        "n": "Barli",
+        "t": 60,
+        "a": [
+          "Barli ais",
+          "Air barli",
+          "Barley"
+        ]
+      },
+      {
+        "n": "Air kosong",
+        "t": 60,
+        "a": [
+          "Air suam",
+          "Ais kosong"
+        ],
+        "f": "Order paling murah: kadang percuma, kadang 50 sen."
+      },
+      {
+        "n": "Roti bakar",
+        "t": 60,
+        "a": [
+          "Roti bakar kaya"
+        ]
+      }
+    ]
+  },
+  "seram": {
+    "remove": [
+      "Geng: Pengembaraan Bermula",
+      "Pakalppooram"
+    ]
+  },
+  "pelawak": {
+    "remove": [
+      "Hishamuddin Rais"
+    ]
+  },
+  "pulau": {
+    "remove": [
+      "Batu Kawan",
+      "Pertikaian Pulau Ligitan dan Sipadan",
+      "Taman Laut Pulau Penyu",
+      "Tiga Island National Park"
+    ]
+  },
+  "pulau-sabah": {
+    "remove": [
+      "Pertikaian Pulau Ligitan dan Sipadan",
+      "Taman Laut Pulau Penyu",
+      "Tiga Island National Park"
+    ]
+  },
+  "uni": {
+    "remove": [
+      "Crescendo International College",
+      "Johns Hopkins University in Malaysia",
+      "KTG Education Group",
+      "Perdana University-Royal College of Surgeons in Ireland School of Medicine",
+      "Sentral College Penang",
+      "UCSI University, Sarawak Campus"
+    ]
+  },
+  "airport": {
+    "remove": [
+      "KKIA@Kimanis"
+    ],
+    "edit": {
+      "Lapangan Terbang Mulu, WBMU": {
+        "n": "Lapangan Terbang Mulu"
+      }
+    }
+  },
+  "stesen": {
+    "remove": [
+      "Stesen ERL KLIA T1",
+      "Stesen ERL KLIA T2",
+      "Stesen Kepong Sentral",
+      "Stesen Komuter Bank Negara",
+      "Stesen Komuter Jalan Kastam",
+      "Stesen Komuter Jalan Templer",
+      "Stesen Komuter Kampung Dato Harun",
+      "Stesen Komuter Kampung Raja Uda",
+      "Stesen Komuter Klang",
+      "Stesen Komuter Kuala Kubu Bharu",
+      "Stesen Komuter Mid Valley",
+      "Stesen Komuter Padang Jawa",
+      "Stesen Komuter Serendah",
+      "Stesen Komuter Seri Setia",
+      "Stesen Komuter Teluk Gadong",
+      "Stesen Setia Jaya",
+      "Stesen kereta api Bandar Malaysia",
+      "Stesen kereta api Batang Kali",
+      "Stesen kereta api Kuala Lumpur",
+      "Stesen kereta api Rawang"
     ]
   }
 }

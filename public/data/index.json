@@ -4,7 +4,7 @@
   {
    "id": "airport",
    "q": "Namakan satu lapangan terbang di Malaysia",
-   "count": 62
+   "count": 61
   },
   {
    "id": "app",
@@ -37,11 +37,6 @@
    "count": 44
   },
   {
-   "id": "daerah-sabah",
-   "q": "Namakan satu daerah di Sabah",
-   "count": 29
-  },
-  {
    "id": "daerah-sarawak",
    "q": "Namakan satu daerah di Sarawak",
    "count": 43
@@ -49,22 +44,12 @@
   {
    "id": "daerah",
    "q": "Namakan satu daerah di Malaysia",
-   "count": 158
+   "count": 157
   },
   {
    "id": "drama",
    "q": "Namakan satu drama TV Melayu",
    "count": 49
-  },
-  {
-   "id": "gunung-sabah",
-   "q": "Namakan satu gunung atau bukit di Sabah",
-   "count": 16
-  },
-  {
-   "id": "gunung-sarawak",
-   "q": "Namakan satu gunung atau bukit di Sarawak",
-   "count": 21
   },
   {
    "id": "gunung",
@@ -80,11 +65,6 @@
    "id": "hospital",
    "q": "Namakan satu hospital di Malaysia",
    "count": 78
-  },
-  {
-   "id": "jambatan-sarawak",
-   "q": "Namakan satu jambatan di Sarawak",
-   "count": 19
   },
   {
    "id": "jambatan",
@@ -109,37 +89,12 @@
   {
    "id": "kuih",
    "q": "Namakan satu kuih",
-   "count": 124
+   "count": 138
   },
   {
    "id": "lebuhraya",
    "q": "Namakan satu lebuhraya di Malaysia",
    "count": 78
-  },
-  {
-   "id": "mall-kuala-lumpur",
-   "q": "Namakan satu shopping mall di Kuala Lumpur",
-   "count": 27
-  },
-  {
-   "id": "mall-pulau-pinang",
-   "q": "Namakan satu shopping mall di Pulau Pinang",
-   "count": 17
-  },
-  {
-   "id": "mall-sabah",
-   "q": "Namakan satu shopping mall di Sabah",
-   "count": 16
-  },
-  {
-   "id": "mall-sarawak",
-   "q": "Namakan satu shopping mall di Sarawak",
-   "count": 21
-  },
-  {
-   "id": "mall-selangor",
-   "q": "Namakan satu shopping mall di Selangor",
-   "count": 19
   },
   {
    "id": "mall",
@@ -149,32 +104,22 @@
   {
    "id": "manis",
    "q": "Namakan satu pencuci mulut Malaysia",
-   "count": 23
+   "count": 52
   },
   {
    "id": "manual-kenduri",
    "q": "Namakan satu makanan yang biasa ada kat kenduri kahwin",
-   "count": 28
-  },
-  {
-   "id": "manual-kuihraya",
-   "q": "Namakan satu kuih raya",
-   "count": 28
+   "count": 59
   },
   {
    "id": "manual-mamak",
    "q": "Namakan satu menu yang boleh order kat kedai mamak",
-   "count": 34
+   "count": 64
   },
   {
    "id": "manual-slang",
    "q": "Namakan satu slang yang orang Malaysia selalu guna",
    "count": 32
-  },
-  {
-   "id": "masjid-selangor",
-   "q": "Namakan satu masjid di Selangor",
-   "count": 18
   },
   {
    "id": "masjid",
@@ -184,7 +129,7 @@
   {
    "id": "mee",
    "q": "Namakan satu hidangan mee",
-   "count": 21
+   "count": 52
   },
   {
    "id": "mrsm",
@@ -194,7 +139,7 @@
   {
    "id": "nasi",
    "q": "Namakan satu hidangan nasi",
-   "count": 23
+   "count": 47
   },
   {
    "id": "pantai",
@@ -204,7 +149,7 @@
   {
    "id": "pelawak",
    "q": "Namakan satu pelawak Malaysia",
-   "count": 38
+   "count": 37
   },
   {
    "id": "penyanyi",
@@ -234,32 +179,12 @@
   {
    "id": "pulau-sabah",
    "q": "Namakan satu pulau di Sabah",
-   "count": 52
+   "count": 49
   },
   {
    "id": "pulau",
    "q": "Namakan satu pulau di Malaysia",
-   "count": 114
-  },
-  {
-   "id": "realiti",
-   "q": "Namakan satu rancangan realiti TV Malaysia",
-   "count": 29
-  },
-  {
-   "id": "restoran-francais",
-   "q": "Namakan satu rangkaian kedai makan yang asal dari Malaysia",
-   "count": 25
-  },
-  {
-   "id": "restoran-kafe",
-   "q": "Namakan satu rangkaian kedai kopi atau minuman di Malaysia",
-   "count": 27
-  },
-  {
-   "id": "restoran",
-   "q": "Namakan satu rangkaian restoran atau kafe di Malaysia",
-   "count": 18
+   "count": 110
   },
   {
    "id": "rnr",
@@ -269,12 +194,12 @@
   {
    "id": "seram",
    "q": "Namakan satu filem seram Malaysia",
-   "count": 42
+   "count": 40
   },
   {
    "id": "snek",
    "q": "Namakan satu snek Malaysia",
-   "count": 46
+   "count": 69
   },
   {
    "id": "stadium",
@@ -284,17 +209,7 @@
   {
    "id": "stesen",
    "q": "Namakan satu stesen LRT, MRT atau Monorel di Lembah Klang",
-   "count": 145
-  },
-  {
-   "id": "sungai-johor",
-   "q": "Namakan satu sungai di Johor",
-   "count": 17
-  },
-  {
-   "id": "sungai-sarawak",
-   "q": "Namakan satu sungai di Sarawak",
-   "count": 16
+   "count": 125
   },
   {
    "id": "sungai",
@@ -302,14 +217,9 @@
    "count": 80
   },
   {
-   "id": "tasik",
-   "q": "Namakan satu tasik, empangan atau air terjun di Malaysia",
-   "count": 25
-  },
-  {
    "id": "uni",
    "q": "Namakan satu universiti di Malaysia",
-   "count": 80
+   "count": 74
   }
  ],
  "hidden": [
@@ -339,6 +249,11 @@
    "count": 12
   },
   {
+   "id": "daerah-sabah",
+   "q": "Namakan satu daerah di Sabah",
+   "count": 29
+  },
+  {
    "id": "daerah-selangor",
    "q": "Namakan satu daerah di Selangor",
    "count": 9
@@ -352,6 +267,16 @@
    "id": "gunung-perak",
    "q": "Namakan satu gunung atau bukit di Perak",
    "count": 9
+  },
+  {
+   "id": "gunung-sabah",
+   "q": "Namakan satu gunung atau bukit di Sabah",
+   "count": 16
+  },
+  {
+   "id": "gunung-sarawak",
+   "q": "Namakan satu gunung atau bukit di Sarawak",
+   "count": 21
   },
   {
    "id": "hospital-kuala-lumpur",
@@ -384,6 +309,41 @@
    "count": 9
   },
   {
+   "id": "jambatan-sarawak",
+   "q": "Namakan satu jambatan di Sarawak",
+   "count": 19
+  },
+  {
+   "id": "mall-kuala-lumpur",
+   "q": "Namakan satu shopping mall di Kuala Lumpur",
+   "count": 27
+  },
+  {
+   "id": "mall-pulau-pinang",
+   "q": "Namakan satu shopping mall di Pulau Pinang",
+   "count": 17
+  },
+  {
+   "id": "mall-sabah",
+   "q": "Namakan satu shopping mall di Sabah",
+   "count": 16
+  },
+  {
+   "id": "mall-sarawak",
+   "q": "Namakan satu shopping mall di Sarawak",
+   "count": 21
+  },
+  {
+   "id": "mall-selangor",
+   "q": "Namakan satu shopping mall di Selangor",
+   "count": 19
+  },
+  {
+   "id": "manual-kuihraya",
+   "q": "Namakan satu kuih raya",
+   "count": 28
+  },
+  {
    "id": "masjid-johor-bahru",
    "q": "Namakan satu masjid di Johor Bahru",
    "count": 8
@@ -392,6 +352,11 @@
    "id": "masjid-kuala-lumpur",
    "q": "Namakan satu masjid di Kuala Lumpur",
    "count": 14
+  },
+  {
+   "id": "masjid-selangor",
+   "q": "Namakan satu masjid di Selangor",
+   "count": 18
   },
   {
    "id": "pulau-johor",
@@ -409,6 +374,31 @@
    "count": 8
   },
   {
+   "id": "realiti",
+   "q": "Namakan satu rancangan realiti TV Malaysia",
+   "count": 29
+  },
+  {
+   "id": "restoran-francais",
+   "q": "Namakan satu rangkaian kedai makan yang asal dari Malaysia",
+   "count": 25
+  },
+  {
+   "id": "restoran-kafe",
+   "q": "Namakan satu rangkaian kedai kopi atau minuman di Malaysia",
+   "count": 27
+  },
+  {
+   "id": "restoran",
+   "q": "Namakan satu rangkaian restoran atau kafe di Malaysia",
+   "count": 18
+  },
+  {
+   "id": "sungai-johor",
+   "q": "Namakan satu sungai di Johor",
+   "count": 17
+  },
+  {
    "id": "sungai-pahang",
    "q": "Namakan satu sungai di Pahang",
    "count": 9
@@ -419,9 +409,19 @@
    "count": 10
   },
   {
+   "id": "sungai-sarawak",
+   "q": "Namakan satu sungai di Sarawak",
+   "count": 16
+  },
+  {
    "id": "sungai-selangor",
    "q": "Namakan satu sungai di Selangor",
    "count": 10
+  },
+  {
+   "id": "tasik",
+   "q": "Namakan satu tasik, empangan atau air terjun di Malaysia",
+   "count": 25
   }
  ]
 }

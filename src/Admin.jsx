@@ -16,7 +16,7 @@ const apiHeaders = (extra) => ({ 'x-tekalahh-admin': '1', ...(DEV ? {} : { 'x-ad
 // Live only: the GitHub version of overrides.json this page last read or wrote. A save names it,
 // so a page that is out of date (another device saved since) gets a 409 instead of overwriting.
 let version = ''
-const SMALL = 15 // same as MIN_ANSWERS in scripts/overrides.py: fewer = hidden from the daily list
+const SMALL = 30 // same as MIN_ANSWERS in scripts/overrides.py: fewer = hidden from the daily list
 const PAGE = 80
 const tierName = (t) => MODES.naik.tiers[t]?.name || t
 const LAUNCH = Date.UTC(2026, 11, 8)
