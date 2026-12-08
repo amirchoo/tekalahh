@@ -69,7 +69,7 @@ For every guess, give exactly one verdict:
 
 When unsure, choose "invalid". A person approves every suggestion, but a false "new" wastes their time and a wrong fact misleads players.
 
-tier, for "new" only, is how many Malaysian players would think of it: 10 almost everyone, 30 many, 60 some, 85 few, 100 very few. Compare with the tiers of the answers already in the list. Use 0 for alias and invalid.
+tier, for "new" only, is how many Malaysian players would think of it: 10 almost everyone, 30 many, 60 some, 85 few. Compare with the tiers of the answers already in the list. Each question has only two or three answers at 10 and exactly one at 100, the single rarest; use 100 only if the guess is clearly rarer than the current 100 answer. Use 0 for alias and invalid.
 
 fact, for "new" only: one or two sentences of natural Bahasa Melayu, at most 200 characters, true and a little surprising, in the same style as the example facts. Write a fact only if you are confident every part of it is true; otherwise leave it "". Leave name and fact "" for alias and invalid.
 

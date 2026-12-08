@@ -44,28 +44,8 @@
     "GrabCar",
     "MyTeksi"
    ],
-   "t": 10,
-   "f": "Asalnya dari Malaysia: dilancarkan pada 2012 sebagai MyTeksi oleh Anthony Tan dan Tan Hooi Ling. Ibu pejabatnya kini di Singapura."
-  },
-  {
-   "n": "Touch 'n Go eWallet",
-   "a": [
-    "Touch n Go",
-    "TNG",
-    "TnG eWallet",
-    "Touch and Go"
-   ],
-   "t": 10,
-   "f": "Kad Touch 'n Go sudah ada sejak 1990-an untuk tol. eWallet-nya kini antara dompet digital paling banyak digunakan di Malaysia."
-  },
-  {
-   "n": "Facebook",
-   "a": [
-    "FB",
-    "Fesbuk"
-   ],
    "t": 30,
-   "f": "Dilancarkan pada 2004 oleh Mark Zuckerberg. Facebook Marketplace jadi tempat jual beli barang terpakai yang sangat popular di Malaysia."
+   "f": "Asalnya dari Malaysia: dilancarkan pada 2012 sebagai MyTeksi oleh Anthony Tan dan Tan Hooi Ling. Ibu pejabatnya kini di Singapura."
   },
   {
    "n": "Instagram",
@@ -77,6 +57,15 @@
    "f": "Dilancarkan pada 2010 dan dibeli Facebook (kini Meta) pada 2012 dengan harga sekitar USD1 bilion."
   },
   {
+   "n": "Facebook",
+   "a": [
+    "FB",
+    "Fesbuk"
+   ],
+   "t": 30,
+   "f": "Dilancarkan pada 2004 oleh Mark Zuckerberg. Facebook Marketplace jadi tempat jual beli barang terpakai yang sangat popular di Malaysia."
+  },
+  {
    "n": "YouTube",
    "a": [
     "Youtube",
@@ -84,6 +73,17 @@
    ],
    "t": 30,
    "f": "Dilancarkan pada 2005 dan dibeli Google setahun kemudian. Video pertamanya ialah klip 19 saat di zoo bertajuk 'Me at the zoo'."
+  },
+  {
+   "n": "Touch 'n Go eWallet",
+   "a": [
+    "Touch n Go",
+    "TNG",
+    "TnG eWallet",
+    "Touch and Go"
+   ],
+   "t": 30,
+   "f": "Kad Touch 'n Go sudah ada sejak 1990-an untuk tol. eWallet-nya kini antara dompet digital paling banyak digunakan di Malaysia."
   },
   {
    "n": "Lazada",
@@ -98,15 +98,10 @@
    "f": "App navigasi dari Israel yang dibeli Google pada 2013. Rakyat Malaysia guna untuk elak jem dan kenal pasti sekatan jalan."
   },
   {
-   "n": "MAE",
-   "a": [
-    "MAE by Maybank",
-    "Maybank2u",
-    "M2U",
-    "Maybank"
-   ],
+   "n": "Telegram",
+   "a": [],
    "t": 30,
-   "f": "App perbankan Maybank. Ramai guna untuk DuitNow dan imbas QR untuk bayar di kedai."
+   "f": "Diasaskan oleh Durov bersaudara dari Rusia. Popular di Malaysia untuk channel berita, kelas dan perkongsian fail besar."
   },
   {
    "n": "foodpanda",
@@ -118,10 +113,24 @@
    "f": "App penghantaran makanan milik Delivery Hero dari Jerman. Rider berbaju merah jambu ada di merata bandar."
   },
   {
-   "n": "Telegram",
-   "a": [],
+   "n": "MAE",
+   "a": [
+    "MAE by Maybank",
+    "Maybank2u",
+    "M2U",
+    "Maybank"
+   ],
    "t": 30,
-   "f": "Diasaskan oleh Durov bersaudara dari Rusia. Popular di Malaysia untuk channel berita, kelas dan perkongsian fail besar."
+   "f": "App perbankan Maybank. Ramai guna untuk DuitNow dan imbas QR untuk bayar di kedai."
+  },
+  {
+   "n": "Google Maps",
+   "a": [
+    "Maps",
+    "GMaps"
+   ],
+   "t": 30,
+   "f": "Dilancarkan pada 2005. Ramai orang Malaysia guna Google Maps untuk cari kedai, tapi Waze untuk memandu."
   },
   {
    "n": "MySejahtera",
@@ -132,33 +141,56 @@
    "f": "App Kementerian Kesihatan yang dilancarkan pada April 2020 untuk COVID-19. Pada waktu itu, hampir semua rakyat Malaysia ada app ini."
   },
   {
-   "n": "Google Maps",
+   "n": "ChatGPT",
    "a": [
-    "Maps",
-    "GMaps"
+    "Chat GPT"
    ],
-   "t": 60,
-   "f": "Dilancarkan pada 2005. Ramai orang Malaysia guna Google Maps untuk cari kedai, tapi Waze untuk memandu."
+   "t": 30,
+   "f": "Chatbot AI keluaran OpenAI yang dilancarkan pada November 2022."
   },
   {
    "n": "Netflix",
    "a": [],
-   "t": 60,
+   "t": 30,
    "f": "Masuk ke Malaysia pada Januari 2016, sama dengan pelancaran global Netflix di lebih 130 negara."
   },
   {
    "n": "Spotify",
    "a": [],
-   "t": 60,
+   "t": 30,
    "f": "Perkhidmatan muzik dari Sweden yang diasaskan pada 2006."
+  },
+  {
+   "n": "CapCut",
+   "a": [],
+   "t": 30,
+   "f": "App sunting video milik ByteDance, syarikat yang sama dengan TikTok."
   },
   {
    "n": "X",
    "a": [
     "Twitter"
    ],
-   "t": 60,
+   "t": 30,
    "f": "Dulu dikenali sebagai Twitter, ditukar nama kepada X pada 2023 selepas dibeli Elon Musk."
+  },
+  {
+   "n": "Threads",
+   "a": [],
+   "t": 30,
+   "f": "App milik Meta yang dilancarkan pada Julai 2023 sebagai saingan kepada X (Twitter)."
+  },
+  {
+   "n": "Canva",
+   "a": [],
+   "t": 60,
+   "f": "App reka bentuk dari Australia, diasaskan pada 2013. Penyelamat poster majlis, kelas dan bisnes kecil."
+  },
+  {
+   "n": "Lalamove",
+   "a": [],
+   "t": 60,
+   "f": "App penghantaran barang dan lori sewa yang asalnya dari Hong Kong, diasaskan pada 2013."
   },
   {
    "n": "Boost",
@@ -182,18 +214,6 @@
    "f": "Laman iklan jual beli Malaysia yang popular untuk kereta, rumah dan barang terpakai."
   },
   {
-   "n": "Lalamove",
-   "a": [],
-   "t": 60,
-   "f": "App penghantaran barang dan lori sewa yang asalnya dari Hong Kong, diasaskan pada 2013."
-  },
-  {
-   "n": "CapCut",
-   "a": [],
-   "t": 60,
-   "f": "App sunting video milik ByteDance, syarikat yang sama dengan TikTok."
-  },
-  {
    "n": "Truecaller",
    "a": [
     "True Caller"
@@ -202,47 +222,49 @@
    "f": "App dari Sweden untuk kenal pasti pemanggil. Ramai rakyat Malaysia guna untuk elak panggilan scammer."
   },
   {
-   "n": "ChatGPT",
-   "a": [
-    "Chat GPT"
-   ],
-   "t": 60,
-   "f": "Chatbot AI keluaran OpenAI yang dilancarkan pada November 2022."
-  },
-  {
-   "n": "Canva",
-   "a": [],
-   "t": 60,
-   "f": "App reka bentuk dari Australia, diasaskan pada 2013. Penyelamat poster majlis, kelas dan bisnes kecil."
-  },
-  {
    "n": "inDrive",
    "a": [
     "inDriver",
     "In Drive"
    ],
-   "t": 85,
+   "t": 60,
    "f": "App e-hailing yang membenarkan penumpang tawar harga sendiri. Bermula di Yakutsk, Rusia."
   },
   {
-   "n": "Maxim",
-   "a": [],
-   "t": 85,
-   "f": "App e-hailing yang berasal dari Rusia, terkenal dengan tambang yang murah."
+   "n": "MyEG",
+   "a": [
+    "My EG"
+   ],
+   "t": 60,
+   "f": "Perkhidmatan dalam talian untuk urusan kerajaan seperti saman PDRM dan pembaharuan cukai jalan."
   },
   {
-   "n": "Threads",
+   "n": "Setel",
    "a": [],
-   "t": 85,
-   "f": "App milik Meta yang dilancarkan pada Julai 2023 sebagai saingan kepada X (Twitter)."
+   "t": 60,
+   "f": "App milik Petronas untuk bayar minyak dari dalam kereta tanpa perlu ke kaunter."
   },
   {
    "n": "JobStreet",
    "a": [
     "Job Street"
    ],
-   "t": 85,
+   "t": 60,
    "f": "Laman cari kerja yang diasaskan di Malaysia pada 1997 oleh Mark Chang."
+  },
+  {
+   "n": "Astro GO",
+   "a": [
+    "Astro"
+   ],
+   "t": 60,
+   "f": "App penstriman Astro untuk tonton siaran langsung dan rancangan Astro di telefon."
+  },
+  {
+   "n": "Viu",
+   "a": [],
+   "t": 60,
+   "f": "Platform penstriman dari Hong Kong yang popular untuk drama Korea dengan sari kata Bahasa Melayu."
   },
   {
    "n": "MyJPJ",
@@ -250,29 +272,15 @@
     "My JPJ",
     "JPJ"
    ],
-   "t": 85,
+   "t": 60,
    "f": "App rasmi JPJ yang menyimpan lesen memandu dan cukai jalan digital, jadi tak perlu bawa kad fizikal."
-  },
-  {
-   "n": "MyEG",
-   "a": [
-    "My EG"
-   ],
-   "t": 85,
-   "f": "Perkhidmatan dalam talian untuk urusan kerajaan seperti saman PDRM dan pembaharuan cukai jalan."
-  },
-  {
-   "n": "Setel",
-   "a": [],
-   "t": 85,
-   "f": "App milik Petronas untuk bayar minyak dari dalam kereta tanpa perlu ke kaunter."
   },
   {
    "n": "BigPay",
    "a": [
     "Big Pay"
    ],
-   "t": 85,
+   "t": 60,
    "f": "Dompet digital dan kad prabayar yang lahir dari kumpulan AirAsia."
   },
   {
@@ -286,24 +294,16 @@
    "f": "App perbankan CIMB, menggantikan CIMB Clicks yang lebih lama."
   },
   {
-   "n": "Astro GO",
-   "a": [
-    "Astro"
-   ],
-   "t": 85,
-   "f": "App penstriman Astro untuk tonton siaran langsung dan rancangan Astro di telefon."
-  },
-  {
-   "n": "Tonton",
+   "n": "Maxim",
    "a": [],
    "t": 85,
-   "f": "Platform penstriman Media Prima untuk drama TV3 dan rancangan tempatan."
+   "f": "App e-hailing yang berasal dari Rusia, terkenal dengan tambang yang murah."
   },
   {
-   "n": "Viu",
+   "n": "Agoda",
    "a": [],
    "t": 85,
-   "f": "Platform penstriman dari Hong Kong yang popular untuk drama Korea dengan sari kata Bahasa Melayu."
+   "f": "App tempahan hotel di bawah Booking Holdings, dengan ibu pejabat di Singapura."
   },
   {
    "n": "AirAsia MOVE",
@@ -321,16 +321,14 @@
     "KTMB",
     "KTM"
    ],
-   "t": 100,
+   "t": 85,
    "f": "App rasmi KTMB untuk beli tiket ETS dan Komuter. Masa musim perayaan, tiket ETS memang cepat habis."
   },
   {
-   "n": "MyDigital ID",
-   "a": [
-    "My Digital ID"
-   ],
-   "t": 100,
-   "f": "Identiti digital nasional Malaysia, digunakan untuk log masuk ke perkhidmatan kerajaan dalam talian."
+   "n": "Tonton",
+   "a": [],
+   "t": 85,
+   "f": "Platform penstriman Media Prima untuk drama TV3 dan rancangan tempatan."
   },
   {
    "n": "iQIYI",
@@ -338,20 +336,22 @@
     "iqiyi",
     "IQ"
    ],
-   "t": 100,
+   "t": 85,
    "f": "Platform penstriman dari China yang popular untuk drama Cina dan Korea."
-  },
-  {
-   "n": "Agoda",
-   "a": [],
-   "t": 100,
-   "f": "App tempahan hotel di bawah Booking Holdings, dengan ibu pejabat di Singapura."
   },
   {
    "n": "Moovit",
    "a": [],
-   "t": 100,
+   "t": 85,
    "f": "App pengangkutan awam dari Israel, kini milik Intel. Berguna untuk rancang perjalanan MRT, LRT dan bas."
+  },
+  {
+   "n": "MyDigital ID",
+   "a": [
+    "My Digital ID"
+   ],
+   "t": 85,
+   "f": "Identiti digital nasional Malaysia, digunakan untuk log masuk ke perkhidmatan kerajaan dalam talian."
   },
   {
    "n": "DeliverEat",

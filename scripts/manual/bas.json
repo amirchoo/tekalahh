@@ -1,42 +1,298 @@
 {
-  "id": "bas",
-  "q": "Namakan satu syarikat atau perkhidmatan bas di Malaysia",
-  "strip": ["bas", "bus", "buses", "express", "ekspres", "sdn", "bhd", "syarikat", "the", "travel", "tours", "and", "perkhidmatan"],
-  "answers": [
-    {"n": "Rapid KL", "a": ["RapidKL", "Rapid Bus", "Prasarana"], "t": 10, "f": "Dikendalikan oleh Prasarana Malaysia, syarikat milik kerajaan yang merupakan pengendali bas henti-henti terbesar di negara ini."},
-    {"n": "Transnasional", "a": ["Konsortium Transnasional", "KTB"], "t": 10, "f": "Antara syarikat bas ekspres terbesar di Malaysia, dengan armada hampir 1,500 bas. Ia juga memiliki jenama Plusliner dan Nice."},
-    {"n": "Causeway Link", "a": ["Handal Indah", "Causewaylink"], "t": 30, "f": "Dikendalikan oleh Handal Indah. Terkenal dengan bas rentas sempadan Johor Bahru-Singapura, dan kini ada laluan di Melaka dan Lembah Klang."},
-    {"n": "Plusliner", "a": ["Plus Liner"], "t": 30, "f": "Jenama bas ekspres milik Konsortium Transnasional, kumpulan yang sama dengan Transnasional dan Nice."},
-    {"n": "Rapid Penang", "a": ["RapidPenang"], "t": 30, "f": "Bas awam di Pulau Pinang di bawah Prasarana. Juga kendalikan bas CAT Bridge merentas selat ke Seberang Perai."},
-    {"n": "KKKL Express", "a": ["KKKL"], "t": 30, "f": "Syarikat bas ekspres yang mula beroperasi pada 1983, terkenal untuk laluan KL-Singapura dan ke utara."},
-    {"n": "Mayang Sari", "a": ["Mayangsari", "Mayang Sari Express"], "t": 30, "f": "Diasaskan pada 1993 dengan lebih seratus bas. Terkenal dengan laluan dari Johor ke utara seperti Alor Setar dan Pulau Pinang."},
-    {"n": "MARA Liner", "a": ["Maraliner", "Bas MARA"], "t": 30, "f": "Syarikat bas di bawah MARA yang kendalikan banyak laluan luar bandar dan BAS.MY di Perlis, Kedah, Terengganu dan Melaka."},
-    {"n": "Go KL City Bus", "a": ["Go KL", "GoKL", "bas percuma KL"], "t": 30, "f": "Bas percuma di pusat bandar Kuala Lumpur, dibiayai oleh DBKL."},
-    {"n": "Aeroline", "a": [], "t": 60, "f": "Syarikat bas ekspres kelas premium, terkenal dengan laluan antara Kuala Lumpur, Pulau Pinang dan Singapura."},
-    {"n": "Nice", "a": ["Nice Coach", "Nice Executive"], "t": 60, "f": "Jenama bas mewah milik Konsortium Transnasional, untuk penumpang yang nak tempat duduk lebih selesa."},
-    {"n": "Sri Maju", "a": ["Sri Maju Express", "Sri Maju Group"], "t": 60, "f": "Syarikat bas ekspres yang popular untuk laluan ke utara Semenanjung seperti Ipoh dan Pulau Pinang."},
-    {"n": "PerakTransit", "a": ["Perak Transit", "Bas Perak Sejahtera"], "t": 60, "f": "Pengendali bas utama di Perak, termasuk BAS.MY Ipoh dan Bas Perak Sejahtera."},
-    {"n": "BAS.MY", "a": ["BASMY", "bas my"], "t": 60, "f": "Jenama bas henti-henti bersubsidi kerajaan persekutuan di bandar seperti Ipoh, Kota Bharu, Kuantan, Seremban dan Melaka."},
-    {"n": "Konsortium Bas Ekspres Semenanjung", "a": ["KBES"], "t": 60, "f": "Lebih dikenali sebagai KBES, salah satu syarikat bas ekspres lama di Semenanjung Malaysia."},
-    {"n": "Smart Selangor Bus", "a": ["Smart Selangor", "bas percuma Selangor"], "t": 60, "f": "Bas percuma kerajaan negeri Selangor di 12 bandar dan perbandaran, dikendalikan oleh beberapa syarikat termasuk Rapid KL."},
-    {"n": "Nadi Putra", "a": ["NadiPutra"], "t": 60, "f": "Bas awam di Putrajaya, kini dikendalikan oleh Rapid KL dari Putrajaya Sentral."},
-    {"n": "Bas Mini KL", "a": ["bas mini", "minibus", "bas mini pink"], "t": 60, "f": "Bas mini merah jambu yang legenda di Kuala Lumpur. Perkhidmatannya dihentikan pada 1 Julai 1998."},
-    {"n": "Sunway BRT", "a": ["BRT Sunway", "BRT"], "t": 85, "f": "Satu-satunya sistem Bus Rapid Transit di Malaysia, di Bandar Sunway. Sistem BRT serba elektrik pertama di dunia."},
-    {"n": "Billion Stars", "a": ["Billion Star"], "t": 85, "f": "Syarikat bas ekspres yang kendalikan laluan seperti Kuala Lumpur ke Pulau Pinang."},
-    {"n": "Seasons Express", "a": ["Seasons"], "t": 85, "f": "Syarikat bas ekspres yang antara lain kendalikan laluan ke Pulau Pinang."},
-    {"n": "Cosmic Express", "a": ["Cosmic"], "t": 85, "f": "Antara syarikat bas ekspres yang tersenarai dalam direktori pengendali pengangkutan Malaysia."},
-    {"n": "Bas Muafakat Johor", "a": ["Muafakat Johor", "BMJ"], "t": 85, "f": "Bas kerajaan negeri Johor yang meliputi 16 bandar, dari Johor Bahru sampai Segamat dan Mersing."},
-    {"n": "Red Omnibus", "a": [], "t": 85, "f": "Bas henti-henti di utara Perak, untuk kawasan Taiping, Kuala Kangsar, Parit Buntar dan Bagan Serai."},
-    {"n": "Wawasan Sutera", "a": [], "t": 85, "f": "Pengendali bas di Selangor untuk laluan Klang, Banting, Kuala Selangor dan Sabak Bernam."},
-    {"n": "Sanwa Tours", "a": ["Sanwa"], "t": 85, "f": "Pengendali BAS.MY Kuantan, juga kendalikan laluan di Pekan, Raub dan Bentong."},
-    {"n": "Blue Omnibus", "a": [], "t": 100, "f": "Bas henti-henti dari Terminal Taiping ke Pantai Remis, Sitiawan, Lumut dan Kuala Sepetang."},
-    {"n": "Yow Hoe", "a": [], "t": 100, "f": "Bas henti-henti di utara Johor, laluan Gemas, Segamat, Labis, Chaah dan Ayer Hitam."},
-    {"n": "Johore Motor Bus", "a": ["Johore Motor"], "t": 100, "f": "Bas henti-henti di Johor untuk laluan Batu Pahat, Ayer Hitam dan Kluang. Ejaan 'Johore' ialah ejaan lama zaman British."},
-    {"n": "Coastal Omnibus", "a": [], "t": 100, "f": "Bas henti-henti di pantai barat Johor, antara Batu Pahat dan Benut."},
-    {"n": "Lean Hock", "a": [], "t": 100, "f": "Bas henti-henti di Bukit Mertajam, Seberang Perai, Pulau Pinang."},
-    {"n": "Kembara City", "a": [], "t": 100, "f": "Bas henti-henti di hujung selatan Johor, laluan Benut, Pontian dan Kukup."},
-    {"n": "Pahang Lin Siong", "a": ["Lin Siong"], "t": 100, "f": "Bas henti-henti di pedalaman Pahang, laluan Raub, Lipis dan Jerantut."},
-    {"n": "North West Johore", "a": [], "t": 100, "f": "Bas henti-henti antara Muar, Tangkak dan Segamat di barat laut Johor."},
-    {"n": "Mutiara Rentas Desa", "a": [], "t": 100, "f": "Pengendali BAS.MY Kota Bharu, untuk laluan ke Tumpat, Pasir Mas, Bachok, Machang dan Gua Musang."}
-  ]
+ "id": "bas",
+ "q": "Namakan satu syarikat atau perkhidmatan bas di Malaysia",
+ "strip": [
+  "bas",
+  "bus",
+  "buses",
+  "express",
+  "ekspres",
+  "sdn",
+  "bhd",
+  "syarikat",
+  "the",
+  "travel",
+  "tours",
+  "and",
+  "perkhidmatan"
+ ],
+ "answers": [
+  {
+   "n": "Rapid KL",
+   "a": [
+    "RapidKL",
+    "Rapid Bus",
+    "Prasarana"
+   ],
+   "t": 10,
+   "f": "Dikendalikan oleh Prasarana Malaysia, syarikat milik kerajaan yang merupakan pengendali bas henti-henti terbesar di negara ini."
+  },
+  {
+   "n": "Transnasional",
+   "a": [
+    "Konsortium Transnasional",
+    "KTB"
+   ],
+   "t": 10,
+   "f": "Antara syarikat bas ekspres terbesar di Malaysia, dengan armada hampir 1,500 bas. Ia juga memiliki jenama Plusliner dan Nice."
+  },
+  {
+   "n": "Causeway Link",
+   "a": [
+    "Handal Indah",
+    "Causewaylink"
+   ],
+   "t": 10,
+   "f": "Dikendalikan oleh Handal Indah. Terkenal dengan bas rentas sempadan Johor Bahru-Singapura, dan kini ada laluan di Melaka dan Lembah Klang."
+  },
+  {
+   "n": "Plusliner",
+   "a": [
+    "Plus Liner"
+   ],
+   "t": 30,
+   "f": "Jenama bas ekspres milik Konsortium Transnasional, kumpulan yang sama dengan Transnasional dan Nice."
+  },
+  {
+   "n": "Go KL City Bus",
+   "a": [
+    "Go KL",
+    "GoKL",
+    "bas percuma KL"
+   ],
+   "t": 30,
+   "f": "Bas percuma di pusat bandar Kuala Lumpur, dibiayai oleh DBKL."
+  },
+  {
+   "n": "Rapid Penang",
+   "a": [
+    "RapidPenang"
+   ],
+   "t": 30,
+   "f": "Bas awam di Pulau Pinang di bawah Prasarana. Juga kendalikan bas CAT Bridge merentas selat ke Seberang Perai."
+  },
+  {
+   "n": "BAS.MY",
+   "a": [
+    "BASMY",
+    "bas my"
+   ],
+   "t": 30,
+   "f": "Jenama bas henti-henti bersubsidi kerajaan persekutuan di bandar seperti Ipoh, Kota Bharu, Kuantan, Seremban dan Melaka."
+  },
+  {
+   "n": "Aeroline",
+   "a": [],
+   "t": 30,
+   "f": "Syarikat bas ekspres kelas premium, terkenal dengan laluan antara Kuala Lumpur, Pulau Pinang dan Singapura."
+  },
+  {
+   "n": "KKKL Express",
+   "a": [
+    "KKKL"
+   ],
+   "t": 30,
+   "f": "Syarikat bas ekspres yang mula beroperasi pada 1983, terkenal untuk laluan KL-Singapura dan ke utara."
+  },
+  {
+   "n": "MARA Liner",
+   "a": [
+    "Maraliner",
+    "Bas MARA"
+   ],
+   "t": 30,
+   "f": "Syarikat bas di bawah MARA yang kendalikan banyak laluan luar bandar dan BAS.MY di Perlis, Kedah, Terengganu dan Melaka."
+  },
+  {
+   "n": "Mayang Sari",
+   "a": [
+    "Mayangsari",
+    "Mayang Sari Express"
+   ],
+   "t": 30,
+   "f": "Diasaskan pada 1993 dengan lebih seratus bas. Terkenal dengan laluan dari Johor ke utara seperti Alor Setar dan Pulau Pinang."
+  },
+  {
+   "n": "Smart Selangor Bus",
+   "a": [
+    "Smart Selangor",
+    "bas percuma Selangor"
+   ],
+   "t": 30,
+   "f": "Bas percuma kerajaan negeri Selangor di 12 bandar dan perbandaran, dikendalikan oleh beberapa syarikat termasuk Rapid KL."
+  },
+  {
+   "n": "Nice",
+   "a": [
+    "Nice Coach",
+    "Nice Executive"
+   ],
+   "t": 30,
+   "f": "Jenama bas mewah milik Konsortium Transnasional, untuk penumpang yang nak tempat duduk lebih selesa."
+  },
+  {
+   "n": "Sri Maju",
+   "a": [
+    "Sri Maju Express",
+    "Sri Maju Group"
+   ],
+   "t": 30,
+   "f": "Syarikat bas ekspres yang popular untuk laluan ke utara Semenanjung seperti Ipoh dan Pulau Pinang."
+  },
+  {
+   "n": "Bas Mini KL",
+   "a": [
+    "bas mini",
+    "minibus",
+    "bas mini pink"
+   ],
+   "t": 30,
+   "f": "Bas mini merah jambu yang legenda di Kuala Lumpur. Perkhidmatannya dihentikan pada 1 Julai 1998."
+  },
+  {
+   "n": "PerakTransit",
+   "a": [
+    "Perak Transit",
+    "Bas Perak Sejahtera"
+   ],
+   "t": 30,
+   "f": "Pengendali bas utama di Perak, termasuk BAS.MY Ipoh dan Bas Perak Sejahtera."
+  },
+  {
+   "n": "Sunway BRT",
+   "a": [
+    "BRT Sunway",
+    "BRT"
+   ],
+   "t": 30,
+   "f": "Satu-satunya sistem Bus Rapid Transit di Malaysia, di Bandar Sunway. Sistem BRT serba elektrik pertama di dunia."
+  },
+  {
+   "n": "Konsortium Bas Ekspres Semenanjung",
+   "a": [
+    "KBES"
+   ],
+   "t": 60,
+   "f": "Lebih dikenali sebagai KBES, salah satu syarikat bas ekspres lama di Semenanjung Malaysia."
+  },
+  {
+   "n": "Nadi Putra",
+   "a": [
+    "NadiPutra"
+   ],
+   "t": 60,
+   "f": "Bas awam di Putrajaya, kini dikendalikan oleh Rapid KL dari Putrajaya Sentral."
+  },
+  {
+   "n": "Billion Stars",
+   "a": [
+    "Billion Star"
+   ],
+   "t": 60,
+   "f": "Syarikat bas ekspres yang kendalikan laluan seperti Kuala Lumpur ke Pulau Pinang."
+  },
+  {
+   "n": "Bas Muafakat Johor",
+   "a": [
+    "Muafakat Johor",
+    "BMJ"
+   ],
+   "t": 60,
+   "f": "Bas kerajaan negeri Johor yang meliputi 16 bandar, dari Johor Bahru sampai Segamat dan Mersing."
+  },
+  {
+   "n": "Seasons Express",
+   "a": [
+    "Seasons"
+   ],
+   "t": 60,
+   "f": "Syarikat bas ekspres yang antara lain kendalikan laluan ke Pulau Pinang."
+  },
+  {
+   "n": "Cosmic Express",
+   "a": [
+    "Cosmic"
+   ],
+   "t": 60,
+   "f": "Antara syarikat bas ekspres yang tersenarai dalam direktori pengendali pengangkutan Malaysia."
+  },
+  {
+   "n": "Red Omnibus",
+   "a": [],
+   "t": 60,
+   "f": "Bas henti-henti di utara Perak, untuk kawasan Taiping, Kuala Kangsar, Parit Buntar dan Bagan Serai."
+  },
+  {
+   "n": "Sanwa Tours",
+   "a": [
+    "Sanwa"
+   ],
+   "t": 60,
+   "f": "Pengendali BAS.MY Kuantan, juga kendalikan laluan di Pekan, Raub dan Bentong."
+  },
+  {
+   "n": "Wawasan Sutera",
+   "a": [],
+   "t": 60,
+   "f": "Pengendali bas di Selangor untuk laluan Klang, Banting, Kuala Selangor dan Sabak Bernam."
+  },
+  {
+   "n": "Kembara City",
+   "a": [],
+   "t": 60,
+   "f": "Bas henti-henti di hujung selatan Johor, laluan Benut, Pontian dan Kukup."
+  },
+  {
+   "n": "Blue Omnibus",
+   "a": [],
+   "t": 60,
+   "f": "Bas henti-henti dari Terminal Taiping ke Pantai Remis, Sitiawan, Lumut dan Kuala Sepetang."
+  },
+  {
+   "n": "Johore Motor Bus",
+   "a": [
+    "Johore Motor"
+   ],
+   "t": 85,
+   "f": "Bas henti-henti di Johor untuk laluan Batu Pahat, Ayer Hitam dan Kluang. Ejaan 'Johore' ialah ejaan lama zaman British."
+  },
+  {
+   "n": "Yow Hoe",
+   "a": [],
+   "t": 85,
+   "f": "Bas henti-henti di utara Johor, laluan Gemas, Segamat, Labis, Chaah dan Ayer Hitam."
+  },
+  {
+   "n": "Coastal Omnibus",
+   "a": [],
+   "t": 85,
+   "f": "Bas henti-henti di pantai barat Johor, antara Batu Pahat dan Benut."
+  },
+  {
+   "n": "Lean Hock",
+   "a": [],
+   "t": 85,
+   "f": "Bas henti-henti di Bukit Mertajam, Seberang Perai, Pulau Pinang."
+  },
+  {
+   "n": "Pahang Lin Siong",
+   "a": [
+    "Lin Siong"
+   ],
+   "t": 85,
+   "f": "Bas henti-henti di pedalaman Pahang, laluan Raub, Lipis dan Jerantut."
+  },
+  {
+   "n": "North West Johore",
+   "a": [],
+   "t": 85,
+   "f": "Bas henti-henti antara Muar, Tangkak dan Segamat di barat laut Johor."
+  },
+  {
+   "n": "Mutiara Rentas Desa",
+   "a": [],
+   "t": 100,
+   "f": "Pengendali BAS.MY Kota Bharu, untuk laluan ke Tumpat, Pasir Mas, Bachok, Machang dan Gua Musang."
+  }
+ ]
 }

@@ -546,6 +546,7 @@ function AnswerForm({ init, keys, example, title, submitLabel, onSubmit, onCance
       </label>
       <div className="wide">
         <span className="adm-label">Tahap</span>
+        <p className="adm-muted adm-hint">Setiap soalan: satu 100 sahaja, 2–3 di 10, yang lain disusun semula ikut kedudukan. Pilih 100 untuk jadikan ini <i>the</i> jawapan paling jarang.</p>
         <div className="adm-chips">
           {TIERS.map((t) => (
             <button type="button" key={t} className={`adm-chip t${t} ${v.t === t ? 'on' : ''}`} onClick={() => setV({ ...v, t })}>

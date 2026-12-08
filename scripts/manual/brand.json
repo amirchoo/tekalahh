@@ -1,48 +1,336 @@
 {
-  "id": "brand",
-  "q": "Namakan satu brand yang asal dari Malaysia",
-  "strip": ["brand", "jenama", "sdn", "bhd", "berhad", "malaysia", "the", "holdings", "group"],
-  "answers": [
-    {"n": "Proton", "a": ["Proton Saga"], "t": 10, "f": "Kereta nasional pertama Malaysia, ditubuhkan pada 1983. Model pertamanya, Proton Saga, keluar pada 1985."},
-    {"n": "Perodua", "a": ["Myvi", "Axia", "Bezza"], "t": 10, "f": "Kereta nasional kedua, ditubuhkan pada 1993. Myvi selalu antara kereta paling laris di Malaysia."},
-    {"n": "Petronas", "a": [], "t": 10, "f": "Syarikat minyak dan gas nasional yang ditubuhkan pada 1974. Menara Berkembar Petronas pernah jadi bangunan tertinggi di dunia."},
-    {"n": "Mamee", "a": ["Mamee Monster", "Mamee Double-Decker"], "t": 10, "f": "Snek mi segera yang lahir di Melaka pada 1971. Ramai budak makan terus dari paket tanpa dimasak."},
-    {"n": "AirAsia", "a": ["Air Asia"], "t": 10, "f": "Tony Fernandes membeli AirAsia yang sarat hutang pada 2001 dengan harga hanya RM1, lalu menjadikannya syarikat penerbangan tambang murah terbesar Asia."},
-    {"n": "Mr DIY", "a": ["MR.DIY", "Mister DIY"], "t": 30, "f": "Rangkaian kedai barang rumah dan perkakas dari Malaysia yang kini ada cawangan di beberapa negara lain."},
-    {"n": "Grab", "a": ["MyTeksi"], "t": 30, "f": "Bermula di Malaysia pada 2012 sebagai MyTeksi, sebelum ibu pejabatnya berpindah ke Singapura."},
-    {"n": "Julie's", "a": ["Julies", "Julie"], "t": 30, "f": "Biskut Malaysia yang terkenal dengan Julie's Peanut Butter Sandwich, dijual di lebih 50 negara."},
-    {"n": "Munchy's", "a": ["Munchys", "Lexus", "Oat Krunch"], "t": 30, "f": "Pengeluar biskut Malaysia di sebalik Oat Krunch dan Lexus."},
-    {"n": "Power Root", "a": ["Alicafe", "Oligo", "Ali Cafe"], "t": 30, "f": "Syarikat minuman Malaysia di sebalik Alicafe (kopi tongkat ali) dan teh Oligo."},
-    {"n": "BOH", "a": ["Boh Tea", "teh Boh"], "t": 30, "f": "Ladang teh di Cameron Highlands yang dibuka oleh J.A. Russell pada 1929. Jenama teh paling dikenali di Malaysia."},
-    {"n": "Padini", "a": ["Padini Concept Store", "Brands Outlet"], "t": 30, "f": "Kumpulan fesyen Malaysia yang juga memiliki Vincci, Seed dan Brands Outlet."},
-    {"n": "Mydin", "a": [], "t": 30, "f": "Rangkaian pasar raya milik Bumiputera Muslim yang terkenal dengan harga borong dan cawangan di seluruh negara."},
-    {"n": "99 Speedmart", "a": ["99", "Speedmart", "99 Speed Mart"], "t": 30, "f": "Rangkaian kedai runcit mini dari Klang yang kini mempunyai ribuan cawangan di seluruh Malaysia."},
-    {"n": "Mister Potato", "a": ["Mr Potato"], "t": 30, "f": "Kerepek kentang keluaran Mamee dari Malaysia, walaupun namanya kedengaran macam brand luar negara."},
-    {"n": "Bonia", "a": [], "t": 60, "f": "Jenama beg dan kulit Malaysia yang ramai sangka dari Itali kerana namanya."},
-    {"n": "Royal Selangor", "a": [], "t": 60, "f": "Pembuat barangan piuter (pewter) yang bermula di Kuala Lumpur pada 1885, zaman lombong bijih timah."},
-    {"n": "Adabi", "a": [], "t": 60, "f": "Jenama rempah dan perencah Malaysia. Serbuk kari Adabi ada dalam banyak dapur Melayu."},
-    {"n": "Hup Seng", "a": ["Hup Seng Cream Crackers"], "t": 60, "f": "Biskut krim kraker Malaysia dalam bungkusan ikonik. Ramai makan cicah dengan kopi atau Milo panas."},
-    {"n": "Massimo", "a": [], "t": 60, "f": "Jenama roti Malaysia keluaran Silverbird. Namanya bunyi Itali, tapi rotinya dibuat di Malaysia."},
-    {"n": "Khind", "a": [], "t": 60, "f": "Jenama peralatan elektrik Malaysia yang terkenal dengan kipas dan perkakas dapur."},
-    {"n": "Naelofar", "a": ["Naelofar Hijab"], "t": 60, "f": "Jenama tudung yang diasaskan oleh pelakon dan pengacara Neelofa."},
-    {"n": "dUCk", "a": ["Duck", "dUCk Scarves", "duck group"], "t": 60, "f": "Jenama tudung dan aksesori premium yang diasaskan oleh Vivy Yusof."},
-    {"n": "Eco-Shop", "a": ["Eco Shop", "Ecoshop"], "t": 60, "f": "Rangkaian kedai Malaysia yang terkenal kerana semua barang dijual pada harga yang sama."},
-    {"n": "Jakel", "a": [], "t": 60, "f": "Kedai kain dan pakaian Malaysia yang sinonim dengan musim membeli baju raya."},
-    {"n": "Modenas", "a": [], "t": 60, "f": "Pengeluar motosikal nasional Malaysia, ditubuhkan pada 1995."},
-    {"n": "OGAWA", "a": ["Ogawa"], "t": 60, "f": "Jenama kerusi urut dari Malaysia, walaupun namanya berbunyi Jepun."},
-    {"n": "Vincci", "a": [], "t": 60, "f": "Jenama kasut dan beg wanita di bawah kumpulan Padini."},
-    {"n": "Pensonic", "a": [], "t": 85, "f": "Jenama peralatan elektrik rumah dari Pulau Pinang."},
-    {"n": "Christy Ng", "a": ["ChristyNg"], "t": 85, "f": "Jenama kasut dan beg wanita yang bermula sebagai bisnes dalam talian."},
-    {"n": "SimplySiti", "a": ["Simply Siti"], "t": 85, "f": "Jenama kosmetik dan penjagaan kulit milik Datuk Seri Siti Nurhaliza."},
-    {"n": "Silkygirl", "a": ["Silky Girl"], "t": 85, "f": "Jenama solekan mampu milik Malaysia yang popular di farmasi dan pasar raya."},
-    {"n": "Apollo", "a": ["Apollo Layer Cake", "kek Apollo"], "t": 85, "f": "Jenama kek lapis dan wafer coklat Malaysia. Kek Apollo dalam bungkusan kecil ialah snek klasik waktu rehat sekolah."},
-    {"n": "Faiza", "a": ["Beras Faiza"], "t": 85, "f": "Jenama beras dan barangan dapur Malaysia."},
-    {"n": "Habib", "a": ["Habib Jewels"], "t": 85, "f": "Rangkaian kedai barang kemas Malaysia yang terkenal di kalangan pembeli emas."},
-    {"n": "Poh Kong", "a": [], "t": 85, "f": "Rangkaian kedai emas dan barang kemas Malaysia yang tersenarai di Bursa Malaysia."},
-    {"n": "Super Ring", "a": ["Superring"], "t": 85, "f": "Snek berbentuk cincin perisa keju keluaran Malaysia. Jari bertukar oren selepas makan."},
-    {"n": "Vitagen", "a": [], "t": 85, "f": "Minuman susu kultur dalam botol kecil yang dihasilkan di Malaysia."},
-    {"n": "Lingham's", "a": ["Linghams", "Lingham"], "t": 100, "f": "Sos cili dari Pulau Pinang yang sudah wujud sejak awal 1900-an dan kini dijual di luar negara."},
-    {"n": "Safi", "a": [], "t": 100, "f": "Jenama penjagaan diri halal yang bermula di Malaysia."},
-    {"n": "Brahim's", "a": ["Brahims", "Brahim"], "t": 100, "f": "Jenama makanan siap Malaysia, seperti kari dan rendang dalam paket yang hanya perlu dipanaskan."}
-  ]
+ "id": "brand",
+ "q": "Namakan satu brand yang asal dari Malaysia",
+ "strip": [
+  "brand",
+  "jenama",
+  "sdn",
+  "bhd",
+  "berhad",
+  "malaysia",
+  "the",
+  "holdings",
+  "group"
+ ],
+ "answers": [
+  {
+   "n": "Proton",
+   "a": [
+    "Proton Saga"
+   ],
+   "t": 10,
+   "f": "Kereta nasional pertama Malaysia, ditubuhkan pada 1983. Model pertamanya, Proton Saga, keluar pada 1985."
+  },
+  {
+   "n": "Petronas",
+   "a": [],
+   "t": 10,
+   "f": "Syarikat minyak dan gas nasional yang ditubuhkan pada 1974. Menara Berkembar Petronas pernah jadi bangunan tertinggi di dunia."
+  },
+  {
+   "n": "Perodua",
+   "a": [
+    "Myvi",
+    "Axia",
+    "Bezza"
+   ],
+   "t": 10,
+   "f": "Kereta nasional kedua, ditubuhkan pada 1993. Myvi selalu antara kereta paling laris di Malaysia."
+  },
+  {
+   "n": "Mamee",
+   "a": [
+    "Mamee Monster",
+    "Mamee Double-Decker"
+   ],
+   "t": 30,
+   "f": "Snek mi segera yang lahir di Melaka pada 1971. Ramai budak makan terus dari paket tanpa dimasak."
+  },
+  {
+   "n": "AirAsia",
+   "a": [
+    "Air Asia"
+   ],
+   "t": 30,
+   "f": "Tony Fernandes membeli AirAsia yang sarat hutang pada 2001 dengan harga hanya RM1, lalu menjadikannya syarikat penerbangan tambang murah terbesar Asia."
+  },
+  {
+   "n": "Mr DIY",
+   "a": [
+    "MR.DIY",
+    "Mister DIY"
+   ],
+   "t": 30,
+   "f": "Rangkaian kedai barang rumah dan perkakas dari Malaysia yang kini ada cawangan di beberapa negara lain."
+  },
+  {
+   "n": "Julie's",
+   "a": [
+    "Julies",
+    "Julie"
+   ],
+   "t": 30,
+   "f": "Biskut Malaysia yang terkenal dengan Julie's Peanut Butter Sandwich, dijual di lebih 50 negara."
+  },
+  {
+   "n": "Grab",
+   "a": [
+    "MyTeksi"
+   ],
+   "t": 30,
+   "f": "Bermula di Malaysia pada 2012 sebagai MyTeksi, sebelum ibu pejabatnya berpindah ke Singapura."
+  },
+  {
+   "n": "Munchy's",
+   "a": [
+    "Munchys",
+    "Lexus",
+    "Oat Krunch"
+   ],
+   "t": 30,
+   "f": "Pengeluar biskut Malaysia di sebalik Oat Krunch dan Lexus."
+  },
+  {
+   "n": "99 Speedmart",
+   "a": [
+    "99",
+    "Speedmart",
+    "99 Speed Mart"
+   ],
+   "t": 30,
+   "f": "Rangkaian kedai runcit mini dari Klang yang kini mempunyai ribuan cawangan di seluruh Malaysia."
+  },
+  {
+   "n": "Mydin",
+   "a": [],
+   "t": 30,
+   "f": "Rangkaian pasar raya milik Bumiputera Muslim yang terkenal dengan harga borong dan cawangan di seluruh negara."
+  },
+  {
+   "n": "Power Root",
+   "a": [
+    "Alicafe",
+    "Oligo",
+    "Ali Cafe"
+   ],
+   "t": 30,
+   "f": "Syarikat minuman Malaysia di sebalik Alicafe (kopi tongkat ali) dan teh Oligo."
+  },
+  {
+   "n": "Padini",
+   "a": [
+    "Padini Concept Store",
+    "Brands Outlet"
+   ],
+   "t": 30,
+   "f": "Kumpulan fesyen Malaysia yang juga memiliki Vincci, Seed dan Brands Outlet."
+  },
+  {
+   "n": "BOH",
+   "a": [
+    "Boh Tea",
+    "teh Boh"
+   ],
+   "t": 30,
+   "f": "Ladang teh di Cameron Highlands yang dibuka oleh J.A. Russell pada 1929. Jenama teh paling dikenali di Malaysia."
+  },
+  {
+   "n": "Mister Potato",
+   "a": [
+    "Mr Potato"
+   ],
+   "t": 30,
+   "f": "Kerepek kentang keluaran Mamee dari Malaysia, walaupun namanya kedengaran macam brand luar negara."
+  },
+  {
+   "n": "Adabi",
+   "a": [],
+   "t": 30,
+   "f": "Jenama rempah dan perencah Malaysia. Serbuk kari Adabi ada dalam banyak dapur Melayu."
+  },
+  {
+   "n": "Eco-Shop",
+   "a": [
+    "Eco Shop",
+    "Ecoshop"
+   ],
+   "t": 30,
+   "f": "Rangkaian kedai Malaysia yang terkenal kerana semua barang dijual pada harga yang sama."
+  },
+  {
+   "n": "Jakel",
+   "a": [],
+   "t": 30,
+   "f": "Kedai kain dan pakaian Malaysia yang sinonim dengan musim membeli baju raya."
+  },
+  {
+   "n": "Naelofar",
+   "a": [
+    "Naelofar Hijab"
+   ],
+   "t": 30,
+   "f": "Jenama tudung yang diasaskan oleh pelakon dan pengacara Neelofa."
+  },
+  {
+   "n": "Khind",
+   "a": [],
+   "t": 30,
+   "f": "Jenama peralatan elektrik Malaysia yang terkenal dengan kipas dan perkakas dapur."
+  },
+  {
+   "n": "Hup Seng",
+   "a": [
+    "Hup Seng Cream Crackers"
+   ],
+   "t": 60,
+   "f": "Biskut krim kraker Malaysia dalam bungkusan ikonik. Ramai makan cicah dengan kopi atau Milo panas."
+  },
+  {
+   "n": "Massimo",
+   "a": [],
+   "t": 60,
+   "f": "Jenama roti Malaysia keluaran Silverbird. Namanya bunyi Itali, tapi rotinya dibuat di Malaysia."
+  },
+  {
+   "n": "Bonia",
+   "a": [],
+   "t": 60,
+   "f": "Jenama beg dan kulit Malaysia yang ramai sangka dari Itali kerana namanya."
+  },
+  {
+   "n": "Vincci",
+   "a": [],
+   "t": 60,
+   "f": "Jenama kasut dan beg wanita di bawah kumpulan Padini."
+  },
+  {
+   "n": "Pensonic",
+   "a": [],
+   "t": 60,
+   "f": "Jenama peralatan elektrik rumah dari Pulau Pinang."
+  },
+  {
+   "n": "Royal Selangor",
+   "a": [],
+   "t": 60,
+   "f": "Pembuat barangan piuter (pewter) yang bermula di Kuala Lumpur pada 1885, zaman lombong bijih timah."
+  },
+  {
+   "n": "Habib",
+   "a": [
+    "Habib Jewels"
+   ],
+   "t": 60,
+   "f": "Rangkaian kedai barang kemas Malaysia yang terkenal di kalangan pembeli emas."
+  },
+  {
+   "n": "Poh Kong",
+   "a": [],
+   "t": 60,
+   "f": "Rangkaian kedai emas dan barang kemas Malaysia yang tersenarai di Bursa Malaysia."
+  },
+  {
+   "n": "Vitagen",
+   "a": [],
+   "t": 60,
+   "f": "Minuman susu kultur dalam botol kecil yang dihasilkan di Malaysia."
+  },
+  {
+   "n": "dUCk",
+   "a": [
+    "Duck",
+    "dUCk Scarves",
+    "duck group"
+   ],
+   "t": 60,
+   "f": "Jenama tudung dan aksesori premium yang diasaskan oleh Vivy Yusof."
+  },
+  {
+   "n": "Silkygirl",
+   "a": [
+    "Silky Girl"
+   ],
+   "t": 60,
+   "f": "Jenama solekan mampu milik Malaysia yang popular di farmasi dan pasar raya."
+  },
+  {
+   "n": "Faiza",
+   "a": [
+    "Beras Faiza"
+   ],
+   "t": 60,
+   "f": "Jenama beras dan barangan dapur Malaysia."
+  },
+  {
+   "n": "Modenas",
+   "a": [],
+   "t": 60,
+   "f": "Pengeluar motosikal nasional Malaysia, ditubuhkan pada 1995."
+  },
+  {
+   "n": "OGAWA",
+   "a": [
+    "Ogawa"
+   ],
+   "t": 85,
+   "f": "Jenama kerusi urut dari Malaysia, walaupun namanya berbunyi Jepun."
+  },
+  {
+   "n": "Apollo",
+   "a": [
+    "Apollo Layer Cake",
+    "kek Apollo"
+   ],
+   "t": 85,
+   "f": "Jenama kek lapis dan wafer coklat Malaysia. Kek Apollo dalam bungkusan kecil ialah snek klasik waktu rehat sekolah."
+  },
+  {
+   "n": "Super Ring",
+   "a": [
+    "Superring"
+   ],
+   "t": 85,
+   "f": "Snek berbentuk cincin perisa keju keluaran Malaysia. Jari bertukar oren selepas makan."
+  },
+  {
+   "n": "SimplySiti",
+   "a": [
+    "Simply Siti"
+   ],
+   "t": 85,
+   "f": "Jenama kosmetik dan penjagaan kulit milik Datuk Seri Siti Nurhaliza."
+  },
+  {
+   "n": "Brahim's",
+   "a": [
+    "Brahims",
+    "Brahim"
+   ],
+   "t": 85,
+   "f": "Jenama makanan siap Malaysia, seperti kari dan rendang dalam paket yang hanya perlu dipanaskan."
+  },
+  {
+   "n": "Safi",
+   "a": [],
+   "t": 85,
+   "f": "Jenama penjagaan diri halal yang bermula di Malaysia."
+  },
+  {
+   "n": "Lingham's",
+   "a": [
+    "Linghams",
+    "Lingham"
+   ],
+   "t": 85,
+   "f": "Sos cili dari Pulau Pinang yang sudah wujud sejak awal 1900-an dan kini dijual di luar negara."
+  },
+  {
+   "n": "Christy Ng",
+   "a": [
+    "ChristyNg"
+   ],
+   "t": 100,
+   "f": "Jenama kasut dan beg wanita yang bermula sebagai bisnes dalam talian."
+  }
+ ]
 }

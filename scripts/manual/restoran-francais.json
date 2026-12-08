@@ -1,32 +1,222 @@
 {
-  "id": "restoran-francais",
-  "q": "Namakan satu rangkaian kedai makan yang asal dari Malaysia",
-  "strip": ["restoran", "restaurant", "kedai", "the", "shop", "cafe", "kafe", "malaysia"],
-  "answers": [
-    {"n": "Marrybrown", "a": ["Marry Brown"], "t": 10, "f": "Bermula di Johor Bahru pada 1981 oleh Lawrence Liew dan Nancy Chan. Dikatakan francais F&B pertama Malaysia, kini ada di luar negara."},
-    {"n": "Secret Recipe", "a": [], "t": 10, "f": "Kafe dan kedai kek Malaysia yang ditubuhkan pada 1997. Kek keju dan kek coklatnya jadi pilihan untuk sambutan hari jadi."},
-    {"n": "OldTown White Coffee", "a": ["OldTown", "Old Town"], "t": 10, "f": "Bermula di Ipoh yang terkenal dengan kopi putih. Kopi segeranya juga dijual dalam paket."},
-    {"n": "PappaRich", "a": ["Pappa Rich", "Papparich"], "t": 30, "f": "Kopitiam moden Malaysia yang ditubuhkan pada 2005, kini ada cawangan di luar negara termasuk Australia."},
-    {"n": "The Chicken Rice Shop", "a": ["Chicken Rice Shop", "TCRS"], "t": 30, "f": "Rangkaian nasi ayam yang diasaskan pada 2000 oleh pasangan ibu dan anak perempuan."},
-    {"n": "Sushi King", "a": [], "t": 30, "f": "Rangkaian sushi tali sawat (conveyor belt) Malaysia. Antara tempat pertama ramai rakyat Malaysia cuba sushi."},
-    {"n": "Pelita Nasi Kandar", "a": ["Pelita"], "t": 30, "f": "Rangkaian restoran nasi kandar 24 jam yang biasanya penuh walaupun lewat malam."},
-    {"n": "Ramly Burger", "a": ["Ramly", "burger Ramly"], "t": 30, "f": "Burger tepi jalan menggunakan daging Ramly, biasanya dibalut telur. Simbol makan malam rakyat Malaysia."},
-    {"n": "The Manhattan Fish Market", "a": ["Manhattan Fish Market", "Manhattan", "MFM"], "t": 30, "f": "Nama berbunyi New York tapi asalnya Malaysia. Cawangan pertamanya dibuka di Mid Valley Megamall."},
-    {"n": "Kayu Nasi Kandar", "a": ["Kayu"], "t": 60, "f": "Rangkaian nasi kandar yang popular di Lembah Klang."},
-    {"n": "Rotiboy", "a": ["Roti Boy"], "t": 60, "f": "Kedai roti dari Malaysia yang terkenal dengan roti bertopping kopi dan inti mentega."},
-    {"n": "Sate Kajang Haji Samuri", "a": ["Sate Kajang", "Haji Samuri", "Samuri"], "t": 60, "f": "Rangkaian sate dari Kajang, bandar yang terkenal dengan sate sehingga digelar Bandar Sate."},
-    {"n": "Madam Kwan's", "a": ["Madam Kwan", "Madam Kwans"], "t": 60, "f": "Restoran masakan Malaysia di pusat beli-belah yang terkenal dengan nasi lemak dan nasi bojari."},
-    {"n": "SugarBun", "a": ["Sugar Bun"], "t": 60, "f": "Rangkaian makanan segera dari Sarawak, popular di Borneo dengan ayam goreng dan nasi."},
-    {"n": "Big Apple Donuts", "a": ["Big Apple", "Big Apple Donuts and Coffee"], "t": 60, "f": "Rangkaian donut dan kopi Malaysia yang terkenal dengan pelbagai perisa donut."},
-    {"n": "Tealive", "a": ["Tea Live"], "t": 60, "f": "Jenama teh bubble milik Loob Holding, lahir pada 2017 selepas Loob berpisah dengan Chatime."},
-    {"n": "myBurgerLab", "a": ["My Burger Lab", "MBL"], "t": 85, "f": "Kedai burger Malaysia yang bermula di Seapark, Petaling Jaya, terkenal dengan roti hitam."},
-    {"n": "Wong Kok Char Chan Teng", "a": ["Wong Kok"], "t": 85, "f": "Rangkaian restoran gaya kafe Hong Kong yang lahir di Malaysia."},
-    {"n": "Bask Bear Coffee", "a": ["Bask Bear"], "t": 85, "f": "Jenama kopi milik Loob Holding, syarikat yang sama di belakang Tealive."},
-    {"n": "ZUS Coffee", "a": ["ZUS"], "t": 85, "f": "Rangkaian kopi terbesar di Malaysia dari segi bilangan cawangan, kini berkembang ke negara jiran."},
-    {"n": "Hailam Kopitiam", "a": ["Hailam"], "t": 85, "f": "Rangkaian kopitiam gaya Hainan di Malaysia yang terkenal dengan roti bakar dan kopi."},
-    {"n": "Inside Scoop", "a": [], "t": 100, "f": "Kedai aiskrim Malaysia yang dikenali dengan perisa tempatan."},
-    {"n": "Pak Li Kopitiam", "a": ["Pak Li"], "t": 100, "f": "Rangkaian kopitiam Malaysia yang menghidangkan sarapan dan masakan Melayu-Cina."},
-    {"n": "Kluang Rail Coffee", "a": ["Kluang Rail", "Kopi Kluang"], "t": 100, "f": "Bermula di stesen keretapi Kluang, Johor. Kopi dan roti bakarnya diminati pengembara kereta api."},
-    {"n": "Gigi Coffee", "a": ["Gigi"], "t": 100, "f": "Rangkaian kopi tempatan Malaysia yang bersaing dengan harga murah."}
-  ]
+ "id": "restoran-francais",
+ "q": "Namakan satu rangkaian kedai makan yang asal dari Malaysia",
+ "strip": [
+  "restoran",
+  "restaurant",
+  "kedai",
+  "the",
+  "shop",
+  "cafe",
+  "kafe",
+  "malaysia"
+ ],
+ "answers": [
+  {
+   "n": "Marrybrown",
+   "a": [
+    "Marry Brown"
+   ],
+   "t": 10,
+   "f": "Bermula di Johor Bahru pada 1981 oleh Lawrence Liew dan Nancy Chan. Dikatakan francais F&B pertama Malaysia, kini ada di luar negara."
+  },
+  {
+   "n": "Secret Recipe",
+   "a": [],
+   "t": 10,
+   "f": "Kafe dan kedai kek Malaysia yang ditubuhkan pada 1997. Kek keju dan kek coklatnya jadi pilihan untuk sambutan hari jadi."
+  },
+  {
+   "n": "ZUS Coffee",
+   "a": [
+    "ZUS"
+   ],
+   "t": 30,
+   "f": "Rangkaian kopi terbesar di Malaysia dari segi bilangan cawangan, kini berkembang ke negara jiran."
+  },
+  {
+   "n": "OldTown White Coffee",
+   "a": [
+    "OldTown",
+    "Old Town"
+   ],
+   "t": 30,
+   "f": "Bermula di Ipoh yang terkenal dengan kopi putih. Kopi segeranya juga dijual dalam paket."
+  },
+  {
+   "n": "PappaRich",
+   "a": [
+    "Pappa Rich",
+    "Papparich"
+   ],
+   "t": 30,
+   "f": "Kopitiam moden Malaysia yang ditubuhkan pada 2005, kini ada cawangan di luar negara termasuk Australia."
+  },
+  {
+   "n": "Ramly Burger",
+   "a": [
+    "Ramly",
+    "burger Ramly"
+   ],
+   "t": 30,
+   "f": "Burger tepi jalan menggunakan daging Ramly, biasanya dibalut telur. Simbol makan malam rakyat Malaysia."
+  },
+  {
+   "n": "Tealive",
+   "a": [
+    "Tea Live"
+   ],
+   "t": 30,
+   "f": "Jenama teh bubble milik Loob Holding, lahir pada 2017 selepas Loob berpisah dengan Chatime."
+  },
+  {
+   "n": "Pelita Nasi Kandar",
+   "a": [
+    "Pelita"
+   ],
+   "t": 30,
+   "f": "Rangkaian restoran nasi kandar 24 jam yang biasanya penuh walaupun lewat malam."
+  },
+  {
+   "n": "Sushi King",
+   "a": [],
+   "t": 30,
+   "f": "Rangkaian sushi tali sawat (conveyor belt) Malaysia. Antara tempat pertama ramai rakyat Malaysia cuba sushi."
+  },
+  {
+   "n": "The Chicken Rice Shop",
+   "a": [
+    "Chicken Rice Shop",
+    "TCRS"
+   ],
+   "t": 30,
+   "f": "Rangkaian nasi ayam yang diasaskan pada 2000 oleh pasangan ibu dan anak perempuan."
+  },
+  {
+   "n": "Kayu Nasi Kandar",
+   "a": [
+    "Kayu"
+   ],
+   "t": 30,
+   "f": "Rangkaian nasi kandar yang popular di Lembah Klang."
+  },
+  {
+   "n": "Gigi Coffee",
+   "a": [
+    "Gigi"
+   ],
+   "t": 30,
+   "f": "Rangkaian kopi tempatan Malaysia yang bersaing dengan harga murah."
+  },
+  {
+   "n": "Bask Bear Coffee",
+   "a": [
+    "Bask Bear"
+   ],
+   "t": 60,
+   "f": "Jenama kopi milik Loob Holding, syarikat yang sama di belakang Tealive."
+  },
+  {
+   "n": "The Manhattan Fish Market",
+   "a": [
+    "Manhattan Fish Market",
+    "Manhattan",
+    "MFM"
+   ],
+   "t": 60,
+   "f": "Nama berbunyi New York tapi asalnya Malaysia. Cawangan pertamanya dibuka di Mid Valley Megamall."
+  },
+  {
+   "n": "Big Apple Donuts",
+   "a": [
+    "Big Apple",
+    "Big Apple Donuts and Coffee"
+   ],
+   "t": 60,
+   "f": "Rangkaian donut dan kopi Malaysia yang terkenal dengan pelbagai perisa donut."
+  },
+  {
+   "n": "Madam Kwan's",
+   "a": [
+    "Madam Kwan",
+    "Madam Kwans"
+   ],
+   "t": 60,
+   "f": "Restoran masakan Malaysia di pusat beli-belah yang terkenal dengan nasi lemak dan nasi bojari."
+  },
+  {
+   "n": "Rotiboy",
+   "a": [
+    "Roti Boy"
+   ],
+   "t": 60,
+   "f": "Kedai roti dari Malaysia yang terkenal dengan roti bertopping kopi dan inti mentega."
+  },
+  {
+   "n": "Sate Kajang Haji Samuri",
+   "a": [
+    "Sate Kajang",
+    "Haji Samuri",
+    "Samuri"
+   ],
+   "t": 60,
+   "f": "Rangkaian sate dari Kajang, bandar yang terkenal dengan sate sehingga digelar Bandar Sate."
+  },
+  {
+   "n": "myBurgerLab",
+   "a": [
+    "My Burger Lab",
+    "MBL"
+   ],
+   "t": 60,
+   "f": "Kedai burger Malaysia yang bermula di Seapark, Petaling Jaya, terkenal dengan roti hitam."
+  },
+  {
+   "n": "Hailam Kopitiam",
+   "a": [
+    "Hailam"
+   ],
+   "t": 60,
+   "f": "Rangkaian kopitiam gaya Hainan di Malaysia yang terkenal dengan roti bakar dan kopi."
+  },
+  {
+   "n": "Pak Li Kopitiam",
+   "a": [
+    "Pak Li"
+   ],
+   "t": 85,
+   "f": "Rangkaian kopitiam Malaysia yang menghidangkan sarapan dan masakan Melayu-Cina."
+  },
+  {
+   "n": "Wong Kok Char Chan Teng",
+   "a": [
+    "Wong Kok"
+   ],
+   "t": 85,
+   "f": "Rangkaian restoran gaya kafe Hong Kong yang lahir di Malaysia."
+  },
+  {
+   "n": "SugarBun",
+   "a": [
+    "Sugar Bun"
+   ],
+   "t": 85,
+   "f": "Rangkaian makanan segera dari Sarawak, popular di Borneo dengan ayam goreng dan nasi."
+  },
+  {
+   "n": "Inside Scoop",
+   "a": [],
+   "t": 85,
+   "f": "Kedai aiskrim Malaysia yang dikenali dengan perisa tempatan."
+  },
+  {
+   "n": "Kluang Rail Coffee",
+   "a": [
+    "Kluang Rail",
+    "Kopi Kluang"
+   ],
+   "t": 100,
+   "f": "Bermula di stesen keretapi Kluang, Johor. Kopi dan roti bakarnya diminati pengembara kereta api."
+  }
+ ]
 }

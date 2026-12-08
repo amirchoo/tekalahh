@@ -19,7 +19,7 @@
   {
    "id": "bank",
    "q": "Namakan satu bank di Malaysia",
-   "count": 28
+   "count": 30
   },
   {
    "id": "bas",
@@ -34,7 +34,7 @@
   {
    "id": "brand",
    "q": "Namakan satu brand yang asal dari Malaysia",
-   "count": 41
+   "count": 44
   },
   {
    "id": "daerah-sabah",
@@ -44,17 +44,17 @@
   {
    "id": "daerah-sarawak",
    "q": "Namakan satu daerah di Sarawak",
-   "count": 42
+   "count": 43
   },
   {
    "id": "daerah",
    "q": "Namakan satu daerah di Malaysia",
-   "count": 159
+   "count": 158
   },
   {
    "id": "drama",
    "q": "Namakan satu drama TV Melayu",
-   "count": 98
+   "count": 49
   },
   {
    "id": "gunung-sabah",
@@ -64,32 +64,32 @@
   {
    "id": "gunung-sarawak",
    "q": "Namakan satu gunung atau bukit di Sarawak",
-   "count": 18
+   "count": 21
   },
   {
    "id": "gunung",
    "q": "Namakan satu gunung atau bukit di Malaysia",
-   "count": 71
+   "count": 84
   },
   {
    "id": "hantu",
    "q": "Namakan satu hantu atau makhluk mistik Melayu",
-   "count": 28
+   "count": 31
   },
   {
    "id": "hospital",
    "q": "Namakan satu hospital di Malaysia",
-   "count": 51
+   "count": 78
   },
   {
    "id": "jambatan-sarawak",
    "q": "Namakan satu jambatan di Sarawak",
-   "count": 15
+   "count": 19
   },
   {
    "id": "jambatan",
    "q": "Namakan satu jambatan di Malaysia",
-   "count": 91
+   "count": 87
   },
   {
    "id": "kartun",
@@ -99,22 +99,22 @@
   {
    "id": "kelabbola",
    "q": "Namakan satu kelab bola sepak Malaysia",
-   "count": 159
+   "count": 145
   },
   {
    "id": "kereta",
    "q": "Namakan satu model kereta Proton atau Perodua",
-   "count": 42
+   "count": 37
   },
   {
    "id": "kuih",
    "q": "Namakan satu kuih",
-   "count": 115
+   "count": 124
   },
   {
    "id": "lebuhraya",
    "q": "Namakan satu lebuhraya di Malaysia",
-   "count": 102
+   "count": 78
   },
   {
    "id": "mall-kuala-lumpur",
@@ -127,6 +127,16 @@
    "count": 17
   },
   {
+   "id": "mall-sabah",
+   "q": "Namakan satu shopping mall di Sabah",
+   "count": 16
+  },
+  {
+   "id": "mall-sarawak",
+   "q": "Namakan satu shopping mall di Sarawak",
+   "count": 21
+  },
+  {
    "id": "mall-selangor",
    "q": "Namakan satu shopping mall di Selangor",
    "count": 19
@@ -134,7 +144,7 @@
   {
    "id": "mall",
    "q": "Namakan satu shopping mall di Malaysia",
-   "count": 98
+   "count": 125
   },
   {
    "id": "manis",
@@ -169,7 +179,7 @@
   {
    "id": "masjid",
    "q": "Namakan satu masjid di Malaysia",
-   "count": 93
+   "count": 98
   },
   {
    "id": "mee",
@@ -189,7 +199,7 @@
   {
    "id": "pantai",
    "q": "Namakan satu pantai di Malaysia",
-   "count": 18
+   "count": 39
   },
   {
    "id": "pelawak",
@@ -372,16 +382,6 @@
    "id": "jambatan-putrajaya",
    "q": "Namakan satu jambatan di Putrajaya",
    "count": 9
-  },
-  {
-   "id": "mall-sabah",
-   "q": "Namakan satu shopping mall di Sabah",
-   "count": 10
-  },
-  {
-   "id": "mall-sarawak",
-   "q": "Namakan satu shopping mall di Sarawak",
-   "count": 11
   },
   {
    "id": "masjid-johor-bahru",

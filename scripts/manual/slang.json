@@ -21,30 +21,6 @@
    "f": "Partikel paling Malaysia. Diletak di hujung ayat untuk menekankan, melembutkan atau menunjukkan geram."
   },
   {
-   "n": "Alamak",
-   "a": [],
-   "t": 10,
-   "f": "Seruan bila terkejut atau tersilap, macam 'oh no'."
-  },
-  {
-   "n": "Gila",
-   "a": [
-    "gile",
-    "gilaa"
-   ],
-   "t": 10,
-   "f": "Selain bermaksud tak siuman, digunakan untuk 'sangat': 'sedap gila', 'penat gila'."
-  },
-  {
-   "n": "Best",
-   "a": [
-    "bes",
-    "best gila"
-   ],
-   "t": 10,
-   "f": "Dipinjam dari bahasa Inggeris tapi digunakan sebagai 'seronok' atau 'bagus'."
-  },
-  {
    "n": "Tapau",
    "a": [
     "tapao",
@@ -54,13 +30,28 @@
    "f": "Bawa balik makanan. Berasal dari perkataan Kantonis untuk 'bungkus'."
   },
   {
-   "n": "Boleh",
+   "n": "Alamak",
+   "a": [],
+   "t": 30,
+   "f": "Seruan bila terkejut atau tersilap, macam 'oh no'."
+  },
+  {
+   "n": "Jom",
    "a": [
-    "boleh lah",
-    "can lah"
+    "jum",
+    "jomm"
    ],
    "t": 30,
-   "f": "'Malaysia Boleh!' jadi slogan semangat negara sejak 1990-an."
+   "f": "Ajakan 'mari'. Antara slang yang paling dikenali pelancong."
+  },
+  {
+   "n": "Best",
+   "a": [
+    "bes",
+    "best gila"
+   ],
+   "t": 30,
+   "f": "Dipinjam dari bahasa Inggeris tapi digunakan sebagai 'seronok' atau 'bagus'."
   },
   {
    "n": "Syok",
@@ -72,18 +63,21 @@
    "f": "Seronok atau nikmat. Juga 'syok sendiri', iaitu perasan sendiri."
   },
   {
+   "n": "Gila",
+   "a": [
+    "gile",
+    "gilaa"
+   ],
+   "t": 30,
+   "f": "Selain bermaksud tak siuman, digunakan untuk 'sangat': 'sedap gila', 'penat gila'."
+  },
+  {
    "n": "Kantoi",
    "a": [
     "kantoi"
    ],
    "t": 30,
    "f": "Tertangkap buat salah, contohnya kantoi ponteng kelas."
-  },
-  {
-   "n": "Ponteng",
-   "a": [],
-   "t": 30,
-   "f": "Lari dari sekolah, kelas atau kerja tanpa kebenaran."
   },
   {
    "n": "Cun",
@@ -103,39 +97,70 @@
    "f": "Kawan rapat. Dari perkataan Inggeris 'member', tapi maksudnya sudah jadi 'geng'."
   },
   {
-   "n": "Terer",
-   "a": [
-    "terror",
-    "tere"
-   ],
-   "t": 30,
-   "f": "Sangat pandai atau hebat. Asalnya dari perkataan Inggeris 'terror'."
-  },
-  {
-   "n": "Kerek",
+   "n": "Ponteng",
    "a": [],
    "t": 30,
-   "f": "Berlagak atau sombong."
+   "f": "Lari dari sekolah, kelas atau kerja tanpa kebenaran."
+  },
+  {
+   "n": "Mantul",
+   "a": [
+    "mantap betul"
+   ],
+   "t": 30,
+   "f": "Gabungan 'mantap betul'. Slang media sosial yang tersebar dari Indonesia."
   },
   {
    "n": "Poyo",
    "a": [],
-   "t": 60,
+   "t": 30,
    "f": "Perasan bagus atau berlagak tak kena tempat."
-  },
-  {
-   "n": "Skema",
-   "a": [],
-   "t": 60,
-   "f": "Terlalu ikut peraturan atau terlalu formal sampai nampak kaku."
   },
   {
    "n": "Usha",
    "a": [
     "usya"
    ],
-   "t": 60,
+   "t": 30,
    "f": "Tengok, tinjau atau mengurat orang dengan mata."
+  },
+  {
+   "n": "Gostan",
+   "a": [
+    "gostan"
+   ],
+   "t": 30,
+   "f": "Undur kenderaan ke belakang. Dipercayai berasal dari arahan kapal 'go astern'."
+  },
+  {
+   "n": "Boleh",
+   "a": [
+    "boleh lah",
+    "can lah"
+   ],
+   "t": 60,
+   "f": "'Malaysia Boleh!' jadi slogan semangat negara sejak 1990-an."
+  },
+  {
+   "n": "Terer",
+   "a": [
+    "terror",
+    "tere"
+   ],
+   "t": 60,
+   "f": "Sangat pandai atau hebat. Asalnya dari perkataan Inggeris 'terror'."
+  },
+  {
+   "n": "Kerek",
+   "a": [],
+   "t": 60,
+   "f": "Berlagak atau sombong."
+  },
+  {
+   "n": "Skema",
+   "a": [],
+   "t": 60,
+   "f": "Terlalu ikut peraturan atau terlalu formal sampai nampak kaku."
   },
   {
    "n": "Cilok",
@@ -155,12 +180,26 @@
    "f": "Perasan, contohnya 'bajet hensem'. Dipinjam dari 'budget' tapi maksudnya lain terus."
   },
   {
-   "n": "Gostan",
+   "n": "Mat rempit",
    "a": [
-    "gostan"
+    "rempit"
    ],
    "t": 60,
-   "f": "Undur kenderaan ke belakang. Dipercayai berasal dari arahan kapal 'go astern'."
+   "f": "Penunggang motosikal yang berlumba haram di jalan raya."
+  },
+  {
+   "n": "Atas pagar",
+   "a": [],
+   "t": 60,
+   "f": "Tak memihak mana-mana. Selalu dalam konteks politik atau gaduh kawan."
+  },
+  {
+   "n": "Kencing",
+   "a": [
+    "kena kencing"
+   ],
+   "t": 60,
+   "f": "Kena tipu. 'Jangan kencing aku' bermaksud jangan tipu aku."
   },
   {
    "n": "Ngam",
@@ -171,10 +210,30 @@
    "f": "Padan atau ngam-ngam cukup. Berasal dari dialek Cina."
   },
   {
-   "n": "Atas pagar",
+   "n": "Lokek",
    "a": [],
-   "t": 60,
-   "f": "Tak memihak mana-mana. Selalu dalam konteks politik atau gaduh kawan."
+   "t": 85,
+   "f": "Kedekut, tak mahu berkongsi atau belanja."
+  },
+  {
+   "n": "Pekena",
+   "a": [],
+   "t": 85,
+   "f": "Menikmati makanan atau minuman, contohnya 'jom pekena teh tarik'."
+  },
+  {
+   "n": "Kautim",
+   "a": [
+    "kau tim"
+   ],
+   "t": 85,
+   "f": "Selesai atau beres. Berasal dari dialek Kantonis."
+  },
+  {
+   "n": "Meroyan",
+   "a": [],
+   "t": 85,
+   "f": "Asalnya gangguan emosi selepas bersalin. Dalam slang bermaksud mengamuk tak tentu pasal."
   },
   {
    "n": "Mencanak",
@@ -185,69 +244,10 @@
    "f": "Naik dengan sangat cepat, contohnya harga barang yang mencanak."
   },
   {
-   "n": "Kencing",
-   "a": [
-    "kena kencing"
-   ],
-   "t": 85,
-   "f": "Kena tipu. 'Jangan kencing aku' bermaksud jangan tipu aku."
-  },
-  {
-   "n": "Pekena",
-   "a": [],
-   "t": 85,
-   "f": "Menikmati makanan atau minuman, contohnya 'jom pekena teh tarik'."
-  },
-  {
-   "n": "Mantul",
-   "a": [
-    "mantap betul"
-   ],
-   "t": 85,
-   "f": "Gabungan 'mantap betul'. Slang media sosial yang tersebar dari Indonesia."
-  },
-  {
-   "n": "Mat rempit",
-   "a": [
-    "rempit"
-   ],
-   "t": 85,
-   "f": "Penunggang motosikal yang berlumba haram di jalan raya."
-  },
-  {
-   "n": "Jom",
-   "a": [
-    "jum",
-    "jomm"
-   ],
-   "t": 85,
-   "f": "Ajakan 'mari'. Antara slang yang paling dikenali pelancong."
-  },
-  {
    "n": "Haprak",
    "a": [],
    "t": 100,
    "f": "Tak berguna atau teruk. Selalu keluar bila geram."
-  },
-  {
-   "n": "Kautim",
-   "a": [
-    "kau tim"
-   ],
-   "t": 100,
-   "f": "Selesai atau beres. Berasal dari dialek Kantonis."
-  },
-  {
-   "n": "Lokek",
-   "a": [],
-   "t": 100,
-   "f": "Kedekut, tak mahu berkongsi atau belanja."
-  },
-  {
-   "n": "Meroyan",
-   "a": [],
-   "t": 100,
-   "f": "Asalnya gangguan emosi selepas bersalin. Dalam slang bermaksud mengamuk tak tentu pasal."
   }
  ]
 }

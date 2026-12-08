@@ -29,12 +29,21 @@ from build_data import keyify  # same normalisation as the game
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.path.join(ROOT, "scripts", "base")
 OVERRIDES = os.path.join(ROOT, "scripts", "overrides.json")
+# Hand-checked "most common first" order per prompt (from an outside AI ranking, top part only,
+# verified by Claude). Listed names go first in this order; the rest keep their base order after.
+RANK = os.path.join(ROOT, "scripts", "rank.json")
 OUT = os.path.join(ROOT, "public", "data")
 TIERS = (10, 30, 60, 85, 100)
 # Prompts with fewer answers than this stay out of the daily list: with ~8 answers, "rare"
 # just means "knows the list". Their files are still written (players mid-round keep working)
 # and they come back on their own once fixes push them over the line. Cho's call, 2026-12-08.
 MIN_ANSWERS = 15
+# Tier shape for every prompt (Cho, 2026-12-08): exactly one 100 (the rarest answer), only the
+# 2 most common at 10 (3 when the list has 30+ answers), and the rest split mostly towards
+# Biasa: 45% at 30, 35% at 60, 20% at 85. Rank = current tier, then list order (the builders
+# list most-viewed / most-obvious first), so builder and admin tiers act as rank hints.
+TOP_SMALL, TOP_BIG, TOP_BIG_FROM = 2, 3, 30
+MIDDLE = ((30, 0.45), (60, 0.35), (85, 0.20))
 
 
 def load_overrides():
@@ -44,12 +53,13 @@ def load_overrides():
         return json.load(f)
 
 
-def apply(data, ov):
+def apply(data, ov, ranked=()):
     if not ov:
-        return data
+        return dict(data, answers=retier(data["answers"], ranked=ranked))
     strip = set(data.get("strip", []))
     answers = [dict(a, k=list(a["k"])) for a in data["answers"]]
     forced = {}  # key -> answer that must own it
+    pinned = set()  # answers whose tier was set by hand
 
     def keys_for(a, aliases):
         return {keyify(x, strip) for x in [a["n"], *aliases] if x and x.strip()}
@@ -62,6 +72,7 @@ def apply(data, ov):
             a["n"] = e["n"].strip()
         if e.get("t") in TIERS:
             a["t"] = e["t"]
+            pinned.add(a["n"])
         if "f" in e:
             if e["f"]:
                 a["f"] = e["f"].strip()
@@ -84,21 +95,51 @@ def apply(data, ov):
         a["k"] = sorted(keys_for(a, e.get("a") or []))
         answers = [x for x in answers if x["n"] != a["n"]]
         answers.append(a)
+        pinned.add(a["n"])
         for k in a["k"]:
             forced[k] = a
 
     for a in answers:
         a["k"] = [k for k in a["k"] if forced.get(k, a) is a]
     answers = [a for a in answers if a["k"]]
-    answers.sort(key=lambda a: TIERS.index(a["t"]))  # common first, like the builders
+    answers = retier(answers, pinned, ranked)  # also sorts: common first, like the builders
     out = dict(data, answers=answers)
     if ov.get("q"):
         out["q"] = ov["q"].strip()
     return out
 
 
+def retier(answers, pinned=(), ranked=()):
+    """Reassign tiers by rank to the shape above. ranked = names in "most common first" order,
+    placed first. pinned = names whose tier was set by hand: a hand-set 10 goes to the very
+    front, a hand-set 100 becomes the one 100."""
+    pos = {n: i for i, n in enumerate(ranked)}
+    n = len(answers)
+    if not n:
+        return answers
+
+    def key(ia):
+        i, a = ia
+        if a["n"] in pinned and a["t"] == 10:
+            return (0, 0, i)
+        if a["n"] in pinned and a["t"] == 100:
+            return (3, 0, i)
+        if a["n"] in pos:
+            return (1, pos[a["n"]], i)
+        return (2, TIERS.index(a["t"]), i)
+
+    ranked = [a for _, a in sorted(enumerate(answers), key=key)]
+    top = min(TOP_BIG if n >= TOP_BIG_FROM else TOP_SMALL, max(n - 1, 0))
+    mid = n - top - 1 if n > top else 0
+    counts = [round(mid * share) for _, share in MIDDLE[:-1]]
+    counts.append(mid - sum(counts))
+    tiers = [10] * top + [t for (t, _), c in zip(MIDDLE, counts) for _ in range(c)] + [100]
+    return [dict(a, t=t) for a, t in zip(ranked, tiers[-n:] if n < len(tiers) else tiers)]
+
+
 def build_all():
     overrides = load_overrides()
+    ranks = json.load(open(RANK)) if os.path.exists(RANK) else {}
     pdir = os.path.join(OUT, "p")
     os.makedirs(pdir, exist_ok=True)
     ids = [f[:-5] for f in sorted(os.listdir(BASE)) if f.endswith(".json")]  # filename order, as before
@@ -108,7 +149,7 @@ def build_all():
     index, hidden = [], []
     for pid in ids:
         with open(os.path.join(BASE, pid + ".json")) as fh:
-            data = apply(json.load(fh), overrides.get(pid))
+            data = apply(json.load(fh), overrides.get(pid), ranks.get(pid, ()))
         with open(os.path.join(pdir, pid + ".json"), "w") as fh:
             json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
         entry = {"id": pid, "q": data["q"], "count": len(data["answers"])}
@@ -120,7 +161,7 @@ def build_all():
     if unknown:
         print(f"overrides for missing prompts (ignored): {', '.join(unknown)}", file=sys.stderr)
     print(f"public data: {len(index)} prompts in play, {len(hidden)} hidden (<{MIN_ANSWERS} answers), "
-          f"{len(overrides)} with fixes", file=sys.stderr)
+          f"{len(overrides)} with fixes, {len(ranks)} ranked", file=sys.stderr)
 
 
 if __name__ == "__main__":

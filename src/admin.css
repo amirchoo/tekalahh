@@ -271,3 +271,4 @@ textarea.adm-input { resize: vertical; line-height: 1.45; }
 .adm-sug-rejected { margin-top: 18px; }
 .adm-sug-rejected li { grid-template-columns: 150px 1fr 0 !important; }
 .adm-sug-rejected code { color: var(--tx); }
+.adm-hint { margin: 2px 0 6px; font-size: 12px; }

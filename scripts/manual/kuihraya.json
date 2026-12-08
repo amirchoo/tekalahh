@@ -31,7 +31,7 @@
     "samperit",
     "sempret"
    ],
-   "t": 10,
+   "t": 30,
    "f": "Biskut mentega yang dipicit keluar dari acuan, selalunya dihias dengan ceri merah atau hijau."
   },
   {
@@ -39,7 +39,7 @@
    "a": [
     "almond londen"
    ],
-   "t": 10,
+   "t": 30,
    "f": "Biskut berisi kacang badam dan disalut coklat. Walaupun bernama 'London', ia ciptaan tempatan."
   },
   {
@@ -48,16 +48,8 @@
     "cornflake madu",
     "cornflakes"
    ],
-   "t": 10,
-   "f": "Cornflakes digaul dengan madu dan mentega, dibakar dalam cawan kertas kecil."
-  },
-  {
-   "n": "Kuih makmur",
-   "a": [
-    "makmur"
-   ],
    "t": 30,
-   "f": "Biskut lembut berinti kacang yang hancur di mulut, ditabur gula aising."
+   "f": "Cornflakes digaul dengan madu dan mentega, dibakar dalam cawan kertas kecil."
   },
   {
    "n": "Kuih bangkit",
@@ -66,6 +58,14 @@
    ],
    "t": 30,
    "f": "Dibuat dari tepung ubi kayu dan santan. Ia 'bangkit' atau naik ketika dibakar dan cair di mulut."
+  },
+  {
+   "n": "Kuih makmur",
+   "a": [
+    "makmur"
+   ],
+   "t": 30,
+   "f": "Biskut lembut berinti kacang yang hancur di mulut, ditabur gula aising."
   },
   {
    "n": "Kek lapis Sarawak",
@@ -77,6 +77,16 @@
    "f": "Kek berlapis-lapis berwarna dengan corak rumit. Setiap lapisan dibakar satu per satu."
   },
   {
+   "n": "Chocolate chip",
+   "a": [
+    "coklat cip",
+    "biskut coklat cip",
+    "chocolate chips"
+   ],
+   "t": 30,
+   "f": "Biskut kecil berisi cip coklat. Biasanya diletak dalam cawan kertas dalam balang."
+  },
+  {
    "n": "Kuih loyang",
    "a": [
     "kuih ros",
@@ -85,14 +95,6 @@
    ],
    "t": 30,
    "f": "Kuih rangup berbentuk bunga ros yang dibuat dengan mencelup acuan besi ke dalam adunan lalu digoreng."
-  },
-  {
-   "n": "Rempeyek",
-   "a": [
-    "peyek"
-   ],
-   "t": 30,
-   "f": "Kerepek rangup dari adunan tepung beras dengan kacang atau ikan bilis."
   },
   {
    "n": "Kuih bahulu",
@@ -110,14 +112,20 @@
    "f": "Manisan likat dari santan, gula merah dan tepung pulut. Dikacau berjam-jam dalam kawah besar."
   },
   {
-   "n": "Chocolate chip",
+   "n": "Rempeyek",
    "a": [
-    "coklat cip",
-    "biskut coklat cip",
-    "chocolate chips"
+    "peyek"
    ],
    "t": 30,
-   "f": "Biskut kecil berisi cip coklat. Biasanya diletak dalam cawan kertas dalam balang."
+   "f": "Kerepek rangup dari adunan tepung beras dengan kacang atau ikan bilis."
+  },
+  {
+   "n": "Kuih semprong",
+   "a": [
+    "semprong"
+   ],
+   "t": 60,
+   "f": "Kuih nipis rangup yang digulung seperti semprong pelita. Saudara kuih kapit."
   },
   {
    "n": "Kuih kapit",
@@ -131,28 +139,27 @@
    "f": "Kuih nipis rangup yang dilipat. Dipanggil 'love letter' dalam bahasa Inggeris."
   },
   {
-   "n": "Kuih suji",
-   "a": [
-    "suji"
-   ],
-   "t": 60,
-   "f": "Biskut lembut dari tepung, minyak sapi dan gula yang cair di mulut."
-  },
-  {
-   "n": "Kuih semprong",
-   "a": [
-    "semprong"
-   ],
-   "t": 60,
-   "f": "Kuih nipis rangup yang digulung seperti semprong pelita. Saudara kuih kapit."
-  },
-  {
    "n": "Biskut mazola",
    "a": [
     "mazola"
    ],
    "t": 60,
    "f": "Biskut kacang yang dinamakan sempena minyak jagung jenama Mazola yang digunakan dalam resipinya."
+  },
+  {
+   "n": "Lemang",
+   "a": [],
+   "t": 60,
+   "f": "Pulut dan santan yang dimasak dalam buluh berlapik daun pisang, dibakar di atas bara api."
+  },
+  {
+   "n": "Kuih tat",
+   "a": [
+    "tat",
+    "tart"
+   ],
+   "t": 60,
+   "f": "Nama lain tart. Selain nanas, ada juga yang berinti jem atau kastard."
   },
   {
    "n": "Kuih siput",
@@ -172,19 +179,29 @@
    "f": "Pisang atau ubi yang dihiris nipis dan digoreng rangup. Ada versi pedas dan manis."
   },
   {
-   "n": "Lemang",
-   "a": [],
-   "t": 60,
-   "f": "Pulut dan santan yang dimasak dalam buluh berlapik daun pisang, dibakar di atas bara api."
-  },
-  {
-   "n": "Kuih tat",
+   "n": "Kuih suji",
    "a": [
-    "tat",
-    "tart"
+    "suji"
    ],
    "t": 60,
-   "f": "Nama lain tart. Selain nanas, ada juga yang berinti jem atau kastard."
+   "f": "Biskut lembut dari tepung, minyak sapi dan gula yang cair di mulut."
+  },
+  {
+   "n": "Biskut kacang",
+   "a": [
+    "biskut kacang tanah",
+    "kacang"
+   ],
+   "t": 60,
+   "f": "Biskut kacang tanah yang rapuh dan wangi."
+  },
+  {
+   "n": "Cip ubi pedas",
+   "a": [
+    "kerepek ubi pedas"
+   ],
+   "t": 85,
+   "f": "Kerepek ubi bersalut cili manis pedas. Selalu habis dulu dalam balang."
   },
   {
    "n": "Kuih batang buruk",
@@ -203,23 +220,6 @@
    "f": "Kuih kecil yang dihias seakan-akan bunga durian."
   },
   {
-   "n": "Biskut kacang",
-   "a": [
-    "biskut kacang tanah",
-    "kacang"
-   ],
-   "t": 85,
-   "f": "Biskut kacang tanah yang rapuh dan wangi."
-  },
-  {
-   "n": "Cip ubi pedas",
-   "a": [
-    "kerepek ubi pedas"
-   ],
-   "t": 85,
-   "f": "Kerepek ubi bersalut cili manis pedas. Selalu habis dulu dalam balang."
-  },
-  {
    "n": "Kuih tepung pelita",
    "a": [
     "tepung pelita"
@@ -228,20 +228,20 @@
    "f": "Kuih dua lapis, santan dan pandan, dalam bekas daun pisang."
   },
   {
+   "n": "Kuih bijan",
+   "a": [
+    "bijan"
+   ],
+   "t": 85,
+   "f": "Biskut kecil yang disalut bijan di luar."
+  },
+  {
    "n": "Kuih genggam",
    "a": [
     "genggam"
    ],
    "t": 100,
    "f": "Kuih tradisional yang dibentuk dengan digenggam dalam tangan, sebab itu namanya begitu."
-  },
-  {
-   "n": "Kuih bijan",
-   "a": [
-    "bijan"
-   ],
-   "t": 100,
-   "f": "Biskut kecil yang disalut bijan di luar."
   }
  ]
 }

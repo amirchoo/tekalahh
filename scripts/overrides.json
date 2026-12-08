@@ -1,1 +1,2237 @@
-{}
+{
+  "bank": {
+    "remove": [
+      "Islamic banking in Malaysia",
+      "Islamic Financial Services Act 2013",
+      "Royal Malaysian Police Cooperative Limited",
+      "Takaful Malaysia",
+      "OSK Holdings",
+      "Affin Hwang Capital"
+    ],
+    "add": [
+      {
+        "n": "OCBC Bank",
+        "t": 60,
+        "a": [
+          "OCBC",
+          "OCBC Malaysia",
+          "Oversea-Chinese Banking Corporation"
+        ],
+        "f": "Bank dari Singapura, singkatan Oversea-Chinese Banking Corporation. Antara bank asing paling lama beroperasi di Malaysia."
+      },
+      {
+        "n": "UOB",
+        "t": 60,
+        "a": [
+          "UOB Bank",
+          "UOB Malaysia",
+          "United Overseas Bank"
+        ],
+        "f": "United Overseas Bank, bank dari Singapura. Di sini ia beroperasi sebagai UOB Malaysia."
+      },
+      {
+        "n": "Standard Chartered",
+        "t": 60,
+        "a": [
+          "StanChart",
+          "Standard Chartered Bank",
+          "SCB"
+        ],
+        "f": "Bank British yang membuka cawangan pertamanya di Pulau Pinang pada 1875, menjadikannya antara bank tertua di Malaysia."
+      },
+      {
+        "n": "MBSB Bank",
+        "t": 60,
+        "a": [
+          "MBSB",
+          "Malaysia Building Society"
+        ],
+        "f": "Asalnya Malaysia Building Society, syarikat pinjaman perumahan. Kini bank Islam selepas mengambil alih Asian Finance Bank."
+      },
+      {
+        "n": "GXBank",
+        "t": 60,
+        "a": [
+          "GX Bank",
+          "GX"
+        ],
+        "f": "Bank digital pertama yang beroperasi di Malaysia, dilancarkan pada 2023 oleh konsortium yang diketuai Grab."
+      },
+      {
+        "n": "AEON Bank",
+        "t": 60,
+        "a": [
+          "AEON Bank Islamic"
+        ],
+        "f": "Bank digital Islam pertama di Malaysia, dilancarkan pada 2024 oleh kumpulan AEON."
+      },
+      {
+        "n": "Boost Bank",
+        "t": 60,
+        "a": [
+          "Boost Digital Bank"
+        ],
+        "f": "Bank digital hasil kerjasama Boost (Axiata) dan RHB, dilancarkan pada 2024."
+      },
+      {
+        "n": "Kuwait Finance House",
+        "t": 60,
+        "a": [
+          "KFH",
+          "KFH Malaysia"
+        ],
+        "f": "Bank Islam dari Kuwait. Bank Islam asing pertama yang diberi lesen beroperasi di Malaysia, pada 2005."
+      }
+    ]
+  },
+  "bas": {
+    "edit": {
+      "Konsortium Bas Ekspres Semenanjung": {
+        "a": [
+          "Konsortium Bas Ekspres",
+          "Konsortium"
+        ]
+      }
+    }
+  },
+  "brand": {
+    "add": [
+      {
+        "n": "Secret Recipe",
+        "t": 60,
+        "a": [],
+        "f": "Kafe dan kedai kek Malaysia yang ditubuhkan pada 1997. Kek keju dan kek coklatnya jadi pilihan untuk sambutan hari jadi."
+      },
+      {
+        "n": "OldTown White Coffee",
+        "t": 60,
+        "a": [
+          "OldTown",
+          "Old Town"
+        ],
+        "f": "Bermula di Ipoh yang terkenal dengan kopi putih. Kopi segeranya juga dijual dalam paket."
+      },
+      {
+        "n": "Marrybrown",
+        "t": 60,
+        "a": [
+          "Marry Brown"
+        ],
+        "f": "Bermula di Johor Bahru pada 1981 oleh Lawrence Liew dan Nancy Chan. Dikatakan francais F&B pertama Malaysia, kini ada di luar negara."
+      }
+    ]
+  },
+  "daerah": {
+    "remove": [
+      "Baram District"
+    ]
+  },
+  "daerah-sarawak": {
+    "add": [
+      {
+        "n": "Daerah Gedong",
+        "t": 60,
+        "a": [
+          "Gedong"
+        ],
+        "f": "Daerah di Bahagian Samarahan, Sarawak."
+      },
+      {
+        "n": "Daerah Sebuyau",
+        "t": 60,
+        "a": [
+          "Sebuyau"
+        ],
+        "f": "Pekan di tepi Batang Lupar, Sarawak, kini sebuah daerah sendiri."
+      }
+    ],
+    "edit": {
+      "Daerah Tanjung Manis": {
+        "a": [
+          "Tanjong Manis"
+        ]
+      }
+    },
+    "remove": [
+      "Baram District"
+    ]
+  },
+  "drama": {
+    "remove": [
+      "Muli",
+      "The Beginning",
+      "Falling in Love",
+      "Golden Awards",
+      "The Iron Lady",
+      "Code of Honour",
+      "Kampong Ties",
+      "The Dictator",
+      "Injustice",
+      "Neighbourhood",
+      "The Enchanted",
+      "Love Is All Around",
+      "Romantic Delicacies",
+      "The Descendant",
+      "Destiny in Her Hands",
+      "Forget Me Not",
+      "Break Free",
+      "The Seeds of Life",
+      "Soup of Life",
+      "Friends Forever",
+      "My Kampong Days",
+      "Where the Heart Is",
+      "Mr. Siao's Mandarin Class",
+      "Justice in the City",
+      "Man of the House",
+      "Laws of Attraction",
+      "Welcome Home, My Love",
+      "The Thin Line",
+      "Dark Sunset",
+      "My Destiny",
+      "Addicted to Love",
+      "Fallen Angel",
+      "The Beautiful Scent",
+      "The Quarters",
+      "Lion.Hearts",
+      "Timeless Season",
+      "Tribulations of Life",
+      "Age of Glory",
+      "Age of Glory 2",
+      "The Glittering Days",
+      "Her Many Faces",
+      "Footprints in the Sand",
+      "Summer Brothers",
+      "Mystique Valley",
+      "Glowing Embers",
+      "My Family",
+      "Exclusive",
+      "Time FM",
+      "Sky",
+      "Mining Magnate",
+      "The Superb Matchmakers",
+      "Trio & a Bed",
+      "The Ghost Bride",
+      "Crossings"
+    ],
+    "edit": {
+      "Kerana Karina": {
+        "t": 100
+      }
+    },
+    "add": [
+      {
+        "n": "7 Hari Mencintaiku",
+        "t": 60,
+        "a": [
+          "7 Hari Mencintaiku 2",
+          "7 Hari Mencintaiku 3",
+          "7HM"
+        ],
+        "f": "Drama slot Akasia TV3 lakonan Shukri Yahaya dan Mira Filzah yang meletup pada 2016."
+      },
+      {
+        "n": "Kampung People",
+        "t": 60,
+        "a": [
+          "Kampung People 2"
+        ],
+        "f": "Sitkom Astro tentang gelagat penduduk sebuah kampung."
+      },
+      {
+        "n": "Pi Mai Pi Mai Tang Tu",
+        "t": 60,
+        "a": [
+          "Pi Mai Pi Mai",
+          "Pi Mai Pi Mai Tang Tu 2"
+        ],
+        "f": "Sitkom TV3 yang bermula pada 1980-an dan bertahan lebih sedekad."
+      },
+      {
+        "n": "Adam & Hawa",
+        "t": 60,
+        "a": [
+          "Adam dan Hawa"
+        ],
+        "f": "Drama TV3 2011 adaptasi novel Aisya Sofea, lakonan Aaron Aziz dan Lisa Surihani."
+      },
+      {
+        "n": "Spanar Jaya",
+        "t": 60,
+        "a": [],
+        "f": "Sitkom Melayu berlatarkan sebuah bengkel kereta."
+      }
+    ]
+  },
+  "kartun": {
+    "remove": [
+      "The King of Fighters: Destiny",
+      "Kazoops!",
+      "CJ the DJ",
+      "Michiru",
+      "Time Traveler Luke",
+      "Misi Mustahak"
+    ],
+    "edit": {
+      "Silat Legenda": {
+        "t": 100,
+        "a": [
+          "Silat Lagenda"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Keluang Man",
+        "t": 60,
+        "a": [
+          "Kluang Man",
+          "Keluangman"
+        ],
+        "f": "Siri kartun adiwira Malaysia akhir 1990-an tentang wira bertopeng keluang."
+      },
+      {
+        "n": "Usop Sontorian",
+        "t": 60,
+        "a": [
+          "Usop"
+        ],
+        "f": "Siri animasi TV3 1996, antara siri kartun TV terawal buatan Malaysia."
+      },
+      {
+        "n": "Kampung Boy",
+        "t": 60,
+        "a": [
+          "Kampung Boy Lat",
+          "Budak Kampung"
+        ],
+        "f": "Siri animasi 1997 berdasarkan komik Datuk Lat tentang zaman kanak-kanaknya di kampung."
+      },
+      {
+        "n": "Anak-Anak Sidek",
+        "t": 60,
+        "a": [
+          "Anak Anak Sidek"
+        ],
+        "f": "Siri animasi tentang adik-beradik Sidek, jaguh badminton negara."
+      },
+      {
+        "n": "Hikayat Sang Kancil",
+        "t": 60,
+        "a": [
+          "Sang Kancil",
+          "Sang Kancil dan Monyet"
+        ],
+        "f": "Animasi pendek Filem Negara 1978, dikira filem animasi pertama Malaysia."
+      },
+      {
+        "n": "Rimba Racer",
+        "t": 60,
+        "a": [],
+        "f": "Siri animasi CGI Malaysia 2016 tentang perlumbaan haiwan di hutan."
+      }
+    ]
+  },
+  "hantu": {
+    "remove": [
+      "Hantu Lapar",
+      "Acak"
+    ],
+    "edit": {
+      "Hantu bidai": {
+        "t": 100
+      },
+      "Hantu galah": {
+        "a": [
+          "Hantu Tinggi"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Penanggal",
+        "t": 60,
+        "a": [
+          "Penanggalan",
+          "Hantu Penanggal",
+          "Hantu Tenggek"
+        ],
+        "f": "Hantu wanita yang kepalanya tercabut dari badan lalu terbang pada waktu malam dengan isi perut terburai, mencari darah ibu bersalin."
+      },
+      {
+        "n": "Orang Minyak",
+        "t": 60,
+        "a": [
+          "Hantu Orang Minyak"
+        ],
+        "f": "Lelaki berlumuran minyak hitam yang dikatakan menceroboh rumah pada waktu malam; dipopularkan filem Sumpah Orang Minyak (1958) lakonan P. Ramlee."
+      },
+      {
+        "n": "Mambang",
+        "t": 60,
+        "a": [
+          "Hantu Mambang",
+          "Mambang Kuning",
+          "Mambang Hitam",
+          "Mambang Putih"
+        ],
+        "f": "Makhluk halus penunggu alam seperti laut, tanah dan senja; mambang kuning dikatakan muncul waktu senja."
+      },
+      {
+        "n": "Saka",
+        "t": 60,
+        "a": [
+          "Hantu Saka"
+        ],
+        "f": "Makhluk halus belaan yang diwarisi turun-temurun dalam keluarga, sering dikatakan menjelma sebagai harimau."
+      },
+      {
+        "n": "Sang Kelembai",
+        "t": 85,
+        "a": [
+          "Kelembai"
+        ],
+        "f": "Gergasi wanita dalam cerita rakyat yang menukar apa sahaja yang ditegurnya menjadi batu."
+      }
+    ]
+  },
+  "gunung-sarawak": {
+    "remove": [
+      "Bukit Tudal"
+    ],
+    "add": [
+      {
+        "n": "Gunung Gading",
+        "t": 60,
+        "a": [
+          "Gading"
+        ],
+        "f": "Gunung di Lundu, dalam Taman Negara Gunung Gading yang terkenal dengan bunga Rafflesia."
+      },
+      {
+        "n": "Gunung Penrissen",
+        "t": 60,
+        "a": [
+          "Penrissen",
+          "Penrisen"
+        ],
+        "f": "Gunung di sempadan Sarawak–Kalimantan berhampiran Padawan; pusat peranginan Borneo Highlands terletak di lerengnya."
+      },
+      {
+        "n": "Gunung Jagoi",
+        "t": 60,
+        "a": [
+          "Jagoi",
+          "Bukit Jagoi"
+        ],
+        "f": "Bukit di Bau, kampung asal masyarakat Bidayuh Jagoi."
+      },
+      {
+        "n": "Bukit Lambir",
+        "t": 60,
+        "a": [
+          "Gunung Lambir",
+          "Lambir",
+          "Lambir Hills"
+        ],
+        "f": "Bukit di Miri dalam Taman Negara Bukit Lambir, terkenal dengan air terjun dan hutannya yang sangat kaya spesies."
+      }
+    ]
+  },
+  "gunung": {
+    "remove": [
+      "Tanah Tinggi Cameron",
+      "Bukit Tinggi",
+      "Banjaran Bintang",
+      "Bukit Tudal"
+    ],
+    "edit": {
+      "Permatang Kuartza Genting Klang": {
+        "n": "Bukit Tabur",
+        "a": [
+          "Permatang Kuartza Genting Klang",
+          "Klang Gates"
+        ]
+      },
+      "Gunung Setong": {
+        "a": [
+          "Gunung Stong",
+          "Stong"
+        ]
+      },
+      "Gunung Telapak Buruk": {
+        "a": [
+          "Telapak Burok"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Gunung Gading",
+        "t": 60,
+        "a": [
+          "Gading"
+        ],
+        "f": "Gunung di Lundu, dalam Taman Negara Gunung Gading yang terkenal dengan bunga Rafflesia."
+      },
+      {
+        "n": "Gunung Penrissen",
+        "t": 60,
+        "a": [
+          "Penrissen",
+          "Penrisen"
+        ],
+        "f": "Gunung di sempadan Sarawak–Kalimantan berhampiran Padawan; pusat peranginan Borneo Highlands terletak di lerengnya."
+      },
+      {
+        "n": "Gunung Jagoi",
+        "t": 60,
+        "a": [
+          "Jagoi",
+          "Bukit Jagoi"
+        ],
+        "f": "Bukit di Bau, kampung asal masyarakat Bidayuh Jagoi."
+      },
+      {
+        "n": "Bukit Lambir",
+        "t": 60,
+        "a": [
+          "Gunung Lambir",
+          "Lambir",
+          "Lambir Hills"
+        ],
+        "f": "Bukit di Miri dalam Taman Negara Bukit Lambir, terkenal dengan air terjun dan hutannya yang sangat kaya spesies."
+      },
+      {
+        "n": "Gunung Raya",
+        "t": 60,
+        "a": [
+          "Raya"
+        ],
+        "f": "Puncak tertinggi di Pulau Langkawi."
+      },
+      {
+        "n": "Gunung Machinchang",
+        "t": 60,
+        "a": [
+          "Machinchang",
+          "Mat Chinchang",
+          "Gunung Mat Chinchang"
+        ],
+        "f": "Gunung di Langkawi yang batuannya antara tertua di Malaysia; Langkawi SkyCab naik ke puncaknya."
+      },
+      {
+        "n": "Bukit Kutu",
+        "t": 60,
+        "a": [
+          "Gunung Kutu",
+          "Kutu"
+        ],
+        "f": "Bukit di Kuala Kubu Bharu, Selangor; di puncaknya ada runtuhan rumah rehat zaman British."
+      },
+      {
+        "n": "Gunung Ayam",
+        "t": 60,
+        "a": [
+          "Ayam"
+        ],
+        "f": "Gunung di Kelantan, antara pendakian popular di Pantai Timur."
+      },
+      {
+        "n": "Gunung Berembun",
+        "t": 60,
+        "a": [
+          "Berembun"
+        ],
+        "f": "Gunung di Cameron Highlands, Pahang."
+      },
+      {
+        "n": "Gunung Rajah",
+        "t": 60,
+        "a": [
+          "Rajah"
+        ],
+        "f": "Gunung di Banjaran Titiwangsa, di sempadan Pahang dan Selangor."
+      },
+      {
+        "n": "Gunung Panti",
+        "t": 60,
+        "a": [
+          "Panti"
+        ],
+        "f": "Gunung di Kota Tinggi, Johor, terkenal dalam kalangan pemerhati burung."
+      },
+      {
+        "n": "Gunung Arong",
+        "t": 60,
+        "a": [
+          "Arong"
+        ],
+        "f": "Bukit di Mersing, Johor, yang puncaknya menghadap Laut China Selatan."
+      },
+      {
+        "n": "Gunung Senyum",
+        "t": 60,
+        "a": [
+          "Senyum"
+        ],
+        "f": "Bukit batu kapur di Temerloh, Pahang, yang penuh dengan gua."
+      },
+      {
+        "n": "Gunung Kledang",
+        "t": 60,
+        "a": [
+          "Kledang",
+          "Bukit Kledang"
+        ],
+        "f": "Bukit di Ipoh, Perak, tempat popular untuk mendaki dan paragliding."
+      },
+      {
+        "n": "Gunung Bujang Melaka",
+        "t": 60,
+        "a": [
+          "Bujang Melaka"
+        ],
+        "f": "Gunung di Kampar, Perak."
+      },
+      {
+        "n": "Gunung Inas",
+        "t": 60,
+        "a": [
+          "Inas"
+        ],
+        "f": "Gunung di Kedah."
+      },
+      {
+        "n": "Gunung Tapis",
+        "t": 60,
+        "a": [
+          "Tapis"
+        ],
+        "f": "Gunung di daerah Kuantan, Pahang."
+      }
+    ]
+  },
+  "hospital": {
+    "remove": [
+      "Poliklinik Cheras",
+      "Solace Asia"
+    ],
+    "edit": {
+      "Hospital Besar Kuala Lumpur": {
+        "a": [
+          "HKL",
+          "Hospital KL"
+        ]
+      },
+      "Hospital Queen Elizabeth, Kota Kinabalu": {
+        "a": [
+          "Hospital Queen Elizabeth",
+          "QE",
+          "QEH"
+        ]
+      },
+      "Pusat Perubatan Universiti Malaya": {
+        "a": [
+          "Hospital Universiti Malaya",
+          "PPUM",
+          "UMMC"
+        ]
+      },
+      "Hospital Canselor Tuanku Muhriz UKM": {
+        "a": [
+          "HCTM",
+          "Hospital UKM",
+          "PPUKM",
+          "Hospital Canselor Tuanku Muhriz"
+        ]
+      },
+      "Sultan Abdul Aziz Shah Hospital": {
+        "a": [
+          "HPUPM",
+          "Hospital UPM",
+          "Hospital Pengajar UPM",
+          "Hospital Sultan Abdul Aziz Shah"
+        ]
+      },
+      "Kek Lok Si Charitable Hospital": {
+        "t": 100
+      }
+    },
+    "add": [
+      {
+        "n": "Hospital Selayang",
+        "t": 60,
+        "a": [
+          "Selayang"
+        ],
+        "f": "Hospital kerajaan di Selayang, Selangor, pusat rujukan hepatobiliari negara."
+      },
+      {
+        "n": "Hospital Raja Permaisuri Bainun",
+        "t": 60,
+        "a": [
+          "HRPB",
+          "Hospital Ipoh",
+          "Hospital Besar Ipoh"
+        ],
+        "f": "Hospital besar negeri Perak di Ipoh."
+      },
+      {
+        "n": "Hospital Sultanah Nur Zahirah",
+        "t": 60,
+        "a": [
+          "HSNZ",
+          "Hospital Kuala Terengganu"
+        ],
+        "f": "Hospital besar negeri Terengganu di Kuala Terengganu."
+      },
+      {
+        "n": "Hospital Raja Perempuan Zainab II",
+        "t": 60,
+        "a": [
+          "HRPZ",
+          "HRPZ II",
+          "Hospital Kota Bharu"
+        ],
+        "f": "Hospital besar negeri Kelantan di Kota Bharu."
+      },
+      {
+        "n": "Hospital Sultanah Bahiyah",
+        "t": 60,
+        "a": [
+          "HSB",
+          "Hospital Alor Setar"
+        ],
+        "f": "Hospital besar negeri Kedah di Alor Setar."
+      },
+      {
+        "n": "Hospital Tuanku Fauziah",
+        "t": 60,
+        "a": [
+          "HTF",
+          "Hospital Kangar"
+        ],
+        "f": "Hospital besar negeri Perlis di Kangar."
+      },
+      {
+        "n": "Hospital Ampang",
+        "t": 60,
+        "a": [
+          "Ampang"
+        ],
+        "f": "Hospital kerajaan di Ampang, Selangor, pusat rujukan hematologi negara."
+      },
+      {
+        "n": "Hospital Shah Alam",
+        "t": 60,
+        "a": [
+          "Shah Alam"
+        ],
+        "f": "Hospital kerajaan di Shah Alam, Selangor."
+      },
+      {
+        "n": "Hospital Cyberjaya",
+        "t": 60,
+        "a": [
+          "Cyberjaya"
+        ],
+        "f": "Hospital kerajaan baharu di Cyberjaya, Selangor."
+      },
+      {
+        "n": "Hospital Seberang Jaya",
+        "t": 60,
+        "a": [
+          "Seberang Jaya"
+        ],
+        "f": "Hospital kerajaan di Seberang Perai, Pulau Pinang."
+      },
+      {
+        "n": "Hospital Kepala Batas",
+        "t": 60,
+        "a": [
+          "Kepala Batas"
+        ],
+        "f": "Hospital kerajaan di Kepala Batas, Pulau Pinang."
+      },
+      {
+        "n": "Hospital Kulim",
+        "t": 60,
+        "a": [
+          "Kulim"
+        ],
+        "f": "Hospital kerajaan di Kulim, Kedah."
+      },
+      {
+        "n": "Hospital Sultanah Maliha",
+        "t": 60,
+        "a": [
+          "Hospital Langkawi"
+        ],
+        "f": "Hospital kerajaan utama di Pulau Langkawi."
+      },
+      {
+        "n": "Hospital Labuan",
+        "t": 60,
+        "a": [
+          "Labuan"
+        ],
+        "f": "Hospital kerajaan di Wilayah Persekutuan Labuan."
+      },
+      {
+        "n": "Hospital Tawau",
+        "t": 60,
+        "a": [
+          "Tawau"
+        ],
+        "f": "Hospital kerajaan di Tawau, Sabah."
+      },
+      {
+        "n": "Hospital Keningau",
+        "t": 60,
+        "a": [
+          "Keningau"
+        ],
+        "f": "Hospital kerajaan di Keningau, pedalaman Sabah."
+      },
+      {
+        "n": "Hospital Segamat",
+        "t": 60,
+        "a": [
+          "Segamat"
+        ],
+        "f": "Hospital kerajaan di Segamat, Johor."
+      },
+      {
+        "n": "Hospital Enche' Besar Hajjah Khalsom",
+        "t": 60,
+        "a": [
+          "Hospital Kluang",
+          "Kluang",
+          "HEBHK"
+        ],
+        "f": "Hospital kerajaan di Kluang, Johor."
+      },
+      {
+        "n": "Hospital Universiti Sains Malaysia",
+        "t": 60,
+        "a": [
+          "HUSM",
+          "Hospital USM",
+          "Hospital Kubang Kerian"
+        ],
+        "f": "Hospital pengajar USM di Kubang Kerian, Kelantan."
+      },
+      {
+        "n": "Hospital Al-Sultan Abdullah",
+        "t": 60,
+        "a": [
+          "Hospital UiTM",
+          "HASA",
+          "Hospital UiTM Puncak Alam"
+        ],
+        "f": "Hospital pengajar UiTM di Puncak Alam, Selangor."
+      },
+      {
+        "n": "Prince Court Medical Centre",
+        "t": 60,
+        "a": [
+          "Prince Court",
+          "PCMC"
+        ],
+        "f": "Hospital swasta di Kuala Lumpur, berhampiran KLCC."
+      },
+      {
+        "n": "Sunway Medical Centre",
+        "t": 60,
+        "a": [
+          "Sunway Medical",
+          "Sunway",
+          "Sunway Medical Centre Velocity",
+          "Sunway Velocity"
+        ],
+        "f": "Hospital swasta di Bandar Sunway, Selangor."
+      },
+      {
+        "n": "Subang Jaya Medical Centre",
+        "t": 60,
+        "a": [
+          "SJMC"
+        ],
+        "f": "Hospital swasta di Subang Jaya, Selangor."
+      },
+      {
+        "n": "KPJ Damansara Specialist Hospital",
+        "t": 60,
+        "a": [
+          "KPJ Damansara",
+          "KPJ"
+        ],
+        "f": "Hospital swasta rangkaian KPJ di Petaling Jaya."
+      },
+      {
+        "n": "KPJ Ampang Puteri",
+        "t": 60,
+        "a": [
+          "Ampang Puteri"
+        ],
+        "f": "Hospital swasta rangkaian KPJ di Ampang, Selangor."
+      },
+      {
+        "n": "Thomson Hospital Kota Damansara",
+        "t": 60,
+        "a": [
+          "Thomson Hospital",
+          "Thomson",
+          "Tropicana Medical Centre"
+        ],
+        "f": "Hospital swasta di Kota Damansara, dahulunya Tropicana Medical Centre."
+      },
+      {
+        "n": "Pantai Hospital Kuala Lumpur",
+        "t": 60,
+        "a": [
+          "Pantai Hospital",
+          "Hospital Pantai",
+          "Pantai Bangsar",
+          "Pantai"
+        ],
+        "f": "Hospital swasta di Bangsar, Kuala Lumpur."
+      },
+      {
+        "n": "Beacon Hospital",
+        "t": 60,
+        "a": [
+          "Beacon"
+        ],
+        "f": "Hospital swasta di Petaling Jaya yang khusus dalam rawatan kanser."
+      },
+      {
+        "n": "ParkCity Medical Centre",
+        "t": 60,
+        "a": [
+          "ParkCity",
+          "PMC"
+        ],
+        "f": "Hospital swasta di Desa ParkCity, Kuala Lumpur."
+      }
+    ]
+  },
+  "jambatan-sarawak": {
+    "remove": [
+      "Sungai Sarawak Regulation Scheme"
+    ],
+    "add": [
+      {
+        "n": "Jambatan Batang Rambungan",
+        "t": 60,
+        "a": [
+          "Batang Rambungan",
+          "Batang Rambungan Bridge",
+          "Rambungan"
+        ],
+        "f": "Jambatan merentasi Batang Rambungan berhampiran Santubong, sebahagian jalan pesisir Sarawak."
+      },
+      {
+        "n": "Jambatan Batang Igan",
+        "t": 60,
+        "a": [
+          "Batang Igan",
+          "Batang Igan Bridge",
+          "Igan"
+        ],
+        "f": "Jambatan merentasi Batang Igan, sebahagian jalan pesisir Sarawak."
+      },
+      {
+        "n": "Jambatan Batang Saribas",
+        "t": 60,
+        "a": [
+          "Batang Saribas",
+          "Batang Saribas Bridge",
+          "Saribas"
+        ],
+        "f": "Jambatan merentasi Batang Saribas, sebahagian jalan pesisir Sarawak."
+      },
+      {
+        "n": "Jambatan Batang Paloh",
+        "t": 60,
+        "a": [
+          "Batang Paloh",
+          "Batang Paloh Bridge",
+          "Paloh"
+        ],
+        "f": "Jambatan merentasi Batang Paloh, sebahagian jalan pesisir Sarawak."
+      },
+      {
+        "n": "Jambatan Batang Rajang",
+        "t": 60,
+        "a": [
+          "Batang Rajang",
+          "Batang Rajang Bridge",
+          "Rajang"
+        ],
+        "f": "Jambatan merentasi Batang Rajang, sungai terpanjang di Malaysia, sebahagian jalan pesisir Sarawak."
+      }
+    ]
+  },
+  "jambatan": {
+    "remove": [
+      "Jambatan Melaka-Dumai",
+      "Laluan Ketiga Malaysia–Singapura",
+      "Jambatan Perlis–Langkawi",
+      "Jambatan Labuan–Menumbok",
+      "Laluan Persekutuan Malaysia 76",
+      "Sungai Sarawak Regulation Scheme"
+    ],
+    "edit": {
+      "Sungai Damit RM17 Juta Jambatan Bengkok": {
+        "n": "Jambatan Sungai Damit",
+        "a": [
+          "Sungai Damit",
+          "Jambatan Bengkok"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Jambatan Tamparuli",
+        "t": 60,
+        "a": [
+          "Tamparuli"
+        ],
+        "f": "Jambatan gantung di Tamparuli, Sabah, yang diabadikan dalam lagu popular Jambatan Tamparuli."
+      },
+      {
+        "n": "Jambatan Connaught",
+        "t": 60,
+        "a": [
+          "Connaught"
+        ],
+        "f": "Jambatan merentasi Sungai Klang di Klang, Selangor."
+      }
+    ]
+  },
+  "kelabbola": {
+    "remove": [
+      "Johor Darul Ta'zim F.C.–Negeri Sembilan FC rivalry",
+      "Johor Darul Ta'zim F.C.–Sri Pahang F.C. rivalry",
+      "Brunei",
+      "Singapore FA",
+      "LionsXII",
+      "Melaka F.C. Under-20",
+      "Star City F.C. Under-20",
+      "Negeri Sembilan FC Under-20s and Academy",
+      "Sekolah Sukan Bukit Jalil",
+      "Sekolah Sukan Malaysia Pahang",
+      "Akademi Bola Sepak Negara Mokhtar Dahari",
+      "FAM-MSN Project",
+      "Royal Malaysian Police Football Association",
+      "Malaysian Armed Forces Football Association",
+      "Sabah Football Association",
+      "Persatuan Bola Sepak Negeri Terengganu"
+    ],
+    "edit": {
+      "Petaling Jaya City FC": {
+        "a": [
+          "PJ City",
+          "PJ City FC",
+          "MIFA"
+        ]
+      },
+      "PDRM FC": {
+        "a": [
+          "Polis",
+          "Polis Diraja Malaysia"
+        ]
+      },
+      "Armed Forces F.C.": {
+        "a": [
+          "Tentera",
+          "ATM FC",
+          "Angkatan Tentera Malaysia"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Kelantan Darul Naim F.C.",
+        "t": 60,
+        "a": [
+          "Kelantan Darul Naim",
+          "Kelantan United"
+        ],
+        "f": "Kelab dari Kelantan, dahulunya dikenali sebagai Kelantan United."
+      },
+      {
+        "n": "Johor Darul Ta'zim II F.C.",
+        "t": 60,
+        "a": [
+          "JDT II",
+          "JDT 2",
+          "Johor Darul Ta'zim II"
+        ],
+        "f": "Pasukan simpanan JDT yang bermain di Liga Perdana Malaysia."
+      }
+    ]
+  },
+  "kereta": {
+    "remove": [
+      "Proton Holdings Berhad",
+      "Proton R3",
+      "Proton RESS",
+      "Proton Iriz R5",
+      "Perodua QV-E",
+      "Geely Galaxy Starship 7"
+    ],
+    "edit": {
+      "Daihatsu Rocky": {
+        "n": "Perodua Ativa",
+        "f": "SUV kompak Perodua yang dilancarkan pada 2021, berasaskan Daihatsu Rocky."
+      },
+      "Daihatsu Terios": {
+        "n": "Perodua Aruz",
+        "a": [
+          "Aruz"
+        ],
+        "f": "SUV tujuh tempat duduk Perodua yang dilancarkan pada 2019, berasaskan Daihatsu Terios."
+      },
+      "Suzuki Ertiga": {
+        "n": "Proton Ertiga",
+        "f": "MPV Suzuki yang dijual sebagai Proton Ertiga di Malaysia mulai 2016."
+      },
+      "Geely EX2": {
+        "n": "Proton e.MAS 5",
+        "a": [
+          "e.MAS 5",
+          "eMAS 5"
+        ],
+        "f": "Kereta elektrik jenama e.MAS milik Proton, berasaskan Geely EX2."
+      },
+      "Geely EX5": {
+        "n": "Proton e.MAS 7",
+        "a": [
+          "e.MAS 7",
+          "eMAS 7",
+          "e.MAS"
+        ],
+        "f": "SUV elektrik pertama jenama e.MAS milik Proton, berasaskan Geely EX5."
+      },
+      "Proton Juara": {
+        "t": 100
+      }
+    },
+    "add": [
+      {
+        "n": "Perodua Kembara",
+        "t": 85,
+        "a": [
+          "Kembara",
+          "Perodua Nautica",
+          "Nautica"
+        ],
+        "f": "SUV kecil pertama Perodua (1998), berasaskan Daihatsu Terios; versi akhirnya dinamakan Nautica."
+      }
+    ]
+  },
+  "kuih": {
+    "remove": [
+      "Pau",
+      "Martabak",
+      "Roti jala",
+      "Tapung Pelita",
+      "Lemang",
+      "Ketupat sotong",
+      "Ketupat palas",
+      "Biskut Kulat"
+    ],
+    "edit": {
+      "Kuih cara": {
+        "a": [
+          "Cara Manis",
+          "Kuih Cara Manis"
+        ]
+      },
+      "Kuih lapis": {
+        "a": [
+          "Lapis Nyonya",
+          "Kuih Lapis Nyonya"
+        ]
+      },
+      "Kuih gulung": {
+        "a": [
+          "Kuih Dadar",
+          "Dadar"
+        ]
+      },
+      "Tat nanas": {
+        "a": [
+          "Tart Nenas",
+          "Tart Nanas",
+          "Kuih Tart"
+        ]
+      },
+      "Bebola bijan": {
+        "a": [
+          "Kuih Bom",
+          "Buah Bom"
+        ]
+      },
+      "Kuih koci": {
+        "a": [
+          "Koci Pulut Hitam"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Pulut inti",
+        "t": 60,
+        "a": [
+          "Pulut Inti Kelapa"
+        ],
+        "f": "Pulut kukus bersantan dengan inti kelapa parut bergula melaka di atasnya, dibalut daun pisang berbentuk piramid."
+      },
+      {
+        "n": "Kuih kaswi",
+        "t": 60,
+        "a": [
+          "Kaswi"
+        ],
+        "f": "Kuih kukus kenyal daripada tepung beras dan gula melaka, dimakan dengan kelapa parut."
+      },
+      {
+        "n": "Kole kacang",
+        "t": 60,
+        "a": [
+          "Kuih Kole Kacang"
+        ],
+        "f": "Kuih kacang hijau dimasak dengan santan dan gula lalu dipotong empat segi; popular di Pantai Timur."
+      },
+      {
+        "n": "Ang ku",
+        "t": 60,
+        "a": [
+          "Angku",
+          "Ang Ku Kueh",
+          "Kuih Ku",
+          "Kuih Angku"
+        ],
+        "f": "Kuih Nyonya merah berbentuk kulit penyu, daripada tepung pulut berinti kacang hijau."
+      },
+      {
+        "n": "Abok-abok",
+        "t": 60,
+        "a": [
+          "Kuih Abok-Abok",
+          "Abok Abok Sagu"
+        ],
+        "f": "Kuih sagu dan kelapa parut bergula melaka yang dikukus dalam daun pisang."
+      },
+      {
+        "n": "Dodol",
+        "t": 60,
+        "a": [
+          "Kuih Dodol"
+        ],
+        "f": "Manisan pekat daripada santan, tepung pulut dan gula melaka yang dikacau berjam-jam dalam kawah."
+      },
+      {
+        "n": "Putu mayam",
+        "t": 60,
+        "a": [
+          "Putu Mayang",
+          "Idiyappam"
+        ],
+        "f": "Bihun tepung beras bergulung yang dimakan dengan kelapa parut dan gula."
+      },
+      {
+        "n": "Kuih kapit",
+        "t": 60,
+        "a": [
+          "Kuih Sapit",
+          "Kapit",
+          "Love Letter"
+        ],
+        "f": "Kuih raya rangup berlipat empat yang dibakar dalam acuan besi, juga dipanggil love letter."
+      },
+      {
+        "n": "Semperit",
+        "t": 60,
+        "a": [
+          "Biskut Semperit",
+          "Kuih Semperit"
+        ],
+        "f": "Biskut raya rangup daripada tepung, mentega dan gula, dipicit membentuk bunga."
+      },
+      {
+        "n": "Popia simpul",
+        "t": 60,
+        "a": [
+          "Kuih Popia Simpul"
+        ],
+        "f": "Kuih raya rangup daripada kulit popia yang disimpul lalu digoreng."
+      },
+      {
+        "n": "Kuih celorot",
+        "t": 60,
+        "a": [
+          "Celorot",
+          "Celurut"
+        ],
+        "f": "Kuih Sarawak daripada tepung beras dan gula apong, dikukus dalam gulungan daun nipah."
+      },
+      {
+        "n": "Tebaloi",
+        "t": 60,
+        "a": [
+          "Kuih Tebaloi"
+        ],
+        "f": "Biskut sagu rangup dari Mukah, Sarawak, warisan masyarakat Melanau."
+      },
+      {
+        "n": "Puteri ayu",
+        "t": 60,
+        "a": [
+          "Putri Ayu",
+          "Kuih Puteri Ayu"
+        ],
+        "f": "Kuih kukus pandan berbentuk bunga, bertabur kelapa parut putih di atasnya."
+      },
+      {
+        "n": "Pulut tai tai",
+        "t": 60,
+        "a": [
+          "Pulut Tekan",
+          "Pulut Tai-Tai",
+          "Kuih Pulut Tai Tai"
+        ],
+        "f": "Kuih Nyonya pulut berwarna biru bunga telang, dimakan dengan kaya."
+      },
+      {
+        "n": "Apam balik",
+        "t": 60,
+        "a": [
+          "Kuih Apam Balik",
+          "Terang Bulan",
+          "Martabak Manis"
+        ],
+        "f": "Lempeng tebal bertabur kacang tumbuk, gula dan jagung, dilipat dua."
+      },
+      {
+        "n": "Murukku",
+        "t": 60,
+        "a": [
+          "Muruku",
+          "Murukku Deepavali"
+        ],
+        "f": "Snek rangup India daripada tepung beras dan urad dal berbentuk lingkaran; popular ketika Deepavali."
+      },
+      {
+        "n": "Rempeyek",
+        "t": 60,
+        "a": [
+          "Peyek",
+          "Rempeyek Kacang",
+          "Rempeyek Bilis"
+        ],
+        "f": "Kerepek tepung beras rangup berisi kacang atau ikan bilis."
+      }
+    ]
+  },
+  "lebuhraya": {
+    "remove": [
+      "Tambak Johor",
+      "Jambatan Sultan Abdul Halim Muadzam Shah",
+      "Jambatan Pulau Pinang",
+      "Jalan Klang Lama",
+      "Laluan Persekutuan Malaysia 5",
+      "Malaysia Federal Route 35",
+      "Laluan Persekutuan Malaysia 3213",
+      "Malaysia Federal Route 182",
+      "Malaysia Federal Route 3374",
+      "Malaysia Federal Route 347",
+      "Malaysia Federal Route 342",
+      "Malaysia Federal Route 89",
+      "Laluan Persekutuan Malaysia 281",
+      "Laluan Persekutuan Malaysia 1266",
+      "Jalan Tuanku Abdul Halim",
+      "Jalan Syed Putra",
+      "Jalan Damansara",
+      "Jalan Cheras",
+      "Jalan Bangsar",
+      "Jalan Kempas",
+      "Jalan Jambatan Kota",
+      "Persiaran Raja Muda Musa",
+      "Persiaran PKFZ",
+      "Prolintas",
+      "Penang Undersea Tunnel"
+    ],
+    "edit": {
+      "Lebuhraya Utara–Selatan": {
+        "a": [
+          "NSE",
+          "PLUS",
+          "North-South Expressway",
+          "Lebuhraya PLUS"
+        ]
+      },
+      "Lebuhraya Utara–Selatan Hubungan Tengah": {
+        "a": [
+          "ELITE"
+        ]
+      },
+      "Lebuhraya Pantai Timur": {
+        "a": [
+          "LPT",
+          "LPT1",
+          "LPT2",
+          "East Coast Expressway"
+        ]
+      },
+      "Lebuhraya Kuala Lumpur–Seremban": {
+        "a": [
+          "KL-Seremban",
+          "Lebuhraya KL-Seremban"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Lebuhraya Pan Borneo",
+        "t": 60,
+        "a": [
+          "Pan Borneo",
+          "Pan Borneo Highway",
+          "Lebuhraya Pan-Borneo"
+        ],
+        "f": "Lebuhraya sepanjang Sarawak dan Sabah yang menghubungkan bandar-bandar utama di Borneo."
+      }
+    ]
+  },
+  "mall-sabah": {
+    "remove": [
+      "Jesselton Residences",
+      "Aeropod"
+    ],
+    "edit": {
+      "Imago KK Times Square": {
+        "a": [
+          "Imago",
+          "Imago Mall",
+          "Imago Shopping Mall",
+          "Imago KK"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Karamunsing Complex",
+        "t": 60,
+        "a": [
+          "Kompleks Karamunsing",
+          "Karamunsing"
+        ],
+        "f": "Kompleks beli-belah di Kota Kinabalu yang terkenal dengan kedai gajet dan komputer."
+      },
+      {
+        "n": "Oceanus Waterfront Mall",
+        "t": 60,
+        "a": [
+          "Oceanus"
+        ],
+        "f": "Pusat beli-belah tepi laut di Kota Kinabalu."
+      },
+      {
+        "n": "KK Plaza",
+        "t": 60,
+        "a": [
+          "Kota Kinabalu Plaza"
+        ],
+        "f": "Pusat beli-belah lama di tengah bandar Kota Kinabalu."
+      },
+      {
+        "n": "ITCC Penampang",
+        "t": 60,
+        "a": [
+          "ITCC",
+          "ITCC Mall"
+        ],
+        "f": "Pusat beli-belah di Donggongon, Penampang."
+      },
+      {
+        "n": "City Mall Kota Kinabalu",
+        "t": 60,
+        "a": [
+          "City Mall",
+          "City Mall KK"
+        ],
+        "f": "Pusat beli-belah di Lintas, Kota Kinabalu."
+      },
+      {
+        "n": "Harbour Mall Sandakan",
+        "t": 60,
+        "a": [
+          "Harbour Mall",
+          "Harbour City Mall Sandakan"
+        ],
+        "f": "Pusat beli-belah tepi laut di bandar Sandakan."
+      },
+      {
+        "n": "Megalong Mall",
+        "t": 60,
+        "a": [
+          "Megalong",
+          "Megalong Shopping Mall"
+        ],
+        "f": "Pusat beli-belah di Donggongon, Penampang."
+      },
+      {
+        "n": "Warisan Square",
+        "t": 60,
+        "a": [
+          "Warisan"
+        ],
+        "f": "Pusat beli-belah tepi laut di tengah bandar Kota Kinabalu."
+      }
+    ]
+  },
+  "mall-sarawak": {
+    "edit": {
+      "ÆON Kuching Central Mall": {
+        "a": [
+          "AEON Kuching Central",
+          "AEON Mall Kuching Central",
+          "AEON Kuching",
+          "Aeon Kuching Central Mall"
+        ]
+      },
+      "Tun Jugah Shopping Centre": {
+        "a": [
+          "Tun Jugah",
+          "Tun Jugah Tower"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Vivacity Megamall",
+        "t": 60,
+        "a": [
+          "Vivacity",
+          "Vivacity Kuching"
+        ],
+        "f": "Antara pusat beli-belah terbesar di Kuching, di Jalan Wan Alwi."
+      },
+      {
+        "n": "Plaza Merdeka",
+        "t": 60,
+        "a": [
+          "Plaza Merdeka Kuching"
+        ],
+        "f": "Pusat beli-belah di tengah bandar Kuching, berhampiran Padang Merdeka."
+      },
+      {
+        "n": "Boulevard Shopping Mall",
+        "t": 60,
+        "a": [
+          "Boulevard Kuching",
+          "Boulevard"
+        ],
+        "f": "Pusat beli-belah di Kuching."
+      },
+      {
+        "n": "Green Heights Mall",
+        "t": 60,
+        "a": [
+          "Green Heights"
+        ],
+        "f": "Pusat beli-belah di Kuching."
+      },
+      {
+        "n": "Bintang Megamall",
+        "t": 60,
+        "a": [
+          "Bintang Plaza",
+          "Bintang Miri"
+        ],
+        "f": "Pusat beli-belah di bandar Miri."
+      },
+      {
+        "n": "Imperial Mall Miri",
+        "t": 60,
+        "a": [
+          "Imperial Mall",
+          "Imperial Shopping Complex"
+        ],
+        "f": "Pusat beli-belah di tengah bandar Miri."
+      },
+      {
+        "n": "Permaisuri Imperial City Mall",
+        "t": 60,
+        "a": [
+          "Permaisuri Mall"
+        ],
+        "f": "Pusat beli-belah di Miri."
+      },
+      {
+        "n": "Delta Mall",
+        "t": 60,
+        "a": [
+          "Delta Mall Sibu"
+        ],
+        "f": "Pusat beli-belah di Sibu."
+      },
+      {
+        "n": "Wisma Sanyan",
+        "t": 60,
+        "a": [
+          "Sanyan"
+        ],
+        "f": "Bangunan tertinggi di Sibu, dengan pusat beli-belah di bahagian bawahnya."
+      },
+      {
+        "n": "Parkcity Mall",
+        "t": 60,
+        "a": [
+          "Parkcity Mall Bintulu",
+          "Parkcity Bintulu"
+        ],
+        "f": "Pusat beli-belah di Bintulu."
+      }
+    ]
+  },
+  "mall": {
+    "remove": [
+      "Menara Great Eastern",
+      "City Residence",
+      "Jesselton Residences",
+      "Aeropod",
+      "Mid Valley City",
+      "Capital Square",
+      "Pusat Bandar Bukit Bintang"
+    ],
+    "edit": {
+      "Imago KK Times Square": {
+        "a": [
+          "Imago",
+          "Imago Mall",
+          "Imago Shopping Mall",
+          "Imago KK"
+        ]
+      },
+      "ÆON Kuching Central Mall": {
+        "a": [
+          "AEON Kuching Central",
+          "AEON Mall Kuching Central",
+          "AEON Kuching",
+          "Aeon Kuching Central Mall"
+        ]
+      },
+      "Paradigm Mall, Petaling Jaya": {
+        "a": [
+          "Paradigm Mall",
+          "Paradigm Mall PJ",
+          "Paradigm PJ"
+        ]
+      },
+      "Fahrenheit 88": {
+        "a": [
+          "Fahrenheit88",
+          "Fahrenheit"
+        ]
+      },
+      "Design Village": {
+        "a": [
+          "Design Village Outlet",
+          "Design Village Penang"
+        ]
+      },
+      "Mid Valley Megamall": {
+        "a": [
+          "Mid Valley",
+          "Mid Valley City"
+        ]
+      },
+      "Electra House": {
+        "t": 100
+      }
+    },
+    "add": [
+      {
+        "n": "The Gardens Mall",
+        "t": 60,
+        "a": [
+          "Gardens Mall",
+          "The Gardens"
+        ],
+        "f": "Pusat beli-belah mewah yang bersambung dengan Mid Valley Megamall, Kuala Lumpur."
+      },
+      {
+        "n": "MyTown",
+        "t": 60,
+        "a": [
+          "MyTOWN",
+          "MyTown Shopping Centre",
+          "MyTown Cheras"
+        ],
+        "f": "Pusat beli-belah di Cheras, Kuala Lumpur, bersebelahan IKEA Cheras."
+      },
+      {
+        "n": "Paradigm Mall Johor Bahru",
+        "t": 60,
+        "a": [
+          "Paradigm Mall JB",
+          "Paradigm JB"
+        ],
+        "f": "Pusat beli-belah di Skudai, Johor Bahru."
+      },
+      {
+        "n": "Toppen",
+        "t": 60,
+        "a": [
+          "Toppen Shopping Centre",
+          "Toppen JB"
+        ],
+        "f": "Pusat beli-belah di Tebrau, Johor Bahru, bersebelahan IKEA Tebrau."
+      },
+      {
+        "n": "Sutera Mall",
+        "t": 60,
+        "a": [
+          "Sutera Mall Skudai"
+        ],
+        "f": "Pusat beli-belah di Skudai, Johor Bahru."
+      },
+      {
+        "n": "AEON Mall Tebrau City",
+        "t": 60,
+        "a": [
+          "AEON Tebrau",
+          "AEON Tebrau City"
+        ],
+        "f": "Pusat beli-belah AEON di Tebrau, Johor Bahru."
+      },
+      {
+        "n": "AEON Mall Shah Alam",
+        "t": 60,
+        "a": [
+          "AEON Shah Alam"
+        ],
+        "f": "Pusat beli-belah AEON di Seksyen 13, Shah Alam."
+      },
+      {
+        "n": "AEON Mall Kinta City",
+        "t": 60,
+        "a": [
+          "AEON Kinta City",
+          "Kinta City"
+        ],
+        "f": "Pusat beli-belah AEON di Ipoh, Perak."
+      },
+      {
+        "n": "AEON Mall Seremban 2",
+        "t": 60,
+        "a": [
+          "AEON Seremban 2",
+          "AEON Seremban"
+        ],
+        "f": "Pusat beli-belah AEON di Seremban 2, Negeri Sembilan."
+      },
+      {
+        "n": "AEON Mall Bandaraya Melaka",
+        "t": 60,
+        "a": [
+          "AEON Melaka",
+          "AEON Bandaraya Melaka"
+        ],
+        "f": "Pusat beli-belah AEON di Ayer Keroh, Melaka."
+      },
+      {
+        "n": "Tropicana Gardens Mall",
+        "t": 60,
+        "a": [
+          "Tropicana Gardens"
+        ],
+        "f": "Pusat beli-belah di Kota Damansara, Petaling Jaya."
+      },
+      {
+        "n": "East Coast Mall",
+        "t": 60,
+        "a": [
+          "ECM",
+          "ECM Kuantan"
+        ],
+        "f": "Pusat beli-belah besar di Kuantan, Pahang."
+      },
+      {
+        "n": "Mitsui Outlet Park KLIA",
+        "t": 60,
+        "a": [
+          "Mitsui Outlet Park",
+          "Mitsui Outlet"
+        ],
+        "f": "Pusat beli-belah outlet berhampiran KLIA, Sepang."
+      },
+      {
+        "n": "Genting Highlands Premium Outlets",
+        "t": 60,
+        "a": [
+          "GPO",
+          "GHPO",
+          "Genting Premium Outlets"
+        ],
+        "f": "Pusat beli-belah outlet di Genting Highlands, Pahang."
+      },
+      {
+        "n": "Nu Sentral",
+        "t": 60,
+        "a": [
+          "NU Sentral Mall"
+        ],
+        "f": "Pusat beli-belah yang bersambung dengan stesen KL Sentral."
+      },
+      {
+        "n": "Bangsar Shopping Centre",
+        "t": 60,
+        "a": [
+          "BSC",
+          "Bangsar Shopping Center"
+        ],
+        "f": "Pusat beli-belah di Bukit Bandaraya, Bangsar."
+      },
+      {
+        "n": "Bangsar Village",
+        "t": 60,
+        "a": [
+          "Bangsar Village I",
+          "Bangsar Village II"
+        ],
+        "f": "Pusat beli-belah di Bangsar Baru, Kuala Lumpur."
+      },
+      {
+        "n": "Starling Mall",
+        "t": 60,
+        "a": [
+          "The Starling"
+        ],
+        "f": "Pusat beli-belah di Damansara Uptown, Petaling Jaya."
+      },
+      {
+        "n": "Alamanda Putrajaya",
+        "t": 60,
+        "a": [
+          "Alamanda"
+        ],
+        "f": "Pusat beli-belah utama di Putrajaya."
+      },
+      {
+        "n": "KL East Mall",
+        "t": 60,
+        "a": [
+          "KL East"
+        ],
+        "f": "Pusat beli-belah di timur Kuala Lumpur, berhampiran Taman Melawati."
+      },
+      {
+        "n": "Wangsa Walk Mall",
+        "t": 60,
+        "a": [
+          "Wangsa Walk"
+        ],
+        "f": "Pusat beli-belah di Wangsa Maju, Kuala Lumpur."
+      },
+      {
+        "n": "Avenue K",
+        "t": 60,
+        "a": [
+          "Avenue K KLCC"
+        ],
+        "f": "Pusat beli-belah bertentangan Suria KLCC."
+      },
+      {
+        "n": "Palm Mall",
+        "t": 60,
+        "a": [
+          "Palm Mall Seremban"
+        ],
+        "f": "Pusat beli-belah di Seremban."
+      },
+      {
+        "n": "Terminal 1 Seremban",
+        "t": 60,
+        "a": [
+          "Terminal 1",
+          "Terminal One"
+        ],
+        "f": "Pusat beli-belah dan terminal bas di Seremban."
+      },
+      {
+        "n": "Mesra Mall",
+        "t": 60,
+        "a": [
+          "Mesra Mall Kemaman"
+        ],
+        "f": "Pusat beli-belah di Kemaman, Terengganu."
+      },
+      {
+        "n": "KTCC Mall",
+        "t": 60,
+        "a": [
+          "KTCC"
+        ],
+        "f": "Pusat beli-belah di tepi sungai Kuala Terengganu."
+      },
+      {
+        "n": "Main Place Mall",
+        "t": 60,
+        "a": [
+          "Main Place",
+          "Main Place USJ"
+        ],
+        "f": "Pusat beli-belah di USJ 21, Subang Jaya."
+      },
+      {
+        "n": "Summit USJ",
+        "t": 60,
+        "a": [
+          "The Summit",
+          "Summit Subang"
+        ],
+        "f": "Pusat beli-belah di USJ 1, Subang Jaya."
+      },
+      {
+        "n": "SACC Mall",
+        "t": 60,
+        "a": [
+          "SACC"
+        ],
+        "f": "Pusat beli-belah di Seksyen 14, Shah Alam."
+      },
+      {
+        "n": "Vivacity Megamall",
+        "t": 60,
+        "a": [
+          "Vivacity",
+          "Vivacity Kuching"
+        ],
+        "f": "Antara pusat beli-belah terbesar di Kuching, di Jalan Wan Alwi."
+      },
+      {
+        "n": "Plaza Merdeka",
+        "t": 60,
+        "a": [
+          "Plaza Merdeka Kuching"
+        ],
+        "f": "Pusat beli-belah di tengah bandar Kuching, berhampiran Padang Merdeka."
+      },
+      {
+        "n": "Bintang Megamall",
+        "t": 60,
+        "a": [
+          "Bintang Plaza",
+          "Bintang Miri"
+        ],
+        "f": "Pusat beli-belah di bandar Miri."
+      },
+      {
+        "n": "Imperial Mall Miri",
+        "t": 60,
+        "a": [
+          "Imperial Mall",
+          "Imperial Shopping Complex"
+        ],
+        "f": "Pusat beli-belah di tengah bandar Miri."
+      },
+      {
+        "n": "Karamunsing Complex",
+        "t": 60,
+        "a": [
+          "Kompleks Karamunsing",
+          "Karamunsing"
+        ],
+        "f": "Kompleks beli-belah di Kota Kinabalu yang terkenal dengan kedai gajet dan komputer."
+      }
+    ]
+  },
+  "masjid": {
+    "edit": {
+      "Masjid Tuanku Mizan Zainal Abidin": {
+        "a": [
+          "Masjid Besi",
+          "Iron Mosque"
+        ]
+      },
+      "Masjid Sultan Salahuddin Abdul Aziz Shah": {
+        "a": [
+          "Masjid Biru",
+          "Blue Mosque",
+          "Masjid Shah Alam",
+          "Masjid Negeri Selangor"
+        ]
+      },
+      "Masjid Tengku Tengah Zaharah": {
+        "a": [
+          "Masjid Terapung",
+          "Masjid Terapung Kuala Terengganu"
+        ]
+      },
+      "Masjid Putra": {
+        "a": [
+          "Masjid Merah Jambu",
+          "Pink Mosque"
+        ]
+      },
+      "Masjid Kristal": {
+        "a": [
+          "Crystal Mosque"
+        ]
+      },
+      "Petra Jaya State Mosque": {
+        "a": [
+          "Masjid Negeri Sarawak",
+          "Masjid Jamek Negeri Sarawak"
+        ]
+      },
+      "Albukhary Mosque": {
+        "a": [
+          "Masjid Al-Bukhary",
+          "Masjid Albukhary"
+        ]
+      },
+      "Masjid Negeri": {
+        "n": "Masjid Negeri, Negeri Sembilan",
+        "a": [
+          "Masjid Negeri Sembilan",
+          "Masjid Negeri Seremban"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Masjid India Kuala Lumpur",
+        "t": 60,
+        "a": [
+          "Masjid India",
+          "Masjid India KL"
+        ],
+        "f": "Masjid di Jalan Masjid India, Kuala Lumpur, asalnya dibina oleh pedagang Muslim India."
+      },
+      {
+        "n": "Masjid Jamek Kampung Baru",
+        "t": 60,
+        "a": [
+          "Masjid Kampung Baru",
+          "Masjid Jamek Kampung Bharu"
+        ],
+        "f": "Masjid utama di penempatan Melayu Kampung Baru, Kuala Lumpur."
+      },
+      {
+        "n": "Masjid Muhammadi",
+        "t": 60,
+        "a": [
+          "Masjid Muhammadi Kota Bharu"
+        ],
+        "f": "Masjid negeri Kelantan di Kota Bharu."
+      },
+      {
+        "n": "Masjid Bandaraya Kuching",
+        "t": 60,
+        "a": [
+          "Masjid Lama Negeri Sarawak",
+          "Masjid Bandaraya"
+        ],
+        "f": "Bekas masjid negeri Sarawak di tengah bandar Kuching."
+      },
+      {
+        "n": "Masjid Al-Hana",
+        "t": 60,
+        "a": [
+          "Masjid Al Hana",
+          "Masjid Langkawi"
+        ],
+        "f": "Masjid utama di pekan Kuah, Langkawi."
+      }
+    ]
+  },
+  "pantai": {
+    "add": [
+      {
+        "n": "Pantai Cenang",
+        "t": 60,
+        "a": [
+          "Cenang",
+          "Chenang",
+          "Pantai Chenang"
+        ],
+        "f": "Pantai paling sibuk di Langkawi, penuh dengan kedai, restoran dan aktiviti air."
+      },
+      {
+        "n": "Pantai Port Dickson",
+        "t": 60,
+        "a": [
+          "Port Dickson",
+          "PD",
+          "Pantai PD"
+        ],
+        "f": "Bandar peranginan pantai di Negeri Sembilan, destinasi pantai paling dekat dari Kuala Lumpur."
+      },
+      {
+        "n": "Pantai Cahaya Bulan",
+        "t": 60,
+        "a": [
+          "PCB",
+          "Pantai Cinta Berahi"
+        ],
+        "f": "Pantai di Kota Bharu, Kelantan, dahulunya dikenali sebagai Pantai Cinta Berahi."
+      },
+      {
+        "n": "Pantai Damai",
+        "t": 60,
+        "a": [
+          "Damai",
+          "Damai Beach"
+        ],
+        "f": "Pantai di kaki Gunung Santubong, Kuching, berhampiran Kampung Budaya Sarawak."
+      },
+      {
+        "n": "Pantai Irama",
+        "t": 60,
+        "a": [
+          "Irama"
+        ],
+        "f": "Pantai di Bachok, Kelantan."
+      },
+      {
+        "n": "Teluk Batik",
+        "t": 60,
+        "a": [
+          "Pantai Teluk Batik"
+        ],
+        "f": "Pantai di Lumut, Perak, popular untuk berkelah."
+      },
+      {
+        "n": "Tanjung Rhu",
+        "t": 60,
+        "a": [
+          "Pantai Tanjung Rhu"
+        ],
+        "f": "Pantai di utara Langkawi yang terkenal dengan airnya yang jernih dan barisan pokok rhu."
+      },
+      {
+        "n": "Pasir Bogak",
+        "t": 60,
+        "a": [
+          "Pantai Pasir Bogak"
+        ],
+        "f": "Pantai utama di Pulau Pangkor, Perak."
+      },
+      {
+        "n": "Teluk Nipah",
+        "t": 60,
+        "a": [
+          "Pantai Teluk Nipah"
+        ],
+        "f": "Pantai di sebelah barat Pulau Pangkor, Perak."
+      },
+      {
+        "n": "Batu Buruk",
+        "t": 60,
+        "a": [
+          "Pantai Batu Buruk",
+          "Batu Burok"
+        ],
+        "f": "Pantai di tengah bandar Kuala Terengganu."
+      },
+      {
+        "n": "Teluk Kemang",
+        "t": 60,
+        "a": [
+          "Pantai Teluk Kemang"
+        ],
+        "f": "Antara pantai paling popular di Port Dickson, Negeri Sembilan."
+      },
+      {
+        "n": "Pantai Tengah",
+        "t": 60,
+        "a": [
+          "Tengah"
+        ],
+        "f": "Pantai di Langkawi bersebelahan Pantai Cenang, tetapi lebih tenang."
+      },
+      {
+        "n": "Pantai Kok",
+        "t": 60,
+        "a": [
+          "Kok"
+        ],
+        "f": "Pantai di barat Langkawi, berhampiran Gunung Machinchang."
+      },
+      {
+        "n": "Pantai Pasir Hitam",
+        "t": 60,
+        "a": [
+          "Pasir Hitam",
+          "Black Sand Beach"
+        ],
+        "f": "Pantai di utara Langkawi yang pasirnya berwarna hitam."
+      },
+      {
+        "n": "Pantai Balok",
+        "t": 60,
+        "a": [
+          "Balok"
+        ],
+        "f": "Pantai di utara Kuantan, Pahang."
+      },
+      {
+        "n": "Pantai Penarik",
+        "t": 60,
+        "a": [
+          "Penarik"
+        ],
+        "f": "Pantai panjang di Setiu, Terengganu."
+      },
+      {
+        "n": "Pantai Kemasik",
+        "t": 60,
+        "a": [
+          "Kemasik"
+        ],
+        "f": "Pantai di Kemaman, Terengganu, dengan batu-batu besar di gigi air."
+      },
+      {
+        "n": "Pantai Similajau",
+        "t": 60,
+        "a": [
+          "Similajau"
+        ],
+        "f": "Pantai di Taman Negara Similajau, Bintulu, Sarawak."
+      },
+      {
+        "n": "Tanjung Lobang",
+        "t": 60,
+        "a": [
+          "Pantai Tanjung Lobang"
+        ],
+        "f": "Pantai di Miri, Sarawak."
+      },
+      {
+        "n": "Pantai Minyak Beku",
+        "t": 60,
+        "a": [
+          "Minyak Beku",
+          "Minyak Bekuk"
+        ],
+        "f": "Pantai di Batu Pahat, Johor."
+      },
+      {
+        "n": "Pantai Pasir Tengkorak",
+        "t": 85,
+        "a": [
+          "Pasir Tengkorak",
+          "Pasir Tengkerak"
+        ],
+        "f": "Pantai tersembunyi di utara Langkawi."
+      }
+    ]
+  }
+}

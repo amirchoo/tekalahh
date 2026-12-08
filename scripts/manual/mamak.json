@@ -1,41 +1,301 @@
 {
  "id": "manual-mamak",
  "q": "Namakan satu menu yang boleh order kat kedai mamak",
- "strip": ["ais", "panas", "satu", "set"],
+ "strip": [
+  "ais",
+  "panas",
+  "satu",
+  "set"
+ ],
  "answers": [
-  {"n": "Roti canai", "a": ["roti kosong", "canai"], "t": 10, "f": "Doh dilambung dan dilipat sampai berlapis, dimakan dengan kuah dhal atau kari. Makanan sarapan paling ikonik Malaysia."},
-  {"n": "Teh tarik", "a": ["teh tarik"], "t": 10, "f": "Teh susu yang 'ditarik' dari satu bekas ke bekas lain dari jarak tinggi supaya berbuih dan cepat sejuk."},
-  {"n": "Nasi lemak", "a": [], "t": 10, "f": "Nasi dimasak dengan santan dan daun pandan, dihidang dengan sambal, ikan bilis, kacang, timun dan telur."},
-  {"n": "Maggi goreng", "a": ["maggi goreng mamak", "megi goreng"], "t": 10, "f": "Mi segera Maggi yang digoreng dengan sayur, telur dan perencah. Ciptaan kedai mamak yang kini ada di serata negara."},
-  {"n": "Milo ais", "a": ["milo", "milo ais"], "t": 10, "f": "Minuman coklat malt Milo yang sudah jadi sebahagian identiti minuman rakyat Malaysia."},
-  {"n": "Roti telur", "a": [], "t": 30, "f": "Roti canai yang diisi telur ketika dilipat. Antara order paling biasa selepas roti kosong."},
-  {"n": "Teh O ais limau", "a": ["teh o limau", "teh o ais limau", "tea o ice lemon"], "t": 30, "f": "Teh tanpa susu dengan perahan limau kasturi. Pilihan segar untuk cuaca panas."},
-  {"n": "Mee goreng mamak", "a": ["mi goreng mamak", "mee goreng"], "t": 30, "f": "Mi kuning digoreng dengan kentang, tauhu, sotong dan sos cili pekat. Rasanya manis, masam dan pedas sekali gus."},
-  {"n": "Roti tisu", "a": ["roti tissue"], "t": 30, "f": "Roti canai yang ditebar sangat nipis, dibakar rangup dan dibentuk tinggi seperti kon. Selalunya ditabur gula."},
-  {"n": "Murtabak", "a": ["martabak"], "t": 30, "f": "Roti berlipat yang diisi daging cincang, bawang dan telur. Dimakan dengan kuah kari dan acar bawang."},
-  {"n": "Nasi kandar", "a": [], "t": 30, "f": "Berasal dari Pulau Pinang. Namanya dari cara penjaja dulu 'mengandar' bakul nasi dan kari di atas bahu."},
-  {"n": "Nasi briyani", "a": ["briyani", "biryani", "nasi beriani"], "t": 30, "f": "Nasi berempah dimasak bersama daging atau ayam. Asalnya dari benua kecil India."},
-  {"n": "Tosai", "a": ["thosai", "dosa", "dosai"], "t": 30, "f": "Lempeng nipis dari tepung beras dan kacang dal yang ditapai, dimakan dengan chutney dan sambar."},
-  {"n": "Capati", "a": ["chapati", "chapathi"], "t": 30, "f": "Roti leper dari tepung gandum penuh yang dimasak tanpa minyak. Pilihan 'lebih sihat' di kedai mamak."},
-  {"n": "Nescafe ais", "a": ["nescafe", "neslo"], "t": 30, "f": "Kopi segera Nescafe dengan susu. 'Neslo' pula ialah campuran Nescafe dan Milo."},
-  {"n": "Roti bom", "a": ["roti boom"], "t": 60, "f": "Roti canai kecil yang tebal, manis dan berlapis, selalunya dimakan dengan gula atau susu pekat."},
-  {"n": "Roti planta", "a": [], "t": 60, "f": "Roti canai yang dimasak dengan marjerin Planta dan gula sampai rangup dan manis."},
-  {"n": "Milo dinosaur", "a": ["milo dino"], "t": 60, "f": "Milo ais yang ditabur serbuk Milo bertimbun di atas. 'Milo Godzilla' pula ditambah aiskrim."},
-  {"n": "Sirap bandung", "a": ["bandung", "air bandung"], "t": 60, "f": "Sirap mawar bercampur susu sejat atau susu pekat, warna merah jambu. Biasa juga di majlis kenduri."},
-  {"n": "Roti sardin", "a": ["roti sardine"], "t": 60, "f": "Roti canai berinti sardin, bawang dan cili."},
-  {"n": "Naan", "a": ["nan", "cheese naan", "garlic naan", "naan cheese"], "t": 60, "f": "Roti leper yang dibakar dalam ketuhar tanah liat tandoor. Selalu dimakan dengan ayam tandoori."},
-  {"n": "Ayam tandoori", "a": ["tandoori", "tandoori chicken"], "t": 60, "f": "Ayam diperap dalam yogurt dan rempah, kemudian dibakar dalam ketuhar tandoor. Warna merahnya dari serbuk cili."},
-  {"n": "Teh halia", "a": ["teh halia", "halia"], "t": 60, "f": "Teh susu dengan perahan halia. Orang kata bagus untuk perut dan bila nak demam."},
-  {"n": "Kopi O", "a": ["kopi o", "kopi"], "t": 60, "f": "Kopi hitam bergula tanpa susu. 'O' datang dari perkataan Hokkien untuk 'hitam'."},
-  {"n": "Roti pisang", "a": ["roti banana"], "t": 85, "f": "Roti canai berinti pisang, kadang-kadang ditambah coklat atau susu pekat."},
-  {"n": "Roti kaya", "a": [], "t": 85, "f": "Roti canai atau roti bakar dengan kaya, iaitu jem dari telur, santan dan gula."},
-  {"n": "Maggi sup", "a": ["maggi rebus", "maggi kari", "maggi tomyam"], "t": 85, "f": "Maggi berkuah, dimasak dengan telur dan sayur. Penyelamat waktu tengah malam."},
-  {"n": "Vadai", "a": ["vadai", "wadai", "kuih vadai"], "t": 85, "f": "Kuih goreng berbentuk donat atau leper dari kacang dal, dengan bawang dan cili."},
-  {"n": "Putu mayam", "a": ["putu mayam", "idiyappam"], "t": 85, "f": "Bihun dari tepung beras yang dikukus, dimakan dengan kelapa parut dan gula merah."},
-  {"n": "Horlicks ais", "a": ["horlicks", "horlick"], "t": 85, "f": "Minuman susu malt Horlicks. Ada juga versi 'dinosaur' macam Milo."},
-  {"n": "Sup kambing", "a": ["sup kambing", "sup tulang"], "t": 85, "f": "Sup daging atau tulang kambing yang dimasak lama dengan rempah sup. Dimakan dengan roti."},
-  {"n": "Idli", "a": ["idly"], "t": 100, "f": "Kuih kukus lembut dari beras dan kacang dal yang ditapai. Sarapan tradisional India Selatan."},
-  {"n": "Appam", "a": ["apam", "apom"], "t": 100, "f": "Lempeng nipis bertepi rangup dengan bahagian tengah lembut, dari adunan tepung beras dan santan yang ditapai."},
-  {"n": "Puri", "a": ["poori"], "t": 100, "f": "Roti kecil dari tepung gandum yang digoreng sampai mengembang bulat seperti belon."}
+  {
+   "n": "Roti canai",
+   "a": [
+    "roti kosong",
+    "canai"
+   ],
+   "t": 10,
+   "f": "Doh dilambung dan dilipat sampai berlapis, dimakan dengan kuah dhal atau kari. Makanan sarapan paling ikonik Malaysia."
+  },
+  {
+   "n": "Teh tarik",
+   "a": [
+    "teh tarik"
+   ],
+   "t": 10,
+   "f": "Teh susu yang 'ditarik' dari satu bekas ke bekas lain dari jarak tinggi supaya berbuih dan cepat sejuk."
+  },
+  {
+   "n": "Maggi goreng",
+   "a": [
+    "maggi goreng mamak",
+    "megi goreng"
+   ],
+   "t": 10,
+   "f": "Mi segera Maggi yang digoreng dengan sayur, telur dan perencah. Ciptaan kedai mamak yang kini ada di serata negara."
+  },
+  {
+   "n": "Nasi lemak",
+   "a": [],
+   "t": 30,
+   "f": "Nasi dimasak dengan santan dan daun pandan, dihidang dengan sambal, ikan bilis, kacang, timun dan telur."
+  },
+  {
+   "n": "Milo ais",
+   "a": [
+    "milo",
+    "milo ais"
+   ],
+   "t": 30,
+   "f": "Minuman coklat malt Milo yang sudah jadi sebahagian identiti minuman rakyat Malaysia."
+  },
+  {
+   "n": "Roti telur",
+   "a": [],
+   "t": 30,
+   "f": "Roti canai yang diisi telur ketika dilipat. Antara order paling biasa selepas roti kosong."
+  },
+  {
+   "n": "Mee goreng mamak",
+   "a": [
+    "mi goreng mamak",
+    "mee goreng"
+   ],
+   "t": 30,
+   "f": "Mi kuning digoreng dengan kentang, tauhu, sotong dan sos cili pekat. Rasanya manis, masam dan pedas sekali gus."
+  },
+  {
+   "n": "Nasi kandar",
+   "a": [],
+   "t": 30,
+   "f": "Berasal dari Pulau Pinang. Namanya dari cara penjaja dulu 'mengandar' bakul nasi dan kari di atas bahu."
+  },
+  {
+   "n": "Roti tisu",
+   "a": [
+    "roti tissue"
+   ],
+   "t": 30,
+   "f": "Roti canai yang ditebar sangat nipis, dibakar rangup dan dibentuk tinggi seperti kon. Selalunya ditabur gula."
+  },
+  {
+   "n": "Murtabak",
+   "a": [
+    "martabak"
+   ],
+   "t": 30,
+   "f": "Roti berlipat yang diisi daging cincang, bawang dan telur. Dimakan dengan kuah kari dan acar bawang."
+  },
+  {
+   "n": "Teh O ais limau",
+   "a": [
+    "teh o limau",
+    "teh o ais limau",
+    "tea o ice lemon"
+   ],
+   "t": 30,
+   "f": "Teh tanpa susu dengan perahan limau kasturi. Pilihan segar untuk cuaca panas."
+  },
+  {
+   "n": "Nescafe ais",
+   "a": [
+    "nescafe",
+    "neslo"
+   ],
+   "t": 30,
+   "f": "Kopi segera Nescafe dengan susu. 'Neslo' pula ialah campuran Nescafe dan Milo."
+  },
+  {
+   "n": "Nasi briyani",
+   "a": [
+    "briyani",
+    "biryani",
+    "nasi beriani"
+   ],
+   "t": 30,
+   "f": "Nasi berempah dimasak bersama daging atau ayam. Asalnya dari benua kecil India."
+  },
+  {
+   "n": "Tosai",
+   "a": [
+    "thosai",
+    "dosa",
+    "dosai"
+   ],
+   "t": 30,
+   "f": "Lempeng nipis dari tepung beras dan kacang dal yang ditapai, dimakan dengan chutney dan sambar."
+  },
+  {
+   "n": "Milo dinosaur",
+   "a": [
+    "milo dino"
+   ],
+   "t": 30,
+   "f": "Milo ais yang ditabur serbuk Milo bertimbun di atas. 'Milo Godzilla' pula ditambah aiskrim."
+  },
+  {
+   "n": "Capati",
+   "a": [
+    "chapati",
+    "chapathi"
+   ],
+   "t": 30,
+   "f": "Roti leper dari tepung gandum penuh yang dimasak tanpa minyak. Pilihan 'lebih sihat' di kedai mamak."
+  },
+  {
+   "n": "Roti bom",
+   "a": [
+    "roti boom"
+   ],
+   "t": 30,
+   "f": "Roti canai kecil yang tebal, manis dan berlapis, selalunya dimakan dengan gula atau susu pekat."
+  },
+  {
+   "n": "Roti planta",
+   "a": [],
+   "t": 60,
+   "f": "Roti canai yang dimasak dengan marjerin Planta dan gula sampai rangup dan manis."
+  },
+  {
+   "n": "Sirap bandung",
+   "a": [
+    "bandung",
+    "air bandung"
+   ],
+   "t": 60,
+   "f": "Sirap mawar bercampur susu sejat atau susu pekat, warna merah jambu. Biasa juga di majlis kenduri."
+  },
+  {
+   "n": "Kopi O",
+   "a": [
+    "kopi o",
+    "kopi"
+   ],
+   "t": 60,
+   "f": "Kopi hitam bergula tanpa susu. 'O' datang dari perkataan Hokkien untuk 'hitam'."
+  },
+  {
+   "n": "Naan",
+   "a": [
+    "nan",
+    "cheese naan",
+    "garlic naan",
+    "naan cheese"
+   ],
+   "t": 60,
+   "f": "Roti leper yang dibakar dalam ketuhar tanah liat tandoor. Selalu dimakan dengan ayam tandoori."
+  },
+  {
+   "n": "Ayam tandoori",
+   "a": [
+    "tandoori",
+    "tandoori chicken"
+   ],
+   "t": 60,
+   "f": "Ayam diperap dalam yogurt dan rempah, kemudian dibakar dalam ketuhar tandoor. Warna merahnya dari serbuk cili."
+  },
+  {
+   "n": "Roti sardin",
+   "a": [
+    "roti sardine"
+   ],
+   "t": 60,
+   "f": "Roti canai berinti sardin, bawang dan cili."
+  },
+  {
+   "n": "Teh halia",
+   "a": [
+    "teh halia",
+    "halia"
+   ],
+   "t": 60,
+   "f": "Teh susu dengan perahan halia. Orang kata bagus untuk perut dan bila nak demam."
+  },
+  {
+   "n": "Horlicks ais",
+   "a": [
+    "horlicks",
+    "horlick"
+   ],
+   "t": 60,
+   "f": "Minuman susu malt Horlicks. Ada juga versi 'dinosaur' macam Milo."
+  },
+  {
+   "n": "Maggi sup",
+   "a": [
+    "maggi rebus",
+    "maggi kari",
+    "maggi tomyam"
+   ],
+   "t": 60,
+   "f": "Maggi berkuah, dimasak dengan telur dan sayur. Penyelamat waktu tengah malam."
+  },
+  {
+   "n": "Roti pisang",
+   "a": [
+    "roti banana"
+   ],
+   "t": 60,
+   "f": "Roti canai berinti pisang, kadang-kadang ditambah coklat atau susu pekat."
+  },
+  {
+   "n": "Roti kaya",
+   "a": [],
+   "t": 85,
+   "f": "Roti canai atau roti bakar dengan kaya, iaitu jem dari telur, santan dan gula."
+  },
+  {
+   "n": "Sup kambing",
+   "a": [
+    "sup kambing",
+    "sup tulang"
+   ],
+   "t": 85,
+   "f": "Sup daging atau tulang kambing yang dimasak lama dengan rempah sup. Dimakan dengan roti."
+  },
+  {
+   "n": "Puri",
+   "a": [
+    "poori"
+   ],
+   "t": 85,
+   "f": "Roti kecil dari tepung gandum yang digoreng sampai mengembang bulat seperti belon."
+  },
+  {
+   "n": "Vadai",
+   "a": [
+    "vadai",
+    "wadai",
+    "kuih vadai"
+   ],
+   "t": 85,
+   "f": "Kuih goreng berbentuk donat atau leper dari kacang dal, dengan bawang dan cili."
+  },
+  {
+   "n": "Putu mayam",
+   "a": [
+    "putu mayam",
+    "idiyappam"
+   ],
+   "t": 85,
+   "f": "Bihun dari tepung beras yang dikukus, dimakan dengan kelapa parut dan gula merah."
+  },
+  {
+   "n": "Appam",
+   "a": [
+    "apam",
+    "apom"
+   ],
+   "t": 85,
+   "f": "Lempeng nipis bertepi rangup dengan bahagian tengah lembut, dari adunan tepung beras dan santan yang ditapai."
+  },
+  {
+   "n": "Idli",
+   "a": [
+    "idly"
+   ],
+   "t": 100,
+   "f": "Kuih kukus lembut dari beras dan kacang dal yang ditapai. Sarapan tradisional India Selatan."
+  }
  ]
 }

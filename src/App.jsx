@@ -325,8 +325,8 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
 function Reveal({ mode, prompt, r, onNext, lastOne }) {
   const M = MODES[mode]
   const tier = M.tiers[r.s]
-  const common = prompt.answers.slice(0, 3)
-  const rare = prompt.answers.filter((a) => a.t === 100).slice(0, 3)
+  const common = prompt.answers.filter((a) => a.t === 10).slice(0, 3)
+  const rare = prompt.answers.filter((a) => a.t === 100)
   const best = mode === 'naik' ? rare : common
   const worst = mode === 'naik' ? common : rare
   const btn = useRef(null)
