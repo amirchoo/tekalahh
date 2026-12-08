@@ -27,6 +27,36 @@ Static Vite + React app, no backend yet.
 - Prompts with fewer than 15 answers (`MIN_ANSWERS` in `scripts/overrides.py`) are left out of the daily list but still built; add answers in admin and they come back.
 - Adding or removing whole prompts (including crossing the 15-answer line) reshuffles the future schedule; other answer fixes do not.
 
+## AI review of wrong guesses
+
+Every night the `review-guesses` edge function takes new wrong guesses from `answer_log` and asks Gemini (free tier), one call per prompt (up to 40 guesses each), whether each one is a missing answer, a different spelling of an answer we already have, or wrong. Its suggestions show up in admin under **Cadangan AI**. Nothing goes live unless you click Terima (which writes a normal fix to `overrides.json`) and push.
+
+- Each guess is reviewed only once (`unique (prompt_id, guess)`), and at most `REVIEW_MAX_GUESSES` (default 150) go to Gemini per night. That keeps you inside the free-tier limits, because anyone can log junk guesses.
+- Models are tried in order (`REVIEW_MODELS`, default `gemini-3.8-flash,gemini-3.5-flash-lite,gemini-2.5-flash-lite`). Free-tier Flash models often answer 503 "high demand", and the next one is used instead. The run summary lists any skips under `notes`.
+- Free tier: Google may use the prompts to improve its products. They contain only anonymous guesses and the public answer list.
+- Guesses the AI marks invalid are rejected automatically. The latest 100 are listed at the bottom of the tab in case it got one wrong.
+- The table and its queue are readable only by service_role. Only the function holds the Gemini key, and the function is closed unless the caller sends `REVIEW_SECRET`. Your browser never sees either: the dev server adds the secret.
+
+One-off setup (project `imdvfnbfuwptluvwwvfo`):
+
+1. In the SQL editor, run `supabase/migrations/20261209000000_answer_suggestion.sql`.
+2. Make a secret: `openssl rand -hex 32`.
+3. In the dashboard, go to Edge Functions → Secrets and add `GEMINI_API_KEY` (from aistudio.google.com) and `REVIEW_SECRET`. Optional: `REVIEW_MODELS`, `REVIEW_MAX_GUESSES`.
+4. Deploy from the repo root: `supabase functions deploy review-guesses --project-ref imdvfnbfuwptluvwwvfo --no-verify-jwt`
+5. Add `REVIEW_SECRET=<same secret>` to `.env.local`. It is gitignored. Never give it a `VITE_` prefix, or it would be bundled into the site.
+6. Schedule it. Enable the `pg_cron` and `pg_net` extensions under Database → Extensions, then run this in the SQL editor with your secret pasted in. Keep this SQL out of git.
+
+        select vault.create_secret('<REVIEW_SECRET>', 'review_secret');
+        select cron.schedule('tekalahh-review-guesses', '30 16 * * *',  -- 00:30 MYT
+          $$ select net.http_post(
+               url := 'https://imdvfnbfuwptluvwwvfo.supabase.co/functions/v1/review-guesses',
+               headers := jsonb_build_object('Content-Type', 'application/json',
+                 'x-review-secret', (select decrypted_secret from vault.decrypted_secrets where name = 'review_secret')),
+               body := '{"action":"run"}'::jsonb,
+               timeout_milliseconds := 150000) $$);
+
+7. Test it: `npm run dev`, open /admin → Cadangan AI → Semak sekarang. Run logs are under Edge Functions → review-guesses → Logs. To stop it: `select cron.unschedule('tekalahh-review-guesses');`
+
 ## Game rules in code
 - `src/lib/game.js`: day number (Malaysia time, day 1 = 8 Dec 2026), daily prompt schedule (seeded, all prompts used before repeats), tiers, share text, localStorage.
 - `src/lib/match.js`: typo-tolerant matching. Ties go to the more common answer.

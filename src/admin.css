@@ -253,3 +253,21 @@ textarea.adm-input { resize: vertical; line-height: 1.45; }
   .adm-top { gap: 12px; padding: 0 12px; }
   .adm-top-note { display: none; }
 }
+
+/* AI suggestions */
+.adm-sug-run { margin-left: auto; }
+.adm-sugs { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.adm-sug { background: var(--s1); border: 1px solid var(--bd); border-radius: 10px; padding: 12px 16px; }
+.adm-sug-top { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; margin-bottom: 6px; }
+.adm-sug-top .adm-link { padding: 0 !important; font-size: 13px; text-align: left; }
+.adm-sug-top .adm-link::first-letter { text-transform: uppercase; }
+.adm-sug-main { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 15px; }
+.adm-sug-main .adm-flag { margin-left: 0; }
+.adm-sug-guess { background: var(--bg); border: 1px solid var(--bd); border-radius: 6px; padding: 2px 8px; font-size: 14px; }
+.adm-sug-arrow { color: var(--mu); }
+.adm-sug-fact { margin: 8px 0 0; }
+.adm-sug-reason { margin: 6px 0 10px; font-style: italic; }
+.adm-sug .adm-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.adm-sug-rejected { margin-top: 18px; }
+.adm-sug-rejected li { grid-template-columns: 150px 1fr 0 !important; }
+.adm-sug-rejected code { color: var(--tx); }

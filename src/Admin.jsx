@@ -28,6 +28,14 @@ const hasFact = (a) => !!(a.f || a.e)
 const fixCountOf = (p) =>
   p ? (p.q ? 1 : 0) + Object.keys(p.edit || {}).length + (p.remove || []).length + (p.add || []).length : 0
 
+// where a displayed answer lives in the overrides: an added entry, or an edit keyed by its base name
+function locate(fixes, name) {
+  const ai = (fixes.add || []).findIndex((a) => a.n === name)
+  if (ai !== -1) return { kind: 'add', at: ai }
+  const key = Object.keys(fixes.edit || {}).find((k) => (fixes.edit[k].n || k) === name)
+  return { kind: 'edit', key: key || name }
+}
+
 function stats(d) {
   const dist = TIERS.map((t) => d.answers.filter((a) => a.t === t).length)
   const factless = d.answers.filter((a) => !hasFact(a)).length
@@ -65,8 +73,8 @@ export default function Admin() {
 
   const open = (id) => { setSel(id); setTab('soalan') }
 
-  // Write the whole overrides object, rebuild, reload the prompt on screen.
-  const save = async (next, msg) => {
+  // Write the whole overrides object, rebuild, reload the changed prompt. Resolves true on success.
+  const save = async (next, msg, pid = sel) => {
     setBusy(true)
     try {
       const r = await fetchJSON('/__admin/overrides', {
@@ -77,15 +85,17 @@ export default function Admin() {
       if (!r.ok) throw new Error(r.log)
       const [o, fresh, idx] = await Promise.all([
         fetchJSON('/__admin/overrides', { headers: HEADERS }),
-        fetchJSON(`/data/p/${sel}.json`),
+        fetchJSON(`/data/p/${pid}.json`),
         fetchJSON('/data/index.json'),
       ])
       setOv(o)
       setVisible(idx.prompts.map((p) => p.id))
-      setAll((a) => ({ ...a, [sel]: fresh }))
+      setAll((a) => ({ ...a, [pid]: fresh }))
       say(`✓ ${msg}`)
+      return true
     } catch (e) {
       say(`Gagal simpan: ${e.message}`, true)
+      return false
     } finally {
       setBusy(false)
     }
@@ -112,6 +122,7 @@ export default function Admin() {
           {[
             ['ringkasan', 'Ringkasan'],
             ['soalan', 'Soalan'],
+            ['cadangan', 'Cadangan AI'],
             ['jadual', 'Jadual'],
           ].map(([k, label]) => (
             <button key={k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{label}</button>
@@ -124,6 +135,7 @@ export default function Admin() {
 
       {tab === 'ringkasan' && <Overview all={all} order={order} ov={ov} onOpen={open} />}
       {tab === 'jadual' && <Schedule all={all} order={visible} onOpen={open} />}
+      {tab === 'cadangan' && <Suggestions all={all} ov={ov} busy={busy} save={save} say={say} onOpen={open} />}
       {tab === 'soalan' && (
         <div className="adm-split">
           <Sidebar all={all} order={order} ov={ov} sel={sel} onSel={setSel} />
@@ -324,14 +336,6 @@ function Editor({ prompt, fixes, ov, busy, save }) {
   const tried = tryText.trim() ? findAnswer(tryText, matchIndex) : undefined
   const { n: total, dist, factless } = stats(prompt)
 
-  // where a displayed answer lives in the overrides: an added entry, or an edit keyed by its base name
-  const locate = (name) => {
-    const ai = (fixes.add || []).findIndex((a) => a.n === name)
-    if (ai !== -1) return { kind: 'add', at: ai }
-    const key = Object.keys(fixes.edit || {}).find((k) => (fixes.edit[k].n || k) === name)
-    return { kind: 'edit', key: key || name }
-  }
-
   const commit = (mutate, msg) => {
     const next = clone(ov)
     next[id] = next[id] || {}
@@ -418,7 +422,7 @@ function Editor({ prompt, fixes, ov, busy, save }) {
 
       <ul className="adm-rows">
         {shown.map((a) => {
-          const where = locate(a.n)
+          const where = locate(fixes, a.n)
           const isNew = where.kind === 'add'
           const isEdited = !isNew && !!fixes.edit?.[where.key]
           const isOpen = openRow === a.n
@@ -596,6 +600,197 @@ function FixList({ fixes, busy, commit }) {
         ))}
       </ul>
     </details>
+  )
+}
+
+/* ---------- AI suggestions ---------- */
+
+async function review(body) {
+  const r = await fetch('/__admin/review', {
+    method: 'POST',
+    headers: { ...HEADERS, 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  })
+  const txt = await r.text()
+  if (!r.ok) throw new Error(`${r.status} ${txt.slice(0, 200)}`)
+  return JSON.parse(txt)
+}
+
+const CONF = { high: 'yakin', medium: 'agak yakin', low: 'kurang yakin' }
+
+function Suggestions({ all, ov, busy, save, say, onOpen }) {
+  const [data, setData] = useState(null) // {pending, aiRejected}
+  const [err, setErr] = useState('')
+  const [running, setRunning] = useState(false)
+  const [editing, setEditing] = useState(null) // suggestion id
+
+  const load = useCallback(async () => {
+    try {
+      setData(await review({ action: 'list' }))
+      setErr('')
+    } catch (e) {
+      setErr(e.message)
+    }
+  }, [])
+  useEffect(() => { load() }, [load])
+
+  const indexes = useMemo(() => {
+    const m = {}
+    for (const s of data?.pending || []) if (all[s.prompt_id] && !m[s.prompt_id]) m[s.prompt_id] = buildIndex(all[s.prompt_id])
+    return m
+  }, [data, all])
+
+  const drop = (id) => setData((d) => ({ ...d, pending: d.pending.filter((x) => x.id !== id) }))
+
+  const decide = async (s, status) => {
+    try {
+      await review({ action: 'decide', id: s.id, status })
+      drop(s.id)
+      if (status === 'rejected') say(`Ditolak: ${s.guess}`)
+    } catch (e) {
+      say(`Gagal: ${e.message}`, true)
+    }
+  }
+
+  // Write the fix first, then mark the suggestion. If marking fails it stays pending,
+  // and the "dah diterima" check below catches it next time.
+  const approve = async (s, entry) => {
+    const next = clone(ov)
+    const p = (next[s.prompt_id] = next[s.prompt_id] || {})
+    let msg
+    if (s.verdict === 'alias') {
+      const where = locate(p, s.alias_of)
+      if (where.kind === 'add') p.add[where.at].a = [...new Set([...(p.add[where.at].a || []), s.guess])]
+      else {
+        p.edit = p.edit || {}
+        const e = p.edit[where.key] || {}
+        p.edit[where.key] = { ...e, a: [...new Set([...(e.a || []), s.guess])] }
+      }
+      msg = `Alias “${s.guess}” → ${s.alias_of}`
+    } else {
+      const a = entry.n.toLowerCase() === s.guess ? entry.a : [...new Set([s.guess, ...entry.a])]
+      p.add = [...(p.add || []), { n: entry.n, t: entry.t, a, ...(entry.f ? { f: entry.f } : {}) }]
+      msg = `Ditambah: ${entry.n}`
+    }
+    if (await save(next, msg, s.prompt_id)) {
+      setEditing(null)
+      await decide(s, 'approved')
+    }
+  }
+
+  const runNow = async () => {
+    setRunning(true)
+    try {
+      const r = await review({ action: 'run' })
+      say(`✓ ${r.queued} tekaan dalam queue · ${r.new} baru · ${r.alias} alias · ${r.invalid} ditolak · ${r.input + r.output} token${r.notes?.length ? ` · ${r.notes.length} nota` : ''}`)
+      if (r.notes?.length) console.warn('review notes', r.notes)
+      await load()
+    } catch (e) {
+      say(`Gagal jalan: ${e.message}`, true)
+    } finally {
+      setRunning(false)
+    }
+  }
+
+  if (err) {
+    return (
+      <main className="adm-page">
+        <p className="adm-bad">Tak dapat sambung ke review-guesses: {err}</p>
+        <p className="adm-muted">Perlu REVIEW_SECRET dalam .env.local dan function dah deploy. Lihat bahagian “AI review” dalam README.</p>
+        <button onClick={load}>Cuba lagi</button>
+      </main>
+    )
+  }
+  if (!data) return <main className="adm-page adm-muted">Loading cadangan…</main>
+
+  return (
+    <main className="adm-page">
+      <div className="adm-bar">
+        <span>
+          <b>{data.pending.length}</b> <span className="adm-muted">cadangan menunggu · AI semak tekaan salah setiap malam, anda yang putuskan</span>
+        </span>
+        <button className="adm-sug-run" disabled={running} onClick={runNow} title="Panggil Gemini sekarang">
+          {running ? 'Menyemak…' : 'Semak sekarang'}
+        </button>
+      </div>
+
+      {!data.pending.length && <p className="adm-empty">Tiada cadangan baru. Semakan seterusnya malam ni.</p>}
+
+      <ul className="adm-sugs">
+        {data.pending.map((s) => {
+          const prompt = all[s.prompt_id]
+          const hit = prompt && indexes[s.prompt_id] ? findAnswer(s.guess, indexes[s.prompt_id]) : null
+          return (
+            <li key={s.id} className="adm-sug">
+              <div className="adm-sug-top">
+                <button className="adm-link" onClick={() => onOpen(s.prompt_id)}>{prompt ? prompt.q.replace(/^Namakan satu /, '') : s.prompt_id}</button>
+                <span className="adm-muted">{s.players} pemain · {CONF[s.confidence] || s.confidence}</span>
+              </div>
+              <div className="adm-sug-main">
+                <code className="adm-sug-guess">{s.guess}</code>
+                <span className="adm-sug-arrow">→</span>
+                {s.verdict === 'alias' ? (
+                  <span><span className="adm-flag fix">alias</span> {s.alias_of}</span>
+                ) : (
+                  <span>
+                    <span className="adm-flag warn">jawapan baru</span> <b>{s.name}</b>{' '}
+                    <span className={`adm-tier t${s.tier}`}>{s.tier} {tierName(s.tier)}</span>
+                  </span>
+                )}
+              </div>
+              {s.verdict === 'new' && (s.fact ? <p className="adm-sug-fact">{s.fact}</p> : <p className="adm-muted">Tiada fakta (AI tak cukup yakin)</p>)}
+              <p className="adm-muted adm-sug-reason">{s.reason}</p>
+
+              {!prompt ? (
+                <div className="adm-actions"><span className="adm-muted">Soalan ni tiada lagi.</span><button onClick={() => decide(s, 'rejected')}>Tolak</button></div>
+              ) : hit ? (
+                <div className="adm-actions">
+                  <span className="adm-muted">Dah diterima sebagai <b>{hit.n}</b>.</span>
+                  <button onClick={() => decide(s, 'approved')}>Tandakan selesai</button>
+                </div>
+              ) : editing === s.id ? (
+                <AnswerForm
+                  busy={busy}
+                  title="Semak sebelum tambah"
+                  init={{ n: s.name, t: s.tier, a: '', f: s.fact || '' }}
+                  submitLabel="Tambah & terima"
+                  onCancel={() => setEditing(null)}
+                  onSubmit={(v) => {
+                    if (prompt.answers.some((a) => a.n.toLowerCase() === v.n.toLowerCase())) return 'Nama ni dah ada'
+                    approve(s, { ...v, a: splitAliases(v.a) })
+                  }}
+                />
+              ) : (
+                <div className="adm-actions">
+                  <button
+                    className="primary"
+                    disabled={busy}
+                    onClick={() => approve(s, s.verdict === 'new' ? { n: s.name, t: s.tier, a: [], f: s.fact || '' } : null)}
+                  >Terima</button>
+                  {s.verdict === 'new' && <button disabled={busy} onClick={() => setEditing(s.id)}>Edit dulu</button>}
+                  <button className="danger" disabled={busy} onClick={() => decide(s, 'rejected')}>Tolak</button>
+                </div>
+              )}
+            </li>
+          )
+        })}
+      </ul>
+
+      {data.aiRejected.length > 0 && (
+        <details className="adm-fixes adm-sug-rejected">
+          <summary>{data.aiRejected.length} tekaan terbaru yang AI tolak <span className="adm-muted">· kalau AI silap, tambah sendiri di tab Soalan</span></summary>
+          <ul>
+            {data.aiRejected.map((s) => (
+              <li key={s.id}>
+                <span className="adm-mono">{s.prompt_id}</span>
+                <span className="label"><code>{s.guess}</code> · {s.players} pemain · {s.reason}</span>
+                <span />
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </main>
   )
 }
 

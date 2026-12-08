@@ -28,3 +28,6 @@ scripts/.cache
 .vercel
 .env*
 !.env.example
+
+# Supabase CLI local state
+supabase/.temp
