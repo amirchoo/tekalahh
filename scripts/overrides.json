@@ -2514,10 +2514,21 @@
   },
   "gunung": {
     "remove": [
-      "Tanah Tinggi Cameron",
-      "Bukit Tinggi",
       "Banjaran Bintang",
-      "Bukit Tudal"
+      "Bukit Batu Buli",
+      "Bukit Bendera",
+      "Bukit Bratak",
+      "Bukit Bunuh",
+      "Bukit Lanjan",
+      "Bukit Larut",
+      "Bukit Pagon",
+      "Bukit Sadok",
+      "Bukit Sri Bintang",
+      "Bukit Tabur",
+      "Bukit Tinggi",
+      "Bukit Tudal",
+      "Retak Hill",
+      "Tanah Tinggi Cameron"
     ],
     "edit": {
       "Permatang Kuartza Genting Klang": {
@@ -2536,6 +2547,69 @@
       "Gunung Telapak Buruk": {
         "a": [
           "Telapak Burok"
+        ]
+      },
+      "Mount Madai": {
+        "n": "Gunung Madai",
+        "f": "Gunung Madai ialah bukit terpencil yang menjulang di Daerah Kunak, Sabah, dengan puncak setinggi 319 meter.",
+        "a": [
+          "Mount Madai"
+        ]
+      },
+      "Mount Dulit": {
+        "n": "Gunung Dulit",
+        "f": "Gunung Dulit setinggi 1,311 meter terletak di hulu Sungai Baram di utara Sarawak.",
+        "a": [
+          "Mount Dulit"
+        ]
+      },
+      "Mount Rumput": {
+        "n": "Gunung Rumput",
+        "f": "Gunung Rumput setinggi 1,590 meter terletak tepat di sempadan antarabangsa Malaysia dan Indonesia.",
+        "a": [
+          "Mount Rumput"
+        ]
+      },
+      "Mount Silam": {
+        "n": "Gunung Silam",
+        "f": "Gunung Silam terletak di Daerah Lahad Datu, Sabah.",
+        "a": [
+          "Mount Silam"
+        ]
+      },
+      "Mount Kaingaran": {
+        "n": "Gunung Kaingaran",
+        "f": "Gunung Kaingaran di Bahagian Pedalaman Sabah, setinggi 2,468 meter, direkodkan sebagai puncak ketiga tertinggi di Malaysia.",
+        "a": [
+          "Mount Kaingaran"
+        ]
+      },
+      "Mount Benarat": {
+        "n": "Gunung Benarat",
+        "f": "Gunung Benarat di Taman Negara Gunung Mulu terdiri daripada batu kapur di sebelah barat dan batu pasir kasar di sebelah timur.",
+        "a": [
+          "Mount Benarat"
+        ]
+      },
+      "Mount Danum": {
+        "n": "Gunung Danum",
+        "f": "Gunung Danum setinggi 1,093 meter ialah puncak tertinggi di Kawasan Pemuliharaan Lembah Danum, Sabah.",
+        "a": [
+          "Mount Danum"
+        ]
+      },
+      "Mount Meliau": {
+        "n": "Gunung Meliau",
+        "f": "Gunung Meliau terletak di tebing utara Sungai Labuk antara Telupid dan Pamol, Sabah.",
+        "a": [
+          "Mount Meliau"
+        ]
+      },
+      "Mount Batu Bora": {
+        "n": "Gunung Batu Bora",
+        "f": "Gunung Batu Bora terletak di kawasan Usun Apau di pedalaman Sarawak, berhampiran hulu Sungai Plieran.",
+        "a": [
+          "Mount Batu Bora"
         ]
       }
     },
@@ -2567,16 +2641,6 @@
         "f": "Bukit di Bau, kampung asal masyarakat Bidayuh Jagoi."
       },
       {
-        "n": "Bukit Lambir",
-        "t": 60,
-        "a": [
-          "Gunung Lambir",
-          "Lambir",
-          "Lambir Hills"
-        ],
-        "f": "Bukit di Miri dalam Taman Negara Bukit Lambir, terkenal dengan air terjun dan hutannya yang sangat kaya spesies."
-      },
-      {
         "n": "Gunung Raya",
         "t": 60,
         "a": [
@@ -2593,15 +2657,6 @@
           "Gunung Mat Chinchang"
         ],
         "f": "Gunung di Langkawi yang batuannya antara tertua di Malaysia; Langkawi SkyCab naik ke puncaknya."
-      },
-      {
-        "n": "Bukit Kutu",
-        "t": 60,
-        "a": [
-          "Gunung Kutu",
-          "Kutu"
-        ],
-        "f": "Bukit di Kuala Kubu Bharu, Selangor; di puncaknya ada runtuhan rumah rehat zaman British."
       },
       {
         "n": "Gunung Ayam",
@@ -2685,25 +2740,6 @@
         "f": "Gunung di daerah Kuantan, Pahang."
       },
       {
-        "n": "Bukit Broga",
-        "t": 30,
-        "a": [
-          "Broga Hill",
-          "Broga"
-        ],
-        "f": "Bukit popular untuk mendaki waktu subuh, di Semenyih, Selangor."
-      },
-      {
-        "n": "Bukit Fraser",
-        "t": 30,
-        "a": [
-          "Fraser's Hill",
-          "Fraser Hill",
-          "Fraser"
-        ],
-        "f": "Stesen bukit zaman British di Raub, Pahang."
-      },
-      {
         "n": "Gunung Ulu Kali",
         "t": 30,
         "a": [
@@ -2712,10 +2748,1035 @@
           "Ulu Kali"
         ],
         "f": "Gunung tempat terletaknya Genting Highlands, di sempadan Pahang dan Selangor."
+      },
+      {
+        "n": "Gunung Gagau",
+        "t": 60,
+        "a": [
+          "Mount Gagau",
+          "Gagau"
+        ],
+        "f": "Gunung Gagau terletak di sempadan Kelantan, Terengganu dan Pahang, dengan ketinggian sekitar 1,376 meter."
+      },
+      {
+        "n": "Gunung Bubu",
+        "t": 60,
+        "a": [
+          "Mount Bubu",
+          "Bubu"
+        ],
+        "f": "Gunung Bubu di Perak mencecah ketinggian kira-kira 1,657 meter."
+      },
+      {
+        "n": "Gunung Baling",
+        "t": 60,
+        "a": [
+          "Mount Baling",
+          "Baling"
+        ]
+      },
+      {
+        "n": "Gunung Gagak",
+        "t": 60,
+        "a": [
+          "Mount Gagak",
+          "Gagak"
+        ]
+      },
+      {
+        "n": "Gunung Liang Timur",
+        "t": 60,
+        "a": [
+          "Mount Liang Timur",
+          "Liang Timur",
+          "Gunung Liang"
+        ]
+      },
+      {
+        "n": "Gunung Liang Barat",
+        "t": 85,
+        "a": [
+          "Mount Liang Barat",
+          "Liang Barat"
+        ]
+      },
+      {
+        "n": "Gunung Titiwangsa",
+        "t": 60,
+        "a": [
+          "Mount Titiwangsa",
+          "Titiwangsa"
+        ]
+      },
+      {
+        "n": "Gunung Swettenham",
+        "t": 85,
+        "a": [
+          "Mount Swettenham",
+          "Swettenham"
+        ]
+      },
+      {
+        "n": "Gunung Tama Abu",
+        "t": 85,
+        "a": [
+          "Mount Tama Abu",
+          "Tama Abu"
+        ],
+        "f": "Gunung Tama Abu di Sarawak dicatat setinggi kira-kira 2,112 meter."
+      },
+      {
+        "n": "Gunung Batu Putih",
+        "t": 85,
+        "a": [
+          "Mount Batu Putih",
+          "Batu Putih"
+        ],
+        "f": "Gunung Batu Putih di Perak dicatat setinggi kira-kira 2,131 meter."
+      },
+      {
+        "n": "Gunung Ulu Sepat",
+        "t": 85,
+        "a": [
+          "Mount Ulu Sepat",
+          "Ulu Sepat"
+        ]
+      },
+      {
+        "n": "Gunung Besar",
+        "t": 60,
+        "a": [
+          "Mount Besar",
+          "Besar"
+        ]
+      },
+      {
+        "n": "Gunung Bunga Buah",
+        "t": 60,
+        "a": [
+          "Mount Bunga Buah",
+          "Bunga Buah"
+        ]
+      },
+      {
+        "n": "Gunung Mandi Angin",
+        "t": 85,
+        "a": [
+          "Mount Mandi Angin",
+          "Mandi Angin"
+        ]
+      },
+      {
+        "n": "Gunung Padang",
+        "t": 85,
+        "a": [
+          "Mount Padang"
+        ]
+      },
+      {
+        "n": "Gunung Bintang Utara",
+        "t": 85,
+        "a": [
+          "Mount Bintang Utara"
+        ]
+      },
+      {
+        "n": "Gunung Bintang Selatan",
+        "t": 85,
+        "a": [
+          "Mount Bintang Selatan"
+        ]
+      },
+      {
+        "n": "Gunung Junction",
+        "t": 85,
+        "a": [
+          "Mount Junction",
+          "Junction"
+        ]
+      },
+      {
+        "n": "Gunung Tangga",
+        "t": 85,
+        "a": [
+          "Mount Tangga"
+        ]
+      },
+      {
+        "n": "Gunung Gedung",
+        "t": 85,
+        "a": [
+          "Mount Gedung"
+        ]
+      },
+      {
+        "n": "Gunung Bieh",
+        "t": 85,
+        "a": [
+          "Mount Bieh",
+          "Bieh"
+        ]
+      },
+      {
+        "n": "Gunung Belatok",
+        "t": 85,
+        "a": [
+          "Mount Belatok"
+        ]
+      },
+      {
+        "n": "Gunung Bilah",
+        "t": 85,
+        "a": [
+          "Mount Bilah"
+        ]
+      },
+      {
+        "n": "Gunung Gerah",
+        "t": 85,
+        "a": [
+          "Mount Gerah"
+        ]
+      },
+      {
+        "n": "Gunung Tumang Batak",
+        "t": 85,
+        "a": [
+          "Mount Tumang Batak"
+        ]
+      },
+      {
+        "n": "Gunung Challi",
+        "t": 85,
+        "a": [
+          "Mount Challi",
+          "Challi",
+          "Gunung Pondok"
+        ]
+      },
+      {
+        "n": "Gunung Shoid",
+        "t": 85,
+        "a": [
+          "Mount Shoid"
+        ]
+      },
+      {
+        "n": "Gunung Hulu Kechau",
+        "t": 85,
+        "a": [
+          "Mount Ulu Kerchau",
+          "Gunung Ulu Kechau"
+        ]
+      },
+      {
+        "n": "Gunung Berhid",
+        "t": 85,
+        "a": [
+          "Mount Berhid"
+        ]
+      },
+      {
+        "n": "Gunung Siku",
+        "t": 85,
+        "a": [
+          "Mount Siku"
+        ]
+      },
+      {
+        "n": "Gunung Tok Nenek",
+        "t": 85,
+        "a": [
+          "Mount Tok Nenek"
+        ]
+      },
+      {
+        "n": "Gunung Noring",
+        "t": 85,
+        "a": [
+          "Mount Noring"
+        ]
+      },
+      {
+        "n": "Gunung Noring Timur",
+        "t": 85,
+        "a": [
+          "Mount Noring Timur"
+        ]
+      },
+      {
+        "n": "Gunung Beremban",
+        "t": 85,
+        "a": [
+          "Mount Beremban"
+        ]
+      },
+      {
+        "n": "Gunung Basor",
+        "t": 85,
+        "a": [
+          "Mount Basor"
+        ]
+      },
+      {
+        "n": "Gunung Penelope",
+        "t": 85,
+        "a": [
+          "Mount Penelope"
+        ]
+      },
+      {
+        "n": "Gunung Suku",
+        "t": 85,
+        "a": [
+          "Mount Suku"
+        ]
+      },
+      {
+        "n": "Gunung Kuar",
+        "t": 85,
+        "a": [
+          "Mount Kuar"
+        ]
+      },
+      {
+        "n": "Gunung Warpu",
+        "t": 85,
+        "a": [
+          "Mount Warpu"
+        ]
+      },
+      {
+        "n": "Gunung Rock",
+        "t": 85,
+        "a": [
+          "Mount Rock"
+        ]
+      },
+      {
+        "n": "Gunung Cecil",
+        "t": 85,
+        "a": [
+          "Mount Cecil"
+        ]
+      },
+      {
+        "n": "Gunung Besah",
+        "t": 85,
+        "a": [
+          "Mount Besah"
+        ]
+      },
+      {
+        "n": "Gunung Chabang",
+        "t": 85,
+        "a": [
+          "Mount Chabang"
+        ]
+      },
+      {
+        "n": "Gunung Beluat",
+        "t": 85,
+        "a": [
+          "Mount Beluat"
+        ]
+      },
+      {
+        "n": "Gunung Jasar",
+        "t": 60,
+        "a": [
+          "Mount Jasar"
+        ]
+      },
+      {
+        "n": "Gunung Murud Kecil",
+        "t": 85,
+        "a": [
+          "Mount Murud Kecil"
+        ]
+      },
+      {
+        "n": "Gunung Tamu Renan",
+        "t": 85,
+        "a": [
+          "Mount Tamu Renan"
+        ]
+      },
+      {
+        "n": "Gunung Apd Runan",
+        "t": 85,
+        "a": [
+          "Gunung Apad Runan",
+          "Mount Apad Runan",
+          "Apad Runan"
+        ]
+      },
+      {
+        "n": "Gunung Tenampok",
+        "t": 85,
+        "a": [
+          "Mount Tenampok"
+        ]
+      },
+      {
+        "n": "Gunung Minodtuhan",
+        "t": 85,
+        "a": [
+          "Mount Minodtuhan",
+          "Minodtuhan"
+        ],
+        "f": "Gunung Minodtuhan di Sabah dicatat setinggi kira-kira 2,360 meter."
+      },
+      {
+        "n": "Gunung Wakid",
+        "t": 85,
+        "a": [
+          "Mount Wakid"
+        ]
+      },
+      {
+        "n": "Gunung Lotung",
+        "t": 85,
+        "a": [
+          "Mount Lotung"
+        ]
+      },
+      {
+        "n": "Gunung Ginivisan",
+        "t": 85,
+        "a": [
+          "Mount Ginivisan"
+        ]
+      },
+      {
+        "n": "Gunung Tribulation",
+        "t": 85,
+        "a": [
+          "Mount Tribulation"
+        ]
+      },
+      {
+        "n": "Gunung Nonohan",
+        "t": 85,
+        "a": [
+          "Mount Nonohan"
+        ]
+      },
+      {
+        "n": "Gunung Malalon",
+        "t": 85,
+        "a": [
+          "Mount Malalon"
+        ]
+      },
+      {
+        "n": "Gunung Malasak",
+        "t": 85,
+        "a": [
+          "Mount Malasak"
+        ]
+      },
+      {
+        "n": "Gunung Templer",
+        "t": 85,
+        "a": [
+          "Mount Templer"
+        ]
+      },
+      {
+        "n": "Gunung Hatton",
+        "t": 85,
+        "a": [
+          "Mount Hatton"
+        ]
+      },
+      {
+        "n": "Gunung Mostyn",
+        "t": 85,
+        "a": [
+          "Mount Mostyn"
+        ]
+      },
+      {
+        "n": "Gunung Wullerstorf",
+        "t": 85,
+        "a": [
+          "Mount Wullerstorf"
+        ]
+      },
+      {
+        "n": "Gunung Sirongol",
+        "t": 85,
+        "a": [
+          "Mount Sirongol"
+        ]
+      },
+      {
+        "n": "Gunung Bagahak",
+        "t": 85,
+        "a": [
+          "Mount Bagahak"
+        ]
+      },
+      {
+        "n": "Gunung Mabuak",
+        "t": 85,
+        "a": [
+          "Mount Mabuak"
+        ]
+      },
+      {
+        "n": "Gunung Ulu Telang",
+        "t": 85,
+        "a": [
+          "Mount Ulu Telang"
+        ]
+      },
+      {
+        "n": "Gunung Ulu Bakar",
+        "t": 85,
+        "a": [
+          "Mount Ulu Bakar"
+        ]
+      },
+      {
+        "n": "Gunung Ulu Bakau",
+        "t": 85,
+        "a": [
+          "Mount Ulu Bakau"
+        ]
+      },
+      {
+        "n": "Gunung Ulu Soh",
+        "t": 85,
+        "a": [
+          "Mount Ulu Soh"
+        ]
+      },
+      {
+        "n": "Gunung Ulu Jerneh",
+        "t": 85,
+        "a": [
+          "Gunung Ulu Jernih",
+          "Mount Ulu Jernih"
+        ]
+      },
+      {
+        "n": "Gunung Ulu Teras",
+        "t": 85,
+        "a": [
+          "Mount Ulu Teras"
+        ]
+      },
+      {
+        "n": "Gunung Ulu Merah",
+        "t": 85,
+        "a": [
+          "Mount Ulu Merah"
+        ]
+      },
+      {
+        "n": "Gunung Ulu Perus",
+        "t": 85,
+        "a": [
+          "Mount Ulu Perus"
+        ]
+      },
+      {
+        "n": "Gunung Ulu Baranang",
+        "t": 85,
+        "a": [
+          "Mount Ulu Baranang"
+        ]
+      },
+      {
+        "n": "Gunung Ulu Kaho",
+        "t": 85,
+        "a": [
+          "Mount Ulu Kaho"
+        ]
+      },
+      {
+        "n": "Gunung Behrang",
+        "t": 85,
+        "a": [
+          "Mount Behrang"
+        ]
+      },
+      {
+        "n": "Gunung Bedung",
+        "t": 85,
+        "a": [
+          "Mount Bedung"
+        ]
+      },
+      {
+        "n": "Gunung Hijau",
+        "t": 85,
+        "a": [
+          "Mount Hijau"
+        ]
+      },
+      {
+        "n": "Gunung Chingkai",
+        "t": 85,
+        "a": [
+          "Mount Chingkai"
+        ]
+      },
+      {
+        "n": "Gunung Diwangsa",
+        "t": 85,
+        "a": [
+          "Mount Diwangsa"
+        ]
+      },
+      {
+        "n": "Gunung Palas",
+        "t": 85,
+        "a": [
+          "Gunung Pallas",
+          "Mount Pallas"
+        ]
+      },
+      {
+        "n": "Gunung Che Tahir",
+        "t": 85,
+        "a": [
+          "Mount Che Tahir"
+        ]
+      },
+      {
+        "n": "Gunung Talang",
+        "t": 85,
+        "a": [
+          "Mount Talang"
+        ]
+      },
+      {
+        "n": "Gunung Terbakar",
+        "t": 85,
+        "a": [
+          "Mount Terbakar"
+        ]
+      },
+      {
+        "n": "Gunung Berangkat",
+        "t": 85,
+        "a": [
+          "Mount Berangkat"
+        ]
+      },
+      {
+        "n": "Gunung Saji",
+        "t": 85,
+        "a": [
+          "Mount Saji"
+        ]
+      },
+      {
+        "n": "Gunung Perdis",
+        "t": 85,
+        "a": [
+          "Mount Perdis"
+        ]
+      },
+      {
+        "n": "Gunung Perdah",
+        "t": 85,
+        "a": [
+          "Mount Perdah"
+        ]
+      },
+      {
+        "n": "Gunung Rambong",
+        "t": 85,
+        "a": [
+          "Mount Rambong"
+        ]
+      },
+      {
+        "n": "Gunung Bah Gading",
+        "t": 85,
+        "a": [
+          "Mount Bah Gading"
+        ]
+      },
+      {
+        "n": "Gunung Tera",
+        "t": 85,
+        "a": [
+          "Gunung Terra",
+          "Mount Tera"
+        ]
+      },
+      {
+        "n": "Gunung Rabong",
+        "t": 85,
+        "a": [
+          "Mount Rabong"
+        ]
+      },
+      {
+        "n": "Gunung Lebah",
+        "t": 85,
+        "a": [
+          "Mount Lebah"
+        ]
+      },
+      {
+        "n": "Gunung Menyelit",
+        "t": 85,
+        "a": [
+          "Mount Menyelit"
+        ]
+      },
+      {
+        "n": "Gunung Panggang Paku",
+        "t": 85,
+        "a": [
+          "Mount Panggang Paku"
+        ]
+      },
+      {
+        "n": "Gunung Paya Tengah Poi",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Kenderong",
+        "t": 85,
+        "a": [
+          "Mount Kenderong"
+        ]
+      },
+      {
+        "n": "Gunung Biong",
+        "t": 85,
+        "a": [
+          "Mount Biong"
+        ]
+      },
+      {
+        "n": "Gunung Panggau Dulang",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Gajah Terom",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Baubak",
+        "t": 85,
+        "a": [
+          "Mount Baubak"
+        ]
+      },
+      {
+        "n": "Gunung Irong",
+        "t": 85,
+        "a": [
+          "Mount Irong"
+        ]
+      },
+      {
+        "n": "Gunung Chintawangsa",
+        "t": 85,
+        "a": [
+          "Mount Chintawangsa"
+        ]
+      },
+      {
+        "n": "Gunung Sarut",
+        "t": 85,
+        "a": [
+          "Mount Sarut"
+        ]
+      },
+      {
+        "n": "Gunung Lang",
+        "t": 85,
+        "a": [
+          "Mount Lang"
+        ]
+      },
+      {
+        "n": "Gunung Hulu Lenik",
+        "t": 85,
+        "a": [
+          "Gunung Ulu Lenik"
+        ]
+      },
+      {
+        "n": "Gunung Guak Rimau",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Kubang Badak",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Gabis",
+        "t": 85,
+        "a": [
+          "Mount Gabis"
+        ]
+      },
+      {
+        "n": "Gunung Penumpu",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Unyok Tapang",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Laris",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Pulang",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Peninjau",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Serundum",
+        "t": 85,
+        "a": [
+          "Gunung Serudum",
+          "Mount Serudum"
+        ]
+      },
+      {
+        "n": "Gunung Lerek",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Kachang",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Belalai",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Tiong",
+        "t": 85,
+        "a": [
+          "Mount Tiong"
+        ]
+      },
+      {
+        "n": "Gunung Pari",
+        "t": 85,
+        "a": [
+          "Mount Pari"
+        ]
+      },
+      {
+        "n": "Gunung Perenggan",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Kubang",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Pukin",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Tembat",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Brangsa",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Bekok",
+        "t": 85,
+        "a": [
+          "Mount Bekok"
+        ]
+      },
+      {
+        "n": "Gunung Lubok Koi",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Cherlak",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Tungku",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung China",
+        "t": 60,
+        "a": [
+          "Mount China"
+        ]
+      },
+      {
+        "n": "Gunung Perak",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Hulu Pari",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Hulu Kemapan",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Chemendong",
+        "t": 85,
+        "a": [
+          "Gunung Chemendung",
+          "Mount Chemendong"
+        ]
+      },
+      {
+        "n": "Gunung Tok Bidan",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Pertawai",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Jua",
+        "t": 85,
+        "a": [
+          "Mount Jua"
+        ]
+      },
+      {
+        "n": "Gunung Kapal",
+        "t": 85,
+        "a": [
+          "Mount Kapal"
+        ]
+      },
+      {
+        "n": "Gunung Silantek",
+        "t": 85,
+        "a": [
+          "Mount Silantek"
+        ]
+      },
+      {
+        "n": "Gunung Bayu",
+        "t": 85,
+        "a": [
+          "Mount Bayu"
+        ]
+      },
+      {
+        "n": "Gunung Berantai",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Spaoh",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Padang Temambong",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Hulu Lawit",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Bongsu",
+        "t": 85,
+        "a": [
+          "Mount Bongsu"
+        ]
+      },
+      {
+        "n": "Gunung Janing",
+        "t": 85,
+        "a": [
+          "Gunung Janing Timur",
+          "Mount Janing"
+        ]
+      },
+      {
+        "n": "Gunung Jono",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Muntahak",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Sumalayang",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Janing Barat",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Panti Barat",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Lepo",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gunung Lubok Tedong",
+        "t": 85,
+        "a": [],
+        "f": "Gunung Lubok Tedong terletak di Selangor dan dicatat setinggi kira-kira 433 meter."
       }
     ],
     "cat": "geografi",
-    "q": "Namakan satu gunung atau bukit di Malaysia"
+    "q": "Namakan satu gunung di Malaysia (bukan bukit)"
   },
   "hantu": {
     "remove": [
@@ -2847,8 +3908,27 @@
   },
   "hospital": {
     "remove": [
+      "Amanjaya Specialist Centre",
+      "Assunta Hospital",
+      "Bukit Tinggi Medical Centre",
+      "Columbia Asia",
+      "Georgetown Specialist Hospital",
+      "Gleneagles Hospital Kuala Lumpur",
+      "Gleneagles Hospital Penang",
+      "Island Hospital",
+      "KPJ Sabah Specialist Hospital",
+      "Kek Lok Si Charitable Hospital",
+      "Lam Wah Ee Hospital",
+      "Loh Guan Lye Specialists Centre",
+      "Mount Miriam Cancer Hospital",
+      "Northern Heart Hospital",
+      "Pantai Hospital Penang",
+      "Penang Adventist Hospital",
       "Poliklinik Cheras",
-      "Solace Asia"
+      "Pusat Pakar Universiti Malaya",
+      "Solace Asia",
+      "Sunway Medical Centre Penang",
+      "Tung Shin Hospital"
     ],
     "edit": {
       "Hospital Besar Kuala Lumpur": {
@@ -2885,8 +3965,11 @@
           "HPUPM",
           "Hospital UPM",
           "Hospital Pengajar UPM",
-          "Hospital Sultan Abdul Aziz Shah"
-        ]
+          "Hospital Sultan Abdul Aziz Shah",
+          "Sultan Abdul Aziz Shah Hospital"
+        ],
+        "n": "Hospital Sultan Abdul Aziz Shah",
+        "f": "Hospital Sultan Abdul Aziz Shah, dahulunya Hospital Pengajar UPM, ialah hospital pengajar Universiti Putra Malaysia di Serdang, bersebelahan Hospital Serdang."
       },
       "Kek Lok Si Charitable Hospital": {
         "t": 100
@@ -2901,6 +3984,9 @@
           "Gleneagles",
           "Gleneagles KL"
         ]
+      },
+      "Hospital Bintulu": {
+        "f": "Hospital Bintulu ialah hospital kerajaan utama bagi Bahagian Bintulu, Sarawak."
       }
     },
     "add": [
@@ -3078,91 +4164,610 @@
         "f": "Hospital pengajar UiTM di Puncak Alam, Selangor."
       },
       {
-        "n": "Prince Court Medical Centre",
-        "t": 60,
+        "n": "Hospital Tunku Azizah",
+        "t": 30,
         "a": [
-          "Prince Court",
-          "PCMC"
+          "Hospital Tunku Azizah Kuala Lumpur",
+          "Hospital Bersalin Kuala Lumpur"
         ],
-        "f": "Hospital swasta di Kuala Lumpur, berhampiran KLCC."
+        "f": "Hospital Tunku Azizah di Kuala Lumpur ialah hospital wanita dan kanak-kanak yang dahulunya dikenali sebagai Hospital Bersalin Kuala Lumpur."
       },
       {
-        "n": "Sunway Medical Centre",
-        "t": 60,
+        "n": "Institut Kanser Negara",
+        "t": 30,
         "a": [
-          "Sunway Medical",
-          "Sunway",
-          "Sunway Medical Centre Velocity",
-          "Sunway Velocity"
+          "IKN",
+          "National Cancer Institute"
         ],
-        "f": "Hospital swasta di Bandar Sunway, Selangor."
+        "f": "Institut Kanser Negara di Putrajaya ialah pusat rujukan kanser kebangsaan di bawah Kementerian Kesihatan Malaysia."
       },
       {
-        "n": "Subang Jaya Medical Centre",
+        "n": "Hospital Permai",
         "t": 60,
         "a": [
-          "SJMC"
+          "Hospital Permai Johor Bahru",
+          "Hospital Permai Tampoi"
         ],
-        "f": "Hospital swasta di Subang Jaya, Selangor."
+        "f": "Hospital Permai di Tampoi, Johor Bahru, ialah hospital psikiatri kerajaan yang terletak di negeri Johor."
       },
       {
-        "n": "KPJ Damansara Specialist Hospital",
+        "n": "Hospital Bahagia Ulu Kinta",
         "t": 60,
         "a": [
-          "KPJ Damansara",
-          "KPJ"
+          "Hospital Bahagia",
+          "Hospital Tanjung Rambutan"
         ],
-        "f": "Hospital swasta rangkaian KPJ di Petaling Jaya."
+        "f": "Hospital Bahagia Ulu Kinta di Tanjung Rambutan, Perak, ialah hospital psikiatri kerajaan yang dahulunya dikenali sebagai Hospital Tanjung Rambutan."
       },
       {
-        "n": "KPJ Ampang Puteri",
+        "n": "Hospital Mesra Bukit Padang",
         "t": 60,
         "a": [
-          "Ampang Puteri"
+          "Hospital Bukit Padang"
         ],
-        "f": "Hospital swasta rangkaian KPJ di Ampang, Selangor."
+        "f": "Hospital Mesra Bukit Padang di Kota Kinabalu, Sabah, ialah hospital psikiatri kerajaan."
       },
       {
-        "n": "Thomson Hospital Kota Damansara",
+        "n": "Hospital Rehabilitasi Cheras",
         "t": 60,
         "a": [
-          "Thomson Hospital",
-          "Thomson",
-          "Tropicana Medical Centre"
-        ],
-        "f": "Hospital swasta di Kota Damansara, dahulunya Tropicana Medical Centre."
+          "Hospital Cheras"
+        ]
       },
       {
-        "n": "Pantai Hospital Kuala Lumpur",
+        "n": "Hospital Angkatan Tentera Tuanku Mizan",
         "t": 60,
         "a": [
-          "Pantai Hospital",
-          "Hospital Pantai",
-          "Pantai Bangsar",
-          "Pantai"
+          "HATTM",
+          "Hospital Tentera Tuanku Mizan"
         ],
-        "f": "Hospital swasta di Bangsar, Kuala Lumpur."
+        "f": "Hospital Angkatan Tentera Tuanku Mizan di Kuala Lumpur ialah hospital tentera yang turut merawat orang awam."
       },
       {
-        "n": "Beacon Hospital",
-        "t": 60,
+        "n": "Hospital Angkatan Tentera Lumut",
+        "t": 85,
         "a": [
-          "Beacon"
-        ],
-        "f": "Hospital swasta di Petaling Jaya yang khusus dalam rawatan kanser."
+          "Hospital Tentera Lumut"
+        ]
       },
       {
-        "n": "ParkCity Medical Centre",
+        "n": "Hospital Angkatan Tentera Terendak",
+        "t": 85,
+        "a": [
+          "Hospital Tentera Terendak"
+        ]
+      },
+      {
+        "n": "Pusat Perubatan Sultan Ahmad Shah IIUM",
         "t": 60,
         "a": [
-          "ParkCity",
-          "PMC"
+          "SASMEC",
+          "IIUM Medical Specialist Centre",
+          "Hospital Universiti Islam Antarabangsa",
+          "Hospital IIUM Kuantan"
+        ]
+      },
+      {
+        "n": "Hospital Wanita dan Kanak-Kanak Sabah",
+        "t": 60,
+        "a": [
+          "Hospital Likas",
+          "Sabah Women and Children's Hospital"
+        ]
+      },
+      {
+        "n": "Hospital Sentosa",
+        "t": 60,
+        "a": [
+          "Hospital Sentosa Kuching"
+        ]
+      },
+      {
+        "n": "Hospital Orang Asli Gombak",
+        "t": 60,
+        "a": [
+          "Hospital Gombak"
+        ]
+      },
+      {
+        "n": "Hospital Bukit Mertajam",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Port Dickson",
+        "t": 60,
+        "a": [
+          "Hospital Seremban Port Dickson"
+        ]
+      },
+      {
+        "n": "Hospital Kuala Kangsar",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Kampar",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Seri Manjung",
+        "t": 60,
+        "a": [
+          "Hospital Manjung"
+        ]
+      },
+      {
+        "n": "Hospital Tapah",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Parit Buntar",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Slim River",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Selama",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Sungai Siput",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Changkat Melintang",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Gerik",
+        "t": 85,
+        "a": [
+          "Hospital Grik"
+        ]
+      },
+      {
+        "n": "Hospital Banting",
+        "t": 60,
+        "a": [
+          "Hospital Kuala Langat"
+        ]
+      },
+      {
+        "n": "Hospital Kuala Kubu Baru",
+        "t": 60,
+        "a": [
+          "Hospital Kuala Kubu Bharu",
+          "Hospital Hulu Selangor"
+        ]
+      },
+      {
+        "n": "Hospital Tanjung Karang",
+        "t": 85,
+        "a": [
+          "Hospital Kuala Selangor"
+        ]
+      },
+      {
+        "n": "Hospital Tengku Ampuan Jemaah",
+        "t": 85,
+        "a": [
+          "Hospital Sabak Bernam"
+        ]
+      },
+      {
+        "n": "Hospital Pontian",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Kota Tinggi",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Mersing",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Tangkak",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Temenggong Seri Maharaja Tun Ibrahim",
+        "t": 60,
+        "a": [
+          "Hospital Kulai",
+          "Hospital Temenggung Seri Maharaja Tun Ibrahim"
+        ]
+      },
+      {
+        "n": "Hospital Pendang",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Baling",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Sik",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Yan",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Jitra",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Bandar Baharu",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Pasir Mas",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Tumpat",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Machang",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Jeli",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Tanah Merah",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Tengku Anis",
+        "t": 60,
+        "a": [
+          "Hospital Pasir Puteh"
         ],
-        "f": "Hospital swasta di Desa ParkCity, Kuala Lumpur."
+        "f": "Hospital Tengku Anis terletak di Pasir Puteh, Kelantan."
+      },
+      {
+        "n": "Hospital Gua Musang",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Kuala Krai",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Bachok",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Alor Gajah",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Jasin",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Tuanku Ampuan Najihah",
+        "t": 60,
+        "a": [
+          "Hospital Kuala Pilah"
+        ],
+        "f": "Hospital Tuanku Ampuan Najihah terletak di Kuala Pilah, Negeri Sembilan."
+      },
+      {
+        "n": "Hospital Tampin",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Jelebu",
+        "t": 85,
+        "a": [
+          "Hospital Kuala Klawang"
+        ]
+      },
+      {
+        "n": "Hospital Jempol",
+        "t": 60,
+        "a": [
+          "Hospital Bahau"
+        ]
+      },
+      {
+        "n": "Hospital Rembau",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Pekan",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Kuala Lipis",
+        "t": 60,
+        "a": [
+          "Hospital Lipis"
+        ]
+      },
+      {
+        "n": "Hospital Raub",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Bentong",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Jerantut",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Jengka",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Muadzam Shah",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Cameron Highlands",
+        "t": 60,
+        "a": [
+          "Hospital Tanah Rata"
+        ]
+      },
+      {
+        "n": "Hospital Rompin",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Bera",
+        "t": 85,
+        "a": [
+          "Hospital Bandar Bera"
+        ]
+      },
+      {
+        "n": "Hospital Sungai Bakap",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Balik Pulau",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Dungun",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Kemaman",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Besut",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Hulu Terengganu",
+        "t": 85,
+        "a": [
+          "Hospital Kuala Berang"
+        ]
+      },
+      {
+        "n": "Hospital Setiu",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Beaufort",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Beluran",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Kinabatangan",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Kota Belud",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Kota Marudu",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Kuala Penyu",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Kudat",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Kunak",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Lahad Datu",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Papar",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Ranau",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Semporna",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Sipitang",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Tambunan",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Tenom",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Bau",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Sarikei",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Sri Aman",
+        "t": 60,
+        "a": [
+          "Hospital Simanggang"
+        ]
+      },
+      {
+        "n": "Hospital Limbang",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Lawas",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Kapit",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Mukah",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Marudi",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Lundu",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Betong",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Serian",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hospital Simunjan",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Kanowit",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Saratok",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Dalat",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hospital Kuala Nerang",
+        "t": 85,
+        "a": [
+          "Hospital Padang Terap"
+        ],
+        "f": "Hospital Kuala Nerang terletak di daerah Padang Terap, Kedah."
       }
     ],
     "cat": "tempat",
-    "q": "Namakan satu hospital kerajaan atau swasta di Malaysia"
+    "q": "Namakan satu hospital kerajaan di Malaysia"
   },
   "jambatan": {
     "remove": [
@@ -3215,10 +4820,416 @@
           "Connaught"
         ],
         "f": "Jambatan merentasi Sungai Klang di Klang, Selangor."
+      },
+      {
+        "n": "Skybridge Menara Berkembar Petronas",
+        "t": 30,
+        "a": [
+          "Petronas Twin Towers Skybridge",
+          "Skybridge KLCC",
+          "Petronas Skybridge"
+        ],
+        "f": "Jejantas ini menghubungkan Menara 1 dan Menara 2 Petronas pada tingkat 41 dan 42."
+      },
+      {
+        "n": "Jambatan Gantung Sunway Lagoon",
+        "t": 60,
+        "a": [
+          "Sunway Lagoon Suspension Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Tun Taib Mahmud",
+        "t": 60,
+        "a": [
+          "Jambatan Bintulu-Jepak",
+          "Jambatan Jepak",
+          "Tun Taib Mahmud Bridge",
+          "Bintulu-Jepak Bridge"
+        ],
+        "f": "Dahulu dikenali sebagai Jambatan Bintulu-Jepak, jambatan ini dinamakan semula sempena Tun Taib Mahmud pada Julai 2025."
+      },
+      {
+        "n": "Jambatan Batang Rajang",
+        "t": 60,
+        "a": [
+          "Batang Rajang Bridge",
+          "Jambatan Tun Datuk Patinggi Tuanku Haji Bujang"
+        ],
+        "f": "Jambatan Batang Rajang di Sarikei memendekkan jarak Sarikei ke Tanjung Manis daripada kira-kira 122 km kepada 53 km."
+      },
+      {
+        "n": "Jambatan Batang Lupar 2",
+        "t": 60,
+        "a": [
+          "Batang Lupar 2 Bridge",
+          "Batang Lupar Two"
+        ]
+      },
+      {
+        "n": "Jambatan Batang Saribas",
+        "t": 60,
+        "a": [
+          "Batang Saribas Bridge",
+          "Jambatan Saribas",
+          "Batang Saribas 1 Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Muara Lassa",
+        "t": 60,
+        "a": [
+          "Muara Lassa Bridge",
+          "Jambatan Muara Lasa"
+        ]
+      },
+      {
+        "n": "Jambatan Marudi",
+        "t": 60,
+        "a": [
+          "Marudi Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Batang Igan",
+        "t": 60,
+        "a": [
+          "Batang Igan Bridge",
+          "Jambatan Igan"
+        ]
+      },
+      {
+        "n": "Jambatan Sejingkat",
+        "t": 60,
+        "a": [
+          "Sejingkat Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Sultan Muzzaffar Shah",
+        "t": 60,
+        "a": [
+          "Jambatan Manong",
+          "Sultan Muzzaffar Shah Bridge",
+          "Jambatan Sultan Muzaffar Shah"
+        ],
+        "f": "Jambatan ini menghubungkan Kampung Seberang Manong dengan pekan Manong dan menggantikan jeti bot tambang Manong."
+      },
+      {
+        "n": "Jambatan Hugh Low, Ipoh",
+        "t": 60,
+        "a": [
+          "Hugh Low Bridge",
+          "Jambatan Hugh Low"
+        ],
+        "f": "Jambatan ini merentasi Sungai Kinta dan dinamakan sempena Hugh Low, Residen British Perak yang keempat."
+      },
+      {
+        "n": "Jambatan Chan Koon Cheng",
+        "t": 60,
+        "a": [
+          "Chan Koon Cheng Bridge"
+        ],
+        "f": "Dibina pada 1908 menggantikan jambatan angkat lama, hasil sumbangan 10,000 dolar Selat daripada Chan Koon Cheng."
+      },
+      {
+        "n": "Jambatan Tan Kim Seng",
+        "t": 60,
+        "a": [
+          "Tan Kim Seng Bridge",
+          "Jambatan Tan Kim Seng Melaka"
+        ]
+      },
+      {
+        "n": "Jambatan Hang Jebat",
+        "t": 60,
+        "a": [
+          "Hang Jebat Bridge",
+          "Jambatan Hang Jebat Melaka"
+        ]
+      },
+      {
+        "n": "Jambatan Pulau Rusa",
+        "t": 60,
+        "a": [
+          "Pulau Rusa Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Seri Empangan",
+        "t": 60,
+        "a": [
+          "Seri Empangan Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Motorola",
+        "t": 60,
+        "a": [
+          "Motorola Bridge",
+          "Jambatan Motorola LDP"
+        ],
+        "f": "Jambatan kabel ini dibina oleh Litrak dan dikenali sebagai Jambatan Motorola kerana berhampiran bekas kilang Motorola di Sungai Way."
+      },
+      {
+        "n": "Jambatan Musaeddin",
+        "t": 60,
+        "a": [
+          "Jambatan Tengku Kelana",
+          "Tengku Kelana Bridge",
+          "Musaeddin Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Paluh Hinai",
+        "t": 60,
+        "a": [
+          "Paluh Hinai Bridge",
+          "Jambatan Paloh Hinai"
+        ]
+      },
+      {
+        "n": "Jambatan Sungai Kinabatangan",
+        "t": 60,
+        "a": [
+          "Kinabatangan Bridge",
+          "Jambatan Kinabatangan"
+        ]
+      },
+      {
+        "n": "Jambatan Tasik Kenyir",
+        "t": 60,
+        "a": [
+          "Tasek Kenyir Bridge",
+          "Kenyir Lake Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Harapan",
+        "t": 60,
+        "a": [
+          "Jambatan Harapan Spiral",
+          "Spiral Bicycle Bridge Penang"
+        ]
+      },
+      {
+        "n": "Jambatan Merah Bayan Baru",
+        "t": 60,
+        "a": [
+          "Bayan Baru Red Bridge",
+          "Red Bridge Bayan Baru"
+        ]
+      },
+      {
+        "n": "Jambatan Gantung Taman Negara",
+        "t": 60,
+        "a": [
+          "Taman Negara Canopy Walkway",
+          "Jejantas Kanopi Taman Negara"
+        ]
+      },
+      {
+        "n": "Jambatan Datuk Amar Juma'ani",
+        "t": 85,
+        "a": [
+          "Datuk Amar Juma'ani Bridge",
+          "Juma'ani Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Sebauh",
+        "t": 85,
+        "a": [
+          "Sebauh Bridge",
+          "Jambatan Batang Kemena"
+        ]
+      },
+      {
+        "n": "Jambatan Lingga",
+        "t": 85,
+        "a": [
+          "Lingga Bridge",
+          "Jambatan Sungai Lingga"
+        ]
+      },
+      {
+        "n": "Jambatan Batang Paloh",
+        "t": 85,
+        "a": [
+          "Batang Paloh Bridge",
+          "Jambatan Paloh"
+        ]
+      },
+      {
+        "n": "Jambatan Sungai Krian",
+        "t": 85,
+        "a": [
+          "Sungai Krian Bridge",
+          "Jambatan Batang Krian"
+        ]
+      },
+      {
+        "n": "Jambatan Seredeng",
+        "t": 85,
+        "a": [
+          "Seredeng Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Sungai Seblak",
+        "t": 85,
+        "a": [
+          "Sungai Seblak Bridge",
+          "Seblak Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Sungai Pulai",
+        "t": 85,
+        "a": [
+          "Pulai River Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Pulau Poh",
+        "t": 85,
+        "a": [
+          "Pulau Poh Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Sungai Ibai",
+        "t": 85,
+        "a": [
+          "Ibai River Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Sultan Abdullah, Jerantut",
+        "t": 85,
+        "a": [
+          "Sultan Abdullah Bridge",
+          "Jambatan Sultan Abdullah Jerantut"
+        ]
+      },
+      {
+        "n": "Jambatan Birch, Ipoh",
+        "t": 85,
+        "a": [
+          "Birch Bridge",
+          "Brewster Road Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Sungai Sitiawan",
+        "t": 85,
+        "a": [
+          "Sitiawan River Bridge",
+          "Jambatan Sitiawan"
+        ]
+      },
+      {
+        "n": "Jambatan Sungai Bertam",
+        "t": 85,
+        "a": [
+          "Sungai Bertam Bridge",
+          "Jambatan Ringlet"
+        ]
+      },
+      {
+        "n": "Jambatan Tuanku Syed Putra",
+        "t": 85,
+        "a": [
+          "Tuanku Syed Putra Bridge",
+          "Jambatan Kuala Perlis"
+        ]
+      },
+      {
+        "n": "Jambatan Sungai Merbok",
+        "t": 85,
+        "a": [
+          "Sungai Merbok Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Terat Batu",
+        "t": 85,
+        "a": [
+          "Terat Batu Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Keretapi Lama Sungai Muda",
+        "t": 85,
+        "a": [
+          "Old Sungai Muda Railway Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Besi Nibong Tebal",
+        "t": 85,
+        "a": [
+          "Nibong Tebal Iron Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Sungai Pinang",
+        "t": 85,
+        "a": [
+          "Sungai Pinang Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Anson",
+        "t": 85,
+        "a": [
+          "Anson Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Kampung Jawa, Melaka",
+        "t": 85,
+        "a": [
+          "Jambatan Kampung Jawa",
+          "Ghost Bridge Melaka"
+        ]
+      },
+      {
+        "n": "Jambatan Kanopi Sungai Sedim",
+        "t": 85,
+        "a": [
+          "Tree Top Walk Sungai Sedim",
+          "Sungai Sedim Canopy Walk"
+        ]
+      },
+      {
+        "n": "Jambatan Kanopi Taman Botani Perdana",
+        "t": 85,
+        "a": [
+          "Taman Botani Perdana Canopy Bridge"
+        ]
+      },
+      {
+        "n": "Jambatan Datuk Salleh Sulong",
+        "t": 85,
+        "a": [
+          "Datuk Salleh Sulong Bridge",
+          "Jambatan Sungai Papar"
+        ]
+      },
+      {
+        "n": "Jambatan The Da Link",
+        "t": 85,
+        "a": [
+          "The Da Link",
+          "Da Link Bridge"
+        ],
+        "f": "Jambatan pejalan kaki sepanjang 320 meter di Damansara ini dibuka pada 8 April 2026 dan menghubungkan stesen MRT Sri Damansara Sentral dengan Damansara Avenue."
       }
     ],
     "cat": "pengangkutan",
-    "q": "Namakan satu jambatan di Malaysia"
+    "q": "Namakan satu jambatan di Malaysia",
+    "hide": true
   },
   "kartun": {
     "remove": [
@@ -4824,7 +6835,8 @@
       }
     ],
     "cat": "tempat",
-    "q": "Namakan satu pusat beli-belah di Malaysia"
+    "q": "Namakan satu pusat beli-belah di Malaysia",
+    "hide": true
   },
   "mall-kuala-lumpur": {
     "add": [
@@ -6589,8 +8601,10 @@
       "Petra Jaya State Mosque": {
         "a": [
           "Masjid Negeri Sarawak",
-          "Masjid Jamek Negeri Sarawak"
-        ]
+          "Masjid Jamek Negeri Sarawak",
+          "Petra Jaya State Mosque"
+        ],
+        "n": "Masjid Jamek Negeri Sarawak"
       },
       "Albukhary Mosque": {
         "a": [
@@ -6609,27 +8623,63 @@
         "a": [
           "National Mosque"
         ]
+      },
+      "Raja Haji Fisabilillah Mosque": {
+        "a": [
+          "Masjid Hijau",
+          "Green Mosque",
+          "Raja Haji Fisabilillah Mosque"
+        ],
+        "n": "Masjid Raja Haji Fisabilillah"
+      },
+      "Masjid Jubli Perak Sultan Ismail Petra": {
+        "a": [
+          "Masjid Beijing",
+          "Beijing Mosque"
+        ]
+      },
+      "Penang Floating Mosque": {
+        "a": [
+          "Masjid Terapung Tanjung Bungah"
+        ]
+      },
+      "Masjid Bandaraya Kota Kinabalu": {
+        "a": [
+          "Masjid Likas"
+        ]
+      },
+      "Abu Bakar Royal Mosque": {
+        "n": "Masjid Diraja Abu Bakar, Pekan",
+        "a": [
+          "Abu Bakar Royal Mosque"
+        ]
+      },
+      "Klang Royal Town Mosque": {
+        "n": "Masjid Bandar Diraja Klang",
+        "a": [
+          "Klang Royal Town Mosque"
+        ]
+      },
+      "Tengku Ampuan Jemaah Mosque": {
+        "n": "Masjid Diraja Tengku Ampuan Jemaah",
+        "a": [
+          "Tengku Ampuan Jemaah Mosque"
+        ]
+      },
+      "Pasir Pelangi Royal Mosque": {
+        "n": "Masjid Diraja Pasir Pelangi",
+        "a": [
+          "Pasir Pelangi Royal Mosque"
+        ]
+      },
+      "Masjid Alaeddin": {
+        "n": "Masjid Diraja Sultan Alaeddin, Jugra",
+        "a": [
+          "Masjid Alaeddin"
+        ]
       }
     },
     "add": [
-      {
-        "n": "Masjid India Kuala Lumpur",
-        "t": 60,
-        "a": [
-          "Masjid India",
-          "Masjid India KL"
-        ],
-        "f": "Masjid di Jalan Masjid India, Kuala Lumpur, asalnya dibina oleh pedagang Muslim India."
-      },
-      {
-        "n": "Masjid Jamek Kampung Baru",
-        "t": 60,
-        "a": [
-          "Masjid Kampung Baru",
-          "Masjid Jamek Kampung Bharu"
-        ],
-        "f": "Masjid utama di penempatan Melayu Kampung Baru, Kuala Lumpur."
-      },
       {
         "n": "Masjid Muhammadi",
         "t": 60,
@@ -6643,22 +8693,90 @@
         "t": 60,
         "a": [
           "Masjid Lama Negeri Sarawak",
-          "Masjid Bandaraya"
+          "Masjid Bandaraya",
+          "Masjid Lama Kuching",
+          "Kuching Mosque"
         ],
         "f": "Bekas masjid negeri Sarawak di tengah bandar Kuching."
       },
       {
-        "n": "Masjid Al-Hana",
-        "t": 60,
+        "n": "Masjid Raja Lumu",
+        "t": 85,
         "a": [
-          "Masjid Al Hana",
-          "Masjid Langkawi"
+          "Masjid Raja Lumu Kuala Selangor",
+          "Raja Lumu Mosque"
         ],
-        "f": "Masjid utama di pekan Kuah, Langkawi."
+        "f": "Sultan Selangor memperkenankan Masjid Raja Lumu di Kuala Selangor sebagai masjid diraja kesembilan di negeri itu selepas kerja naik taraf bernilai RM10.4 juta."
       }
     ],
     "cat": "tempat",
-    "q": "Namakan satu masjid di Malaysia"
+    "q": "Namakan satu masjid negeri, masjid diraja atau masjid bandar raya di Malaysia",
+    "remove": [
+      "Abdul Rahman Auf Mosque",
+      "Al Hidayah Mosque",
+      "Al Mujaheddin Mosque",
+      "Al-Falah Mosque",
+      "Al-Muktafi Billah Shah Mosque",
+      "Albukhary Mosque",
+      "Amru Al-As Mosque",
+      "An-Nur Kota Raya Mosque",
+      "Ara Damansara Mosque",
+      "Bandar Baru UDA Jamek Mosque",
+      "Gopeng Baru Jamek Mosque",
+      "Imam Al Ghazali Mosque",
+      "Lebuh Aceh Mosque",
+      "Masjid Al-Akram Datuk Keramat",
+      "Masjid Al-Amaniah, Gombak",
+      "Masjid Al-Kauthar",
+      "Masjid Al-Qadim",
+      "Masjid Al-Rahman",
+      "Masjid Asy-Syakirin, KLCC",
+      "Masjid At-Taqwa, Taman Tun Dr. Ismail",
+      "Masjid Cina Melaka",
+      "Masjid Daerah Sandakan",
+      "Masjid India Bandar Kuching",
+      "Masjid India Muslim, Jalan Senivasagam",
+      "Masjid Jamek Cina Muslim Klang",
+      "Masjid Jamek Seremban",
+      "Masjid Jamek Sultan Abdul Aziz",
+      "Masjid Jamek Sultan Ibrahim",
+      "Masjid Jamek Sultan Ismail",
+      "Masjid Jamek Tan Sri Ainuddin Wahid",
+      "Masjid Jamek Ungku Tun Aminah",
+      "Masjid Jubli Perak Sultan Ismail Petra",
+      "Masjid Kampung Hulu",
+      "Masjid Kampung Keling",
+      "Masjid Kampung Laut",
+      "Masjid Kapitan Keling",
+      "Masjid Kolam Ayer",
+      "Masjid Kota Iskandar",
+      "Masjid Kristal",
+      "Masjid Lapangan Terbang Antarabangsa Senai",
+      "Masjid Muhammadiah Taman Tasek Jaya Ipoh",
+      "Masjid Mukim Razaleigh",
+      "Masjid Paloh, Ipoh",
+      "Masjid Panglima Kinta",
+      "Masjid Raja Alang",
+      "Masjid Saidina Abu Bakar As-Siddiq, Sungkai",
+      "Masjid Saidina Umar Al-Khattab, Bukit Damansara",
+      "Masjid Selat Melaka",
+      "Masjid Sri Sendayan",
+      "Masjid Sultan Abdul Samad, KLIA",
+      "Masjid Sultan Ibrahim",
+      "Masjid Sultan Iskandar",
+      "Masjid Tengkera",
+      "Masjid Tengku Razaleigh",
+      "Masjid Tengku Tengah Zaharah",
+      "Masjid Tun Abdul Aziz",
+      "Masjid Warisan",
+      "Masjid Yayasan Mohamed Noah",
+      "Penang Floating Mosque",
+      "Sandakan Jamek Mosque",
+      "Subang Airport Mosque",
+      "Tengku Ampuan Afzan Mosque",
+      "Tun Hussein Onn Jamek Mosque",
+      "Zaid bin Haritsah Mosque"
+    ]
   },
   "mee": {
     "remove": [
@@ -10287,40 +12405,32 @@
   "tasik": {
     "add": [
       {
-        "n": "Tasik Bukit Merah",
+        "n": "Empangan Bukit Merah",
         "t": 30,
         "a": [
-          "Bukit Merah"
+          "Bukit Merah",
+          "Tasik Bukit Merah",
+          "Bukit Merah Dam"
         ],
         "f": "Tasik empangan tertua di Malaysia, di Kerian, Perak. Terkenal dengan pulau orang utan."
       },
       {
-        "n": "Tasik Raban",
-        "t": 60,
-        "a": [],
-        "f": "Tasik empangan di Lenggong, Perak."
-      },
-      {
-        "n": "Tasik Banding",
+        "n": "Empangan Timah Tasoh",
         "t": 60,
         "a": [
-          "Pulau Banding"
-        ],
-        "f": "Kawasan tasik di Temenggor, Perak, laluan Lebuhraya Timur-Barat."
-      },
-      {
-        "n": "Tasik Timah Tasoh",
-        "t": 60,
-        "a": [
-          "Timah Tasoh"
+          "Timah Tasoh",
+          "Tasik Timah Tasoh",
+          "Timah Tasoh Dam"
         ],
         "f": "Tasik empangan terbesar di Perlis."
       },
       {
-        "n": "Tasik Muda",
+        "n": "Empangan Muda",
         "t": 85,
         "a": [
-          "Empangan Muda"
+          "Empangan Muda",
+          "Tasik Muda",
+          "Muda Dam"
         ],
         "f": "Tasik empangan di Kedah yang membekalkan air untuk sawah padi MADA."
       },
@@ -10347,55 +12457,6 @@
           "Murum"
         ],
         "f": "Empangan hidroelektrik di Belaga, Sarawak, hulu Empangan Bakun."
-      },
-      {
-        "n": "Tasik Dayang Bunting",
-        "t": 30,
-        "a": [
-          "Dayang Bunting"
-        ],
-        "f": "Tasik air tawar di Pulau Dayang Bunting, Langkawi, dengan lagenda puteri mengandung."
-      },
-      {
-        "n": "Tasik Cermin",
-        "t": 60,
-        "a": [],
-        "f": "Tasik di dalam gua batu kapur di Ipoh yang airnya sejernih cermin."
-      },
-      {
-        "n": "Taman Tasik Perdana",
-        "t": 60,
-        "a": [
-          "Tasik Perdana",
-          "Lake Gardens KL"
-        ],
-        "f": "Taman tasik tertua di Kuala Lumpur, kini sebahagian Taman Botani Perdana."
-      },
-      {
-        "n": "Taman Tasik Taiping",
-        "t": 30,
-        "a": [
-          "Tasik Taiping",
-          "Taiping Lake Gardens"
-        ],
-        "f": "Taman tasik awam pertama di Malaysia, dibina pada 1880 di atas bekas lombong bijih timah."
-      },
-      {
-        "n": "Tasik Cempaka",
-        "t": 85,
-        "a": [
-          "Taman Tasik Cempaka"
-        ],
-        "f": "Taman tasik di Bandar Baru Bangi."
-      },
-      {
-        "n": "Taman Tasik Metropolitan Kepong",
-        "t": 85,
-        "a": [
-          "Tasik Kepong",
-          "Tasik Metropolitan Kepong"
-        ],
-        "f": "Taman tasik besar di Kepong, Kuala Lumpur."
       },
       {
         "n": "Empangan Semenyih",
@@ -10462,168 +12523,355 @@
         "f": "Empangan di Kota Tinggi, Johor, yang membekalkan air ke Singapura."
       },
       {
-        "n": "Tasik Ringlet",
+        "n": "Empangan Sultan Abu Bakar",
         "t": 85,
         "a": [
           "Ringlet",
-          "Empangan Sultan Abu Bakar"
+          "Empangan Sultan Abu Bakar",
+          "Tasik Ringlet",
+          "Empangan Ringlet",
+          "Sultan Abu Bakar Dam",
+          "Empangan Cameron Highlands"
         ],
         "f": "Tasik empangan di Cameron Highlands."
       },
       {
-        "n": "Air Terjun Telaga Tujuh",
-        "t": 30,
-        "a": [
-          "Telaga Tujuh",
-          "Seven Wells"
-        ],
-        "f": "Air terjun tujuh kolam di Langkawi, berhampiran Oriental Village."
-      },
-      {
-        "n": "Air Terjun Temurun",
+        "n": "Empangan Tenom Pangi",
         "t": 60,
         "a": [
-          "Temurun"
+          "Tenom Pangi Dam",
+          "Tenom Pangi"
         ],
-        "f": "Air terjun tiga tingkat di Datai, Langkawi."
+        "f": "Empangan Tenom Pangi di Sabah ialah empangan hidroelektrik yang dibina di Sungai Padas."
       },
       {
-        "n": "Air Terjun Durian Perangin",
+        "n": "Empangan Ulu Jelai",
         "t": 60,
         "a": [
-          "Durian Perangin"
+          "Ulu Jelai Dam",
+          "Hulu Jelai"
         ],
-        "f": "Air terjun 14 tingkat di Langkawi."
+        "f": "Empangan Ulu Jelai terletak di Pahang dan menyokong stesen janakuasa hidroelektrik Ulu Jelai di Sungai Jelai."
       },
       {
-        "n": "Air Terjun Lata Kinjang",
-        "t": 30,
-        "a": [
-          "Lata Kinjang"
-        ],
-        "f": "Air terjun di Chenderiang, Perak, boleh dilihat dari Lebuhraya Utara-Selatan."
-      },
-      {
-        "n": "Air Terjun Lata Iskandar",
-        "t": 30,
-        "a": [
-          "Lata Iskandar"
-        ],
-        "f": "Air terjun di tepi jalan ke Cameron Highlands."
-      },
-      {
-        "n": "Lata Kekabu",
+        "n": "Empangan Baleh",
         "t": 60,
         "a": [
-          "Air Terjun Lata Kekabu"
+          "Baleh Dam",
+          "Baleh Hydroelectric"
         ],
-        "f": "Air terjun dan kawasan rekreasi di Lawin, Perak."
+        "f": "Empangan Baleh dibina di Sungai Baleh, Sarawak, berhampiran Kapit, sebagai projek hidroelektrik."
       },
       {
-        "n": "Air Terjun Sekayu",
+        "n": "Empangan Bersia",
         "t": 60,
         "a": [
-          "Sekayu"
+          "Bersia Dam",
+          "Bersia"
         ],
-        "f": "Air terjun dan taman rekreasi di Hulu Terengganu."
+        "f": "Empangan Bersia ialah sebahagian skim hidroelektrik Sungai Perak di negeri Perak."
       },
       {
-        "n": "Air Terjun Lata Tembakah",
-        "t": 85,
-        "a": [
-          "Lata Tembakah"
-        ],
-        "f": "Air terjun di Besut, Terengganu."
-      },
-      {
-        "n": "Air Terjun Jeram Pasu",
-        "t": 85,
-        "a": [
-          "Jeram Pasu"
-        ],
-        "f": "Air terjun di Pasir Puteh, Kelantan."
-      },
-      {
-        "n": "Air Terjun Jeram Linang",
-        "t": 85,
-        "a": [
-          "Jeram Linang"
-        ],
-        "f": "Kawasan air terjun dan rekreasi di Machang, Kelantan."
-      },
-      {
-        "n": "Air Terjun Ulu Bendul",
+        "n": "Empangan Kenering",
         "t": 60,
         "a": [
-          "Ulu Bendul"
-        ],
-        "f": "Kawasan rekreasi air terjun di Kuala Pilah, Negeri Sembilan."
+          "Kenering Dam",
+          "Kenering"
+        ]
       },
       {
-        "n": "Air Terjun Jeram Toi",
+        "n": "Empangan Langat",
         "t": 60,
         "a": [
-          "Jeram Toi"
+          "Langat Dam",
+          "Empangan Sungai Langat"
         ],
-        "f": "Air terjun di Jelebu, Negeri Sembilan."
+        "f": "Empangan Langat di Hulu Langat, Selangor, membekalkan air mentah kepada kawasan sekitar Lembah Klang."
       },
       {
-        "n": "Air Terjun Gunung Pulai",
-        "t": 85,
-        "a": [],
-        "f": "Air terjun di kaki Gunung Pulai, Kulai, Johor."
-      },
-      {
-        "n": "Air Terjun Titi Kerawang",
-        "t": 85,
-        "a": [
-          "Titi Kerawang"
-        ],
-        "f": "Air terjun di tepi jalan Teluk Bahang-Balik Pulau, Pulau Pinang."
-      },
-      {
-        "n": "Air Terjun Bukit Hijau",
-        "t": 85,
-        "a": [
-          "Bukit Hijau"
-        ],
-        "f": "Air terjun dan hutan lipur di Baling, Kedah."
-      },
-      {
-        "n": "Air Terjun Chamang",
+        "n": "Empangan Tinggi",
         "t": 60,
         "a": [
-          "Chamang"
-        ],
-        "f": "Air terjun di Bentong, Pahang."
+          "Sungai Tinggi Dam",
+          "Empangan Sungai Tinggi",
+          "Tinggi Dam"
+        ]
       },
       {
-        "n": "Air Terjun Sungai Tekala",
-        "t": 85,
+        "n": "Empangan Babagon",
+        "t": 60,
         "a": [
-          "Sungai Tekala"
+          "Babagon Dam"
         ],
-        "f": "Hutan lipur dan air terjun di Hulu Langat, Selangor."
+        "f": "Empangan Babagon di Penampang, Sabah, ialah antara sumber air bagi Kota Kinabalu dan kawasan sekitarnya."
       },
       {
-        "n": "Imbak Falls",
-        "t": 85,
+        "n": "Empangan Puah",
+        "t": 60,
         "a": [
-          "Air Terjun Imbak"
-        ],
-        "f": "Air terjun lebar di Imbak Canyon, Sabah."
+          "Hulu Terengganu",
+          "Puah Dam",
+          "Empangan Hulu Terengganu"
+        ]
       },
       {
-        "n": "Air Terjun Julan",
+        "n": "Empangan Ahning",
+        "t": 60,
+        "a": [
+          "Ahning Dam"
+        ]
+      },
+      {
+        "n": "Empangan Beris",
+        "t": 60,
+        "a": [
+          "Beris Dam"
+        ]
+      },
+      {
+        "n": "Empangan Kinta",
+        "t": 60,
+        "a": [
+          "Kinta Dam"
+        ],
+        "f": "Empangan Kinta di Perak membekalkan air mentah kepada penduduk di sekitar Ipoh."
+      },
+      {
+        "n": "Empangan Bengoh",
+        "t": 60,
+        "a": [
+          "Bengoh Dam"
+        ]
+      },
+      {
+        "n": "Empangan Gerugu",
         "t": 85,
         "a": [
-          "Julan Falls"
+          "Gerugu Dam"
+        ]
+      },
+      {
+        "n": "Empangan Machap",
+        "t": 85,
+        "a": [
+          "Machap Dam"
+        ]
+      },
+      {
+        "n": "Empangan Bekok",
+        "t": 85,
+        "a": [
+          "Bekok Dam"
+        ]
+      },
+      {
+        "n": "Empangan Sembrong",
+        "t": 85,
+        "a": [
+          "Sembrong Dam"
+        ]
+      },
+      {
+        "n": "Empangan Kelinchi",
+        "t": 85,
+        "a": [
+          "Kelinchi Dam"
+        ]
+      },
+      {
+        "n": "Empangan Terip",
+        "t": 85,
+        "a": [
+          "Sungai Terip Dam",
+          "Empangan Sungai Terip"
+        ]
+      },
+      {
+        "n": "Empangan Triang",
+        "t": 85,
+        "a": [
+          "Sungai Triang Dam",
+          "Empangan Sungai Triang"
+        ]
+      },
+      {
+        "n": "Empangan Gemencheh",
+        "t": 85,
+        "a": [
+          "Gemencheh Dam"
+        ]
+      },
+      {
+        "n": "Empangan Layang",
+        "t": 85,
+        "a": [
+          "Layang Dam",
+          "Sungai Layang Dam"
+        ]
+      },
+      {
+        "n": "Empangan Juaseh",
+        "t": 85,
+        "a": [
+          "Juaseh Dam"
+        ]
+      },
+      {
+        "n": "Empangan Lebam",
+        "t": 85,
+        "a": [
+          "Lebam Dam"
+        ]
+      },
+      {
+        "n": "Empangan Labong",
+        "t": 85,
+        "a": [
+          "Labong Dam"
+        ]
+      },
+      {
+        "n": "Empangan Kelau",
+        "t": 85,
+        "a": [
+          "Kelau Dam"
+        ]
+      },
+      {
+        "n": "Empangan Chereh",
+        "t": 85,
+        "a": [
+          "Chereh Dam"
+        ]
+      },
+      {
+        "n": "Empangan Chematu",
+        "t": 85,
+        "a": [
+          "Chematu Dam"
+        ]
+      },
+      {
+        "n": "Empangan Anak Endau",
+        "t": 85,
+        "a": [
+          "Anak Endau Dam"
+        ]
+      },
+      {
+        "n": "Empangan Pontian",
+        "t": 85,
+        "a": [
+          "Pontian Dam"
+        ]
+      },
+      {
+        "n": "Empangan Chini",
+        "t": 85,
+        "a": [
+          "Chini Dam"
+        ]
+      },
+      {
+        "n": "Empangan Piah",
+        "t": 85,
+        "a": [
+          "Piah Dam"
+        ]
+      },
+      {
+        "n": "Empangan Gopeng",
+        "t": 85,
+        "a": [
+          "Gopeng Dam"
+        ]
+      },
+      {
+        "n": "Empangan Mahang",
+        "t": 85,
+        "a": [
+          "Mahang Dam"
+        ]
+      },
+      {
+        "n": "Empangan Tembat",
+        "t": 85,
+        "a": [
+          "Tembat Dam"
+        ]
+      },
+      {
+        "n": "Empangan Jor",
+        "t": 85,
+        "a": [
+          "Jor Dam"
         ],
-        "f": "Air terjun di pedalaman Baram, Sarawak, antara yang tertinggi di Malaysia."
+        "f": "Empangan Jor di Perak ialah sebahagian skim hidroelektrik Cameron Highlands yang menjana tenaga di stesen Sultan Yussuf."
       }
     ],
     "cat": "geografi",
-    "q": "Namakan satu tasik, empangan atau air terjun di Malaysia"
+    "q": "Namakan satu empangan di Malaysia",
+    "remove": [
+      "Air Terjun Kanching",
+      "Air Terjun Sungai Pandan",
+      "Berkelah Falls",
+      "Cemerung Falls",
+      "Chiling Waterfalls",
+      "Kadamaian Falls",
+      "Kota Tinggi Waterfalls",
+      "Mahua Waterfall",
+      "Maliau Falls",
+      "Permaisuri Lake Gardens",
+      "Shah Alam Lake Garden",
+      "Sungai Gabai",
+      "Takob Akob Falls",
+      "Taman Tasik Titiwangsa",
+      "Tasek Bera",
+      "Tasik Ayer Keroh",
+      "Tasik Biru Seri Kundang",
+      "Tasik Chini",
+      "Tasik Putrajaya"
+    ],
+    "edit": {
+      "Tasik Kenyir": {
+        "n": "Empangan Kenyir",
+        "a": [
+          "Tasik Kenyir",
+          "Empangan Sultan Mahmud",
+          "Kenyir Dam",
+          "Sultan Mahmud Dam"
+        ]
+      },
+      "Tasik Temenggor": {
+        "n": "Empangan Temenggor",
+        "a": [
+          "Tasik Temenggor",
+          "Temenggor Dam",
+          "Tasik Banding"
+        ]
+      },
+      "Tasik Pedu": {
+        "n": "Empangan Pedu",
+        "a": [
+          "Tasik Pedu",
+          "Pedu Dam"
+        ]
+      },
+      "Takungan Durian Tunggal": {
+        "n": "Empangan Durian Tunggal",
+        "a": [
+          "Takungan Durian Tunggal",
+          "Durian Tunggal Dam"
+        ]
+      },
+      "Tasik Chenderoh": {
+        "n": "Empangan Chenderoh",
+        "a": [
+          "Tasik Chenderoh",
+          "Chenderoh Dam"
+        ]
+      }
+    }
   },
   "uni": {
     "remove": [

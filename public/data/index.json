@@ -63,8 +63,8 @@
   },
   {
    "id": "gunung",
-   "q": "Namakan satu gunung atau bukit di Malaysia",
-   "count": 87,
+   "q": "Namakan satu gunung di Malaysia (bukan bukit)",
+   "count": 224,
    "cat": "geografi"
   },
   {
@@ -75,15 +75,9 @@
   },
   {
    "id": "hospital",
-   "q": "Namakan satu hospital kerajaan atau swasta di Malaysia",
-   "count": 78,
+   "q": "Namakan satu hospital kerajaan di Malaysia",
+   "count": 154,
    "cat": "tempat"
-  },
-  {
-   "id": "jambatan",
-   "q": "Namakan satu jambatan di Malaysia",
-   "count": 87,
-   "cat": "pengangkutan"
   },
   {
    "id": "kartun",
@@ -119,12 +113,6 @@
    "id": "mall-kuala-lumpur",
    "q": "Namakan satu pusat beli-belah di Kuala Lumpur",
    "count": 55,
-   "cat": "tempat"
-  },
-  {
-   "id": "mall",
-   "q": "Namakan satu pusat beli-belah di Malaysia",
-   "count": 125,
    "cat": "tempat"
   },
   {
@@ -165,8 +153,8 @@
   },
   {
    "id": "masjid",
-   "q": "Namakan satu masjid di Malaysia",
-   "count": 98,
+   "q": "Namakan satu masjid negeri, masjid diraja atau masjid bandar raya di Malaysia",
+   "count": 32,
    "cat": "tempat"
   },
   {
@@ -291,8 +279,8 @@
   },
   {
    "id": "tasik",
-   "q": "Namakan satu tasik, empangan atau air terjun di Malaysia",
-   "count": 68,
+   "q": "Namakan satu empangan di Malaysia",
+   "count": 58,
    "cat": "geografi"
   },
   {
@@ -303,6 +291,19 @@
   }
  ],
  "hidden": [],
- "deleted": [],
+ "deleted": [
+  {
+   "id": "jambatan",
+   "q": "Namakan satu jambatan di Malaysia",
+   "count": 138,
+   "cat": "pengangkutan"
+  },
+  {
+   "id": "mall",
+   "q": "Namakan satu pusat beli-belah di Malaysia",
+   "count": 125,
+   "cat": "tempat"
+  }
+ ],
  "schedule": {}
 }
