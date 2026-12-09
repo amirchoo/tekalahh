@@ -20,6 +20,8 @@
   --green: #18a058;
   --grey: #5b6761;
 
+  --lane: 240px; /* half the road width on the play screen */
+
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-spring: cubic-bezier(0.25, 1.35, 0.5, 1);
 
@@ -68,7 +70,7 @@ button { -webkit-user-select: none; user-select: none; }
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(90deg, transparent calc(50% - 241px), rgba(255, 255, 255, 0.07) calc(50% - 241px) calc(50% - 239px), transparent calc(50% - 239px) calc(50% + 239px), rgba(255, 255, 255, 0.07) calc(50% + 239px) calc(50% + 241px), transparent calc(50% + 241px)),
+    linear-gradient(90deg, transparent calc(50% - var(--lane) - 1px), rgba(255, 255, 255, 0.07) calc(50% - var(--lane) - 1px) calc(50% - var(--lane) + 1px), transparent calc(50% - var(--lane) + 1px) calc(50% + var(--lane) - 1px), rgba(255, 255, 255, 0.07) calc(50% + var(--lane) - 1px) calc(50% + var(--lane) + 1px), transparent calc(50% + var(--lane) + 1px)),
     var(--asphalt);
 }
 main { flex: 1; }
@@ -117,6 +119,13 @@ main { flex: 1; }
 .sign h1 { margin: 8px 0 6px; font-size: 50px; line-height: 0.95; font-weight: 900; letter-spacing: -0.02em; }
 .sign h2 { margin: 14px 6px 6px; font-size: 26px; line-height: 1.16; font-weight: 800; text-wrap: balance; letter-spacing: -0.01em; }
 .sign.big { padding: 32px 22px 22px; }
+/* topic tag above the question, like the small destination line on a road sign */
+.sign-cat {
+  display: inline-block; margin-top: 8px; padding: 3px 9px 1px; border-radius: 5px;
+  border: 1.5px solid rgba(255, 255, 255, 0.7); color: #e3f1e9;
+  font-weight: 800; font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase;
+}
+.sign-cat + h2 { margin-top: 10px; }
 .sign-sub { font-weight: 700; font-size: 14.5px; letter-spacing: 0.02em; color: #e3f1e9; }
 .sign-sub.goal { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 13.5px; }
 .sign-rule { height: 2px; background: var(--white); opacity: 0.85; margin: 16px -2px 12px; border-radius: 1px; }
@@ -327,7 +336,71 @@ main { flex: 1; }
   align-self: center; margin-top: 22px; padding: 5px 10px 3px; border-radius: 7px;
   background: rgba(14, 21, 17, 0.82); color: #ccd6d0; font-size: 11.5px; text-align: center;
 }
-.home > .note:last-child { align-self: center; background: rgba(14, 21, 17, 0.82); border-radius: 8px; padding: 6px 12px 4px; text-shadow: none; }
+.home-side > .note:last-child { align-self: center; background: rgba(14, 21, 17, 0.82); border-radius: 8px; padding: 6px 12px 4px; text-shadow: none; }
+
+/* Layout wrappers: on phones they are plain columns, so the page reads exactly as one stack. */
+.brand { display: flex; align-items: baseline; gap: 14px; }
+.brand-tag { display: none; }
+.home-side { display: flex; flex-direction: column; gap: 18px; }
+.q-col, .a-col, .actions { display: flex; flex-direction: column; gap: 14px; }
+
+/* ---- desktop: a real site, not a stretched phone ---- */
+@media (min-width: 900px) {
+  :root { --lane: 560px; }
+  /* city shows through on the play screen, dimmed so the question stays the loudest thing */
+  .shell.on-road::before {
+    background:
+      linear-gradient(90deg, transparent calc(50% - var(--lane) - 1px), rgba(255, 255, 255, 0.07) calc(50% - var(--lane) - 1px) calc(50% - var(--lane) + 1px), transparent calc(50% - var(--lane) + 1px) calc(50% + var(--lane) - 1px), rgba(255, 255, 255, 0.07) calc(50% + var(--lane) - 1px) calc(50% + var(--lane) + 1px), transparent calc(50% + var(--lane) + 1px)),
+      rgba(20, 27, 23, 0.55);
+  }
+  .shell { max-width: 1180px; padding: 0 40px 24px; }
+
+  /* full-bleed nav bar, content lined up with the page */
+  .top {
+    margin: 0 calc(50% - 50vw) 48px;
+    padding: 0 max(40px, calc(50vw - 550px));
+    min-height: 68px;
+    background: rgba(14, 21, 17, 0.9);
+    border-bottom: 3px solid var(--yellow);
+  }
+  .logo { font-size: 24px; }
+  .brand-tag { display: inline; color: var(--muted); font-weight: 700; font-size: 14px; letter-spacing: 0.02em; }
+  .route { font-size: 14px; padding: 6px 11px 4px; }
+
+  /* home: big sign hero left, the modes right; the city fills the bottom of the screen */
+  .home { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: start; }
+  .home-sign { padding: 52px 40px 34px; }
+  .home-sign h1 { font-size: 104px; margin: 14px 0 12px; }
+  .home-sign .sign-sub { font-size: 19px; }
+  .home-sign .sign-facts { font-size: 17px; gap: 26px; }
+  .home-sign .sign-facts span + span::before { left: -14px; }
+  .home-side .note { text-align: left; }
+  .home-side > .note:last-child { align-self: flex-start; }
+  .mode-card { padding: 24px 24px 22px; gap: 18px; }
+  .mode-arrow { width: 64px; height: 64px; }
+  .mode-name { font-size: 34px; }
+  .mode-goal { font-size: 16px; }
+
+  /* play: question on the left, typing on the right */
+  .play { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: start; }
+  .play .sign { padding: 34px 28px 26px; }
+  .play .sign h2 { font-size: 34px; }
+  .play .sign-sub.goal { font-size: 15px; }
+  .a-col { padding-top: 14px; }
+  .a-col > .btn.ghost { align-self: center; width: auto; background: rgba(14, 21, 17, 0.82); color: #ccd6d0; padding: 8px 14px 6px; }
+  .plate { height: 68px; }
+  .plate-text, .plate input { padding: 19px 20px 15px; font-size: 26px; }
+  .btn { font-size: 18px; }
+
+  /* result: score and share on the left, every answer on the right */
+  .result { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: 'sign recap' 'actions recap'; gap: 20px 36px; align-items: start; }
+  .result > .sign { grid-area: sign; }
+  .result > .recap { grid-area: recap; margin: 0; }
+  .result > .actions { grid-area: actions; }
+  .total { font-size: 96px; }
+
+  .foot { margin-top: 40px; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

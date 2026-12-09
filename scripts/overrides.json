@@ -1,4 +1,300 @@
 {
+  "airport": {
+    "cat": "pengangkutan",
+    "q": "Namakan satu lapangan terbang di Malaysia (Lapangan Terbang lama dibenarkan)"
+  },
+  "app": {
+    "q": "Namakan applikasi mobile yang dicipta oleh Syarikat di Malaysia (Bukan Syarikat Singapore, e,g Shopee, Grab)",
+    "order": [
+      "HTTP Injector",
+      "Touch 'n Go eWallet",
+      "AirAsia MOVE",
+      "MAE",
+      "MyJPJ",
+      "MySejahtera",
+      "CIMB OCTO",
+      "CelcomDigi",
+      "Hotlink",
+      "MyMaxis",
+      "MyUMobile",
+      "Mudah.my",
+      "MyPB by Public Bank",
+      "KWSP i-Akaun",
+      "MyDigital ID",
+      "TM Unifi",
+      "HLB Connect",
+      "RHB Mobile Banking",
+      "Boost",
+      "Setel",
+      "myASNB",
+      "myTNB",
+      "AmOnline",
+      "KTMB Mobile",
+      "MyTax",
+      "ZUS Coffee",
+      "Tealive",
+      "MR.DIY",
+      "eCOSS",
+      "sooka",
+      "MyAstro",
+      "Tonton",
+      "Malaysia Airlines",
+      "GXBank",
+      "BigPay",
+      "Fave",
+      "Golden Screen Cinemas",
+      "TGV Cinemas",
+      "KFC Malaysia / Pizza Hut Malaysia",
+      "YES",
+      "Tune Talk",
+      "TIME Internet",
+      "Smart Selangor Parking",
+      "Flexi Parking",
+      "Air Selangor",
+      "MyRapid PULSE",
+      "PLUS",
+      "MyBayar PDRM",
+      "Carsome",
+      "AEON Wallet Malaysia",
+      "AEON Bank",
+      "Boost Bank",
+      "RYT Bank",
+      "easybook",
+      "BusOnlineTicket",
+      "Batik Air Malaysia",
+      "Firefly",
+      "Pos Malaysia",
+      "Secret Recipe MY",
+      "Marrybrown",
+      "99 Speedmart",
+      "MyNEWS",
+      "CARiNG Pharmacy",
+      "Health Lane Family Pharmacy",
+      "Senheng",
+      "SYOK",
+      "TheNoor",
+      "Muslim Pro",
+      "Versa",
+      "Raiz Malaysia",
+      "Bursa Anywhere",
+      "Merchantrade Money",
+      "Bjak",
+      "PolicyStreet",
+      "JomParking",
+      "Penang Smart Parking",
+      "MyGOV",
+      "MySPR Semak",
+      "PG Mall",
+      "Petairu / PartyPotApp"
+    ],
+    "add": [
+      {
+        "n": "HTTP Injector"
+      },
+      {
+        "n": "CelcomDigi"
+      },
+      {
+        "n": "Hotlink"
+      },
+      {
+        "n": "MyMaxis"
+      },
+      {
+        "n": "MyUMobile"
+      },
+      {
+        "n": "MyPB by Public Bank"
+      },
+      {
+        "n": "KWSP i-Akaun"
+      },
+      {
+        "n": "TM Unifi"
+      },
+      {
+        "n": "HLB Connect"
+      },
+      {
+        "n": "RHB Mobile Banking"
+      },
+      {
+        "n": "myASNB"
+      },
+      {
+        "n": "myTNB"
+      },
+      {
+        "n": "AmOnline"
+      },
+      {
+        "n": "MyTax"
+      },
+      {
+        "n": "ZUS Coffee"
+      },
+      {
+        "n": "Tealive"
+      },
+      {
+        "n": "MR.DIY"
+      },
+      {
+        "n": "eCOSS"
+      },
+      {
+        "n": "sooka"
+      },
+      {
+        "n": "MyAstro"
+      },
+      {
+        "n": "Malaysia Airlines"
+      },
+      {
+        "n": "GXBank"
+      },
+      {
+        "n": "Fave"
+      },
+      {
+        "n": "Golden Screen Cinemas"
+      },
+      {
+        "n": "TGV Cinemas"
+      },
+      {
+        "n": "KFC Malaysia / Pizza Hut Malaysia"
+      },
+      {
+        "n": "YES"
+      },
+      {
+        "n": "Tune Talk"
+      },
+      {
+        "n": "TIME Internet"
+      },
+      {
+        "n": "Smart Selangor Parking"
+      },
+      {
+        "n": "Flexi Parking"
+      },
+      {
+        "n": "Air Selangor"
+      },
+      {
+        "n": "MyRapid PULSE"
+      },
+      {
+        "n": "PLUS"
+      },
+      {
+        "n": "MyBayar PDRM"
+      },
+      {
+        "n": "Carsome"
+      },
+      {
+        "n": "AEON Wallet Malaysia"
+      },
+      {
+        "n": "AEON Bank"
+      },
+      {
+        "n": "Boost Bank"
+      },
+      {
+        "n": "RYT Bank"
+      },
+      {
+        "n": "easybook"
+      },
+      {
+        "n": "BusOnlineTicket"
+      },
+      {
+        "n": "Batik Air Malaysia"
+      },
+      {
+        "n": "Firefly"
+      },
+      {
+        "n": "Pos Malaysia"
+      },
+      {
+        "n": "Secret Recipe MY"
+      },
+      {
+        "n": "Marrybrown"
+      },
+      {
+        "n": "99 Speedmart"
+      },
+      {
+        "n": "MyNEWS"
+      },
+      {
+        "n": "CARiNG Pharmacy"
+      },
+      {
+        "n": "Health Lane Family Pharmacy"
+      },
+      {
+        "n": "Senheng"
+      },
+      {
+        "n": "SYOK"
+      },
+      {
+        "n": "TheNoor"
+      },
+      {
+        "n": "Muslim Pro"
+      },
+      {
+        "n": "Versa"
+      },
+      {
+        "n": "Raiz Malaysia"
+      },
+      {
+        "n": "Bursa Anywhere"
+      },
+      {
+        "n": "Merchantrade Money"
+      },
+      {
+        "n": "Bjak"
+      },
+      {
+        "n": "PolicyStreet"
+      },
+      {
+        "n": "JomParking"
+      },
+      {
+        "n": "Penang Smart Parking"
+      },
+      {
+        "n": "MyGOV"
+      },
+      {
+        "n": "MySPR Semak"
+      },
+      {
+        "n": "PG Mall"
+      },
+      {
+        "n": "Petairu / PartyPotApp"
+      }
+    ],
+    "cat": "syarikat"
+  },
+  "badminton": {
+    "cat": "sukan"
+  },
   "bank": {
     "remove": [
       "Islamic banking in Malaysia",
@@ -11,7 +307,6 @@
     "add": [
       {
         "n": "OCBC Bank",
-        "t": 60,
         "a": [
           "OCBC",
           "OCBC Malaysia",
@@ -21,7 +316,6 @@
       },
       {
         "n": "UOB",
-        "t": 60,
         "a": [
           "UOB Bank",
           "UOB Malaysia",
@@ -31,7 +325,6 @@
       },
       {
         "n": "Standard Chartered",
-        "t": 60,
         "a": [
           "StanChart",
           "Standard Chartered Bank",
@@ -41,7 +334,6 @@
       },
       {
         "n": "MBSB Bank",
-        "t": 60,
         "a": [
           "MBSB",
           "Malaysia Building Society"
@@ -50,7 +342,6 @@
       },
       {
         "n": "GXBank",
-        "t": 60,
         "a": [
           "GX Bank",
           "GX"
@@ -59,7 +350,6 @@
       },
       {
         "n": "AEON Bank",
-        "t": 60,
         "a": [
           "AEON Bank Islamic"
         ],
@@ -67,22 +357,191 @@
       },
       {
         "n": "Boost Bank",
-        "t": 60,
         "a": [
           "Boost Digital Bank"
         ],
         "f": "Bank digital hasil kerjasama Boost (Axiata) dan RHB, dilancarkan pada 2024."
       },
       {
-        "n": "Kuwait Finance House",
-        "t": 60,
+        "n": "OCBC Al-Amin Bank Berhad"
+      },
+      {
+        "n": "HSBC Amanah Malaysia Berhad"
+      },
+      {
+        "n": "Standard Chartered Saadiq Berhad"
+      },
+      {
+        "n": "Ryt Bank Berhad (formerly Sea-YTL Digital Bank)"
+      },
+      {
+        "n": "KAF Digital Bank Berhad"
+      },
+      {
+        "n": "Al Rajhi Banking & Investment Corporation (Malaysia) Berhad"
+      },
+      {
+        "n": "Bank of China (Malaysia) Berhad"
+      },
+      {
+        "n": "Industrial and Commercial Bank of China (Malaysia) Berhad (ICBC)"
+      },
+      {
+        "n": "China Construction Bank (Malaysia) Berhad"
+      },
+      {
+        "n": "Bangkok Bank Berhad"
+      },
+      {
+        "n": "Bank of America Malaysia Berhad"
+      },
+      {
+        "n": "Deutsche Bank (Malaysia) Berhad"
+      },
+      {
+        "n": "J.P. Morgan Chase Bank Berhad"
+      },
+      {
+        "n": "MUFG Bank (Malaysia) Berhad"
+      },
+      {
+        "n": "Sumitomo Mitsui Banking Corporation Malaysia Berhad (SMBC)"
+      },
+      {
+        "n": "Mizuho Bank (Malaysia) Berhad"
+      },
+      {
+        "n": "BNP Paribas Malaysia Berhad",
+        "f": "Bank dari Perancis. Di Malaysia ia fokus pada bank korporat untuk syarikat besar, bukan akaun simpanan orang biasa."
+      },
+      {
+        "n": "Bank Rakyat",
         "a": [
-          "KFH",
-          "KFH Malaysia"
+          "bank kerjasama rakyat"
         ],
-        "f": "Bank Islam dari Kuwait. Bank Islam asing pertama yang diberi lesen beroperasi di Malaysia, pada 2005."
+        "f": "Bank Rakyat ialah bank pembangunan koperasi yang ditubuhkan pada 1954, dulu dikenali sebagai Bank Kerjasama Rakyat Malaysia."
+      },
+      {
+        "n": "Bank Simpanan Nasional",
+        "a": [
+          "BSN"
+        ],
+        "f": "BSN ditubuhkan pada 1974 untuk menggalakkan budaya menabung, dan terkenal dengan akaun simpanan serta cabang di pekan kecil."
+      },
+      {
+        "n": "Agrobank",
+        "a": [
+          "agro bank",
+          "bank pertanian malaysia"
+        ],
+        "f": "Agrobank dulu dikenali sebagai Bank Pertanian Malaysia dan fokus kepada pembiayaan sektor agro dan tani."
+      },
+      {
+        "n": "Bank Negara Malaysia",
+        "a": [
+          "BNM"
+        ]
+      },
+      {
+        "n": "Bank Pembangunan Malaysia",
+        "a": [
+          "BPMB",
+          "development bank of malaysia"
+        ],
+        "f": "Bank Pembangunan Malaysia Berhad (BPMB) ialah institusi kewangan pembangunan milik kerajaan untuk membiayai projek infrastruktur dan sektor strategik."
+      },
+      {
+        "n": "SME Bank",
+        "a": [
+          "bank perusahaan kecil dan sederhana"
+        ]
+      },
+      {
+        "n": "Exim Bank",
+        "a": [
+          "export-import bank of malaysia",
+          "bank exim"
+        ]
+      },
+      {
+        "n": "Kuwait Finance House (Malaysia) Berhad",
+        "a": [
+          "KFH Malaysia",
+          "kuwait finance house"
+        ]
+      },
+      {
+        "n": "India International Bank (Malaysia) Berhad",
+        "a": [
+          "IIBM",
+          "india international bank"
+        ]
+      },
+      {
+        "n": "The Bank of Nova Scotia Berhad",
+        "a": [
+          "scotiabank malaysia",
+          "scotiabank"
+        ]
+      },
+      {
+        "n": "Sabah Development Bank",
+        "a": [
+          "SDB"
+        ],
+        "f": "Sabah Development Bank Berhad ialah institusi kewangan pembangunan yang berpangkalan di Sabah."
       }
-    ]
+    ],
+    "order": [
+      "Maybank",
+      "CIMB",
+      "Public Bank",
+      "Bank RHB",
+      "Hong Leong Bank",
+      "AmBank",
+      "Bank Islam Malaysia",
+      "Bank Muamalat Malaysia",
+      "Alliance Bank Malaysia",
+      "Affin Bank",
+      "UOB",
+      "OCBC Bank",
+      "OCBC Al-Amin Bank Berhad",
+      "HSBC Bank Malaysia Berhad",
+      "HSBC Amanah Malaysia Berhad",
+      "Standard Chartered",
+      "Standard Chartered Saadiq Berhad",
+      "Bank Rakyat",
+      "Bank Simpanan Nasional",
+      "Agrobank",
+      "Bank Negara Malaysia",
+      "MBSB Bank",
+      "GXBank",
+      "AEON Bank",
+      "Boost Bank",
+      "Ryt Bank Berhad (formerly Sea-YTL Digital Bank)",
+      "KAF Digital Bank Berhad",
+      "Al Rajhi Banking & Investment Corporation (Malaysia) Berhad",
+      "Bank of China (Malaysia) Berhad",
+      "Industrial and Commercial Bank of China (Malaysia) Berhad (ICBC)",
+      "Citibank Berhad",
+      "China Construction Bank (Malaysia) Berhad",
+      "Bank Pembangunan Malaysia",
+      "SME Bank",
+      "Exim Bank",
+      "Bangkok Bank Berhad",
+      "Bank of America Malaysia Berhad",
+      "Deutsche Bank (Malaysia) Berhad",
+      "J.P. Morgan Chase Bank Berhad",
+      "MUFG Bank (Malaysia) Berhad",
+      "Sumitomo Mitsui Banking Corporation Malaysia Berhad (SMBC)",
+      "Mizuho Bank (Malaysia) Berhad",
+      "Kuwait Finance House (Malaysia) Berhad",
+      "India International Bank (Malaysia) Berhad",
+      "The Bank of Nova Scotia Berhad",
+      "Sabah Development Bank",
+      "BNP Paribas Malaysia Berhad"
+    ],
+    "cat": "syarikat"
   },
   "bas": {
     "edit": {
@@ -92,40 +551,1339 @@
           "Konsortium"
         ]
       }
-    }
+    },
+    "order": [
+      "Rapid KL",
+      "Causeway Link",
+      "Transnasional",
+      "KKKL Express",
+      "MARA Liner",
+      "Sani Express",
+      "Konsortium E-Mutiara",
+      "Plusliner",
+      "Mayang Sari",
+      "PerakTransit",
+      "Aerobus",
+      "Starmart Express",
+      "Billion Stars",
+      "Perdana Express",
+      "Sri Maju",
+      "Etika Express",
+      "Supernice Grassland",
+      "Cosmic Express",
+      "Quick Liner Express",
+      "LA Holidays",
+      "Adik Beradik Express",
+      "Kesatuan Express",
+      "Aeroline",
+      "First Coach",
+      "Transtar Travel",
+      "Five Stars Express",
+      "Nice",
+      "Cityliner",
+      "Panorama Melaka",
+      "Nadi Putra",
+      "Gopi Travel Tours",
+      "Southern Omnibus",
+      "Maju Express",
+      "S&S International Express",
+      "KPB Ekspres",
+      "Pancaran Matahari",
+      "Arwana Express",
+      "C.S Travel & Tours",
+      "Unititi Express",
+      "Star Shuttle",
+      "Jetbus",
+      "Airport Coach",
+      "SkyBus",
+      "Sepakat Liner Express",
+      "Cepat & Cekap Express",
+      "Melor Interline Express",
+      "Edaran Express",
+      "Darul Iman Express",
+      "Queen Express",
+      "Alisan Golden Coach",
+      "Intercity Coach",
+      "Prisma Express",
+      "Neoliner Express",
+      "Iman Express",
+      "Alya Express",
+      "Adam Express",
+      "Jadam Express",
+      "Jebat Express",
+      "Kejora Express",
+      "Maharani Express",
+      "Orkid Malaysia Express",
+      "Pahang Lin Siong",
+      "Biramas Express",
+      "Tung Ma Express",
+      "Rejang Express",
+      "Pan Borneo Express",
+      "Kapit Bus Express",
+      "Menumbok Express",
+      "Jaguh Bayu",
+      "Sanwa Tours",
+      "KR Travel & Tours",
+      "Unitedbas",
+      "Transit Link Johor Bahru",
+      "Delima Express",
+      "707-Inc",
+      "Golden Coach Express",
+      "WTS Travel",
+      "Eltabina Express",
+      "Leo City Coach",
+      "Qistna Express",
+      "Highway Star Express",
+      "AZ Liner",
+      "Progress Liner Express",
+      "JB Transliner",
+      "Lexojaya Express",
+      "Kwok Ping Express",
+      "Kulim First Travel",
+      "Beh Travel & Tours",
+      "GJG Travel & Tours",
+      "S.P. Bumi",
+      "Swarna Bumi",
+      "Sutera Utara",
+      "Permata Utara",
+      "Persada Bus",
+      "Res 2 Ekspres",
+      "Restu Pelangi Express",
+      "Senandung Travel & Tour",
+      "Selat Keris Express",
+      "Teraju Express",
+      "Tasik Kenyir Express",
+      "Syarikat Pengangkutan Awam RHM Sumalang",
+      "Syarikat Pengangkutan Rahamas Tiga Bersaudara"
+    ],
+    "add": [
+      {
+        "n": "Sani Express"
+      },
+      {
+        "n": "Konsortium E-Mutiara"
+      },
+      {
+        "n": "Aerobus"
+      },
+      {
+        "n": "Starmart Express"
+      },
+      {
+        "n": "Perdana Express"
+      },
+      {
+        "n": "Etika Express"
+      },
+      {
+        "n": "Supernice Grassland"
+      },
+      {
+        "n": "Quick Liner Express"
+      },
+      {
+        "n": "LA Holidays"
+      },
+      {
+        "n": "Adik Beradik Express"
+      },
+      {
+        "n": "Kesatuan Express"
+      },
+      {
+        "n": "First Coach"
+      },
+      {
+        "n": "Transtar Travel"
+      },
+      {
+        "n": "Five Stars Express"
+      },
+      {
+        "n": "Cityliner"
+      },
+      {
+        "n": "Panorama Melaka"
+      },
+      {
+        "n": "Gopi Travel Tours"
+      },
+      {
+        "n": "Southern Omnibus"
+      },
+      {
+        "n": "Maju Express"
+      },
+      {
+        "n": "S&S International Express"
+      },
+      {
+        "n": "KPB Ekspres"
+      },
+      {
+        "n": "Pancaran Matahari"
+      },
+      {
+        "n": "Arwana Express"
+      },
+      {
+        "n": "C.S Travel & Tours"
+      },
+      {
+        "n": "Unititi Express"
+      },
+      {
+        "n": "Star Shuttle"
+      },
+      {
+        "n": "Jetbus"
+      },
+      {
+        "n": "Airport Coach"
+      },
+      {
+        "n": "SkyBus"
+      },
+      {
+        "n": "Sepakat Liner Express"
+      },
+      {
+        "n": "Cepat & Cekap Express"
+      },
+      {
+        "n": "Melor Interline Express"
+      },
+      {
+        "n": "Edaran Express"
+      },
+      {
+        "n": "Darul Iman Express"
+      },
+      {
+        "n": "Queen Express"
+      },
+      {
+        "n": "Alisan Golden Coach"
+      },
+      {
+        "n": "Intercity Coach"
+      },
+      {
+        "n": "Prisma Express"
+      },
+      {
+        "n": "Neoliner Express"
+      },
+      {
+        "n": "Iman Express"
+      },
+      {
+        "n": "Alya Express"
+      },
+      {
+        "n": "Adam Express"
+      },
+      {
+        "n": "Jadam Express"
+      },
+      {
+        "n": "Jebat Express"
+      },
+      {
+        "n": "Kejora Express"
+      },
+      {
+        "n": "Maharani Express"
+      },
+      {
+        "n": "Orkid Malaysia Express"
+      },
+      {
+        "n": "Biramas Express"
+      },
+      {
+        "n": "Tung Ma Express"
+      },
+      {
+        "n": "Rejang Express"
+      },
+      {
+        "n": "Pan Borneo Express"
+      },
+      {
+        "n": "Kapit Bus Express"
+      },
+      {
+        "n": "Menumbok Express"
+      },
+      {
+        "n": "Jaguh Bayu"
+      },
+      {
+        "n": "KR Travel & Tours"
+      },
+      {
+        "n": "Unitedbas"
+      },
+      {
+        "n": "Transit Link Johor Bahru"
+      },
+      {
+        "n": "Delima Express"
+      },
+      {
+        "n": "707-Inc"
+      },
+      {
+        "n": "Golden Coach Express"
+      },
+      {
+        "n": "WTS Travel"
+      },
+      {
+        "n": "Eltabina Express"
+      },
+      {
+        "n": "Leo City Coach"
+      },
+      {
+        "n": "Qistna Express"
+      },
+      {
+        "n": "Highway Star Express"
+      },
+      {
+        "n": "AZ Liner"
+      },
+      {
+        "n": "Progress Liner Express"
+      },
+      {
+        "n": "JB Transliner"
+      },
+      {
+        "n": "Lexojaya Express"
+      },
+      {
+        "n": "Kwok Ping Express"
+      },
+      {
+        "n": "Kulim First Travel"
+      },
+      {
+        "n": "Beh Travel & Tours"
+      },
+      {
+        "n": "GJG Travel & Tours"
+      },
+      {
+        "n": "S.P. Bumi"
+      },
+      {
+        "n": "Swarna Bumi"
+      },
+      {
+        "n": "Sutera Utara"
+      },
+      {
+        "n": "Permata Utara"
+      },
+      {
+        "n": "Persada Bus"
+      },
+      {
+        "n": "Res 2 Ekspres"
+      },
+      {
+        "n": "Restu Pelangi Express"
+      },
+      {
+        "n": "Senandung Travel & Tour"
+      },
+      {
+        "n": "Selat Keris Express"
+      },
+      {
+        "n": "Teraju Express"
+      },
+      {
+        "n": "Tasik Kenyir Express"
+      },
+      {
+        "n": "Syarikat Pengangkutan Awam RHM Sumalang"
+      },
+      {
+        "n": "Syarikat Pengangkutan Rahamas Tiga Bersaudara"
+      }
+    ],
+    "q": "Namakan syarikat atau pengendali bas ekspres dan bas henti-henti berlesen yang beroperasi di Malaysia (tidak termasuk bas sekolah, bas kilang, dan bas persiaran sewa khas)",
+    "cat": "pengangkutan"
+  },
+  "bola": {
+    "q": "Namakan satu pemain bola yang pernah main untuk Harimau Malaya (Pasukan Bola Sepak Nasional Malaysia)",
+    "cat": "sukan"
   },
   "brand": {
     "add": [
       {
         "n": "Secret Recipe",
-        "t": 60,
         "a": [],
         "f": "Kafe dan kedai kek Malaysia yang ditubuhkan pada 1997. Kek keju dan kek coklatnya jadi pilihan untuk sambutan hari jadi."
       },
       {
-        "n": "OldTown White Coffee",
-        "t": 60,
-        "a": [
-          "OldTown",
-          "Old Town"
-        ],
-        "f": "Bermula di Ipoh yang terkenal dengan kopi putih. Kopi segeranya juga dijual dalam paket."
-      },
-      {
         "n": "Marrybrown",
-        "t": 60,
         "a": [
           "Marry Brown"
         ],
         "f": "Bermula di Johor Bahru pada 1981 oleh Lawrence Liew dan Nancy Chan. Dikatakan francais F&B pertama Malaysia, kini ada di luar negara."
+      },
+      {
+        "n": "Maybank"
+      },
+      {
+        "n": "Tealive"
+      },
+      {
+        "n": "Zus Coffee"
+      },
+      {
+        "n": "Malaysia Airlines"
+      },
+      {
+        "n": "CIMB"
+      },
+      {
+        "n": "Touch 'n Go eWallet"
+      },
+      {
+        "n": "Maxis"
+      },
+      {
+        "n": "Astro"
+      },
+      {
+        "n": "Upin & Ipin"
+      },
+      {
+        "n": "Tenaga Nasional (TNB)"
+      },
+      {
+        "n": "Genting"
+      },
+      {
+        "n": "Gardenia"
+      },
+      {
+        "n": "PappaRich"
+      },
+      {
+        "n": "Sushi King"
+      },
+      {
+        "n": "KK Mart"
+      },
+      {
+        "n": "Public Bank"
+      },
+      {
+        "n": "Celcom"
+      },
+      {
+        "n": "Digi"
+      },
+      {
+        "n": "Unifi"
+      },
+      {
+        "n": "BoBoiBoy"
+      },
+      {
+        "n": "Sunway"
+      },
+      {
+        "n": "Top Glove"
+      },
+      {
+        "n": "Rapid KL"
+      },
+      {
+        "n": "100Plus"
+      },
+      {
+        "n": "Beryl's"
+      },
+      {
+        "n": "Ramly"
+      },
+      {
+        "n": "Farm Fresh"
+      },
+      {
+        "n": "Spritzer"
+      },
+      {
+        "n": "The Chicken Rice Shop"
+      },
+      {
+        "n": "Nasi Kandar Pelita"
+      },
+      {
+        "n": "Rotiboy"
+      },
+      {
+        "n": "Dudubags"
+      },
+      {
+        "n": "Cosway"
+      },
+      {
+        "n": "Caring Pharmacy"
+      },
+      {
+        "n": "Mr Toy"
+      },
+      {
+        "n": "Jaya Grocer"
+      },
+      {
+        "n": "Parkson"
+      },
+      {
+        "n": "Popular"
+      },
+      {
+        "n": "Carsome"
+      },
+      {
+        "n": "Pos Malaysia"
+      },
+      {
+        "n": "RHB"
+      },
+      {
+        "n": "Hong Leong Bank"
+      },
+      {
+        "n": "Bank Islam"
+      },
+      {
+        "n": "Boost"
+      },
+      {
+        "n": "U Mobile"
+      },
+      {
+        "n": "Hotlink"
+      },
+      {
+        "n": "TGV Cinemas"
+      },
+      {
+        "n": "GSC"
+      },
+      {
+        "n": "Berjaya"
+      },
+      {
+        "n": "Taylor's"
+      },
+      {
+        "n": "Manhattan Fish Market"
+      },
+      {
+        "n": "Senheng"
+      },
+      {
+        "n": "Sunway Lagoon"
+      },
+      {
+        "n": "KTMB"
+      },
+      {
+        "n": "Baba's"
+      },
+      {
+        "n": "Kimball"
+      },
+      {
+        "n": "Ayamas"
+      },
+      {
+        "n": "Knife"
+      },
+      {
+        "n": "Saji"
+      },
+      {
+        "n": "Gigi Coffee"
+      },
+      {
+        "n": "Aik Cheong"
+      },
+      {
+        "n": "Madam Kwan's"
+      },
+      {
+        "n": "Seed"
+      },
+      {
+        "n": "Poplook"
+      },
+      {
+        "n": "Fashion Valet"
+      },
+      {
+        "n": "Warrix"
+      },
+      {
+        "n": "Carlo Rino"
+      },
+      {
+        "n": "Vern's"
+      },
+      {
+        "n": "KPJ Healthcare"
+      },
+      {
+        "n": "Pantai Hospital"
+      },
+      {
+        "n": "Econsave"
+      },
+      {
+        "n": "Village Grocer"
+      },
+      {
+        "n": "Big Bad Wolf Books"
+      },
+      {
+        "n": "Mudah.my"
+      },
+      {
+        "n": "Firefly"
+      },
+      {
+        "n": "AmBank"
+      },
+      {
+        "n": "BSN"
+      },
+      {
+        "n": "Setel"
+      },
+      {
+        "n": "Tune Talk"
+      },
+      {
+        "n": "Yoodo"
+      },
+      {
+        "n": "The Star"
+      },
+      {
+        "n": "Ejen Ali"
+      },
+      {
+        "n": "Sime Darby"
+      },
+      {
+        "n": "Hartalega"
+      },
+      {
+        "n": "Butterfly"
+      },
+      {
+        "n": "UCSI"
+      },
+      {
+        "n": "Limkokwing"
+      },
+      {
+        "n": "Kawan"
+      },
+      {
+        "n": "Village Park"
+      },
+      {
+        "n": "Nasi Kandar Line Clear"
+      },
+      {
+        "n": "Pasta Zanmai"
+      },
+      {
+        "n": "Sushi Zanmai"
+      },
+      {
+        "n": "Focus Point"
+      },
+      {
+        "n": "Utusan Malaysia"
+      },
+      {
+        "n": "Berita Harian"
+      },
+      {
+        "n": "Harian Metro"
+      },
+      {
+        "n": "New Straits Times"
+      },
+      {
+        "n": "Time dotCom"
+      },
+      {
+        "n": "Tune Hotels"
+      },
+      {
+        "n": "SVG Worldwide"
+      },
+      {
+        "n": "Hundred"
+      },
+      {
+        "n": "Hwa Tai"
+      },
+      {
+        "n": "Dindings"
+      },
+      {
+        "n": "Bernas"
+      },
+      {
+        "n": "OWL"
+      },
+      {
+        "n": "Sabah Tea"
+      },
+      {
+        "n": "Kenny Hills Bakers"
+      },
+      {
+        "n": "Baker's Cottage"
+      },
+      {
+        "n": "Bread Story"
+      },
+      {
+        "n": "Dragon-i"
+      },
+      {
+        "n": "Oriental Kopi"
+      },
+      {
+        "n": "Ali, Muthu & Ah Hock"
+      },
+      {
+        "n": "Burger Bakar Abang Burn"
+      },
+      {
+        "n": "Sushi Mentai"
+      },
+      {
+        "n": "Kayu Nasi Kandar"
+      },
+      {
+        "n": "Voir"
+      },
+      {
+        "n": "Ariani"
+      },
+      {
+        "n": "Lubna"
+      },
+      {
+        "n": "Buttonscarves"
+      },
+      {
+        "n": "Bella Ammara"
+      },
+      {
+        "n": "Apacs"
+      },
+      {
+        "n": "Pazzion"
+      },
+      {
+        "n": "Tomaz"
+      },
+      {
+        "n": "Bio-Essence"
+      },
+      {
+        "n": "Hai-O"
+      },
+      {
+        "n": "Kinohimitsu"
+      },
+      {
+        "n": "DXN"
+      },
+      {
+        "n": "Sunway Medical Centre"
+      },
+      {
+        "n": "The Store"
+      },
+      {
+        "n": "Metrojaya"
+      },
+      {
+        "n": "MPH Bookstores"
+      },
+      {
+        "n": "Alpro Pharmacy"
+      },
+      {
+        "n": "Big Pharmacy"
+      },
+      {
+        "n": "Lelong"
+      },
+      {
+        "n": "Carlist.my"
+      },
+      {
+        "n": "Naza"
+      },
+      {
+        "n": "Yes"
+      },
+      {
+        "n": "redONE"
+      },
+      {
+        "n": "Media Prima"
+      },
+      {
+        "n": "YTL"
+      },
+      {
+        "n": "IOI"
+      },
+      {
+        "n": "Supermax"
+      },
+      {
+        "n": "SP Setia"
+      },
+      {
+        "n": "Cornell"
+      },
+      {
+        "n": "Vono"
+      },
+      {
+        "n": "INTI"
+      },
+      {
+        "n": "Dakasi"
+      },
+      {
+        "n": "VCR"
+      },
+      {
+        "n": "Old China Café"
+      },
+      {
+        "n": "Nasi Lemak Wanjo"
+      },
+      {
+        "n": "Zalia"
+      },
+      {
+        "n": "Bidan"
+      },
+      {
+        "n": "Sugarscarf"
+      },
+      {
+        "n": "Tomei"
+      },
+      {
+        "n": "Sinar Harian"
+      },
+      {
+        "n": "Gila-Gila"
+      },
+      {
+        "n": "Ujang"
+      },
+      {
+        "n": "Altel"
+      },
+      {
+        "n": "Merchantrade"
+      },
+      {
+        "n": "Neonate"
+      },
+      {
+        "n": "Pestle & Mortar"
+      },
+      {
+        "n": "Against Lab"
+      },
+      {
+        "n": "APOM"
+      },
+      {
+        "n": "Oxwhite"
+      },
+      {
+        "n": "Alagappa's"
+      },
+      {
+        "n": "Inside Scoop"
+      },
+      {
+        "n": "Pak Putra"
+      },
+      {
+        "n": "Dolly Dim Sum"
+      },
+      {
+        "n": "Aidijuma"
+      },
+      {
+        "n": "Fleet"
+      },
+      {
+        "n": "Hovid"
+      },
+      {
+        "n": "Bank Muamalat"
+      },
+      {
+        "n": "Affin Bank"
+      },
+      {
+        "n": "Alliance Bank"
+      },
+      {
+        "n": "Bank Rakyat"
+      },
+      {
+        "n": "BigPay"
+      },
+      {
+        "n": "Etiqa"
+      },
+      {
+        "n": "XOX"
+      },
+      {
+        "n": "Kossan"
+      },
+      {
+        "n": "FGV"
+      },
+      {
+        "n": "Eco World"
+      },
+      {
+        "n": "Tropicana"
+      },
+      {
+        "n": "Milux"
+      },
+      {
+        "n": "HELP University"
+      },
+      {
+        "n": "MSM Prai"
+      },
+      {
+        "n": "Yut Kee"
+      },
+      {
+        "n": "Kim Lian Kee"
+      },
+      {
+        "n": "Billplz"
+      },
+      {
+        "n": "All Love"
+      },
+      {
+        "n": "FTMD"
+      },
+      {
+        "n": "Nerdunit"
+      },
+      {
+        "n": "The Cap City"
+      },
+      {
+        "n": "Pharmaniaga"
+      },
+      {
+        "n": "Takaful Malaysia"
+      },
+      {
+        "n": "Karex"
+      },
+      {
+        "n": "MISC"
+      },
+      {
+        "n": "Lorenzo"
+      },
+      {
+        "n": "Feeka Coffee Roasters"
+      },
+      {
+        "n": "ToyyibPay"
+      },
+      {
+        "n": "SenangPay"
+      },
+      {
+        "n": "Revenue Monster"
+      },
+      {
+        "n": "Stoned & Co"
+      },
+      {
+        "n": "HdPc"
+      },
+      {
+        "n": "TNTCO"
+      },
+      {
+        "n": "Aegis"
+      },
+      {
+        "n": "Neucvr"
+      },
+      {
+        "n": "Behati"
+      },
+      {
+        "n": "Corak Clothing"
+      },
+      {
+        "n": "AkuDesign"
+      },
+      {
+        "n": "Whimsigirl"
+      },
+      {
+        "n": "Kanoe"
+      },
+      {
+        "n": "Kittie Yiyi"
+      },
+      {
+        "n": "Better Than Blouses"
+      },
+      {
+        "n": "Duopharma"
+      },
+      {
+        "n": "Bufori"
+      },
+      {
+        "n": "MASwings"
+      },
+      {
+        "n": "Agrobank"
+      },
+      {
+        "n": "Tune Protect"
+      },
+      {
+        "n": "Karangkraf"
+      },
+      {
+        "n": "Mah Sing"
+      },
+      {
+        "n": "Sayang"
+      },
+      {
+        "n": "Revive Vintage Store"
+      },
+      {
+        "n": "Not In List"
+      },
+      {
+        "n": "Water The Plant"
       }
-    ]
+    ],
+    "order": [
+      "Proton",
+      "Perodua",
+      "AirAsia",
+      "Maybank",
+      "Petronas",
+      "Mamee",
+      "Munchy's",
+      "Tealive",
+      "Zus Coffee",
+      "Secret Recipe",
+      "Marrybrown",
+      "Padini",
+      "Mr DIY",
+      "Malaysia Airlines",
+      "CIMB",
+      "Touch 'n Go eWallet",
+      "Maxis",
+      "Astro",
+      "Upin & Ipin",
+      "Tenaga Nasional (TNB)",
+      "Genting",
+      "Gardenia",
+      "BOH",
+      "PappaRich",
+      "Sushi King",
+      "Vincci",
+      "Mydin",
+      "99 Speedmart",
+      "KK Mart",
+      "Public Bank",
+      "Celcom",
+      "Digi",
+      "Unifi",
+      "BoBoiBoy",
+      "Sunway",
+      "Top Glove",
+      "Rapid KL",
+      "100Plus",
+      "Apollo",
+      "Julie's",
+      "Beryl's",
+      "Ramly",
+      "Farm Fresh",
+      "Spritzer",
+      "The Chicken Rice Shop",
+      "Nasi Kandar Pelita",
+      "Rotiboy",
+      "Bonia",
+      "Naelofar",
+      "Dudubags",
+      "dUCk",
+      "Safi",
+      "SimplySiti",
+      "Cosway",
+      "Caring Pharmacy",
+      "Mr Toy",
+      "Jaya Grocer",
+      "Parkson",
+      "Popular",
+      "Carsome",
+      "Pos Malaysia",
+      "RHB",
+      "Hong Leong Bank",
+      "Bank Islam",
+      "Boost",
+      "U Mobile",
+      "Hotlink",
+      "TGV Cinemas",
+      "GSC",
+      "Berjaya",
+      "Royal Selangor",
+      "Khind",
+      "Taylor's",
+      "Manhattan Fish Market",
+      "Senheng",
+      "Sunway Lagoon",
+      "KTMB",
+      "Hup Seng",
+      "Mister Potato",
+      "Brahim's",
+      "Baba's",
+      "Kimball",
+      "Ayamas",
+      "Knife",
+      "Saji",
+      "Massimo",
+      "Vitagen",
+      "Gigi Coffee",
+      "Aik Cheong",
+      "Madam Kwan's",
+      "Seed",
+      "Poplook",
+      "Jakel",
+      "Fashion Valet",
+      "Warrix",
+      "Carlo Rino",
+      "Vern's",
+      "KPJ Healthcare",
+      "Pantai Hospital",
+      "Econsave",
+      "Village Grocer",
+      "Big Bad Wolf Books",
+      "Mudah.my",
+      "Modenas",
+      "Firefly",
+      "AmBank",
+      "BSN",
+      "Setel",
+      "Tune Talk",
+      "Yoodo",
+      "The Star",
+      "Ejen Ali",
+      "Sime Darby",
+      "Hartalega",
+      "Pensonic",
+      "Butterfly",
+      "UCSI",
+      "Limkokwing",
+      "Kawan",
+      "Village Park",
+      "Nasi Kandar Line Clear",
+      "Pasta Zanmai",
+      "Sushi Zanmai",
+      "Habib",
+      "Poh Kong",
+      "Focus Point",
+      "Utusan Malaysia",
+      "Berita Harian",
+      "Harian Metro",
+      "New Straits Times",
+      "Time dotCom",
+      "Tune Hotels",
+      "SVG Worldwide",
+      "Hundred",
+      "Hwa Tai",
+      "Adabi",
+      "Dindings",
+      "Faiza",
+      "Bernas",
+      "OWL",
+      "Sabah Tea",
+      "Power Root",
+      "Kenny Hills Bakers",
+      "Baker's Cottage",
+      "Bread Story",
+      "Dragon-i",
+      "Oriental Kopi",
+      "Ali, Muthu & Ah Hock",
+      "Burger Bakar Abang Burn",
+      "Sushi Mentai",
+      "Kayu Nasi Kandar",
+      "Voir",
+      "Ariani",
+      "Lubna",
+      "Buttonscarves",
+      "Bella Ammara",
+      "Apacs",
+      "Pazzion",
+      "Tomaz",
+      "Bio-Essence",
+      "Hai-O",
+      "Kinohimitsu",
+      "DXN",
+      "Sunway Medical Centre",
+      "The Store",
+      "Metrojaya",
+      "MPH Bookstores",
+      "Alpro Pharmacy",
+      "Big Pharmacy",
+      "Lelong",
+      "Carlist.my",
+      "Naza",
+      "Yes",
+      "redONE",
+      "Media Prima",
+      "YTL",
+      "IOI",
+      "Supermax",
+      "SP Setia",
+      "Cornell",
+      "Vono",
+      "INTI",
+      "Dakasi",
+      "VCR",
+      "Old China Café",
+      "Nasi Lemak Wanjo",
+      "Zalia",
+      "Bidan",
+      "Sugarscarf",
+      "Tomei",
+      "Sinar Harian",
+      "Gila-Gila",
+      "Ujang",
+      "Altel",
+      "Merchantrade",
+      "Neonate",
+      "Pestle & Mortar",
+      "Against Lab",
+      "APOM",
+      "Oxwhite",
+      "Christy Ng",
+      "Alagappa's",
+      "Lingham's",
+      "Inside Scoop",
+      "Pak Putra",
+      "Dolly Dim Sum",
+      "Aidijuma",
+      "Fleet",
+      "Hovid",
+      "Bank Muamalat",
+      "Affin Bank",
+      "Alliance Bank",
+      "Bank Rakyat",
+      "BigPay",
+      "Etiqa",
+      "XOX",
+      "Kossan",
+      "FGV",
+      "Eco World",
+      "Tropicana",
+      "Milux",
+      "HELP University",
+      "MSM Prai",
+      "Yut Kee",
+      "Kim Lian Kee",
+      "Billplz",
+      "All Love",
+      "FTMD",
+      "Nerdunit",
+      "The Cap City",
+      "Pharmaniaga",
+      "Takaful Malaysia",
+      "Karex",
+      "MISC",
+      "Lorenzo",
+      "Feeka Coffee Roasters",
+      "ToyyibPay",
+      "SenangPay",
+      "Revenue Monster",
+      "Stoned & Co",
+      "HdPc",
+      "TNTCO",
+      "Aegis",
+      "Neucvr",
+      "Behati",
+      "Corak Clothing",
+      "AkuDesign",
+      "Whimsigirl",
+      "Kanoe",
+      "Kittie Yiyi",
+      "Better Than Blouses",
+      "Duopharma",
+      "Bufori",
+      "MASwings",
+      "Agrobank",
+      "Tune Protect",
+      "Karangkraf",
+      "Mah Sing",
+      "Sayang",
+      "Revive Vintage Store",
+      "Not In List",
+      "Water The Plant"
+    ],
+    "q": "Namakan jenama dari Malaysia",
+    "cat": "syarikat"
   },
   "daerah": {
-    "remove": [
-      "Ampang",
-      "Baram District"
+    "add": [
+      {
+        "n": "Sebuyau"
+      }
     ],
+    "cat": "geografi",
     "edit": {
       "Johor Bahru": {
         "a": [
@@ -140,7 +1898,166 @@
       "Kota Bharu": {
         "t": 10
       }
-    }
+    },
+    "order": [
+      "Petaling",
+      "Johor Bahru",
+      "Kota Bharu",
+      "Daerah Kuching",
+      "Kota Kinabalu",
+      "Langkawi",
+      "Klang",
+      "Kuantan",
+      "Melaka Tengah",
+      "Seremban",
+      "Kuala Terengganu",
+      "Daerah Miri",
+      "Daerah Sibu",
+      "Timur Laut",
+      "Gombak",
+      "Hulu Langat",
+      "Sepang",
+      "Port Dickson",
+      "Tanah Tinggi Cameron",
+      "Kinta",
+      "Kota Setar",
+      "Batu Pahat",
+      "Muar",
+      "Kluang",
+      "Sandakan",
+      "Tawau",
+      "Kulim",
+      "Temerloh",
+      "Bentong",
+      "Pekan",
+      "Kemaman",
+      "Dungun",
+      "Segamat",
+      "Kota Tinggi",
+      "Pontian",
+      "Kulai",
+      "Mersing",
+      "Alor Gajah",
+      "Jasin",
+      "Tampin",
+      "Rembau",
+      "Kuala Pilah",
+      "Manjung",
+      "Larut, Matang dan Selama",
+      "Kuala Kangsar",
+      "Hilir Perak",
+      "Seberang Perai Tengah",
+      "Seberang Perai Utara",
+      "Seberang Perai Selatan",
+      "Barat Daya",
+      "Kuala Selangor",
+      "Kuala Langat",
+      "Hulu Selangor",
+      "Sabak Bernam",
+      "Daerah Bintulu",
+      "Daerah Limbang",
+      "Daerah Lawas",
+      "Daerah Kapit",
+      "Daerah Sri Aman",
+      "Daerah Samarahan",
+      "Daerah Serian",
+      "Daerah Bau",
+      "Daerah Mukah",
+      "Daerah Sarikei",
+      "Lahad Datu",
+      "Keningau",
+      "Semporna",
+      "Penampang",
+      "Papar",
+      "Beaufort",
+      "Ranau",
+      "Tuaran",
+      "Kudat",
+      "Putatan",
+      "Kota Belud",
+      "Pasir Mas",
+      "Tumpat",
+      "Bachok",
+      "Pasir Puteh",
+      "Machang",
+      "Tanah Merah",
+      "Kuala Krai",
+      "Gua Musang",
+      "Jeli",
+      "Besut",
+      "Marang",
+      "Setiu",
+      "Kuala Nerus",
+      "Hulu Terengganu",
+      "Jempol",
+      "Raub",
+      "Jerantut",
+      "Daerah Maran",
+      "Rompin",
+      "Lipis",
+      "Kerian",
+      "Batang Padang",
+      "Perak Tengah",
+      "Hulu Perak",
+      "Kampar",
+      "Baling",
+      "Sik",
+      "Yan",
+      "Pendang",
+      "Padang Terap",
+      "Kubang Pasu",
+      "Tangkak",
+      "Kinabatangan",
+      "Beluran",
+      "Tenom",
+      "Kunak",
+      "Tambunan",
+      "Sipitang",
+      "Kuala Penyu",
+      "Daerah Lundu",
+      "Daerah Kanowit",
+      "Daerah Tatau",
+      "Daerah Marudi",
+      "Daerah Lubok Antu",
+      "Jelebu",
+      "Bera",
+      "Bandar Baharu",
+      "Bagan Datuk",
+      "Kota Marudu",
+      "Pitas",
+      "Daerah Betong",
+      "Daerah Saratok",
+      "Daerah Simunjan",
+      "Daerah Asajaya",
+      "Daerah Julau",
+      "Daerah Matu",
+      "Daerah Daro",
+      "Daerah Dalat",
+      "Daerah Pusa",
+      "Daerah Meradong",
+      "Daerah Selangau",
+      "Daerah Song",
+      "Daerah Belaga",
+      "Daerah Subis",
+      "Daerah Sebauh",
+      "Daerah Kabong",
+      "Sebuyau",
+      "Muallim",
+      "Pokok Sena",
+      "Nabawan",
+      "Tongod",
+      "Daerah Beluru",
+      "Daerah Tanjung Manis",
+      "Daerah Telang Usan",
+      "Daerah Bukit Mabong",
+      "Daerah Tebedu",
+      "Daerah Pakan"
+    ],
+    "q": "Namakan satu daerah di Malaysia (152 Daerah Berdaftar)",
+    "remove": [
+      "Ampang",
+      "Baram District"
+    ]
   },
   "daerah-sarawak": {
     "add": [
@@ -159,6 +2076,22 @@
           "Sebuyau"
         ],
         "f": "Pekan di tepi Batang Lupar, Sarawak, kini sebuah daerah sendiri."
+      },
+      {
+        "n": "Daerah Pantu",
+        "t": 85,
+        "a": [
+          "Pantu"
+        ],
+        "f": "Daerah di Bahagian Sri Aman."
+      },
+      {
+        "n": "Daerah Lingga",
+        "t": 85,
+        "a": [
+          "Lingga"
+        ],
+        "f": "Daerah di Bahagian Sri Aman."
       }
     ],
     "edit": {
@@ -170,7 +2103,8 @@
     },
     "remove": [
       "Baram District"
-    ]
+    ],
+    "cat": "geografi"
   },
   "drama": {
     "remove": [
@@ -275,8 +2209,285 @@
         "t": 60,
         "a": [],
         "f": "Sitkom Melayu berlatarkan sebuah bengkel kereta."
+      },
+      {
+        "n": "Keluarga Itu",
+        "t": 30,
+        "a": [],
+        "f": "Dinobatkan drama Melayu No. 1 Google Trends Malaysia 2025."
+      },
+      {
+        "n": "Aku Bukan Ustazah",
+        "t": 30,
+        "a": [],
+        "f": "Satu-satunya drama Melayu yang menduduki carta Top 10 TV Shows Google Trends pada 2024."
+      },
+      {
+        "n": "Hilang Dalam Rindu",
+        "t": 30,
+        "a": [],
+        "f": "Drama Slot Samarinda TV3 adaptasi novel Mia Azwari, pernah trending nombor 1 di Malaysia."
+      },
+      {
+        "n": "Bidaah",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Mak Cun",
+        "t": 30,
+        "a": [],
+        "f": "Siri Slot Lestary TV3 yang ada tiga musim, 2015 hingga 2017."
+      },
+      {
+        "n": "Nora Elena",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Budak Tebing",
+        "t": 30,
+        "a": [],
+        "f": "Siri Slot Lestary TV3 yang sempat sampai tiga musim dari 2020 hingga 2022."
+      },
+      {
+        "n": "Cinta Si Wedding Planner",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Lelaki Itu Pemilik Hatiku",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Suamiku Paling Sweet",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Tuan Danial",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Leftenan Zana",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hilang Yang Kembali",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Bukan Kahwin Paksa",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Playboy Itu Suami Aku",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Rindu Awak 200%",
+        "t": 60,
+        "a": [
+          "Rindu Awak 200 Peratus"
+        ]
+      },
+      {
+        "n": "Love You Mr. Arrogant",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hello, Mr. Perfect!",
+        "t": 60,
+        "a": [
+          "Hello Mr Perfect"
+        ]
+      },
+      {
+        "n": "Duda Terlajak Laris",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Sayangku Kapten Mukhriz",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Dia Isteri Luar Biasa",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Pinggan Tak Retak, Nasi Tak Dingin",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Ariana Rose",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Kau Yang Terindah",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Tanah Kubur",
+        "t": 60,
+        "a": [],
+        "f": "Drama bersiri agama di Astro Oasis, 2011 hingga 2016, 15 musim dan 197 episod."
+      },
+      {
+        "n": "Natasha",
+        "t": 60,
+        "a": [],
+        "f": "Antara drama terawal Slot Lestary TV3, mula tayang pada 2005."
+      },
+      {
+        "n": "Sindarela",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Delina",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Bukan Bidadari",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Raisha",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Adam Chempaka",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Melur Untuk Firdaus",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Manjalara",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Seribu Kali Cinta",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Setia Hujung Nyawa",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Samson & Delaila",
+        "t": 60,
+        "a": [
+          "Samson dan Delaila"
+        ]
+      },
+      {
+        "n": "Habil & Qabil",
+        "t": 60,
+        "a": [
+          "Habil dan Qabil"
+        ]
+      },
+      {
+        "n": "Cindai",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Cari Aku Di Syurga",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Rumah Siti Khadijah",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Nur 2",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Adamaya",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Tiramisu",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Cinta Balqis",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hotel Mania",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Mr. Donat Karamel",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Mariam Alisa",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pengantin 100 Hari",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Mimpi Sabrina",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Badai Metropolis",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Villa Cinta Daddy",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Bawah Blok",
+        "t": 85,
+        "a": [],
+        "f": "Drama Slot Lestary TV3 yang ditayangkan pada 2023."
       }
-    ]
+    ],
+    "cat": "hiburan"
   },
   "gunung": {
     "remove": [
@@ -479,7 +2690,8 @@
         ],
         "f": "Gunung tempat terletaknya Genting Highlands, di sempadan Pahang dan Selangor."
       }
-    ]
+    ],
+    "cat": "geografi"
   },
   "hantu": {
     "remove": [
@@ -541,8 +2753,72 @@
           "Kelembai"
         ],
         "f": "Gergasi wanita dalam cerita rakyat yang menukar apa sahaja yang ditegurnya menjadi batu."
+      },
+      {
+        "n": "Hantu tetek",
+        "t": 30,
+        "a": [
+          "Tetek"
+        ],
+        "f": "Hantu perempuan tua dengan buah dada yang panjang berjuntai, antara hantu tradisi Melayu yang agak pelik."
+      },
+      {
+        "n": "Jin",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Hantu laut",
+        "t": 60,
+        "a": [
+          "Hantu Laut"
+        ],
+        "f": "Roh laut yang dikatakan membantu nelayan dan pelaut. Dulu ada upacara memuja hantu laut di Terengganu."
+      },
+      {
+        "n": "Hantu rimba",
+        "t": 60,
+        "a": [
+          "Hantu hutan"
+        ]
+      },
+      {
+        "n": "Gergasi",
+        "t": 60,
+        "a": [
+          "Raksasa"
+        ]
+      },
+      {
+        "n": "Nenek Kebayan",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Hantu beruk",
+        "t": 85,
+        "a": [],
+        "f": "Hantu berupa beruk atau kera besar, antara jenis hantu yang disenaraikan dalam kepercayaan tradisi Melayu."
+      },
+      {
+        "n": "Hantu belian",
+        "t": 85,
+        "a": [
+          "Belian"
+        ]
+      },
+      {
+        "n": "Hantu musang",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hantu pusaka",
+        "t": 85,
+        "a": []
       }
-    ]
+    ],
+    "cat": "budaya"
   },
   "hospital": {
     "remove": [
@@ -859,7 +3135,8 @@
         ],
         "f": "Hospital swasta di Desa ParkCity, Kuala Lumpur."
       }
-    ]
+    ],
+    "cat": "tempat"
   },
   "jambatan": {
     "remove": [
@@ -913,7 +3190,8 @@
         ],
         "f": "Jambatan merentasi Sungai Klang di Klang, Selangor."
       }
-    ]
+    ],
+    "cat": "pengangkutan"
   },
   "kartun": {
     "remove": [
@@ -981,8 +3259,158 @@
         "t": 60,
         "a": [],
         "f": "Siri animasi CGI Malaysia 2016 tentang perlumbaan haiwan di hutan."
+      },
+      {
+        "n": "Satria The Warriors of 7 Elements",
+        "t": 60,
+        "a": [
+          "satria",
+          "satria warriors of 7 elements"
+        ],
+        "f": "Siri animasi bertemakan tujuh elemen, mula ditayangkan 2012."
+      },
+      {
+        "n": "Kuu Kuu Harajuku",
+        "t": 60,
+        "a": [
+          "kuu kuu"
+        ]
+      },
+      {
+        "n": "The Amazing Awang Khenit",
+        "t": 60,
+        "a": [
+          "awang khenit"
+        ],
+        "f": "Siri animasi kanak-kanak terbitan SEAD Studios, mula 2014."
+      },
+      {
+        "n": "Synostone",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Sang Kancil dan Buaya",
+        "t": 60,
+        "a": [
+          "kancil dan buaya"
+        ],
+        "f": "Antara animasi Malaysia terawal, berdasarkan cerita rakyat Sang Kancil, sekitar 1985-1987."
+      },
+      {
+        "n": "Frootees",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Sang Wira",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "CJ the DJ",
+        "t": 85,
+        "a": [
+          "cj dj"
+        ]
+      },
+      {
+        "n": "Akis",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Puteri",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Hogie the Globehopper",
+        "t": 85,
+        "a": [
+          "hogie"
+        ]
+      },
+      {
+        "n": "Harry & Bunnie",
+        "t": 85,
+        "a": [
+          "harry and bunnie"
+        ]
+      },
+      {
+        "n": "Kazoops!",
+        "t": 85,
+        "a": [
+          "kazoops"
+        ]
+      },
+      {
+        "n": "Saladin: The Animated Series",
+        "t": 85,
+        "a": [
+          "saladin"
+        ]
+      },
+      {
+        "n": "SuperSquad",
+        "t": 85,
+        "a": [
+          "super squad"
+        ]
+      },
+      {
+        "n": "Oh La La!",
+        "t": 85,
+        "a": [
+          "oh la la"
+        ]
+      },
+      {
+        "n": "Cheritera",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Putih",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Nien Resurrection",
+        "t": 85,
+        "a": [
+          "nien"
+        ]
+      },
+      {
+        "n": "Mekanik",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Mat Gelap",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gagak Yang Bijak",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Arnab Yang Sombong",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Singa Yang Haloba",
+        "t": 85,
+        "a": [],
+        "f": "Animasi pendek dari 1987, antara karya animasi Malaysia paling awal."
       }
-    ]
+    ],
+    "cat": "hiburan"
   },
   "kelabbola": {
     "remove": [
@@ -1045,7 +3473,8 @@
         ],
         "f": "Pasukan simpanan JDT yang bermain di Liga Perdana Malaysia."
       }
-    ]
+    ],
+    "cat": "sukan"
   },
   "kereta": {
     "remove": [
@@ -1551,7 +3980,8 @@
         ]
       }
     ],
-    "q": "Namakan satu model kereta yang biasa nampak kat jalan Malaysia"
+    "q": "Namakan satu model kereta yang biasa nampak kat jalan Malaysia",
+    "cat": "pengangkutan"
   },
   "kuih": {
     "remove": [
@@ -1877,7 +4307,8 @@
         ],
         "f": "Kuih bakar berbentuk bulan sabit daripada acuan khas, asal Jawa."
       }
-    ]
+    ],
+    "cat": "makanan"
   },
   "lebuhraya": {
     "remove": [
@@ -1972,7 +4403,8 @@
         ],
         "f": "Lebuhraya sepanjang Sarawak dan Sabah yang menghubungkan bandar-bandar utama di Borneo."
       }
-    ]
+    ],
+    "cat": "pengangkutan"
   },
   "mall": {
     "remove": [
@@ -2359,7 +4791,8 @@
         ],
         "f": "Kompleks beli-belah di Kota Kinabalu yang terkenal dengan kedai gajet dan komputer."
       }
-    ]
+    ],
+    "cat": "tempat"
   },
   "mall-kuala-lumpur": {
     "add": [
@@ -2549,6 +4982,29 @@
           "KL Gateway"
         ],
         "f": "Mall di Kerinchi, bersambung dengan stesen LRT Universiti."
+      },
+      {
+        "n": "The Linc KL",
+        "t": 60,
+        "a": [
+          "the linc",
+          "linc kl"
+        ],
+        "f": "The Linc KL kat Jalan Tun Razak, terkenal sebagai antara mall paling hijau di KL."
+      },
+      {
+        "n": "Hartamas Shopping Centre",
+        "t": 60,
+        "a": [
+          "hartamas shopping"
+        ]
+      },
+      {
+        "n": "Plaza Mont Kiara",
+        "t": 85,
+        "a": [
+          "mont kiara plaza"
+        ]
       }
     ],
     "edit": {
@@ -2586,7 +5042,8 @@
           "BBCC"
         ]
       }
-    }
+    },
+    "cat": "tempat"
   },
   "manis": {
     "remove": [
@@ -2867,8 +5324,167 @@
           "Banana cake"
         ],
         "f": "Kek mentega dengan pisang lenyek, wajib kedai kek kampung."
+      },
+      {
+        "n": "Apam balik",
+        "t": 30,
+        "a": [
+          "apam balik kacang",
+          "peanut pancake"
+        ],
+        "f": "Apam balik ialah lempeng tebal berinti kacang, gula dan jagung, popular di pasar malam."
+      },
+      {
+        "n": "Kuih bahulu",
+        "t": 30,
+        "a": [
+          "bahulu"
+        ],
+        "f": "Kuih bahulu ialah kuih kecil telur dan tepung yang dibakar, sering ada waktu Hari Raya."
+      },
+      {
+        "n": "Kuih keria",
+        "t": 30,
+        "a": [
+          "keria"
+        ],
+        "f": "Keria ialah donat ubi keledek yang digolek dalam gula halus."
+      },
+      {
+        "n": "Kuih koci",
+        "t": 30,
+        "a": [
+          "koci"
+        ],
+        "f": "Kuih koci ialah pulut kukus berinti kelapa gula melaka, dibungkus dalam daun pisang."
+      },
+      {
+        "n": "Kuih talam",
+        "t": 30,
+        "a": [
+          "talam",
+          "talam pandan"
+        ],
+        "f": "Kuih talam ada dua lapisan, putih santan di atas dan hijau pandan di bawah."
+      },
+      {
+        "n": "Kuih ketayap",
+        "t": 30,
+        "a": [
+          "ketayap",
+          "kuih dadar",
+          "dadar gulung"
+        ]
+      },
+      {
+        "n": "Kuih kaswi",
+        "t": 60,
+        "a": [
+          "kaswi"
+        ]
+      },
+      {
+        "n": "Kuih akok",
+        "t": 60,
+        "a": [
+          "akok"
+        ],
+        "f": "Akok ialah kuih telur dan gula dari Kelantan dan Terengganu yang dibakar atas acuan."
+      },
+      {
+        "n": "Kuih angku",
+        "t": 60,
+        "a": [
+          "ang ku kueh",
+          "angku"
+        ]
+      },
+      {
+        "n": "Kuih cara manis",
+        "t": 60,
+        "a": [
+          "kuih cara",
+          "kuih cara manis"
+        ]
+      },
+      {
+        "n": "Putu piring",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Pulut inti",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Kuih bingka ubi kayu",
+        "t": 60,
+        "a": [
+          "bingka ubi"
+        ]
+      },
+      {
+        "n": "Kuih lopes",
+        "t": 60,
+        "a": [
+          "lopes"
+        ]
+      },
+      {
+        "n": "Kuih puteri ayu",
+        "t": 60,
+        "a": [
+          "puteri ayu"
+        ]
+      },
+      {
+        "n": "Tepung pelita",
+        "t": 60,
+        "a": [
+          "kuih tepung pelita"
+        ]
+      },
+      {
+        "n": "Kuih sagu",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Kuih cincin",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Kuih badak berendam",
+        "t": 85,
+        "a": [
+          "badak berendam"
+        ]
+      },
+      {
+        "n": "Kuih paneram",
+        "t": 85,
+        "a": [
+          "paneram",
+          "penyaram"
+        ],
+        "f": "Kuih paneram atau penyaram ialah kuih manis bulat dari tepung beras dan gula kabung."
+      },
+      {
+        "n": "Kuih bakar kemboja",
+        "t": 85,
+        "a": [
+          "kuih bakar"
+        ]
+      },
+      {
+        "n": "Puding kastard jagung",
+        "t": 85,
+        "a": []
       }
-    ]
+    ],
+    "cat": "makanan"
   },
   "manual-kenduri": {
     "add": [
@@ -3109,8 +5725,83 @@
         "t": 60,
         "a": [],
         "f": "Kenduri moden kadang ada gerai cendol percuma untuk tetamu."
+      },
+      {
+        "n": "Nasi kunyit",
+        "t": 60,
+        "a": [
+          "Nasi kuning"
+        ]
+      },
+      {
+        "n": "Nasi ambeng",
+        "t": 60,
+        "a": [],
+        "f": "Nasi ambeng dihidang atas dulang untuk dikongsi 4-5 orang, biasa ada masa kenduri dan dikaitkan dengan warisan Selangor."
+      },
+      {
+        "n": "Kambing masak kurma",
+        "t": 60,
+        "a": [
+          "Kurma kambing"
+        ]
+      },
+      {
+        "n": "Laksa Johor",
+        "t": 60,
+        "a": [],
+        "f": "Laksa Johor makan dengan spageti, kadang-kadang jadi booth makanan tambahan kat kenduri kahwin."
+      },
+      {
+        "n": "Sambal udang",
+        "t": 60,
+        "a": [
+          "Udang sambal"
+        ]
+      },
+      {
+        "n": "Ketam masak lemak",
+        "t": 60,
+        "a": [],
+        "f": "Ketam masak lemak pernah jadi antara lauk utama kenduri kampung yang ada 18 jenis lauk utama."
+      },
+      {
+        "n": "Gulai kepala ikan",
+        "t": 60,
+        "a": [
+          "Kari kepala ikan"
+        ]
+      },
+      {
+        "n": "Acar buahan",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Ikan masak merah",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Udang galah masam manis",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Puding mangga",
+        "t": 85,
+        "a": [
+          "Mango pudding"
+        ]
+      },
+      {
+        "n": "Sambal goreng pengantin",
+        "t": 85,
+        "a": [],
+        "f": "Sambal goreng pengantin muncul dalam menu kenduri kahwin Melayu, nama pun dah ada 'pengantin'."
       }
-    ]
+    ],
+    "cat": "makanan"
   },
   "manual-kuihraya": {
     "add": [
@@ -3241,8 +5932,93 @@
           "Kuih muruku"
         ],
         "f": "Snek rangup berpintal dari tepung beras, kini biasa juga di meja raya."
+      },
+      {
+        "n": "Puteri salju",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Biskut kacang peas",
+        "t": 60,
+        "a": [
+          "Kacang peas"
+        ]
+      },
+      {
+        "n": "Biskut kelapa",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Biskut gajus",
+        "t": 60,
+        "a": [
+          "Cashew cookies"
+        ]
+      },
+      {
+        "n": "Popia Nestum",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Kuih karas",
+        "t": 60,
+        "a": [
+          "Kuih keras"
+        ],
+        "f": "Kuih karas terkenal di Kedah dan Perlis, rangup macam jaring halus, digoreng guna acuan khas."
+      },
+      {
+        "n": "Halwa maskat",
+        "t": 60,
+        "a": [
+          "Halwa muscat"
+        ],
+        "f": "Halwa maskat popular di Pulau Pinang dan Johor, kena kacau lama dan ada yang perlukan beberapa hari proses."
+      },
+      {
+        "n": "Agar-agar kering",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Kuih tiram",
+        "t": 85,
+        "a": [
+          "Kuih lidah buaya",
+          "Kuih kapal terbang"
+        ],
+        "f": "Kuih tiram ada nama lain macam lidah buaya dan kapal terbang, lapis nipis digoreng dan disalut gula."
+      },
+      {
+        "n": "Kuih buah rotan",
+        "t": 85,
+        "a": [
+          "Kuih redan"
+        ]
+      },
+      {
+        "n": "Biskut sampan",
+        "t": 85,
+        "a": [],
+        "f": "Biskut sampan berbentuk bot kecil, diisi campuran kelapa, kacang dan buah kering."
+      },
+      {
+        "n": "Kuih koleh kacang",
+        "t": 85,
+        "a": [],
+        "f": "Kuih koleh kacang antara kuih raya tradisional Johor yang bahan-bahannya hampir sama dengan dodol kukus Pahang."
+      },
+      {
+        "n": "Kuih kelamai",
+        "t": 85,
+        "a": [],
+        "f": "Kuih kelamai dimasak dalam buluh, bahan pulut yang kenyal berasap, popular dalam komuniti Rawa di Perak."
       }
-    ]
+    ],
+    "cat": "makanan"
   },
   "manual-mamak": {
     "add": [
@@ -3498,7 +6274,211 @@
           "Roti bakar kaya"
         ]
       }
-    ]
+    ],
+    "cat": "makanan"
+  },
+  "manual-sbp": {
+    "cat": "tempat"
+  },
+  "manual-slang": {
+    "add": [
+      {
+        "n": "Cincai",
+        "t": 30,
+        "a": [
+          "chincai"
+        ],
+        "f": "Cincai maksudnya buat sambil lewa atau 'apa-apa pun boleh'. Sebut 'cincai la' bila malas pilih."
+      },
+      {
+        "n": "Padu",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Paiseh",
+        "t": 30,
+        "a": [
+          "paisei"
+        ],
+        "f": "Paiseh datang dari dialek Hokkien, maksudnya segan atau malu. Orang KL pun selalu guna."
+      },
+      {
+        "n": "Macha",
+        "t": 30,
+        "a": [
+          "macha"
+        ],
+        "f": "Macha ialah panggilan kawan lelaki, asalnya daripada bahasa Tamil."
+      },
+      {
+        "n": "Kiasu",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Abuden",
+        "t": 30,
+        "a": [
+          "ah budden"
+        ],
+        "f": "Abuden = 'of course lah', jawapan sinis untuk soalan yang jawapannya dah jelas."
+      },
+      {
+        "n": "Chup",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Mantap",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Dei",
+        "t": 30,
+        "a": [
+          "dey"
+        ]
+      },
+      {
+        "n": "Aiyo",
+        "t": 30,
+        "a": [
+          "aiya",
+          "ayoo"
+        ]
+      },
+      {
+        "n": "Walao",
+        "t": 30,
+        "a": [
+          "walao eh",
+          "wah lau"
+        ],
+        "f": "Walao eh ialah ungkapan terkejut atau kecewa, datang daripada dialek Hokkien."
+      },
+      {
+        "n": "Steady",
+        "t": 30,
+        "a": [
+          "steady bom bi"
+        ]
+      },
+      {
+        "n": "Gempak",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Sengal",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Merepek",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Awek",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Makwe",
+        "t": 60,
+        "a": [
+          "pakwe"
+        ]
+      },
+      {
+        "n": "Potong stim",
+        "t": 60,
+        "a": [
+          "potong steam"
+        ],
+        "f": "Potong stim = rosakkan mood orang. 'Stim' tu daripada 'steam', maksudnya semangat."
+      },
+      {
+        "n": "Sap sap sui",
+        "t": 60,
+        "a": [
+          "sap sap soi"
+        ],
+        "f": "Sap sap sui datang daripada Kantonis, maksudnya senang je atau kacang."
+      },
+      {
+        "n": "Eksyen",
+        "t": 60,
+        "a": [
+          "action"
+        ]
+      },
+      {
+        "n": "Goyang kaki",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Cari makan",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Yum cha",
+        "t": 60,
+        "a": [
+          "yam cha"
+        ]
+      },
+      {
+        "n": "Fong Fei Kei",
+        "t": 60,
+        "a": [
+          "ffk"
+        ],
+        "f": "FFK = Fong Fei Kei, dari Kantonis 'lepaskan kapal terbang'. Maksudnya batalkan janji last minute."
+      },
+      {
+        "n": "Bo jio",
+        "t": 60,
+        "a": [
+          "bojio"
+        ]
+      },
+      {
+        "n": "Korang",
+        "t": 60,
+        "a": [
+          "kitorang"
+        ]
+      },
+      {
+        "n": "Cabut",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Sempoi",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Gedik",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Lan si",
+        "t": 85,
+        "a": [
+          "lansi"
+        ],
+        "f": "Lan si tu maksudnya berlagak atau menunjuk-nunjuk, selalunya disebut dalam gaya Cina Malaysia."
+      }
+    ],
+    "cat": "budaya"
   },
   "masjid": {
     "edit": {
@@ -3604,7 +6584,8 @@
         ],
         "f": "Masjid utama di pekan Kuah, Langkawi."
       }
-    ]
+    ],
+    "cat": "tempat"
   },
   "mee": {
     "remove": [
@@ -3927,8 +6908,182 @@
           "Jjajang"
         ],
         "f": "Mi Korea bersos taucu hitam. Popular di Malaysia sejak drama Korea."
+      },
+      {
+        "n": "Bihun sup",
+        "t": 30,
+        "a": [
+          "Sup bihun",
+          "Bee hoon soup"
+        ]
+      },
+      {
+        "n": "Mie Aceh",
+        "t": 30,
+        "a": [
+          "Mi Aceh"
+        ],
+        "f": "Mi pedas dari Aceh, popular di kedai mamak dan restoran Indonesia di Malaysia."
+      },
+      {
+        "n": "Mie ayam",
+        "t": 30,
+        "a": [
+          "Mi ayam"
+        ]
+      },
+      {
+        "n": "Soba",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Yakisoba",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Tsukemen",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Naengmyeon",
+        "t": 60,
+        "a": [
+          "Naeng myeon"
+        ],
+        "f": "Mi sejuk Korea dalam kuah ais, sedap bila cuaca panas."
+      },
+      {
+        "n": "Jjamppong",
+        "t": 60,
+        "a": [
+          "Jjambbong"
+        ]
+      },
+      {
+        "n": "Kalguksu",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Dandan noodles",
+        "t": 60,
+        "a": [
+          "Dan dan mian"
+        ]
+      },
+      {
+        "n": "Lanzhou beef noodle soup",
+        "t": 60,
+        "a": [
+          "Lanzhou lamian"
+        ]
+      },
+      {
+        "n": "Chow mein",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Lo mein",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Zhajiangmian",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pad see ew",
+        "t": 60,
+        "a": [
+          "Pad siew"
+        ]
+      },
+      {
+        "n": "Pad kee mao",
+        "t": 60,
+        "a": [
+          "Drunken noodles"
+        ]
+      },
+      {
+        "n": "Khao soi",
+        "t": 85,
+        "a": [],
+        "f": "Mi kari berkrim dari utara Thailand."
+      },
+      {
+        "n": "Boat noodles",
+        "t": 85,
+        "a": [
+          "Kuay teow reua"
+        ]
+      },
+      {
+        "n": "Katong laksa",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Satay bee hoon",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Singapore noodles",
+        "t": 60,
+        "a": [
+          "Singapore-style noodles"
+        ]
+      },
+      {
+        "n": "Bun bo Hue",
+        "t": 85,
+        "a": [
+          "Bún bò Huế"
+        ]
+      },
+      {
+        "n": "Mi Quang",
+        "t": 85,
+        "a": [
+          "Mì Quảng"
+        ]
+      },
+      {
+        "n": "Mie celor",
+        "t": 85,
+        "a": [
+          "Mi celor"
+        ]
+      },
+      {
+        "n": "Mie Tarempa",
+        "t": 85,
+        "a": [
+          "Mi Tarempa"
+        ]
+      },
+      {
+        "n": "Okinawa soba",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Champon",
+        "t": 85,
+        "a": [],
+        "f": "Mi berkuah dari Nagasaki, Jepun, dengan makanan laut dan sayur."
       }
-    ]
+    ],
+    "cat": "makanan"
+  },
+  "mrsm": {
+    "cat": "tempat"
   },
   "nasi": {
     "remove": [
@@ -4186,8 +7341,93 @@
           "Nasi briyani gam"
         ],
         "f": "Beriani Johor: nasi dan daging dimasak bersama dalam periuk yang ditutup rapat dengan doh."
+      },
+      {
+        "n": "Banana leaf rice",
+        "t": 30,
+        "a": [
+          "nasi daun pisang"
+        ],
+        "f": "Nasi daun pisang ialah hidangan India yang dihidang atas daun pisang dengan pelbagai lauk dan sayur."
+      },
+      {
+        "n": "Nasi daging",
+        "t": 60,
+        "a": [],
+        "f": "Nasi daging ialah hidangan terkenal dari Kedah, nasi dimakan bersama daging masak kuah."
+      },
+      {
+        "n": "Nasi tumpeng",
+        "t": 60,
+        "a": [],
+        "f": "Nasi tumpeng ialah nasi berbentuk kon dari Jawa yang dihidang pada upacara dan kenduri."
+      },
+      {
+        "n": "Nasi uduk",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Nasi liwet",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Nasi kucing",
+        "t": 60,
+        "a": [],
+        "f": "Nasi kucing ialah nasi bungkus kecil murah dari Jawa Tengah, lauknya sikit sahaja, sesuai untuk makan malam."
+      },
+      {
+        "n": "Nasi goreng seafood",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Nasi ayam bebola",
+        "t": 60,
+        "a": [],
+        "f": "Nasi ayam bebola ialah nasi ayam yang nasinya digulung bebola kecil, popular di Melaka."
+      },
+      {
+        "n": "Bak chang",
+        "t": 60,
+        "a": [
+          "zongzi",
+          "bakcang",
+          "dumpling nasi"
+        ]
+      },
+      {
+        "n": "Lo mai kai",
+        "t": 60,
+        "a": [
+          "pulut ayam kukus"
+        ]
+      },
+      {
+        "n": "Yeung chow fried rice",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Nasi jinggo",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Nasi timbel",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Nasi kapau",
+        "t": 85,
+        "a": [],
+        "f": "Nasi kapau ialah masakan Minangkabau dari Bukittinggi, nasi dihidang dengan banyak lauk pedas."
       }
-    ]
+    ],
+    "cat": "makanan"
   },
   "pantai": {
     "add": [
@@ -4368,20 +7608,657 @@
           "Pasir Tengkerak"
         ],
         "f": "Pantai tersembunyi di utara Langkawi."
+      },
+      {
+        "n": "Long Beach Perhentian",
+        "t": 30,
+        "a": [
+          "pantai long beach",
+          "long beach"
+        ],
+        "f": "Pantai di Pulau Perhentian Kecil, Terengganu. Popular untuk snorkeling dan backpacker."
+      },
+      {
+        "n": "Pantai Datai",
+        "t": 60,
+        "a": [
+          "datai bay",
+          "teluk datai"
+        ],
+        "f": "Teluk di Langkawi, Kedah yang selalu disenaraikan antara pantai terbaik di Malaysia."
+      },
+      {
+        "n": "Pantai Juara",
+        "t": 60,
+        "a": [
+          "juara beach"
+        ],
+        "f": "Pantai di Pulau Tioman, Pahang, di sebelah timur pulau."
+      },
+      {
+        "n": "Pasir Panjang Redang",
+        "t": 60,
+        "a": [
+          "pasir panjang",
+          "pantai pasir panjang"
+        ]
+      },
+      {
+        "n": "Tanjung Bungah",
+        "t": 60,
+        "a": [
+          "pantai tanjung bungah"
+        ]
+      },
+      {
+        "n": "Pantai Cahaya Negeri",
+        "t": 60,
+        "a": [
+          "cahaya negeri"
+        ]
+      },
+      {
+        "n": "Pantai Tanjung Biru",
+        "t": 60,
+        "a": [
+          "blue lagoon",
+          "blue lagoon port dickson"
+        ],
+        "f": "Lebih dikenali sebagai Blue Lagoon, di Port Dickson, Negeri Sembilan."
+      },
+      {
+        "n": "Pantai Lido",
+        "t": 60,
+        "a": [
+          "lido beach"
+        ]
+      },
+      {
+        "n": "Pantai Air Papan",
+        "t": 60,
+        "a": [
+          "air papan"
+        ],
+        "f": "Pantai di Mersing, Johor, dekat jeti untuk ke pulau-pulau Pantai Timur."
+      },
+      {
+        "n": "Pantai Beserah",
+        "t": 60,
+        "a": [
+          "beserah"
+        ],
+        "f": "Kampung nelayan dekat Kuantan, terkenal dengan ikan masin."
+      },
+      {
+        "n": "Pantai Chendor",
+        "t": 60,
+        "a": [
+          "chendor",
+          "pantai cenor"
+        ],
+        "f": "Terletak berdekatan sempadan Pahang-Terengganu, utara Cherating. Popular dengan peluncur ombak."
+      },
+      {
+        "n": "Pantai Kelanang",
+        "t": 60,
+        "a": [
+          "kelanang"
+        ],
+        "f": "Pantai yang agak kurang dikenali, dekat Kuala Lumpur dan selalunya sunyi pada hari bekerja."
+      },
+      {
+        "n": "Batu Laut",
+        "t": 60,
+        "a": [
+          "pantai batu laut"
+        ]
+      },
+      {
+        "n": "Simpang Mengayau",
+        "t": 60,
+        "a": [
+          "tip of borneo",
+          "tanjung simpang mengayau"
+        ],
+        "f": "Hujung utara Borneo di Kudat, Sabah. Tempat tengok matahari terbit dan terbenam."
+      },
+      {
+        "n": "Tusan Beach",
+        "t": 60,
+        "a": [
+          "pantai tusan",
+          "tusan cliff beach"
+        ],
+        "f": "Pantai berpasir dengan tebing curam, kira-kira 40 km dari Miri, Sarawak."
+      },
+      {
+        "n": "Turtle Beach Perhentian",
+        "t": 85,
+        "a": [
+          "pantai turtle beach",
+          "turtle beach"
+        ]
+      },
+      {
+        "n": "Pantai Teluk Mak Nik",
+        "t": 85,
+        "a": [
+          "teluk mak nik",
+          "monica bay"
+        ],
+        "f": "Di Kemaman, Terengganu. Dikenali juga sebagai Monica Bay dan tempat penyu hijau bertelur."
+      },
+      {
+        "n": "Pantai Pandak",
+        "t": 85,
+        "a": [
+          "pantai pandak cendering",
+          "pandak"
+        ],
+        "f": "Pantai di Chendering, Kuala Terengganu."
+      },
+      {
+        "n": "Teluk Bidara",
+        "t": 85,
+        "a": [
+          "pantai teluk bidara"
+        ]
+      },
+      {
+        "n": "Teluk Lipat",
+        "t": 85,
+        "a": [
+          "pantai teluk lipat"
+        ]
+      },
+      {
+        "n": "Pantai Kundur",
+        "t": 85,
+        "a": [
+          "kundur beach"
+        ]
+      },
+      {
+        "n": "Pantai Puteri Dewi",
+        "t": 85,
+        "a": [
+          "golden sands pangkor",
+          "puteri dewi"
+        ]
+      },
+      {
+        "n": "Pantai Pelindung",
+        "t": 85,
+        "a": [
+          "pelindung beach"
+        ]
+      },
+      {
+        "n": "Teluk Kampi",
+        "t": 85,
+        "a": [
+          "pantai teluk kampi"
+        ]
+      },
+      {
+        "n": "Tanjung Penyabong",
+        "t": 85,
+        "a": [
+          "pantai tanjung penyabong"
+        ]
+      },
+      {
+        "n": "Pantai Kelambu",
+        "t": 85,
+        "a": [
+          "kelambu beach"
+        ],
+        "f": "Pantai di kawasan Kudat, Sabah."
       }
-    ]
+    ],
+    "cat": "geografi"
   },
   "pelawak": {
     "remove": [
       "Hishamuddin Rais"
-    ]
+    ],
+    "add": [
+      {
+        "n": "Aziz Sattar",
+        "t": 30,
+        "a": [],
+        "f": "Pelawak veteran, ahli trio Bujang Lapok bersama P. Ramlee dan S. Shamsuddin."
+      },
+      {
+        "n": "Jep Sepahtu",
+        "t": 30,
+        "a": [
+          "Jep"
+        ],
+        "f": "Ahli kumpulan lawak Sepahtu bersama Shuib."
+      },
+      {
+        "n": "Wahid Senario",
+        "t": 30,
+        "a": [
+          "Wahid"
+        ],
+        "f": "Ahli kumpulan lawak Senario yang popular menerusi sitkom Senario di TV3."
+      },
+      {
+        "n": "Mazlan Senario",
+        "t": 30,
+        "a": [
+          "Mazlan Pet Pet Pet",
+          "Mazlan"
+        ]
+      },
+      {
+        "n": "Johan Raja Lawak",
+        "t": 30,
+        "a": [
+          "Johan"
+        ],
+        "f": "Terkenal menerusi pertandingan Raja Lawak di Astro."
+      },
+      {
+        "n": "Zami Ismail",
+        "t": 30,
+        "a": [
+          "Zami"
+        ]
+      },
+      {
+        "n": "Mat Sentol",
+        "t": 30,
+        "a": [
+          "Mat Sentul"
+        ]
+      },
+      {
+        "n": "Azlee Senario",
+        "t": 60,
+        "a": [
+          "Azlee"
+        ]
+      },
+      {
+        "n": "Hamdan Senario",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Yassin Senario",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Man Raja Lawak",
+        "t": 60,
+        "a": [
+          "Man Kadir"
+        ]
+      },
+      {
+        "n": "Mie Raja Lawak",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Amir Raja Lawak",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Ibrahim Pendek",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Salih Yaacob",
+        "t": 60,
+        "a": [
+          "Pak Salih"
+        ]
+      },
+      {
+        "n": "Jalil Hamid",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "A. R. Badul",
+        "t": 60,
+        "a": [
+          "AR Badul"
+        ]
+      },
+      {
+        "n": "A. R. Tompel",
+        "t": 60,
+        "a": [
+          "AR Tompel"
+        ]
+      },
+      {
+        "n": "Amran Tompel",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Zaibo",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Epy Kodiang",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Ropie Cecupak",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Ucop Cecupak",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Mat Over",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Nizam Jentik-Jentik",
+        "t": 60,
+        "a": [
+          "Nizam"
+        ]
+      },
+      {
+        "n": "Fikry Ibrahim",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Opie Zami",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Didie Alias",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Joey Daud",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Shamsul Ghau Ghau",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Sabri Yunus",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Luqman Podolski",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Kazar Saisi",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Zul Yahya",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Pak Lah Cecupak",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Sofwan Soda",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Along Cham",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Osman Kering",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Kuah Jenhan",
+        "t": 85,
+        "a": [],
+        "f": "Pelawak stand-up, penulis dan pengarah, pengasas bersama Malaysian Association of Chinese Comedians."
+      }
+    ],
+    "cat": "hiburan"
   },
   "penyanyi": {
     "edit": {
       "Mona Fandey": {
         "t": 85
       }
-    }
+    },
+    "cat": "hiburan"
+  },
+  "peribahasa-badan": {
+    "add": [
+      {
+        "n": "telunjuk",
+        "t": 60,
+        "a": [
+          "jari telunjuk"
+        ],
+        "f": "Peribahasa: \"Seperti telunjuk lurus, kelingking berkait\" (cakap tak serupa bikin, hati lain di mulut lain)."
+      },
+      {
+        "n": "kelingking",
+        "t": 60,
+        "a": [
+          "jari kelingking"
+        ],
+        "f": "Peribahasa: \"Seperti telunjuk lurus, kelingking berkait\" (munafik, perbuatan tak sama dengan kata)."
+      },
+      {
+        "n": "hempedu",
+        "t": 60,
+        "a": [
+          "empedu"
+        ],
+        "f": "Peribahasa: \"Dalam madu berisi hempedu\" (manis di mulut tapi berniat jahat)."
+      },
+      {
+        "n": "ubun-ubun",
+        "t": 85,
+        "a": [
+          "ubun ubun"
+        ],
+        "f": "Peribahasa: \"Bau cekur jerangau ada lagi di ubun-ubun\" (belum cukup umur sudah hendak berumah tangga)."
+      }
+    ],
+    "cat": "budaya"
+  },
+  "peribahasa-buah": {
+    "add": [
+      {
+        "n": "ruyung",
+        "t": 60,
+        "a": [
+          "sagu ruyung"
+        ],
+        "f": "Peribahasa: \"Kalau tidak dipecahkan ruyung, manakan dapat sagunya\" (tiada hasil tanpa usaha)."
+      },
+      {
+        "n": "ulam",
+        "t": 60,
+        "a": [],
+        "f": "Peribahasa: \"Pucuk dicita ulam mendatang\" (dapat apa yang diharapkan, malah lebih)."
+      },
+      {
+        "n": "pucuk",
+        "t": 60,
+        "a": [],
+        "f": "Peribahasa: \"Pucuk dicita ulam mendatang\" (dapat apa yang diharapkan, malah lebih)."
+      },
+      {
+        "n": "akar",
+        "t": 60,
+        "a": [],
+        "f": "Peribahasa: \"Tak ada rotan, akar pun jadi\" (kalau yang terbaik tiada, yang kurang baik pun boleh diguna)."
+      },
+      {
+        "n": "pulut",
+        "t": 60,
+        "a": [],
+        "f": "Peribahasa: \"Kerana pulut santan binasa, kerana mulut badan binasa\" (cakap tak jaga boleh bawa celaka)."
+      },
+      {
+        "n": "simalakama",
+        "t": 60,
+        "a": [
+          "buah simalakama"
+        ],
+        "f": "Peribahasa: \"Bagai memakan buah simalakama\" (serba salah, apa pilihan pun ada buruknya)."
+      },
+      {
+        "n": "dedap",
+        "t": 85,
+        "a": [
+          "dadap",
+          "bunga dedap"
+        ],
+        "f": "Peribahasa: \"Laksana bunga dadap, sungguh merah berbau tidak\" (nampak cantik tapi tak berguna)."
+      }
+    ],
+    "cat": "budaya"
+  },
+  "peribahasa-dapur": {
+    "add": [
+      {
+        "n": "ikan",
+        "t": 30,
+        "a": [],
+        "f": "Peribahasa: \"Bagai ikan pulang ke lubuk\" (perantau kembali ke kampung halaman)."
+      },
+      {
+        "n": "udang",
+        "t": 30,
+        "a": [],
+        "f": "Peribahasa: \"Ada udang di sebalik batu\" (ada niat tersembunyi di sebalik tindakan seseorang)."
+      },
+      {
+        "n": "ubi",
+        "t": 30,
+        "a": [
+          "ubi kayu",
+          "keledek"
+        ],
+        "f": "Peribahasa: \"Diam-diam ubi berisi\" (orang pendiam yang sebenarnya berilmu)."
+      },
+      {
+        "n": "kacang",
+        "t": 30,
+        "a": [],
+        "f": "Peribahasa: \"Kacang lupakan kulit\" (lupa asal-usul atau orang yang pernah menolong)."
+      },
+      {
+        "n": "durian",
+        "t": 30,
+        "a": [],
+        "f": "Peribahasa: \"Mendapat durian runtuh\" (dapat rezeki tidak disangka-sangka)."
+      },
+      {
+        "n": "jagung",
+        "t": 60,
+        "a": [],
+        "f": "Peribahasa: \"Berjagung-jagung dahulu sementara menunggu padi masak\" (buat sesuatu yang berguna sementara menanti hasil besar)."
+      },
+      {
+        "n": "rebung",
+        "t": 60,
+        "a": [],
+        "f": "Peribahasa: \"Melentur buluh biarlah dari rebungnya\" (didik anak sejak kecil)."
+      },
+      {
+        "n": "cendawan",
+        "t": 60,
+        "a": [],
+        "f": "Peribahasa: \"Bagai cendawan tumbuh selepas hujan\" (sesuatu muncul banyak dalam masa singkat)."
+      },
+      {
+        "n": "kunyit",
+        "t": 60,
+        "a": [],
+        "f": "Peribahasa: \"Kepit daun kunyit\" (bercakap besar, menunjuk-nunjuk diri)."
+      },
+      {
+        "n": "sagu",
+        "t": 60,
+        "a": [],
+        "f": "Peribahasa: \"Kalau tidak dipecahkan ruyung, manakan dapat sagunya\" (tiada hasil tanpa usaha)."
+      },
+      {
+        "n": "timun",
+        "t": 60,
+        "a": [
+          "mentimun"
+        ],
+        "f": "Peribahasa: \"Bagai timun dengan durian\" (yang lemah berhadapan dengan yang kuat)."
+      },
+      {
+        "n": "pisang",
+        "t": 60,
+        "a": [
+          "pisang emas"
+        ],
+        "f": "Peribahasa: \"Pisang tidak berbuah dua kali\" (orang yang pandai tak akan tertipu dua kali)."
+      },
+      {
+        "n": "asam",
+        "t": 60,
+        "a": [
+          "asam jawa",
+          "asam keping"
+        ],
+        "f": "Peribahasa: \"Asam di gunung, garam di laut, bertemu dalam belanga\" (jodoh tetap bertemu walau jauh)."
+      },
+      {
+        "n": "dulang",
+        "t": 85,
+        "a": [],
+        "f": "Peribahasa: \"Dulang paku serpih, mengata orang dia yang lebih\" (mengata orang padahal diri sendiri lebih teruk)."
+      },
+      {
+        "n": "tempurung",
+        "t": 85,
+        "a": [
+          "tempurung kelapa"
+        ],
+        "f": "Peribahasa: \"Bagai katak di bawah tempurung\" (orang yang berpandangan sempit)."
+      }
+    ],
+    "cat": "budaya"
+  },
+  "peribahasa-haiwan": {
+    "cat": "budaya"
   },
   "pulau": {
     "remove": [
@@ -4389,14 +8266,137 @@
       "Pertikaian Pulau Ligitan dan Sipadan",
       "Taman Laut Pulau Penyu",
       "Tiga Island National Park"
-    ]
+    ],
+    "cat": "geografi"
   },
   "pulau-sabah": {
     "remove": [
       "Pertikaian Pulau Ligitan dan Sipadan",
       "Taman Laut Pulau Penyu",
       "Tiga Island National Park"
-    ]
+    ],
+    "add": [
+      {
+        "n": "Pulau Mamutik",
+        "t": 30,
+        "a": [],
+        "f": "Mamutik ialah pulau paling kecil dalam Taman Tunku Abdul Rahman, sekitar 6 hektar saja."
+      },
+      {
+        "n": "Pulau Sapi",
+        "t": 30,
+        "a": [],
+        "f": "Sapi bermaksud 'cow' dalam BM, dan memang popular untuk snorkeling serta menyelam."
+      },
+      {
+        "n": "Pulau Selingan",
+        "t": 60,
+        "a": [
+          "Turtle Island"
+        ],
+        "f": "Pulau Selingan ialah satu-satunya pulau Taman Pulau Penyu yang ada penginapan, tempat penyu hijau bertelur hampir setiap malam."
+      },
+      {
+        "n": "Pulau Layang-Layang",
+        "t": 60,
+        "a": [
+          "Layang Layang"
+        ]
+      },
+      {
+        "n": "Pulau Boheydulang",
+        "t": 60,
+        "a": [
+          "Pulau Bohey Dulang",
+          "Bohey Dulang"
+        ]
+      },
+      {
+        "n": "Pulau Maiga",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pulau Mantabuan",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pulau Sibuan",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pulau Sebangkat",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pulau Selakan",
+        "t": 85,
+        "a": [],
+        "f": "Selakan ialah pulau paling ramai penduduk dalam Taman Laut Tun Sakaran, satu-satunya yang ada sekolah."
+      },
+      {
+        "n": "Pulau Tetagan",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pulau Gulisan",
+        "t": 85,
+        "a": [
+          "Pulau Gulisaan"
+        ]
+      },
+      {
+        "n": "Pulau Libaran",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pulau Bum Bum",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pulau Kalampunian Damit",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pulau Kalumpang",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pulau Bohayan",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pulau Enoe",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pulau Montokud",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pulau Pababag",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Pulau Sakar",
+        "t": 85,
+        "a": [],
+        "f": "Sakar disenaraikan antara pulau kecil di Sabah dalam senarai pulau Malaysia."
+      }
+    ],
+    "cat": "geografi"
   },
   "realiti": {
     "add": [
@@ -4516,6 +8516,52 @@
         "t": 60,
         "a": [],
         "f": "Pertandingan mencari model dan bintang remaja wanita anjuran majalah Remaja."
+      },
+      {
+        "n": "Master in the House Malaysia",
+        "t": 60,
+        "a": [
+          "master in the house",
+          "mith"
+        ],
+        "f": "Adaptasi format Korea. Selebriti muda belajar dari tokoh berjaya seperti Datuk Seri Siti Nurhaliza dan Datuk Yusof Haslam."
+      },
+      {
+        "n": "Akademi Al Quran",
+        "t": 60,
+        "a": [
+          "akademi al-quran",
+          "akademi quran",
+          "akademi al koran"
+        ],
+        "f": "Rancangan realiti agama yang peserta dilatih membaca al-Quran."
+      },
+      {
+        "n": "Hero Remaja",
+        "t": 85,
+        "a": [],
+        "f": "Pencarian bakat remaja yang dianjurkan dengan kerjasama Astro Ria. Musim 2021 ada lapan episod."
+      },
+      {
+        "n": "Star vs Food Malaysia",
+        "t": 85,
+        "a": [
+          "star vs food"
+        ]
+      },
+      {
+        "n": "Malaysia Host Wanted",
+        "t": 85,
+        "a": [
+          "host wanted"
+        ],
+        "f": "Rancangan realiti Astro Ria untuk melatih pengacara TV baharu."
+      },
+      {
+        "n": "Jaguh Rakan Muda",
+        "t": 85,
+        "a": [],
+        "f": "Realiti fizikal Astro dengan Kementerian Belia dan Sukan, dilancarkan November 2025."
       }
     ],
     "edit": {
@@ -4524,7 +8570,8 @@
           "AF"
         ]
       }
-    }
+    },
+    "cat": "hiburan"
   },
   "restoran": {
     "add": [
@@ -5190,13 +9237,196 @@
         ]
       }
     },
-    "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman di Malaysia"
+    "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman di Malaysia",
+    "cat": "syarikat"
+  },
+  "rnr": {
+    "add": [
+      {
+        "n": "R&R Tanjung Malim",
+        "t": 30,
+        "a": [
+          "Hentian Tanjung Malim"
+        ],
+        "f": "R&R Tanjung Malim arah utara pernah ditutup Mei 2024 untuk kerja naik taraf, sama-sama dengan R&R Juru."
+      },
+      {
+        "n": "Hentian Nilai",
+        "t": 60,
+        "a": [
+          "R&R Nilai",
+          "Nilai Layby"
+        ],
+        "f": "Hentian Nilai ada dua arah di lebuh raya Utara-Selatan, dan berdekatan dengan Taman Peringatan Nilai."
+      },
+      {
+        "n": "Hentian Senawang",
+        "t": 60,
+        "a": [
+          "R&R Senawang"
+        ]
+      },
+      {
+        "n": "Hentian Yong Peng",
+        "t": 60,
+        "a": [
+          "R&R Yong Peng"
+        ],
+        "f": "Hentian Yong Peng ada dua arah, lengkap dengan stesen minyak, food court, surau dan EV charging."
+      },
+      {
+        "n": "Hentian Kulai",
+        "t": 85,
+        "a": [
+          "R&R Kulai"
+        ]
+      },
+      {
+        "n": "Hentian Simpang Renggam",
+        "t": 85,
+        "a": [
+          "R&R Simpang Renggam"
+        ]
+      },
+      {
+        "n": "Hentian Tikam Batu",
+        "t": 85,
+        "a": [
+          "R&R Tikam Batu"
+        ],
+        "f": "Hentian Tikam Batu kat Kedah, arah selatan, sekitar KM 112 lebuh raya Utara-Selatan."
+      },
+      {
+        "n": "Hentian Sungai Muda",
+        "t": 85,
+        "a": [
+          "R&R Sungai Muda"
+        ]
+      },
+      {
+        "n": "Hentian Kepala Batas",
+        "t": 85,
+        "a": [
+          "R&R Kepala Batas"
+        ]
+      },
+      {
+        "n": "Hentian Behrang",
+        "t": 85,
+        "a": [
+          "R&R Behrang"
+        ]
+      },
+      {
+        "n": "Hentian Ladang Bikam",
+        "t": 85,
+        "a": [
+          "R&R Ladang Bikam"
+        ]
+      },
+      {
+        "n": "Hentian Gua Tempurung",
+        "t": 85,
+        "a": [
+          "R&R Gua Tempurung"
+        ]
+      },
+      {
+        "n": "Hentian Simpang Pulai",
+        "t": 85,
+        "a": [
+          "R&R Simpang Pulai"
+        ]
+      },
+      {
+        "n": "Hentian Hutan Kampung",
+        "t": 85,
+        "a": [
+          "R&R Hutan Kampung"
+        ]
+      },
+      {
+        "n": "Hentian Bukit Ko'bah",
+        "t": 85,
+        "a": [
+          "R&R Bukit Kobah",
+          "Hentian Bukit Kobah"
+        ]
+      }
+    ],
+    "cat": "pengangkutan"
   },
   "seram": {
     "remove": [
       "Geng: Pengembaraan Bermula",
       "Pakalppooram"
-    ]
+    ],
+    "add": [
+      {
+        "n": "Karak",
+        "t": 60,
+        "a": [],
+        "f": "Karak diinspirasikan daripada Lebuhraya Karak yang dikatakan berhantu. Empat sahabat kolej diganggu semasa pulang ke kampus."
+      },
+      {
+        "n": "Penanggal",
+        "t": 60,
+        "a": [],
+        "f": "Penanggal bukan sekadar seram, ada juga cerita ilmu hitam, cinta tiga segi dan isu keluarga."
+      },
+      {
+        "n": "Highland Tower",
+        "t": 60,
+        "a": [],
+        "f": "Highland Tower (2013) ialah filem gaya dokumentari tentang krew TV yang rakam paranormal di tapak tragedi."
+      },
+      {
+        "n": "Misteri Dilaila",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "KL Zombi",
+        "t": 60,
+        "a": [
+          "kl zombie"
+        ]
+      },
+      {
+        "n": "Dendam Orang Mati",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Ular",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Villa Nabila",
+        "t": 60,
+        "a": [],
+        "f": "Villa Nabila (2015) berdasarkan rumah terbiar di Johor yang didakwa berhantu, gaya dokumentari."
+      },
+      {
+        "n": "Histeria",
+        "t": 60,
+        "a": [],
+        "f": "Histeria (2008) pasal budak sekolah asrama yang pura-pura histeria sampai bomoh dipanggil."
+      },
+      {
+        "n": "Santau",
+        "t": 85,
+        "a": [],
+        "f": "Santau (2009) pasal ilmu hitam, diarahkan Azhari Mohd Zain."
+      },
+      {
+        "n": "Miimaland",
+        "t": 85,
+        "a": []
+      }
+    ],
+    "cat": "hiburan"
   },
   "snek": {
     "remove": [
@@ -5424,9 +9654,185 @@
           "Peyek kacang"
         ]
       }
-    }
+    },
+    "cat": "makanan"
   },
   "stadium": {
+    "add": [
+      {
+        "n": "Stadium Negeri Sarawak",
+        "t": 60,
+        "a": [
+          "Stadium Negeri Kuching"
+        ]
+      },
+      {
+        "n": "Stadium Sultan Yusuf",
+        "t": 60,
+        "a": [
+          "Stadium Taiping"
+        ],
+        "f": "Stadium Sultan Yusuf terletak di Taiping, Perak."
+      },
+      {
+        "n": "Stadium Azman Hashim",
+        "t": 60,
+        "a": [],
+        "f": "Stadium Azman Hashim terletak di Skudai, Johor."
+      },
+      {
+        "n": "Stadium Sukan Tawau",
+        "t": 60,
+        "a": [
+          "Kompleks Sukan Tawau",
+          "Stadium Tawau"
+        ]
+      },
+      {
+        "n": "Stadium Sultan Sulaiman",
+        "t": 60,
+        "a": [
+          "Stadium Klang"
+        ],
+        "f": "Stadium Sultan Sulaiman terletak di Klang, Selangor."
+      },
+      {
+        "n": "Stadium Kuala Selangor",
+        "t": 85,
+        "a": [
+          "Stadium Utama Kuala Selangor"
+        ]
+      },
+      {
+        "n": "Stadium Mindef",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium Tampin",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium Sultan Abdul Halim",
+        "t": 85,
+        "a": [
+          "Stadium Sungai Petani"
+        ]
+      },
+      {
+        "n": "Stadium Mini Keningau",
+        "t": 85,
+        "a": [
+          "Kompleks Sukan Keningau"
+        ]
+      },
+      {
+        "n": "Stadium Jugra",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium Pendang",
+        "t": 85,
+        "a": [
+          "Stadium Mini Pendang"
+        ]
+      },
+      {
+        "n": "Stadium Sultan Ibrahim Muar",
+        "t": 85,
+        "a": [
+          "Stadium Mini Muar"
+        ]
+      },
+      {
+        "n": "Stadium Kulai",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium Petronas Bangi",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium USIM",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium TUDM Subang",
+        "t": 85,
+        "a": [
+          "Stadium TUDM"
+        ]
+      },
+      {
+        "n": "Stadium UPM",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium MMU",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium Panasonic",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium Bakri Rais",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium Jalan Raja Muda Abdul Aziz",
+        "t": 85,
+        "a": [
+          "Stadium Kampung Baru"
+        ]
+      },
+      {
+        "n": "Stadium Setiawangsa",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium MPSJ",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium Padang Merdeka Port Dickson",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium Mini Kuala Berang",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium Mini Pasir Mas",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium Kompleks Rakan Muda",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Stadium IRC Arena",
+        "t": 85,
+        "a": [],
+        "f": "Stadium IRC Arena terletak di Bandar Sri Sendayan, Negeri Sembilan."
+      }
+    ],
+    "cat": "tempat",
     "edit": {
       "Stadium Sultan Mizan Zainal Abidin": {
         "a": [
@@ -5442,6 +9848,7 @@
   },
   "stesen": {
     "remove": [
+      "Kompleks Sukan Shah Alam",
       "Stesen ERL KLIA T1",
       "Stesen ERL KLIA T2",
       "Stesen Kepong Sentral",
@@ -5457,6 +9864,14 @@
       "Stesen Komuter Serendah",
       "Stesen Komuter Seri Setia",
       "Stesen Komuter Teluk Gadong",
+      "Stesen LRT Bandar Botanik",
+      "Stesen LRT Bukit Raja Selatan",
+      "Stesen LRT Raja Muda",
+      "Stesen LRT Temasya",
+      "Stesen LRT Tropicana",
+      "Stesen MRT Bandar Malaysia Utara",
+      "Stesen MRT Taman Teknologi",
+      "Stesen MRT Taman Universiti",
       "Stesen Setia Jaya",
       "Stesen kereta api Bandar Malaysia",
       "Stesen kereta api Batang Kali",
@@ -5743,8 +10158,31 @@
           "Wawasan",
           "LRT Wawasan"
         ]
+      },
+      {
+        "n": "Stesen LRT Stadium Shah Alam",
+        "t": 85,
+        "a": [
+          "Stadium Shah Alam",
+          "SA10",
+          "Kompleks Sukan Shah Alam"
+        ],
+        "f": "Stesen ni dekat Stadium Shah Alam. Dalam senarai lama dia ditulis Kompleks Sukan Shah Alam, tapi nama stesen sebenar Stadium Shah Alam."
+      },
+      {
+        "n": "Stesen MRT Putrajaya Sentral",
+        "t": 85,
+        "a": [
+          "Putrajaya Sentral",
+          "PY41"
+        ],
+        "f": "Putrajaya Sentral ialah stesen terakhir MRT Laluan Putrajaya, dibuka fasa 2 pada 16 Mac 2023."
       }
-    ]
+    ],
+    "cat": "pengangkutan"
+  },
+  "sungai": {
+    "cat": "geografi"
   },
   "tasik": {
     "add": [
@@ -6083,7 +10521,8 @@
         ],
         "f": "Air terjun di pedalaman Baram, Sarawak, antara yang tertinggi di Malaysia."
       }
-    ]
+    ],
+    "cat": "geografi"
   },
   "uni": {
     "remove": [
@@ -6195,6 +10634,7 @@
         ],
         "f": "Universiti awam yang ditubuhkan pada 1970. Kampus utamanya di Bangi, Selangor."
       }
-    ]
+    ],
+    "cat": "tempat"
   }
 }

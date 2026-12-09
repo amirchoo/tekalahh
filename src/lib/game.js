@@ -1,3 +1,5 @@
+import { MAX_PER_CAT, MIX_FROM } from './categories.js'
+
 export const PER_DAY = 7
 export const SECONDS = 25
 export const MAX = PER_DAY * 100
@@ -99,22 +101,62 @@ export const ACTIVE_MODES = TURUN_ENABLED ? ['naik', 'turun'] : ['naik']
 const familyOf = (id) => id.split('-')[0]
 const scheduleCache = new Map()
 
-export function promptsForDay(ids, day, mode) {
-  const sorted = [...ids].sort()
-  const key = sorted.join()
+// What the daily schedule needs from index.json. pool = every prompt the walk below runs over,
+// including ones too small to play or deleted, so adding or removing one only touches the days
+// it was on. playable = what can actually be served. pins = admin's slots: day -> [id | null].
+export function planOf(index) {
+  const all = ['prompts', 'hidden', 'deleted'].flatMap((k) => index?.[k] || [])
+  const playable = (index?.prompts || []).map((p) => p.id)
+  const catOf = Object.fromEntries(all.filter((p) => p.cat).map((p) => [p.id, p.cat]))
+  const sinceOf = Object.fromEntries(all.filter((p) => p.since > 1).map((p) => [p.id, p.since]))
+  return { pool: all.map((p) => p.id), playable, pins: index?.schedule || {}, catOf, sinceOf }
+}
+
+// The day's prompts for a mode: the auto walk, then the admin's pins (Naik slots), then any
+// prompt that can't be played swapped for one that can, the same for everyone.
+export function promptsForDay(plan, day, mode) {
+  const out = walk(plan.pool, day, mode, plan.catOf || {}, plan.sinceOf || {})
+  const pins = mode === 'naik' ? plan.pins[day] || [] : []
+  pins.forEach((id, i) => {
+    if (!id || i >= out.length) return
+    const j = out.indexOf(id)
+    if (j !== -1) out[j] = out[i] // pinned prompt was already elsewhere today: swap
+    out[i] = id
+  })
+  const ok = new Set(plan.playable)
+  const spare = shuffled([...plan.playable].sort(), 4409 + day)
+  for (let i = 0; i < out.length; i++) {
+    if (ok.has(out[i])) continue
+    const free = (id) => !out.includes(id)
+    const sub = spare.find((id) => free(id) && !out.some((t) => familyOf(t) === familyOf(id))) || spare.find(free)
+    out[i] = sub
+  }
+  return out.filter(Boolean)
+}
+
+// sinceOf: a prompt added later joins from its "since" day (scripts/since.json), at the next
+// cycle shuffle, so adding one never changes days that were already scheduled.
+function walk(ids, day, mode, catOf, sinceOf) {
+  const all = [...ids].sort()
+  const key = all.join() + JSON.stringify(all.map((id) => [catOf[id] || '', sinceOf[id] || 1]))
   if (!scheduleCache.has(key)) scheduleCache.set(key, [])
   const days = scheduleCache.get(key)
-  const n = sorted.length
-  const perDay = Math.min(PER_DAY, n) * ACTIVE_MODES.length
+  const live = (d) => all.filter((id) => (sinceOf[id] || 1) <= d)
   let cycle = days.cycle || 0
-  let queue = days.queue || shuffled(sorted, 9173 + cycle)
+  let queue = days.queue || shuffled(live(1), 9173 + cycle)
   while (days.length < day) {
     const today = []
+    const sorted = live(days.length + 1)
+    const n = sorted.length
+    const perDay = Math.min(PER_DAY, n) * ACTIVE_MODES.length
     let tries = 0
     while (today.length < perDay && tries++ < n * 4) {
       if (!queue.length) queue = shuffled(sorted, 9173 + ++cycle)
       const yesterday = days[days.length - 1] || []
-      const ok = (id) => !today.includes(id) && !today.some((t) => familyOf(t) === familyOf(id))
+      // from MIX_FROM: no more than MAX_PER_CAT of one category a day (e.g. not 3 food questions)
+      const mixed = (id) => days.length + 1 < MIX_FROM || !catOf[id] ||
+        today.filter((t) => catOf[t] === catOf[id]).length < MAX_PER_CAT
+      const ok = (id) => !today.includes(id) && !today.some((t) => familyOf(t) === familyOf(id)) && mixed(id)
       let take = queue.findIndex((id) => ok(id) && !yesterday.includes(id))
       if (take === -1 && queue.length < n) {
         // end of a cycle: pull the next cycle in rather than break the rules

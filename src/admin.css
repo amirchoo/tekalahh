@@ -181,6 +181,8 @@ textarea.adm-input { resize: vertical; line-height: 1.45; }
 .adm-kind { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--mu); }
 .adm-kind.k-Buang { color: var(--bad); }
 .adm-kind.k-Tambah { color: var(--acc-tx); }
+.adm-kind.k-Susun { color: var(--fix); }
+.adm-kind.k-Padam { color: var(--bad); }
 
 .adm-toolbar {
   position: sticky; top: 56px; z-index: 5; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
@@ -232,16 +234,45 @@ textarea.adm-input { resize: vertical; line-height: 1.45; }
 .adm-form .adm-chips .adm-chip span { font-weight: 500; }
 .adm-form label:first-of-type { max-width: 420px; }
 
+/* ---------- delete, bulk tier ---------- */
+.adm-idrow { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 6px; }
+.adm-idrow button { font-family: inherit; font-size: 12px; padding: 4px 10px; }
+.adm-item.gone .adm-item-q { color: var(--mu); text-decoration: line-through; }
+.adm-row { display: grid; grid-template-columns: 34px 1fr; }
+.adm-row > .adm-row-detail, .adm-row.editing > * { grid-column: 1 / -1; }
+.adm-pick { display: grid; place-items: center; cursor: pointer; }
+.adm-pick input { width: 16px; height: 16px; accent-color: var(--acc); cursor: pointer; }
+.adm-row.picked { background: color-mix(in srgb, var(--acc) 10%, transparent); }
+.adm-row-main { padding-left: 0 !important; }
+.adm-bulk {
+  position: sticky; bottom: 12px; z-index: 5; margin-top: 12px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 14px;
+  background: var(--s3); border: 1px solid var(--bd2); border-radius: 10px; box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+}
+
+/* ---------- paste a ranked list ---------- */
+.adm-paste textarea { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
+.adm-paste-sum { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; }
+.adm-paste-rows { list-style: none; margin: 0; padding: 0; max-height: 420px; overflow: auto; border: 1px solid var(--bd); border-radius: 8px; }
+.adm-paste-rows li { display: grid; grid-template-columns: 44px 1fr auto; gap: 10px; align-items: center; padding: 5px 10px; border-top: 1px solid var(--bd); }
+.adm-paste-rows li:first-child { border-top: 0; }
+.adm-paste-rows li.dup { opacity: 0.5; }
+.adm-paste-rows .how { color: var(--mu); font-size: 12px; display: flex; gap: 6px; align-items: center; }
+
 /* ---------- schedule ---------- */
+.adm-day li { display: flex; align-items: center; gap: 6px; }
+.adm-slot { flex: 1; min-width: 0; background: var(--s2); border: 1px solid var(--bd); border-radius: 6px; padding: 4px 6px; font-size: 13px; }
+.adm-day li.pinned .adm-slot { border-color: var(--fix); }
+.adm-cat { flex: none; width: auto; font-family: inherit; font-size: 12px; }
 .adm-days { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; margin-top: 14px; }
 .adm-day { background: var(--s1); border: 1px solid var(--bd); border-radius: 10px; padding: 12px 14px; }
 .adm-day.today { border-color: var(--acc-tx); }
 .adm-day h3 { margin: 0 0 8px; font-size: 15px; display: flex; justify-content: space-between; }
 .adm-day h3 span { color: var(--mu); font-weight: 500; font-size: 13px; }
-.adm-day ol { margin: 0; padding-left: 20px; color: var(--mu); }
-.adm-day li button { width: 100%; display: flex; justify-content: space-between; gap: 8px; background: none; border: 0; padding: 3px 0; text-align: left; font-size: 13px; }
-.adm-day li button span::first-letter { text-transform: uppercase; }
-.adm-day li button:hover:not(:disabled) { background: none; color: var(--acc-tx); }
+.adm-day ol { margin: 0; padding: 0; list-style: none; color: var(--mu); }
+.adm-day li { padding: 2px 0; }
+.adm-day li .adm-link { flex: none; min-width: 34px; text-align: right; color: var(--mu); font-variant-numeric: tabular-nums; }
+.adm-day li .adm-link:hover { color: var(--acc-tx); }
 .adm-day em { font-style: normal; color: var(--mu); font-variant-numeric: tabular-nums; }
 .adm-day em.warn { color: var(--warn); }
 

@@ -4,8 +4,10 @@
 //   live site    api/admin/* asks for the admin password and commits overrides.json to GitHub;
 //                Vercel rebuilds and the fix is live in ~1-2 min. git pull before editing locally.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { buildIndex, findAnswer } from './lib/match.js'
+import { buildIndex, findAnswer, keyify, norm } from './lib/match.js'
 import { MODES, PER_DAY, promptsForDay, todayNumber } from './lib/game.js'
+import { SCHEDULE } from '../scripts/adminRules.js'
+import { CATEGORIES, CAT_LABEL } from './lib/categories.js'
 import './admin.css'
 
 const TIERS = [10, 30, 60, 85, 100]
@@ -22,7 +24,6 @@ const tierName = (t) => MODES.naik.tiers[t]?.name || t
 const LAUNCH = Date.UTC(2026, 11, 8)
 const dateOf = (day) =>
   new Date(LAUNCH + (day - 1) * 86400000).toLocaleDateString('ms-MY', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })
-const familyOf = (id) => id.split('-')[0]
 
 async function fetchJSON(url, opts) {
   const r = await fetch(url, { cache: 'no-store', ...opts })
@@ -44,7 +45,7 @@ const clone = (x) => JSON.parse(JSON.stringify(x))
 const splitAliases = (s) => s.split(',').map((x) => x.trim()).filter(Boolean)
 const hasFact = (a) => !!(a.f || a.e)
 const fixCountOf = (p) =>
-  p ? (p.q ? 1 : 0) + Object.keys(p.edit || {}).length + (p.remove || []).length + (p.add || []).length : 0
+  p ? (p.q ? 1 : 0) + (p.hide ? 1 : 0) + (p.order ? 1 : 0) + Object.keys(p.edit || {}).length + (p.remove || []).length + (p.add || []).length : 0
 
 // where a displayed answer lives in the overrides: an added entry, or an edit keyed by its base name
 function locate(fixes, name) {
@@ -98,6 +99,7 @@ function AdminApp({ onLocked }) {
   const [all, setAll] = useState(null) // id -> prompt data (local, ~1 MB)
   const [order, setOrder] = useState([]) // every prompt id, hidden ones included
   const [visible, setVisible] = useState([]) // ids in the daily list
+  const [sinceOf, setSinceOf] = useState({}) // id -> day it joins the schedule (from index.json)
   const [ov, setOv] = useState({})
   const [sel, setSel] = useState(null)
   const [tab, setTab] = useState('ringkasan')
@@ -116,9 +118,10 @@ function AdminApp({ onLocked }) {
   useEffect(() => {
     ;(async () => {
       const [idx, o] = await Promise.all([fetchJSON('/data/index.json'), getOverrides()])
-      const every = [...idx.prompts, ...(idx.hidden || [])].sort((a, b) => a.id.localeCompare(b.id))
+      const every = [...idx.prompts, ...(idx.hidden || []), ...(idx.deleted || [])].sort((a, b) => a.id.localeCompare(b.id))
       const data = await Promise.all(every.map((p) => fetchJSON(`/data/p/${p.id}.json`)))
       setOrder(every.map((p) => p.id))
+      setSinceOf(Object.fromEntries(every.filter((p) => p.since > 1).map((p) => [p.id, p.since])))
       setVisible(idx.prompts.map((p) => p.id))
       setAll(Object.fromEntries(data.map((d) => [d.id, d])))
       setOv(o)
@@ -161,6 +164,11 @@ function AdminApp({ onLocked }) {
     try {
       const r = await putOverrides(next, msg)
       if (!r.ok) throw new Error(r.log)
+      if (!DEV && !pid) {
+        setOv(clone(next))
+        say(`✓ ${msg} · live dalam ~2 minit`)
+        return true
+      }
       if (!DEV) {
         setOv(clone(next))
         const w = pending.current.get(pid)
@@ -176,12 +184,12 @@ function AdminApp({ onLocked }) {
       }
       const [o, fresh, idx] = await Promise.all([
         getOverrides(),
-        fetchJSON(`/data/p/${pid}.json`),
+        pid ? fetchJSON(`/data/p/${pid}.json`) : null,
         fetchJSON('/data/index.json'),
       ])
       setOv(o)
       setVisible(idx.prompts.map((p) => p.id))
-      setAll((a) => ({ ...a, [pid]: fresh }))
+      if (fresh) setAll((a) => ({ ...a, [pid]: fresh }))
       say(`✓ ${msg}`)
       return true
     } catch (e) {
@@ -201,7 +209,11 @@ function AdminApp({ onLocked }) {
     )
   }
 
-  const totalFixes = Object.values(ov).reduce((s, p) => s + fixCountOf(p), 0)
+  const totalFixes = Object.entries(ov).reduce((s, [k, p]) => s + (k === SCHEDULE ? 0 : fixCountOf(p)), 0)
+  const deleted = order.filter((id) => ov[id]?.hide)
+  // what the game will serve once the latest save is live
+  const catOf = Object.fromEntries(order.filter((id) => ov[id]?.cat).map((id) => [id, ov[id].cat]))
+  const plan = { pool: order, playable: visible.filter((id) => !ov[id]?.hide), pins: ov[SCHEDULE] || {}, catOf, sinceOf }
 
   return (
     <div className="adm">
@@ -221,19 +233,19 @@ function AdminApp({ onLocked }) {
           ))}
         </nav>
         <span className="adm-top-note">
-          {visible.length} dalam jadual · {order.length - visible.length} tersembunyi · {totalFixes ? `${totalFixes} fix` : 'tiada fix'} · {DEV ? 'dev' : 'live'}
+          {plan.playable.length} dalam jadual · {order.length - visible.length - deleted.filter((id) => !visible.includes(id)).length} tersembunyi{deleted.length ? ` · ${deleted.length} dipadam` : ''} · {totalFixes ? `${totalFixes} fix` : 'tiada fix'} · {DEV ? 'dev' : 'live'}
           {waiting > 0 && ` · ${waiting} menunggu deploy`}
         </span>
       </header>
 
       {tab === 'ringkasan' && <Overview all={all} order={order} ov={ov} onOpen={open} />}
-      {tab === 'jadual' && <Schedule all={all} order={visible} onOpen={open} />}
+      {tab === 'jadual' && <Schedule all={all} plan={plan} ov={ov} busy={busy} save={save} onOpen={open} />}
       {tab === 'cadangan' && <Suggestions all={all} ov={ov} busy={busy} save={save} say={say} onOpen={open} />}
       {tab === 'soalan' && (
         <div className="adm-split">
           <Sidebar all={all} order={order} ov={ov} sel={sel} onSel={setSel} />
           {sel && all[sel] ? (
-            <Editor key={sel} prompt={all[sel]} fixes={ov[sel] || {}} ov={ov} busy={busy} save={save} />
+            <Editor key={sel} prompt={all[sel]} fixes={ov[sel] || {}} ov={ov} busy={busy} save={save} pinnedOn={pinnedDays(ov[SCHEDULE], sel)} />
           ) : (
             <section className="adm-empty">Pilih soalan di kiri, atau buka dari Ringkasan.</section>
           )}
@@ -358,15 +370,12 @@ function TierBar({ dist }) {
 function Sidebar({ all, order, ov, sel, onSel }) {
   const [q, setQ] = useState('')
   const [closed, setClosed] = useState({})
+  // grouped by topic category (admin-set), in the order of src/lib/categories.js
   const groups = useMemo(() => {
-    const g = new Map()
-    for (const id of order) {
-      const fam = familyOf(id)
-      if (!g.has(fam)) g.set(fam, [])
-      g.get(fam).push(id)
-    }
-    return [...g.entries()]
-  }, [order])
+    const g = new Map([...CATEGORIES.map(([k]) => [k, []]), ['', []]])
+    for (const id of order) g.get(CAT_LABEL[ov[id]?.cat] ? ov[id].cat : '').push(id)
+    return [...g.entries()].filter(([, ids]) => ids.length)
+  }, [order, ov])
 
   const f = q.trim().toLowerCase()
   return (
@@ -380,10 +389,10 @@ function Sidebar({ all, order, ov, sel, onSel }) {
           const fixes = ids.reduce((s, id) => s + fixCountOf(ov[id]), 0)
           return (
             <section key={fam}>
-              {ids.length > 1 && (
+              {(
                 <button className="adm-group" onClick={() => setClosed({ ...closed, [fam]: !closed[fam] })}>
                   <span className="caret">{isClosed ? '▸' : '▾'}</span>
-                  {fam}
+                  {CAT_LABEL[fam] || 'Tiada kategori'}
                   <span className="adm-muted"> {ids.length}</span>
                   {fixes ? <span className="adm-flag fix">{fixes}</span> : null}
                 </button>
@@ -392,12 +401,14 @@ function Sidebar({ all, order, ov, sel, onSel }) {
                 hits.map((id) => {
                   const d = all[id]
                   const fx = fixCountOf(ov[id])
+                  const gone = !!ov[id]?.hide
                   return (
-                    <button key={id} className={`adm-item ${id === sel ? 'on' : ''} ${ids.length > 1 ? 'nested' : ''}`} onClick={() => onSel(id)}>
+                    <button key={id} className={`adm-item ${id === sel ? 'on' : ''} nested ${gone ? 'gone' : ''}`} onClick={() => onSel(id)}>
                       <span className="adm-item-q">{d.q.replace(/^Namakan satu /, '')}</span>
                       <span className="adm-item-meta">
                         {d.answers.length}
-                        {d.answers.length < SMALL && <span className="dot warn" title={`tersembunyi: kurang ${SMALL} jawapan`} />}
+                        {gone && <span className="adm-flag warn">dipadam</span>}
+                        {!gone && d.answers.length < SMALL && <span className="dot warn" title={`tersembunyi: kurang ${SMALL} jawapan`} />}
                         {fx ? <span className="dot fix" title={`${fx} fix`} /> : null}
                       </span>
                     </button>
@@ -413,7 +424,7 @@ function Sidebar({ all, order, ov, sel, onSel }) {
 
 /* ---------- editor ---------- */
 
-function Editor({ prompt, fixes, ov, busy, save }) {
+function Editor({ prompt, fixes, ov, busy, save, pinnedOn }) {
   const id = prompt.id
   const [qText, setQText] = useState(prompt.q)
   const [find, setFind] = useState('')
@@ -422,6 +433,9 @@ function Editor({ prompt, fixes, ov, busy, save }) {
   const [openRow, setOpenRow] = useState(null)
   const [editing, setEditing] = useState(null)
   const [adding, setAdding] = useState(false)
+  const [pasting, setPasting] = useState(false)
+  const [picked, setPicked] = useState(() => new Set()) // answer names ticked for a bulk tier change
+  const gone = !!fixes.hide
   const [tryText, setTryText] = useState('')
   const [limit, setLimit] = useState(PAGE)
 
@@ -443,13 +457,50 @@ function Editor({ prompt, fixes, ov, busy, save }) {
     return !f || a.n.toLowerCase().includes(f) || a.k.some((k) => k.includes(f))
   })
   const shown = filtered.slice(0, limit)
+  const pick = (n) => setPicked((s) => { const x = new Set(s); if (x.has(n)) x.delete(n); else x.add(n); return x })
+
+  // Bulk tier: each ticked answer gets an edit with this tier, which the build keeps exactly
+  // (hand-set tiers stick; the rest re-spread around them).
+  function setTier(t) {
+    const names = [...picked]
+    commit((p) => {
+      p.edit = p.edit || {}
+      for (const n of names) {
+        const where = locate(p, n)
+        const key = where.kind === 'add' ? n : where.key
+        p.edit[key] = { ...(p.edit[key] || {}), t }
+      }
+    }, `Tahap ${t}: ${names.length} jawapan`)
+    setPicked(new Set())
+  }
+
+  function toggleGone() {
+    if (!gone && !confirm(`Padam soalan "${prompt.q}"? Ia keluar dari permainan dan jadual${pinnedOn.length ? ` (termasuk ${pinnedOn.length} slot yang kau pin)` : ''}. Boleh pulihkan bila-bila.`)) return
+    commit((p) => { p.hide = !gone }, gone ? `Dipulihkan: ${id}` : `Dipadam: ${id}`)
+  }
 
   return (
     <section className="adm-edit">
       <div className="adm-head">
-        <div className="adm-mono">
-          {id}
-          {total < SMALL && <span className="adm-flag warn">tersembunyi · perlu {SMALL - total} lagi jawapan untuk masuk jadual</span>}
+        <div className="adm-mono adm-idrow">
+          <span>
+            {id}
+            {gone && <span className="adm-flag warn">dipadam · tak keluar dalam permainan</span>}
+            {!gone && total < SMALL && <span className="adm-flag warn">tersembunyi · perlu {SMALL - total} lagi jawapan untuk masuk jadual</span>}
+          </span>
+          <span className="adm-actions">
+            <select
+              className="adm-slot adm-cat"
+              value={fixes.cat || ''}
+              disabled={busy}
+              onChange={(e) => commit((p) => { if (e.target.value) p.cat = e.target.value; else delete p.cat }, `Kategori: ${CAT_LABEL[e.target.value] || 'tiada'}`)}
+              aria-label="Kategori"
+            >
+              <option value="">Tiada kategori</option>
+              {CATEGORIES.map(([k, label]) => <option key={k} value={k}>{label}</option>)}
+            </select>
+          <button className={gone ? 'primary' : 'danger'} disabled={busy} onClick={toggleGone}>{gone ? 'Pulihkan soalan' : 'Padam soalan'}</button>
+          </span>
         </div>
         <div className="adm-qrow">
           <input className="adm-title" value={qText} onChange={(e) => setQText(e.target.value)} aria-label="Teks soalan" />
@@ -493,8 +544,33 @@ function Editor({ prompt, fixes, ov, busy, save }) {
             Tiada fakta <span>{factless}</span>
           </button>
         </div>
-        <button className="primary" onClick={() => setAdding(!adding)}>{adding ? 'Tutup' : '+ Tambah'}</button>
+        <button onClick={() => { setPasting(!pasting); setAdding(false) }}>{pasting ? 'Tutup' : 'Tampal senarai'}</button>
+        <button className="primary" onClick={() => { setAdding(!adding); setPasting(false) }}>{adding ? 'Tutup' : '+ Tambah'}</button>
       </div>
+
+      {pasting && (
+        <PasteList
+          prompt={prompt}
+          index={matchIndex}
+          busy={busy}
+          onCancel={() => setPasting(false)}
+          onApply={(names, fresh) => {
+            commit((p) => {
+              // Replace: this list is now the whole answer set, in this order. Tiers set by hand
+              // before are cleared so the paste decides; edits made after it stick.
+              p.order = names
+              const listed = new Set(names)
+              p.add = (p.add || []).filter((a) => listed.has(a.n)).map(({ t: _t, ...a }) => a)
+              for (const n of fresh) p.add.push({ n })
+              for (const [k, e] of Object.entries(p.edit || {})) {
+                delete e.t
+                if (!Object.keys(e).length) delete p.edit[k]
+              }
+            }, `Senarai ditampal: ${names.length} jawapan`)
+            setPasting(false)
+          }}
+        />
+      )}
 
       {adding && (
         <AnswerForm
@@ -534,8 +610,11 @@ function Editor({ prompt, fixes, ov, busy, save }) {
                   onSubmit={(v) => {
                     commit((p) => {
                       const aliases = splitAliases(v.a)
+                      if (p.order && v.n !== a.n) p.order = p.order.map((x) => (x === a.n ? v.n : x))
                       if (isNew) {
-                        p.add[where.at] = { n: v.n, t: v.t, a: aliases, ...(v.f ? { f: v.f } : {}) }
+                        // a pasted answer has no tier of its own; only pin one if it was changed here
+                        const t = cur.t !== undefined || v.t !== a.t ? { t: v.t } : {}
+                        p.add[where.at] = { n: v.n, ...t, a: aliases, ...(v.f ? { f: v.f } : {}) }
                         return
                       }
                       // keep only what differs from what's on screen now (which already includes older fixes)
@@ -557,7 +636,10 @@ function Editor({ prompt, fixes, ov, busy, save }) {
             )
           }
           return (
-            <li key={a.n} className={`adm-row ${isOpen ? 'open' : ''}`}>
+            <li key={a.n} className={`adm-row ${isOpen ? 'open' : ''} ${picked.has(a.n) ? 'picked' : ''}`}>
+              <label className="adm-pick" title="Pilih untuk tukar tahap sekali gus">
+                <input type="checkbox" checked={picked.has(a.n)} onChange={() => pick(a.n)} aria-label={`Pilih ${a.n}`} />
+              </label>
               <button className="adm-row-main" onClick={() => setOpenRow(isOpen ? null : a.n)} aria-expanded={isOpen}>
                 <span className={`adm-tier t${a.t}`}>{a.t}</span>
                 <span className="adm-row-name">
@@ -566,7 +648,7 @@ function Editor({ prompt, fixes, ov, busy, save }) {
                   {isEdited && <span className="adm-flag fix">diubah</span>}
                 </span>
                 <span className="adm-row-fact">
-                  {a.f || (a.e ? `Peribahasa: ${a.e}` : <span className="adm-flag warn">tiada fakta</span>)}
+                  {a.f || (a.e ? `Peribahasa: ${a.e}` : <span className="adm-muted">tiada fakta</span>)}
                 </span>
                 <span className="adm-row-caret">{isOpen ? '−' : '+'}</span>
               </button>
@@ -594,12 +676,148 @@ function Editor({ prompt, fixes, ov, busy, save }) {
           )
         })}
       </ul>
+      {picked.size > 0 && (
+        <div className="adm-bulk" role="toolbar" aria-label="Tukar tahap">
+          <b>{picked.size} dipilih</b>
+          <span className="adm-muted">Set tahap:</span>
+          <div className="adm-chips">
+            {TIERS.map((t) => (
+              <button key={t} className={`adm-chip t${t}`} disabled={busy} onClick={() => setTier(t)} title={tierName(t)}>
+                {t} <span>{tierName(t)}</span>
+              </button>
+            ))}
+          </div>
+          {picked.size > 1 && <span className="adm-muted">100 untuk lebih dari satu = lebih dari satu jawapan paling jarang</span>}
+          <button className="adm-link" onClick={() => setPicked(new Set(filtered.map((a) => a.n)))}>pilih semua yang ditapis ({filtered.length})</button>
+          <button onClick={() => setPicked(new Set())}>Batal</button>
+        </div>
+      )}
+
       {filtered.length > limit && (
         <button className="adm-more" onClick={() => setLimit(limit + PAGE)}>
           Tunjuk lagi ({filtered.length - limit} lagi)
         </button>
       )}
     </section>
+  )
+}
+
+// Same tier shape as retier() in scripts/overrides.py, for the paste preview. n answers, most
+// common first. Python's round() rounds halves to even, so this does too.
+function shape(n) {
+  if (!n) return []
+  const rnd = (x) => {
+    const f = Math.floor(x)
+    const d = x - f
+    return d > 0.5 ? f + 1 : d < 0.5 ? f : f % 2 === 0 ? f : f + 1
+  }
+  const top = Math.min(n >= SMALL ? 3 : 2, Math.max(n - 1, 0))
+  const mid = n > top ? n - top - 1 : 0
+  const c30 = rnd(mid * 0.45)
+  const c60 = rnd(mid * 0.35)
+  const t = [...Array(top).fill(10), ...Array(c30).fill(30), ...Array(c60).fill(60), ...Array(mid - c30 - c60).fill(85), 100]
+  return n < t.length ? t.slice(-n) : t
+}
+
+// "1. Petronas", "- KLCC", "• Mid Valley" -> the name. "1 Utama" stays (no dot after the number).
+const cleanLine = (l) => l.replace(/^\s*(?:\d+\s*[.):-]\s*|[-*•·]\s+)/, '').replace(/\s+/g, ' ').trim()
+const squash = (s) => s.replace(/ /g, '')
+
+// Each pasted line -> an existing answer (by name, then alias, then near-spelling) or a new one.
+function matchLines(text, prompt, index, asNew) {
+  const byName = new Map(prompt.answers.map((a) => [norm(a.n), a]))
+  const seen = new Map()
+  return text.split('\n').map(cleanLine).filter(Boolean).map((line, i) => {
+    let match = byName.get(norm(line))
+    let how = 'nama'
+    if (!match) {
+      const k = [squash(keyify(line, index.strip)), squash(norm(line))].find((x) => x.length >= 2 && index.exact.has(x))
+      if (k) { match = index.exact.get(k); how = 'alias' }
+    }
+    if (!match && !asNew.has(line)) {
+      const f = findAnswer(line, index)
+      if (f) { match = f; how = 'hampir' }
+    }
+    const key = match ? `a:${match.n}` : `n:${norm(line)}`
+    const dup = seen.get(key) ?? null
+    if (dup === null) seen.set(key, i + 1)
+    return { no: i + 1, line, match, how, name: match ? match.n : line, dup }
+  })
+}
+
+function PasteList({ prompt, index, busy, onApply, onCancel }) {
+  const [text, setText] = useState('')
+  const [asNew, setAsNew] = useState(() => new Set())
+  const rows = useMemo(() => matchLines(text, prompt, index, asNew), [text, prompt, index, asNew])
+  const kept = rows.filter((r) => r.dup === null)
+  const tiers = shape(kept.length)
+  const used = new Set(kept.filter((r) => r.match).map((r) => r.match.n))
+  const dropped = prompt.answers.filter((a) => !used.has(a.n))
+  const fresh = kept.filter((r) => !r.match)
+  const near = kept.filter((r) => r.how === 'hampir').length
+  const toggle = (line) => setAsNew((s) => { const n = new Set(s); if (n.has(line)) n.delete(line); else n.add(line); return n })
+  const tierOf = new Map(kept.map((r, i) => [r.no, tiers[i]]))
+
+  function apply() {
+    if (dropped.length && !confirm(`${dropped.length} jawapan sedia ada akan dibuang sebab tiada dalam senarai. Teruskan?`)) return
+    onApply(kept.map((r) => r.name), fresh.map((r) => r.name))
+  }
+
+  return (
+    <div className="adm-form adm-paste">
+      <h4>Tampal senarai · ganti semua jawapan</h4>
+      <p className="adm-muted adm-hint">
+        Satu jawapan satu baris. <b>Paling biasa di atas, paling jarang paling bawah.</b> Atas sekali jadi 10 ({kept.length >= SMALL ? 3 : 2} jawapan),
+        bawah sekali jadi satu-satunya 100, tengah dibahagi 45% · 35% · 20% ke 30 · 60 · 85. Nombor dan bullet di depan dibuang sendiri.
+        Lepas ni boleh edit macam biasa; tahap yang kau set sendiri kekal.
+      </p>
+      <textarea className="adm-input" rows={10} value={text} onChange={(e) => setText(e.target.value)} placeholder={'Petronas Twin Towers\nKL Tower\n...\nyang paling jarang'} autoFocus />
+      {rows.length > 0 && (
+        <>
+          <div className="adm-paste-sum">
+            <span><b>{kept.length}</b> jawapan</span>
+            <span><b>{kept.length - fresh.length}</b> sedia ada</span>
+            <span><b>{fresh.length}</b> baru</span>
+            <span className={dropped.length ? 'adm-bad' : ''}><b>{dropped.length}</b> dibuang</span>
+            {near > 0 && <span className="adm-flag warn">{near} padanan hampir · semak</span>}
+            {kept.length < SMALL && <span className="adm-flag warn">bawah {SMALL}: soalan disembunyi dari jadual</span>}
+          </div>
+          <ol className="adm-paste-rows">
+            {rows.map((r) => {
+              const t = tierOf.get(r.no)
+              return (
+                <li key={r.no} className={r.dup !== null ? 'dup' : ''}>
+                  {t ? <span className={`adm-tier t${t}`}>{t}</span> : <span className="adm-tier">–</span>}
+                  <span className="name">{r.line}</span>
+                  <span className="how">
+                    {r.dup !== null ? `sama dengan baris ${r.dup}, diabaikan`
+                      : !r.match ? <>
+                          <span className="adm-flag fix">baru</span>
+                          {asNew.has(r.line) && <button className="adm-link" onClick={() => toggle(r.line)}>cari padanan</button>}
+                        </>
+                      : r.how === 'hampir' ? <>
+                          <span className="adm-flag warn">≈ {r.match.n}</span>
+                          <button className="adm-link" onClick={() => toggle(r.line)}>bukan, jadikan baru</button>
+                        </>
+                      : r.match.n !== r.line ? `→ ${r.match.n}` : '✓'}
+                  </span>
+                </li>
+              )
+            })}
+          </ol>
+          {dropped.length > 0 && (
+            <details className="adm-fixes">
+              <summary>{dropped.length} jawapan sedia ada akan dibuang</summary>
+              <p className="adm-muted">{dropped.map((a) => a.n).join(' · ')}</p>
+            </details>
+          )}
+        </>
+      )}
+      <div className="adm-actions">
+        <button className="primary" disabled={busy || kept.length < 2} onClick={apply}>Ganti senarai</button>
+        <button onClick={onCancel}>Batal</button>
+      </div>
+    </div>
   )
 }
 
@@ -674,12 +892,14 @@ function AnswerForm({ init, keys, example, title, submitLabel, onSubmit, onCance
 function FixList({ fixes, busy, commit }) {
   const items = []
   if (fixes.q) items.push({ kind: 'Soalan', label: `“${fixes.q}”`, undo: (p) => { delete p.q } })
+  if (fixes.hide) items.push({ kind: 'Padam', label: 'Soalan dipadam', undo: (p) => { delete p.hide } })
+  if (fixes.order) items.push({ kind: 'Susun', label: `Senarai ditampal · ${fixes.order.length} jawapan (undo: senarai asal balik, jawapan baru kekal)`, undo: (p) => { delete p.order } })
   for (const [k, e] of Object.entries(fixes.edit || {})) {
     const bits = [e.n && `nama → ${e.n}`, e.t && `tahap ${e.t}`, e.a?.length && `alias: ${e.a.join(', ')}`, e.f !== undefined && (e.f ? 'fakta baru' : 'fakta dibuang')].filter(Boolean)
     items.push({ kind: 'Ubah', label: `${k}: ${bits.join(' · ')}`, undo: (p) => { delete p.edit[k] } })
   }
   for (const n of fixes.remove || []) items.push({ kind: 'Buang', label: n, undo: (p) => { p.remove = p.remove.filter((x) => x !== n) } })
-  for (const a of fixes.add || []) items.push({ kind: 'Tambah', label: `${a.n} (${a.t})`, undo: (p) => { p.add = p.add.filter((x) => x.n !== a.n) } })
+  for (const a of fixes.add || []) items.push({ kind: 'Tambah', label: `${a.n} (${a.t ?? 'ikut susunan'})`, undo: (p) => { p.add = p.add.filter((x) => x.n !== a.n) } })
   if (!items.length) return null
   return (
     <details className="adm-fixes">
@@ -890,34 +1110,77 @@ function Suggestions({ all, ov, busy, save, say, onOpen }) {
 
 /* ---------- schedule ---------- */
 
-function Schedule({ all, order, onOpen }) {
+// days (from today) on which this prompt is pinned
+function pinnedDays(sched, id) {
   const today = todayNumber()
-  const days = Array.from({ length: 14 }, (_, i) => today + i)
+  return Object.entries(sched || {}).filter(([d, slots]) => Number(d) >= today && slots.includes(id)).map(([d]) => Number(d))
+}
+
+function Schedule({ all, plan, ov, busy, save, onOpen }) {
+  const today = todayNumber()
+  const [span, setSpan] = useState(14)
+  const days = Array.from({ length: span }, (_, i) => today + i)
+  const choices = useMemo(
+    () => [...plan.playable].sort((a, b) => all[a].q.localeCompare(all[b].q)),
+    [plan.playable, all],
+  )
+
+  // Pin (or with id = null, unpin) one slot. Stored in overrides.json under _schedule.
+  function pin(day, slot, id) {
+    const next = clone(ov)
+    const sched = (next[SCHEDULE] = next[SCHEDULE] || {})
+    const slots = sched[day] || []
+    while (slots.length <= slot) slots.push(null)
+    slots[slot] = id
+    sched[day] = slots
+    const name = id ? all[id].q.replace(/^Namakan satu /, '') : 'auto'
+    save(next, `Jadual hari #${day} slot ${slot + 1}: ${name}`, null)
+  }
+
   return (
     <main className="adm-page">
       <p className="adm-muted">
-        {PER_DAY} soalan sehari. Tambah atau buang soalan (bukan jawapan) akan rombak jadual hari-hari akan datang.
+        {PER_DAY} soalan sehari. Pilih soalan untuk mana-mana slot, yang lain diisi auto. Slot yang di-pin tak berubah bila soalan
+        ditambah atau dipadam. Hari ni: pemain yang dah buka set hari ni tak terkesan.
       </p>
       <div className="adm-days">
-        {days.map((d) => (
-          <section key={d} className={`adm-day ${d === today ? 'today' : ''}`}>
-            <h3>
-              Hari #{d}
-              <span>{dateOf(d)}{d === today ? ' · hari ni' : ''}</span>
-            </h3>
-            <ol>
-              {promptsForDay(order, d, 'naik').map((id) => (
-                <li key={id}>
-                  <button onClick={() => onOpen(id)}>
-                    <span>{all[id]?.q.replace(/^Namakan satu /, '')}</span>
-                    <em className={all[id]?.answers.length < SMALL ? 'warn' : ''}>{all[id]?.answers.length}</em>
-                  </button>
-                </li>
-              ))}
-            </ol>
-          </section>
-        ))}
+        {days.map((d) => {
+          const ids = promptsForDay(plan, d, 'naik')
+          const pins = plan.pins[d] || []
+          return (
+            <section key={d} className={`adm-day ${d === today ? 'today' : ''}`}>
+              <h3>
+                Hari #{d}
+                <span>{dateOf(d)}{d === today ? ' · hari ni' : ''}</span>
+              </h3>
+              <ol>
+                {ids.map((id, i) => {
+                  const pinned = pins[i] === id
+                  return (
+                    <li key={i} className={pinned ? 'pinned' : ''}>
+                      <select
+                        className="adm-slot"
+                        value={pinned ? id : ''}
+                        disabled={busy}
+                        onChange={(e) => pin(d, i, e.target.value || null)}
+                        aria-label={`Hari ${d} slot ${i + 1}`}
+                      >
+                        <option value="">{pinned ? 'Auto' : `Auto: ${all[id]?.q.replace(/^Namakan satu /, '')}`}</option>
+                        {choices.map((c) => (
+                          <option key={c} value={c}>{all[c].q.replace(/^Namakan satu /, '')}{ids.includes(c) && c !== id ? ' (dah ada hari ni)' : ''}</option>
+                        ))}
+                      </select>
+                      {pinned && <span className="adm-flag fix">pin</span>}
+                      <button className="adm-link" onClick={() => onOpen(id)} title="Buka soalan">{all[id]?.answers.length}</button>
+                    </li>
+                  )
+                })}
+              </ol>
+            </section>
+          )
+        })}
       </div>
+      <button className="adm-more" onClick={() => setSpan(span + 14)}>Tunjuk 14 hari lagi</button>
     </main>
   )
 }

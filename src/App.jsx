@@ -1,11 +1,12 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import World, { CAMERA } from './World'
 import { SignArrow, Sound, Share } from './Icons'
+import { CAT_LABEL } from './lib/categories'
 import { isMuted, onMuteChange, setMuted, sfx } from './lib/sfx'
 import { buildIndex, findAnswer, suggestAnswer } from './lib/match'
 import { logAnswer } from './lib/log'
 import {
-  ACTIVE_MODES, MAX, MODES, PER_DAY, SECONDS, isDone, loadDay, loadStats, msToNextDay, promptsForDay,
+  ACTIVE_MODES, MAX, MODES, PER_DAY, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
   randomPrompts, recordFinish, saveDay, shareText, todayNumber, total,
 } from './lib/game'
 
@@ -30,6 +31,7 @@ export default function App() {
   const [burst, setBurst] = useState(null) // fireworks on a great answer
   const [dayIds, setDayIds] = useState([]) // locked when a daily mode is opened
   const day = todayNumber()
+  const wide = useWide()
   const [saved, setSaved] = useState(() => ({ naik: loadDay('naik', day), turun: loadDay('turun', day) }))
 
   useEffect(() => {
@@ -40,6 +42,7 @@ export default function App() {
   }, [])
 
   const ids = useMemo(() => (index ? index.prompts.map((p) => p.id) : []), [index])
+  const plan = useMemo(() => planOf(index), [index])
 
   const startPractice = (m) => {
     setMode(m)
@@ -50,7 +53,7 @@ export default function App() {
   const openMode = (m) => {
     setMode(m)
     const s = saved[m]
-    setDayIds(s?.ids?.length ? s.ids : promptsForDay(ids, day, m))
+    setDayIds(s?.ids?.length ? s.ids : promptsForDay(plan, day, m))
     setLive(s ? total(s.results) : 0)
     setScreen(isDone(s) ? 'result' : 'play')
   }
@@ -126,10 +129,15 @@ export default function App() {
   const playing = screen === 'play' || screen === 'practice'
   return (
     <>
-      {!playing && <World target={camera} burst={burst} />}
+      {/* Phones play on plain asphalt (keyboard covers half the screen, and the canvas costs
+          battery while typing). Desktop keeps the city, dimmed, climbing with the score. */}
+      {(!playing || wide) && <World target={camera} burst={burst} />}
       <div className={`shell ${playing ? 'on-road' : ''}`}>
         <header className="top">
-          {playing ? <span className="logo">Tekalahh</span> : <button className="logo" onClick={goHome}>Tekalahh</button>}
+          <div className="brand">
+            {playing ? <span className="logo">Tekalahh</span> : <button className="logo" onClick={goHome}>Tekalahh</button>}
+            <span className="brand-tag">Trivia harian Malaysia</span>
+          </div>
           <div className="top-right">
             {screen !== 'home' && (
               <span className={`route ${mode}`}><SignArrow dir={MODES[mode].dir} size={14} />{MODES[mode].name}</span>
@@ -142,6 +150,19 @@ export default function App() {
       </div>
     </>
   )
+}
+
+// Same breakpoint as the desktop layout in index.css.
+const WIDE = '(min-width: 900px)'
+function useWide() {
+  const [wide, setWide] = useState(() => typeof matchMedia !== 'undefined' && matchMedia(WIDE).matches)
+  useEffect(() => {
+    const mq = matchMedia(WIDE)
+    const on = () => setWide(mq.matches)
+    mq.addEventListener('change', on)
+    return () => mq.removeEventListener('change', on)
+  }, [])
+  return wide
 }
 
 function MuteButton() {
@@ -170,6 +191,7 @@ function Home({ day, saved, promptCount, onOpen }) {
         <div className="sign-facts"><span>{PER_DAY} soalan</span><span>{SECONDS} saat setiap satu</span></div>
       </div>
 
+      <div className="home-side">
       {ACTIVE_MODES.map((m) => {
         const M = MODES[m]
         const s = saved[m]
@@ -194,6 +216,7 @@ function Home({ day, saved, promptCount, onOpen }) {
 
       {ACTIVE_MODES.every((m) => isDone(saved[m])) && <Countdown />}
       <p className="note">{promptCount} topik · set baru setiap hari pukul 12 tengah malam</p>
+      </div>
     </section>
   )
 }
@@ -349,6 +372,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
 
   return (
     <section className="play">
+      <div className="q-col">
       <div className="progress" aria-label={`Soalan ${idx + 1} daripada ${ids.length}`}>
         {ids.map((_, i) => {
           const r = i < idx ? results[i] : i === idx && phase === 'reveal' ? last : null
@@ -358,12 +382,16 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
 
       <div className="sign" key={idx}>
         <span className="shield">{idx + 1}/{ids.length}</span>
+        {CAT_LABEL[prompt.cat] && <span className="sign-cat">{CAT_LABEL[prompt.cat]}</span>}
         <h2>{prompt.q}</h2>
         <div className="sign-sub goal">
           <SignArrow dir={M.dir} size={13} />
           {mode === 'naik' ? 'Cari jawapan paling jarang' : 'Cari jawapan paling biasa'}
         </div>
       </div>
+      </div>
+
+      <div className="a-col">
 
       {phase === 'asking' && (
         <>
@@ -413,6 +441,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
       )}
 
       {phase === 'asking' && <button className="btn ghost small" onClick={onQuit}>Keluar. Soalan ni dikira terlepas.</button>}
+      </div>
     </section>
   )
 }
@@ -508,6 +537,7 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
         })}
       </ul>
 
+      <div className="actions">
       {!practice && (
         <>
           <a className="btn wa" href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noreferrer">Share ke WhatsApp</a>
@@ -516,6 +546,7 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
       )}
       <button className="btn" onClick={() => { sfx.tap(); onPractice() }}>Main latihan {M.name}</button>
       <button className="btn ghost" onClick={onHome}>Balik</button>
+      </div>
     </section>
   )
 }

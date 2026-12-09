@@ -3,249 +3,306 @@
  "prompts": [
   {
    "id": "airport",
-   "q": "Namakan satu lapangan terbang di Malaysia",
-   "count": 61
+   "q": "Namakan satu lapangan terbang di Malaysia (Lapangan Terbang lama dibenarkan)",
+   "count": 62,
+   "cat": "pengangkutan"
   },
   {
    "id": "app",
-   "q": "Namakan satu app yang ramai orang Malaysia guna",
-   "count": 45
+   "q": "Namakan applikasi mobile yang dicipta oleh Syarikat di Malaysia (Bukan Syarikat Singapore, e,g Shopee, Grab)",
+   "count": 80,
+   "cat": "syarikat"
   },
   {
    "id": "badminton",
    "q": "Namakan satu pemain badminton Malaysia",
-   "count": 213
+   "count": 213,
+   "cat": "sukan"
   },
   {
    "id": "bank",
    "q": "Namakan satu bank di Malaysia",
-   "count": 30
+   "count": 47,
+   "cat": "syarikat"
   },
   {
    "id": "bas",
-   "q": "Namakan satu syarikat atau perkhidmatan bas di Malaysia",
-   "count": 35
+   "q": "Namakan syarikat atau pengendali bas ekspres dan bas henti-henti berlesen yang beroperasi di Malaysia (tidak termasuk bas sekolah, bas kilang, dan bas persiaran sewa khas)",
+   "count": 102,
+   "cat": "pengangkutan"
   },
   {
    "id": "bola",
-   "q": "Namakan satu pemain bola yang pernah main untuk Harimau Malaya",
-   "count": 390
+   "q": "Namakan satu pemain bola yang pernah main untuk Harimau Malaya (Pasukan Bola Sepak Nasional Malaysia)",
+   "count": 390,
+   "cat": "sukan"
   },
   {
    "id": "brand",
-   "q": "Namakan satu brand yang asal dari Malaysia",
-   "count": 44
+   "q": "Namakan jenama dari Malaysia",
+   "count": 262,
+   "cat": "syarikat"
   },
   {
    "id": "daerah-sarawak",
    "q": "Namakan satu daerah di Sarawak",
-   "count": 43
+   "count": 45,
+   "cat": "geografi"
   },
   {
    "id": "daerah",
-   "q": "Namakan satu daerah di Malaysia",
-   "count": 157
+   "q": "Namakan satu daerah di Malaysia (152 Daerah Berdaftar)",
+   "count": 152,
+   "cat": "geografi"
   },
   {
    "id": "drama",
    "q": "Namakan satu drama TV Melayu",
-   "count": 49
+   "count": 101,
+   "cat": "hiburan"
   },
   {
    "id": "gunung",
    "q": "Namakan satu gunung atau bukit di Malaysia",
-   "count": 87
+   "count": 87,
+   "cat": "geografi"
   },
   {
    "id": "hantu",
    "q": "Namakan satu hantu atau makhluk mistik Melayu",
-   "count": 31
+   "count": 41,
+   "cat": "budaya"
   },
   {
    "id": "hospital",
    "q": "Namakan satu hospital di Malaysia",
-   "count": 78
+   "count": 78,
+   "cat": "tempat"
   },
   {
    "id": "jambatan",
    "q": "Namakan satu jambatan di Malaysia",
-   "count": 87
+   "count": 87,
+   "cat": "pengangkutan"
   },
   {
    "id": "kartun",
    "q": "Namakan satu kartun atau animasi Malaysia",
-   "count": 32
+   "count": 56,
+   "cat": "hiburan"
   },
   {
    "id": "kelabbola",
    "q": "Namakan satu kelab bola sepak Malaysia",
-   "count": 145
+   "count": 145,
+   "cat": "sukan"
   },
   {
    "id": "kereta",
    "q": "Namakan satu model kereta yang biasa nampak kat jalan Malaysia",
-   "count": 95
+   "count": 95,
+   "cat": "pengangkutan"
   },
   {
    "id": "kuih",
    "q": "Namakan satu kuih",
-   "count": 138
+   "count": 138,
+   "cat": "makanan"
   },
   {
    "id": "lebuhraya",
    "q": "Namakan satu lebuhraya di Malaysia",
-   "count": 78
+   "count": 78,
+   "cat": "pengangkutan"
   },
   {
    "id": "mall-kuala-lumpur",
    "q": "Namakan satu shopping mall di Kuala Lumpur",
-   "count": 52
+   "count": 55,
+   "cat": "tempat"
   },
   {
    "id": "mall",
    "q": "Namakan satu shopping mall di Malaysia",
-   "count": 125
+   "count": 125,
+   "cat": "tempat"
   },
   {
    "id": "manis",
    "q": "Namakan satu pencuci mulut Malaysia",
-   "count": 52
+   "count": 74,
+   "cat": "makanan"
   },
   {
    "id": "manual-kenduri",
    "q": "Namakan satu makanan yang biasa ada kat kenduri kahwin",
-   "count": 59
+   "count": 71,
+   "cat": "makanan"
   },
   {
    "id": "manual-kuihraya",
    "q": "Namakan satu kuih raya",
-   "count": 44
+   "count": 57,
+   "cat": "makanan"
   },
   {
    "id": "manual-mamak",
    "q": "Namakan satu menu yang boleh order kat kedai mamak",
-   "count": 64
+   "count": 64,
+   "cat": "makanan"
+  },
+  {
+   "id": "manual-sbp",
+   "q": "Namakan satu Sekolah Berasrama Penuh (SBP)",
+   "count": 72,
+   "cat": "tempat"
   },
   {
    "id": "manual-slang",
    "q": "Namakan satu slang yang orang Malaysia selalu guna",
-   "count": 32
+   "count": 62,
+   "cat": "budaya"
   },
   {
    "id": "masjid",
    "q": "Namakan satu masjid di Malaysia",
-   "count": 98
+   "count": 98,
+   "cat": "tempat"
   },
   {
    "id": "mee",
    "q": "Namakan satu hidangan mee",
-   "count": 52
+   "count": 79,
+   "cat": "makanan"
   },
   {
    "id": "mrsm",
    "q": "Namakan satu MRSM",
-   "count": 60
+   "count": 60,
+   "cat": "tempat"
   },
   {
    "id": "nasi",
    "q": "Namakan satu hidangan nasi",
-   "count": 47
+   "count": 61,
+   "cat": "makanan"
   },
   {
    "id": "pantai",
    "q": "Namakan satu pantai di Malaysia",
-   "count": 39
+   "count": 65,
+   "cat": "geografi"
   },
   {
    "id": "pelawak",
    "q": "Namakan satu pelawak Malaysia",
-   "count": 37
+   "count": 76,
+   "cat": "hiburan"
   },
   {
    "id": "penyanyi",
    "q": "Namakan satu penyanyi pop Malaysia",
-   "count": 65
+   "count": 65,
+   "cat": "hiburan"
   },
   {
    "id": "peribahasa-badan",
    "q": "Namakan satu anggota badan yang ada dalam peribahasa Melayu",
-   "count": 46
+   "count": 50,
+   "cat": "budaya"
   },
   {
    "id": "peribahasa-buah",
    "q": "Namakan satu buah atau tumbuhan yang ada dalam peribahasa Melayu",
-   "count": 50
+   "count": 57,
+   "cat": "budaya"
   },
   {
    "id": "peribahasa-dapur",
    "q": "Namakan satu makanan atau barang dapur yang ada dalam peribahasa Melayu",
-   "count": 41
+   "count": 56,
+   "cat": "budaya"
   },
   {
    "id": "peribahasa-haiwan",
    "q": "Namakan satu haiwan yang ada dalam peribahasa Melayu",
-   "count": 81
+   "count": 81,
+   "cat": "budaya"
   },
   {
    "id": "pulau-sabah",
    "q": "Namakan satu pulau di Sabah",
-   "count": 49
+   "count": 70,
+   "cat": "geografi"
   },
   {
    "id": "pulau",
    "q": "Namakan satu pulau di Malaysia",
-   "count": 110
+   "count": 110,
+   "cat": "geografi"
   },
   {
    "id": "realiti",
    "q": "Namakan satu rancangan realiti TV Malaysia",
-   "count": 45
+   "count": 51,
+   "cat": "hiburan"
   },
   {
    "id": "restoran",
    "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman di Malaysia",
-   "count": 99
+   "count": 99,
+   "cat": "syarikat"
   },
   {
    "id": "rnr",
    "q": "Namakan satu R&R atau hentian rehat di lebuh raya Malaysia",
-   "count": 31
+   "count": 46,
+   "cat": "pengangkutan"
   },
   {
    "id": "seram",
    "q": "Namakan satu filem seram Malaysia",
-   "count": 40
+   "count": 51,
+   "cat": "hiburan"
   },
   {
    "id": "snek",
    "q": "Namakan satu snek Malaysia",
-   "count": 69
+   "count": 69,
+   "cat": "makanan"
   },
   {
    "id": "stadium",
    "q": "Namakan satu stadium bola di Malaysia",
-   "count": 38
+   "count": 67,
+   "cat": "tempat"
   },
   {
    "id": "stesen",
    "q": "Namakan satu stesen LRT, MRT atau Monorel di Lembah Klang",
-   "count": 160
+   "count": 153,
+   "cat": "pengangkutan"
   },
   {
    "id": "sungai",
    "q": "Namakan satu sungai di Malaysia",
-   "count": 80
+   "count": 80,
+   "cat": "geografi"
   },
   {
    "id": "tasik",
    "q": "Namakan satu tasik, empangan atau air terjun di Malaysia",
-   "count": 68
+   "count": 68,
+   "cat": "geografi"
   },
   {
    "id": "uni",
    "q": "Namakan satu universiti di Malaysia",
-   "count": 75
+   "count": 75,
+   "cat": "tempat"
   }
  ],
- "hidden": []
+ "hidden": [],
+ "deleted": [],
+ "schedule": {}
 }

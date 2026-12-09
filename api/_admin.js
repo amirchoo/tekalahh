@@ -44,16 +44,31 @@ async function github(path, opts = {}) {
   })
 }
 
+// GitHub's own reason (e.g. "Resource not accessible by personal access token") so the page
+// says why, not only the status.
+async function fail(r) {
+  let why = ''
+  try {
+    why = (await r.json()).message || ''
+  } catch {
+    why = ''
+  }
+  const err = new Error(`GitHub ${r.status}${why ? `: ${why}` : ''}`)
+  // 401/403 is a token problem on our side, not a bad gateway
+  if (r.status === 401 || r.status === 403) err.status = 503
+  return err
+}
+
 // The overrides file as it is on GitHub now, with its blob sha (the version a save must name).
 export async function readOverrides() {
   const r = await github(`/contents/${FILE}?ref=${BRANCH}`)
-  if (!r.ok) throw new Error(`GitHub ${r.status}`)
+  if (!r.ok) throw await fail(r)
   const meta = await r.json()
   let b64 = meta.encoding === 'base64' ? meta.content : ''
   if (!b64) {
     // the contents API leaves files over 1 MB empty; fetch the blob instead
     const blob = await github(`/git/blobs/${meta.sha}`)
-    if (!blob.ok) throw new Error(`GitHub ${blob.status}`)
+    if (!blob.ok) throw await fail(blob)
     b64 = (await blob.json()).content
   }
   return { text: Buffer.from(b64, 'base64').toString('utf8'), sha: meta.sha }
@@ -68,7 +83,7 @@ export async function writeOverrides(text, sha, message) {
     body: JSON.stringify({ message, content: Buffer.from(text, 'utf8').toString('base64'), sha, branch: BRANCH }),
   })
   if (r.status === 409 || r.status === 422) return { conflict: true }
-  if (!r.ok) throw new Error(`GitHub ${r.status}`)
+  if (!r.ok) throw await fail(r)
   const out = await r.json()
   return { sha: out.content.sha, commit: out.commit.sha }
 }

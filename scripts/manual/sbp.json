@@ -1,0 +1,720 @@
+{
+ "id": "manual-sbp",
+ "q": "Namakan satu Sekolah Berasrama Penuh (SBP)",
+ "strip": [
+  "sekolah",
+  "menengah",
+  "the",
+  "school"
+ ],
+ "answers": [
+  {
+   "n": "Kolej Melayu Kuala Kangsar",
+   "a": [
+    "MCKK",
+    "Malay College Kuala Kangsar",
+    "The Malay College Kuala Kangsar",
+    "Kolej Melayu",
+    "Malay College"
+   ],
+   "t": 10,
+   "f": "MCKK ditubuhkan 1905 di Kuala Kangsar. Digelar 'Eton of the East' dan antara sekolah paling lama di Malaysia."
+  },
+  {
+   "n": "Kolej Tunku Kurshiah",
+   "a": [
+    "TKC",
+    "Tunku Kurshiah College",
+    "Kolej Tunku Khursiah",
+    "Tunku Kurshiah"
+   ],
+   "t": 10,
+   "f": "TKC ditubuhkan 1947, sekolah berasrama penuh perempuan yang terkenal, dinamakan sempena Tunku Kurshiah."
+  },
+  {
+   "n": "Sekolah Tuanku Abdul Rahman",
+   "a": [
+    "STAR",
+    "STAR Ipoh",
+    "Sekolah STAR",
+    "Tuanku Abdul Rahman School"
+   ],
+   "t": 10,
+   "f": "STAR di Ipoh ditubuhkan 1957, dinamakan sempena Yang di-Pertuan Agong pertama, Tuanku Abdul Rahman."
+  },
+  {
+   "n": "Sekolah Tun Fatimah",
+   "a": [
+    "STF",
+    "STF Johor Bahru",
+    "Tun Fatimah",
+    "Sekolah Tun Fatimah Johor Bahru"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sultan Alam Shah",
+   "a": [
+    "SAS",
+    "Sekolah Sultan Alam Shah",
+    "Sekolah Alam Shah",
+    "Sultan Alam Shah",
+    "SAS Putrajaya"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Dato' Abdul Razak",
+   "a": [
+    "SDAR",
+    "Sekolah Dato Abdul Razak",
+    "Dato Abdul Razak",
+    "SDAR Seremban"
+   ],
+   "t": 30,
+   "f": "SDAR di Seremban ditubuhkan 1956, dinamakan sempena Tun Abdul Razak, Perdana Menteri kedua Malaysia."
+  },
+  {
+   "n": "Kolej Islam Sultan Alam Shah",
+   "a": [
+    "KISAS",
+    "Kolej Islam Klang",
+    "KISAS Klang",
+    "Sultan Alam Shah Islamic College"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sultan Abdul Halim",
+   "a": [
+    "SMSAH",
+    "SMSAH Jitra",
+    "Sultan Abdul Halim",
+    "SMK Sultan Abdul Halim",
+    "Sekolah Sultan Abdul Halim"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Seri Puteri",
+   "a": [
+    "SSP",
+    "SSP Cyberjaya",
+    "Sekolah Seri Puteri Cyberjaya"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Johor",
+   "a": [
+    "SMSJ",
+    "SMS Johor",
+    "Sains Johor",
+    "SMS Kluang",
+    "Sekolah Sains Johor"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Selangor",
+   "a": [
+    "SMSS",
+    "SMS Selangor",
+    "Sains Selangor",
+    "Sekolah Sains Selangor"
+   ],
+   "t": 30,
+   "f": "SMS Selangor mula 1973, antara sekolah sains berasrama penuh generasi pertama di Malaysia, kini di Bandar Tun Razak, KL."
+  },
+  {
+   "n": "Sekolah Menengah Sains Muzaffar Syah",
+   "a": [
+    "MOZAC",
+    "SMS Muzaffar Syah",
+    "SMS Muzaffar Shah",
+    "SM Sains Muzaffar Syah",
+    "SMS Melaka",
+    "Sains Muzaffar Syah"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Alam Shah",
+   "a": [
+    "ASiS",
+    "ASIS",
+    "SMS Alam Shah",
+    "Sains Alam Shah",
+    "Sekolah Sains Alam Shah"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Seri Puteri",
+   "a": [
+    "SESERI",
+    "SMS Seri Puteri",
+    "Sains Seri Puteri",
+    "SMS Seri Puteri Sentul"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Sultan Mahmud",
+   "a": [
+    "SESMA",
+    "SMS Sultan Mahmud",
+    "Sains Sultan Mahmud",
+    "SMS Kuala Nerus"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Tengku Muhammad Faris Petra",
+   "a": [
+    "FARIS",
+    "SMS Faris Petra",
+    "SMSTMFP",
+    "SMS Tengku Muhammad Faris Petra",
+    "SMS Kota Bharu",
+    "Sains Faris Petra"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Sultan Haji Ahmad Shah",
+   "a": [
+    "SEMSAS",
+    "SMS Sultan Haji Ahmad Shah",
+    "SMS Sultan Hj Ahmad Shah",
+    "SMS Kuantan",
+    "SMSSHAS"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Tuanku Jaafar",
+   "a": [
+    "STJ",
+    "SMS Tuanku Jaafar",
+    "SMS Tuanku Ja'afar",
+    "SMS Kuala Pilah",
+    "Sains Tuanku Jaafar"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Tun Syed Sheh Shahabudin",
+   "a": [
+    "TUN SYED",
+    "SMS Tun Syed",
+    "SMS Tun Syed Sheh Shahabudin",
+    "SMS Bukit Mertajam",
+    "Sains Tun Syed"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Sultan Mohamad Jiwa",
+   "a": [
+    "SMADJIWA",
+    "SMS Sultan Mohamad Jiwa",
+    "SMS Sungai Petani",
+    "SMS Jiwa",
+    "Sains Sultan Mohamad Jiwa"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Tuanku Syed Putra",
+   "a": [
+    "SYED PUTRA",
+    "SMS Syed Putra",
+    "SMS Tuanku Syed Putra",
+    "SMS Kangar",
+    "Sains Tuanku Syed Putra"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Raja Tun Azlan Shah",
+   "a": [
+    "SERATAS",
+    "SMS Raja Tun Azlan Shah",
+    "SMS Taiping",
+    "SMS RTAS"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Berasrama Penuh Integrasi Gombak",
+   "a": [
+    "INTEGOMB",
+    "SBPI Gombak",
+    "SBP Integrasi Gombak"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Berasrama Penuh Integrasi Gopeng",
+   "a": [
+    "I-GOP",
+    "IGOP",
+    "SBPI Gopeng",
+    "SBP Integrasi Gopeng"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Berasrama Penuh Integrasi Rawang",
+   "a": [
+    "SEPINTAR",
+    "SBPI Rawang",
+    "SBP Integrasi Rawang"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Berasrama Penuh Integrasi Kuantan",
+   "a": [
+    "INTEK",
+    "SBPI Kuantan",
+    "SBP Integrasi Kuantan"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Kuching",
+   "a": [
+    "SAINSKU",
+    "SMS Kuching",
+    "Sains Kuching"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Tuanku Munawir",
+   "a": [
+    "SASER",
+    "SMS Tuanku Munawir",
+    "SMS Munawir",
+    "Sains Tuanku Munawir"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Hulu Selangor",
+   "a": [
+    "SEMASHUR",
+    "SMS Hulu Selangor",
+    "SMS Batang Kali",
+    "SMS Hulu Selangor Batang Kali"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Kuala Selangor",
+   "a": [
+    "KUSESS",
+    "SMS Kuala Selangor",
+    "Sains Kuala Selangor"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Kuala Terengganu",
+   "a": [
+    "SESTER",
+    "SMS Kuala Terengganu",
+    "Sains Kuala Terengganu"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Menengah Sains Teluk Intan",
+   "a": [
+    "SEMESTI",
+    "SMS Teluk Intan",
+    "Sains Teluk Intan"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Berasrama Penuh Integrasi Kubang Pasu",
+   "a": [
+    "I-KUPS",
+    "IKUPS",
+    "SBPI Kubang Pasu",
+    "SBP Integrasi Kubang Pasu",
+    "SBPI Bukit Kayu Hitam"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Berasrama Penuh Integrasi Sabak Bernam",
+   "a": [
+    "INTESABER",
+    "SBPI Sabak Bernam",
+    "SBP Integrasi Sabak Bernam"
+   ],
+   "t": 30
+  },
+  {
+   "n": "Sekolah Berasrama Penuh Integrasi Temerloh",
+   "a": [
+    "INSOFT",
+    "SBPI Temerloh",
+    "SBP Integrasi Temerloh"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Berasrama Penuh Integrasi Selandar",
+   "a": [
+    "SISME",
+    "SBPI Selandar",
+    "SBP Integrasi Selandar"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Berasrama Penuh Integrasi Batu Rakit",
+   "a": [
+    "BRAINS",
+    "SBPI Batu Rakit",
+    "SBP Integrasi Batu Rakit"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Berasrama Penuh Integrasi Jempol",
+   "a": [
+    "INTEJ",
+    "SBPI Jempol",
+    "SBP Integrasi Jempol",
+    "SBPI Batu Kikir"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Berasrama Penuh Integrasi Tun Abdul Razak",
+   "a": [
+    "INSTAR",
+    "SBPI Tun Abdul Razak",
+    "SBPI Pekan",
+    "SBP Integrasi Tun Abdul Razak"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Tengku Abdullah",
+   "a": [
+    "SEMESTA",
+    "SMS Tengku Abdullah",
+    "SMS Raub",
+    "Sains Tengku Abdullah"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Agama Persekutuan Kajang",
+   "a": [
+    "SMAPK",
+    "SMAP Kajang",
+    "SMA Persekutuan Kajang"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Agama Persekutuan Labu",
+   "a": [
+    "SMAPL",
+    "SMAP Labu",
+    "SMA Persekutuan Labu"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Miri",
+   "a": [
+    "SAINSRI",
+    "SMS Miri",
+    "Sains Miri"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Sabah",
+   "a": [
+    "SMESH",
+    "SMS Sabah",
+    "SMS Tuaran",
+    "Sains Sabah"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Labuan",
+   "a": [
+    "SMEXCEL",
+    "SMS Labuan",
+    "Sains Labuan"
+   ],
+   "t": 60,
+   "f": "SMS Labuan dibuka 1985 dan satu-satunya sekolah sains berasrama penuh di Wilayah Persekutuan Labuan."
+  },
+  {
+   "n": "Sekolah Menengah Sains Dungun",
+   "a": [
+    "SMSD",
+    "SMS Dungun",
+    "Sains Dungun"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Machang",
+   "a": [
+    "SMACH",
+    "SMS Machang",
+    "Sains Machang"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Muar",
+   "a": [
+    "SAMURA",
+    "SMS Muar",
+    "SMS Tangkak",
+    "Sains Muar"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Kota Tinggi",
+   "a": [
+    "SAKTI",
+    "SMS Kota Tinggi",
+    "Sains Kota Tinggi"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Pokok Sena",
+   "a": [
+    "SAINA",
+    "SMS Pokok Sena",
+    "Sains Pokok Sena"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Pasir Puteh",
+   "a": [
+    "SCIPP",
+    "SMS Pasir Puteh",
+    "Sains Pasir Puteh"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Lahad Datu",
+   "a": [
+    "SHIELD",
+    "SMS Lahad Datu",
+    "Sains Lahad Datu"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Sultan Iskandar",
+   "a": [
+    "ISKANDAR",
+    "SMS Sultan Iskandar",
+    "SMS Mersing",
+    "Sains Sultan Iskandar"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Banting",
+   "a": [
+    "BASIS",
+    "SMS Banting",
+    "Sains Banting"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Batu Pahat",
+   "a": [
+    "SEHEBAT",
+    "SMS Batu Pahat",
+    "Sains Batu Pahat"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Kepala Batas",
+   "a": [
+    "SAKBA",
+    "SMS Kepala Batas",
+    "Sains Kepala Batas"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Kubang Pasu",
+   "a": [
+    "KUPSIS",
+    "SMS Kubang Pasu",
+    "Sains Kubang Pasu"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Rembau",
+   "a": [
+    "SEMESRA",
+    "SMS Rembau",
+    "Sains Rembau"
+   ],
+   "t": 60
+  },
+  {
+   "n": "Sekolah Menengah Sains Tapah",
+   "a": [
+    "SESTA",
+    "SMS Tapah",
+    "Sains Tapah"
+   ],
+   "t": 85
+  },
+  {
+   "n": "Sekolah Menengah Sains Bagan Datoh",
+   "a": [
+    "SABDA",
+    "SMS Bagan Datoh",
+    "Sains Bagan Datoh",
+    "SMS Bagan Datuk"
+   ],
+   "t": 85
+  },
+  {
+   "n": "Sekolah Menengah Sains Hulu Terengganu",
+   "a": [
+    "SAHUT",
+    "SMS Hulu Terengganu",
+    "SMS Kuala Berang",
+    "Sains Hulu Terengganu"
+   ],
+   "t": 85
+  },
+  {
+   "n": "Sekolah Menengah Sains Sembrong",
+   "a": [
+    "SASEM",
+    "SMS Sembrong",
+    "Sains Sembrong"
+   ],
+   "t": 85
+  },
+  {
+   "n": "Sekolah Menengah Sains Setiu",
+   "a": [
+    "SAIS",
+    "SMS Setiu",
+    "Sains Setiu"
+   ],
+   "t": 85
+  },
+  {
+   "n": "Sekolah Menengah Agama Persekutuan Bentong",
+   "a": [
+    "SUPERB",
+    "SMAP Bentong",
+    "SMA Persekutuan Bentong",
+    "SMAP Karak"
+   ],
+   "t": 85
+  },
+  {
+   "n": "Sekolah Menengah Sains Jeli",
+   "a": [
+    "JESS",
+    "SMS Jeli",
+    "Sains Jeli"
+   ],
+   "t": 85
+  },
+  {
+   "n": "Sekolah Menengah Sains Kuching Utara",
+   "a": [
+    "SAKURA",
+    "SMS Kuching Utara",
+    "Sains Kuching Utara"
+   ],
+   "t": 85
+  },
+  {
+   "n": "Sekolah Menengah Sains Tuanku Aishah Rohani",
+   "a": [
+    "SGS",
+    "SMS Tuanku Aishah Rohani",
+    "SMS Perempuan Seremban",
+    "SMS Tuanku Aisyah Rohani"
+   ],
+   "t": 85
+  },
+  {
+   "n": "Sekolah Menengah Sains Gua Musang",
+   "a": [
+    "GUAMSS",
+    "SMS Gua Musang",
+    "Sains Gua Musang"
+   ],
+   "t": 85
+  },
+  {
+   "n": "Sekolah Sains Sultan Haji Ahmad Shah Pekan",
+   "a": [
+    "SHAH PEKAN",
+    "Sekolah Sains Pekan",
+    "Sains Sultan Haji Ahmad Shah Pekan",
+    "SSSHAS Pekan"
+   ],
+   "t": 85
+  },
+  {
+   "n": "Sekolah Menengah Sains Datuk Setia Abdul Ghani Ali",
+   "a": [
+    "SAGA",
+    "SMS Datuk Setia Abdul Ghani Ali",
+    "SMS Alor Gajah",
+    "SMS Abdul Ghani Ali"
+   ],
+   "t": 85
+  },
+  {
+   "n": "Akademi Sains Pendang",
+   "a": [
+    "ASP",
+    "ASP Pendang",
+    "Akademi Sains Pendang Kedah"
+   ],
+   "t": 85,
+   "f": "Akademi Sains Pendang di Kedah mula beroperasi 2021, antara SBP yang paling baru dan masih ramai tak tahu."
+  },
+  {
+   "n": "Sekolah Menengah Sains Segamat",
+   "a": [
+    "SESS",
+    "SMS Segamat",
+    "Sains Segamat"
+   ],
+   "t": 100,
+   "f": "Antara SBP paling baru, dibuka 2024. Jadi kalau kau jawab yang ni, memang kau update."
+  }
+ ]
+}
