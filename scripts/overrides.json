@@ -1,4 +1,19 @@
 {
+  "airport": {
+    "remove": [
+      "KKIA@Kimanis"
+    ],
+    "edit": {
+      "Lapangan Terbang Mulu, WBMU": {
+        "n": "Lapangan Terbang Mulu"
+      },
+      "Lapangan Terbang Antarabangsa Kota Kinabalu": {
+        "a": [
+          "KKIA"
+        ]
+      }
+    }
+  },
   "bank": {
     "remove": [
       "Islamic banking in Malaysia",
@@ -136,6 +151,9 @@
         "a": [
           "KK"
         ]
+      },
+      "Kota Bharu": {
+        "t": 10
       }
     }
   },
@@ -272,138 +290,6 @@
         "t": 60,
         "a": [],
         "f": "Sitkom Melayu berlatarkan sebuah bengkel kereta."
-      }
-    ]
-  },
-  "kartun": {
-    "remove": [
-      "The King of Fighters: Destiny",
-      "Kazoops!",
-      "CJ the DJ",
-      "Michiru",
-      "Time Traveler Luke",
-      "Misi Mustahak"
-    ],
-    "edit": {
-      "Silat Legenda": {
-        "t": 100,
-        "a": [
-          "Silat Lagenda"
-        ]
-      }
-    },
-    "add": [
-      {
-        "n": "Keluang Man",
-        "t": 60,
-        "a": [
-          "Kluang Man",
-          "Keluangman"
-        ],
-        "f": "Siri kartun adiwira Malaysia akhir 1990-an tentang wira bertopeng keluang."
-      },
-      {
-        "n": "Usop Sontorian",
-        "t": 60,
-        "a": [
-          "Usop"
-        ],
-        "f": "Siri animasi TV3 1996, antara siri kartun TV terawal buatan Malaysia."
-      },
-      {
-        "n": "Kampung Boy",
-        "t": 60,
-        "a": [
-          "Kampung Boy Lat",
-          "Budak Kampung"
-        ],
-        "f": "Siri animasi 1997 berdasarkan komik Datuk Lat tentang zaman kanak-kanaknya di kampung."
-      },
-      {
-        "n": "Anak-Anak Sidek",
-        "t": 60,
-        "a": [
-          "Anak Anak Sidek"
-        ],
-        "f": "Siri animasi tentang adik-beradik Sidek, jaguh badminton negara."
-      },
-      {
-        "n": "Hikayat Sang Kancil",
-        "t": 60,
-        "a": [
-          "Sang Kancil",
-          "Sang Kancil dan Monyet"
-        ],
-        "f": "Animasi pendek Filem Negara 1978, dikira filem animasi pertama Malaysia."
-      },
-      {
-        "n": "Rimba Racer",
-        "t": 60,
-        "a": [],
-        "f": "Siri animasi CGI Malaysia 2016 tentang perlumbaan haiwan di hutan."
-      }
-    ]
-  },
-  "hantu": {
-    "remove": [
-      "Hantu Lapar",
-      "Acak"
-    ],
-    "edit": {
-      "Hantu bidai": {
-        "t": 100
-      },
-      "Hantu galah": {
-        "a": [
-          "Hantu Tinggi"
-        ]
-      }
-    },
-    "add": [
-      {
-        "n": "Penanggal",
-        "t": 60,
-        "a": [
-          "Penanggalan",
-          "Hantu Penanggal",
-          "Hantu Tenggek"
-        ],
-        "f": "Hantu wanita yang kepalanya tercabut dari badan lalu terbang pada waktu malam dengan isi perut terburai, mencari darah ibu bersalin."
-      },
-      {
-        "n": "Orang Minyak",
-        "t": 60,
-        "a": [
-          "Hantu Orang Minyak"
-        ],
-        "f": "Lelaki berlumuran minyak hitam yang dikatakan menceroboh rumah pada waktu malam; dipopularkan filem Sumpah Orang Minyak (1958) lakonan P. Ramlee."
-      },
-      {
-        "n": "Mambang",
-        "t": 60,
-        "a": [
-          "Hantu Mambang",
-          "Mambang Kuning",
-          "Mambang Hitam",
-          "Mambang Putih"
-        ],
-        "f": "Makhluk halus penunggu alam seperti laut, tanah dan senja; mambang kuning dikatakan muncul waktu senja."
-      },
-      {
-        "n": "Saka",
-        "t": 60,
-        "a": [
-          "Hantu Saka"
-        ],
-        "f": "Makhluk halus belaan yang diwarisi turun-temurun dalam keluarga, sering dikatakan menjelma sebagai harimau."
-      },
-      {
-        "n": "Sang Kelembai",
-        "t": 85,
-        "a": [
-          "Kelembai"
-        ],
-        "f": "Gergasi wanita dalam cerita rakyat yang menukar apa sahaja yang ditegurnya menjadi batu."
       }
     ]
   },
@@ -607,6 +493,69 @@
           "Ulu Kali"
         ],
         "f": "Gunung tempat terletaknya Genting Highlands, di sempadan Pahang dan Selangor."
+      }
+    ]
+  },
+  "hantu": {
+    "remove": [
+      "Hantu Lapar",
+      "Acak"
+    ],
+    "edit": {
+      "Hantu bidai": {
+        "t": 100
+      },
+      "Hantu galah": {
+        "a": [
+          "Hantu Tinggi"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Penanggal",
+        "t": 60,
+        "a": [
+          "Penanggalan",
+          "Hantu Penanggal",
+          "Hantu Tenggek"
+        ],
+        "f": "Hantu wanita yang kepalanya tercabut dari badan lalu terbang pada waktu malam dengan isi perut terburai, mencari darah ibu bersalin."
+      },
+      {
+        "n": "Orang Minyak",
+        "t": 60,
+        "a": [
+          "Hantu Orang Minyak"
+        ],
+        "f": "Lelaki berlumuran minyak hitam yang dikatakan menceroboh rumah pada waktu malam; dipopularkan filem Sumpah Orang Minyak (1958) lakonan P. Ramlee."
+      },
+      {
+        "n": "Mambang",
+        "t": 60,
+        "a": [
+          "Hantu Mambang",
+          "Mambang Kuning",
+          "Mambang Hitam",
+          "Mambang Putih"
+        ],
+        "f": "Makhluk halus penunggu alam seperti laut, tanah dan senja; mambang kuning dikatakan muncul waktu senja."
+      },
+      {
+        "n": "Saka",
+        "t": 60,
+        "a": [
+          "Hantu Saka"
+        ],
+        "f": "Makhluk halus belaan yang diwarisi turun-temurun dalam keluarga, sering dikatakan menjelma sebagai harimau."
+      },
+      {
+        "n": "Sang Kelembai",
+        "t": 85,
+        "a": [
+          "Kelembai"
+        ],
+        "f": "Gergasi wanita dalam cerita rakyat yang menukar apa sahaja yang ditegurnya menjadi batu."
       }
     ]
   },
@@ -978,6 +927,75 @@
           "Connaught"
         ],
         "f": "Jambatan merentasi Sungai Klang di Klang, Selangor."
+      }
+    ]
+  },
+  "kartun": {
+    "remove": [
+      "The King of Fighters: Destiny",
+      "Kazoops!",
+      "CJ the DJ",
+      "Michiru",
+      "Time Traveler Luke",
+      "Misi Mustahak"
+    ],
+    "edit": {
+      "Silat Legenda": {
+        "t": 100,
+        "a": [
+          "Silat Lagenda"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Keluang Man",
+        "t": 60,
+        "a": [
+          "Kluang Man",
+          "Keluangman"
+        ],
+        "f": "Siri kartun adiwira Malaysia akhir 1990-an tentang wira bertopeng keluang."
+      },
+      {
+        "n": "Usop Sontorian",
+        "t": 60,
+        "a": [
+          "Usop"
+        ],
+        "f": "Siri animasi TV3 1996, antara siri kartun TV terawal buatan Malaysia."
+      },
+      {
+        "n": "Kampung Boy",
+        "t": 60,
+        "a": [
+          "Kampung Boy Lat",
+          "Budak Kampung"
+        ],
+        "f": "Siri animasi 1997 berdasarkan komik Datuk Lat tentang zaman kanak-kanaknya di kampung."
+      },
+      {
+        "n": "Anak-Anak Sidek",
+        "t": 60,
+        "a": [
+          "Anak Anak Sidek"
+        ],
+        "f": "Siri animasi tentang adik-beradik Sidek, jaguh badminton negara."
+      },
+      {
+        "n": "Hikayat Sang Kancil",
+        "t": 60,
+        "a": [
+          "Sang Kancil",
+          "Sang Kancil dan Monyet"
+        ],
+        "f": "Animasi pendek Filem Negara 1978, dikira filem animasi pertama Malaysia."
+      },
+      {
+        "n": "Rimba Racer",
+        "t": 60,
+        "a": [],
+        "f": "Siri animasi CGI Malaysia 2016 tentang perlumbaan haiwan di hutan."
       }
     ]
   },
@@ -2358,6 +2376,1145 @@
       }
     ]
   },
+  "mall-kuala-lumpur": {
+    "add": [
+      {
+        "n": "Nu Sentral",
+        "t": 30,
+        "a": [
+          "NU Sentral"
+        ],
+        "f": "Mall yang bersambung terus dengan stesen KL Sentral."
+      },
+      {
+        "n": "MyTown",
+        "t": 30,
+        "a": [
+          "MyTown Shopping Centre"
+        ],
+        "f": "Mall di Cheras bersebelahan IKEA Cheras."
+      },
+      {
+        "n": "Bangsar Shopping Centre",
+        "t": 60,
+        "a": [
+          "BSC"
+        ],
+        "f": "Mall di Bangsar yang terkenal dengan kafe dan restoran."
+      },
+      {
+        "n": "Bangsar Village",
+        "t": 60,
+        "a": [
+          "Bangsar Village I",
+          "Bangsar Village II"
+        ],
+        "f": "Dua bangunan mall di Bangsar yang disambung jejantas."
+      },
+      {
+        "n": "Sogo",
+        "t": 30,
+        "a": [
+          "Sogo KL",
+          "Sogo Kuala Lumpur"
+        ],
+        "f": "Gedung beli-belah di Jalan Tuanku Abdul Rahman, popular untuk membeli baju raya."
+      },
+      {
+        "n": "Pertama Complex",
+        "t": 60,
+        "a": [
+          "Kompleks Pertama"
+        ],
+        "f": "Kompleks lama di Jalan TAR, terkenal dengan kedai kasut, jeans dan barang murah."
+      },
+      {
+        "n": "Campbell Complex",
+        "t": 85,
+        "a": [
+          "Kompleks Campbell"
+        ],
+        "f": "Kompleks beli-belah lama di Jalan Dang Wangi."
+      },
+      {
+        "n": "Maju Junction",
+        "t": 85,
+        "a": [],
+        "f": "Mall di Jalan Sultan Ismail, berhampiran stesen Monorel Medan Tuanku."
+      },
+      {
+        "n": "Semua House",
+        "t": 60,
+        "a": [],
+        "f": "Kompleks di Masjid India, pusat kain, tudung dan barang raya."
+      },
+      {
+        "n": "KL East Mall",
+        "t": 60,
+        "a": [],
+        "f": "Mall di Setiawangsa, Kuala Lumpur."
+      },
+      {
+        "n": "Wangsa Walk Mall",
+        "t": 60,
+        "a": [
+          "Wangsa Walk"
+        ],
+        "f": "Mall di Wangsa Maju."
+      },
+      {
+        "n": "Melawati Mall",
+        "t": 60,
+        "a": [],
+        "f": "Mall di Taman Melawati, Hulu Klang."
+      },
+      {
+        "n": "Avenue K",
+        "t": 60,
+        "a": [],
+        "f": "Mall di Jalan Ampang yang bersambung dengan stesen LRT KLCC."
+      },
+      {
+        "n": "The Intermark",
+        "t": 85,
+        "a": [
+          "Intermark",
+          "Intermark Mall"
+        ],
+        "f": "Mall dan menara pejabat di simpang Jalan Tun Razak dan Jalan Ampang."
+      },
+      {
+        "n": "Publika",
+        "t": 60,
+        "a": [
+          "Publika Shopping Gallery"
+        ],
+        "f": "Mall di Solaris Dutamas, terkenal dengan galeri seni dan acara komuniti."
+      },
+      {
+        "n": "Plaza Damas",
+        "t": 85,
+        "a": [],
+        "f": "Kompleks kedai dan pejabat di Sri Hartamas."
+      },
+      {
+        "n": "163 Retail Park",
+        "t": 85,
+        "a": [
+          "163 Mall"
+        ],
+        "f": "Mall di Mont Kiara."
+      },
+      {
+        "n": "The Waterfront ParkCity",
+        "t": 85,
+        "a": [
+          "Waterfront ParkCity",
+          "Waterfront Desa ParkCity"
+        ],
+        "f": "Kompleks kedai tepi tasik di Desa ParkCity."
+      },
+      {
+        "n": "AEON Taman Maluri",
+        "t": 60,
+        "a": [
+          "AEON Maluri",
+          "Jusco Maluri"
+        ],
+        "f": "Mall AEON di Cheras, bersebelahan stesen MRT Maluri."
+      },
+      {
+        "n": "Endah Parade",
+        "t": 85,
+        "a": [],
+        "f": "Mall di Sri Petaling."
+      },
+      {
+        "n": "Leisure Mall",
+        "t": 85,
+        "a": [],
+        "f": "Mall di Cheras, berhampiran Taman Connaught."
+      },
+      {
+        "n": "EkoCheras Mall",
+        "t": 60,
+        "a": [
+          "EkoCheras"
+        ],
+        "f": "Mall di Cheras yang bersambung dengan stesen MRT Taman Mutiara."
+      },
+      {
+        "n": "Cheras Sentral",
+        "t": 85,
+        "a": [
+          "Cheras Sentral Mall"
+        ],
+        "f": "Mall di Cheras, Kuala Lumpur."
+      },
+      {
+        "n": "Brem Mall",
+        "t": 85,
+        "a": [],
+        "f": "Mall di Kepong."
+      },
+      {
+        "n": "KL Gateway Mall",
+        "t": 85,
+        "a": [
+          "KL Gateway"
+        ],
+        "f": "Mall di Kerinchi, bersambung dengan stesen LRT Universiti."
+      }
+    ],
+    "edit": {
+      "Pavilion Kuala Lumpur": {
+        "a": [
+          "Pavilion",
+          "Pavilion KL"
+        ]
+      },
+      "Suria KLCC": {
+        "a": [
+          "KLCC"
+        ]
+      },
+      "Berjaya Times Square": {
+        "a": [
+          "Times Square"
+        ]
+      },
+      "Plaza Sungei Wang": {
+        "a": [
+          "Sungei Wang",
+          "Sungai Wang"
+        ]
+      },
+      "Plaza Low Yat": {
+        "a": [
+          "Low Yat",
+          "Lowyat"
+        ]
+      },
+      "LaLaport Bukit Bintang City Centre": {
+        "a": [
+          "LaLaport",
+          "BBCC"
+        ]
+      }
+    }
+  },
+  "manis": {
+    "remove": [
+      "Pie tee",
+      "Rempah udang"
+    ],
+    "edit": {
+      "Air batu kacang": {
+        "a": [
+          "ABC",
+          "Ais batu campur"
+        ]
+      },
+      "Cendol": {
+        "a": [
+          "Cendol durian"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Bubur kacang hijau",
+        "t": 30,
+        "a": [
+          "Bubur kacang",
+          "Bubur kacang hijau santan"
+        ],
+        "f": "Kacang hijau dimasak dengan santan dan gula, kadang-kadang dengan sagu atau durian."
+      },
+      {
+        "n": "Bubur pulut hitam",
+        "t": 30,
+        "a": [
+          "Pulut hitam",
+          "Bubur pulut hitam santan"
+        ],
+        "f": "Bubur pulut hitam dimasak manis dan dimakan dengan santan."
+      },
+      {
+        "n": "Pengat pisang",
+        "t": 30,
+        "a": [
+          "Pengat"
+        ],
+        "f": "Pisang direbus dalam santan dan gula melaka. Juadah berbuka puasa."
+      },
+      {
+        "n": "Sagu gula melaka",
+        "t": 30,
+        "a": [
+          "Sago gula melaka",
+          "Puding sagu"
+        ],
+        "f": "Sagu dikukus dan disejukkan, dimakan dengan santan dan sirap gula melaka."
+      },
+      {
+        "n": "Puding roti",
+        "t": 30,
+        "a": [
+          "Bread pudding",
+          "Puding roti kastard"
+        ],
+        "f": "Roti lebihan dibakar dengan telur, susu dan kismis."
+      },
+      {
+        "n": "Puding karamel",
+        "t": 30,
+        "a": [
+          "Puding karamel kastard",
+          "Kastard karamel"
+        ],
+        "f": "Kastard telur yang lembut, disiram karamel di atasnya. Antara puding paling popular di majlis."
+      },
+      {
+        "n": "Agar-agar",
+        "t": 30,
+        "a": [
+          "Agar agar",
+          "Jeli"
+        ],
+        "f": "Pencuci mulut daripada rumpai laut, selalu dibuat berlapis-lapis dan berwarna-warni."
+      },
+      {
+        "n": "Kek gula hangus",
+        "t": 60,
+        "a": [
+          "Kek sarang semut",
+          "Kek sarang lebah"
+        ],
+        "f": "Kek karamel yang penuh lubang di dalam seperti sarang semut."
+      },
+      {
+        "n": "Bubur sum-sum",
+        "t": 60,
+        "a": [
+          "Bubur som som",
+          "Bubur sumsum"
+        ],
+        "f": "Bubur tepung beras dan santan yang lembut, dimakan dengan sirap gula melaka."
+      },
+      {
+        "n": "Bubur jagung",
+        "t": 60,
+        "a": [],
+        "f": "Jagung dimasak dengan santan, gula dan sagu."
+      },
+      {
+        "n": "Bubur gandum",
+        "t": 60,
+        "a": [],
+        "f": "Bijirin gandum dimasak dengan santan dan gula melaka. Juadah berbuka."
+      },
+      {
+        "n": "Pengat durian",
+        "t": 60,
+        "a": [
+          "Serawa durian",
+          "Bubur durian"
+        ],
+        "f": "Isi durian dimasak dalam santan dan gula. Dimakan dengan pulut atau roti."
+      },
+      {
+        "n": "Pulut durian",
+        "t": 60,
+        "a": [
+          "Pulut serawa durian"
+        ],
+        "f": "Pulut santan dimakan bersama kuah serawa durian."
+      },
+      {
+        "n": "Puding jagung",
+        "t": 60,
+        "a": [],
+        "f": "Puding jagung manis dan santan yang dipotong empat segi."
+      },
+      {
+        "n": "Puding trifle",
+        "t": 60,
+        "a": [
+          "Trifle"
+        ],
+        "f": "Lapisan kek, jeli, kastard dan buah. Muncul di kenduri dan majlis harijadi."
+      },
+      {
+        "n": "Puding buih",
+        "t": 85,
+        "a": [
+          "Puding buih susu"
+        ],
+        "f": "Puding lembut dengan lapisan buih putih telur yang ringan di atas kastard."
+      },
+      {
+        "n": "Leng chee kang",
+        "t": 60,
+        "a": [
+          "Laici kang",
+          "Lengchikang"
+        ],
+        "f": "Sup manis sejuk dengan laici, longan, kembang semangkuk dan biji teratai."
+      },
+      {
+        "n": "Tau fu fah",
+        "t": 60,
+        "a": [
+          "Tauhu fa",
+          "Taufufa",
+          "Tau foo fah",
+          "Taufu fah",
+          "Tau huay"
+        ],
+        "f": "Tauhu sutera yang sangat lembut, dimakan dengan sirap gula."
+      },
+      {
+        "n": "Bubur kacang merah",
+        "t": 85,
+        "a": [
+          "Red bean soup",
+          "Tong sui kacang merah"
+        ],
+        "f": "Sup kacang merah manis, dimakan panas atau sejuk."
+      },
+      {
+        "n": "Muah chee",
+        "t": 85,
+        "a": [
+          "Muachee",
+          "Mua chee"
+        ],
+        "f": "Kepingan pulut lembut digaul kacang tanah tumbuk dan gula."
+      },
+      {
+        "n": "Aiskrim Malaysia",
+        "t": 30,
+        "a": [
+          "Ais krim Malaysia",
+          "Aiskrim malaysia",
+          "Ice cream malaysia",
+          "Ais malaysia"
+        ],
+        "f": "Air manis dibekukan dalam plastik panjang. Dijual dari peti sejuk rumah dengan harga 20 sen hingga RM1."
+      },
+      {
+        "n": "Aiskrim potong",
+        "t": 30,
+        "a": [
+          "Ais krim potong",
+          "Ais potong"
+        ],
+        "f": "Aiskrim kotak dipotong dan dicucuk batang kayu. Perisa kacang merah dan jagung paling klasik."
+      },
+      {
+        "n": "Ais kepal",
+        "t": 60,
+        "a": [
+          "Ais kepal Milo"
+        ],
+        "f": "Ais serut dikepal jadi bola dan disiram Milo atau sirap."
+      },
+      {
+        "n": "Onde-onde",
+        "t": 30,
+        "a": [
+          "Buah melaka",
+          "Ondeh ondeh"
+        ],
+        "f": "Bebola pulut berinti gula melaka yang meletus dalam mulut, disalut kelapa parut."
+      },
+      {
+        "n": "Kuih lapis",
+        "t": 60,
+        "a": [
+          "Lapis"
+        ],
+        "f": "Kuih kukus berlapis-lapis warna yang dikopek satu demi satu."
+      },
+      {
+        "n": "Tapai",
+        "t": 60,
+        "a": [
+          "Tapai pulut",
+          "Tapai ubi"
+        ],
+        "f": "Pulut atau ubi yang diperam dengan ragi sampai manis dan sedikit masam."
+      },
+      {
+        "n": "Dodol",
+        "t": 60,
+        "a": [],
+        "f": "Manisan pekat daripada santan, tepung pulut dan gula melaka yang dikacau berjam-jam."
+      },
+      {
+        "n": "Halwa maskat",
+        "t": 85,
+        "a": [
+          "Halua maskat"
+        ],
+        "f": "Manisan kenyal berminyak sapi, dibawa pedagang dari Muscat, Oman."
+      },
+      {
+        "n": "Jeli kelapa",
+        "t": 60,
+        "a": [
+          "Agar-agar kelapa",
+          "Puding kelapa"
+        ],
+        "f": "Agar-agar dibuat dengan air dan isi kelapa muda, dihidang dalam tempurung."
+      },
+      {
+        "n": "Air mata kucing",
+        "t": 85,
+        "a": [],
+        "f": "Minuman manis daripada longan kering, buah monk dan kundur. Terkenal di Petaling Street."
+      },
+      {
+        "n": "Kek pisang",
+        "t": 85,
+        "a": [
+          "Banana cake"
+        ],
+        "f": "Kek mentega dengan pisang lenyek, wajib kedai kek kampung."
+      }
+    ]
+  },
+  "manual-kenduri": {
+    "add": [
+      {
+        "n": "Kurma ayam",
+        "t": 30,
+        "a": [
+          "Ayam kurma",
+          "Kurma"
+        ],
+        "f": "Ayam dalam kuah kurma berempah lembut dan bersantan atau susu."
+      },
+      {
+        "n": "Kurma daging",
+        "t": 60,
+        "a": [
+          "Daging kurma"
+        ],
+        "f": "Daging dalam kuah kurma yang lembut rempahnya, selalu bersama nasi minyak."
+      },
+      {
+        "n": "Gulai kambing",
+        "t": 60,
+        "a": [
+          "Kambing gulai",
+          "Kari kambing"
+        ],
+        "f": "Daging kambing dimasak gulai pekat dengan rempah kari."
+      },
+      {
+        "n": "Kambing golek",
+        "t": 60,
+        "a": [
+          "Kambing panggang",
+          "Kambing bakar"
+        ],
+        "f": "Kambing sekor dipanggang perlahan atas bara. Tarikan kenduri besar."
+      },
+      {
+        "n": "Ayam masak kicap",
+        "t": 30,
+        "a": [
+          "Ayam kicap"
+        ],
+        "f": "Ayam dimasak dengan kicap manis, bawang dan cili kering."
+      },
+      {
+        "n": "Pajeri terung",
+        "t": 60,
+        "a": [
+          "Terung pajeri"
+        ],
+        "f": "Terung goreng dimasak dalam kuah kari manis. Teman nasi minyak."
+      },
+      {
+        "n": "Jelatah",
+        "t": 60,
+        "a": [
+          "Acar mentah"
+        ],
+        "f": "Hirisan timun, bawang dan cili mentah dengan cuka. Dimakan bersama beriani."
+      },
+      {
+        "n": "Papadom",
+        "t": 60,
+        "a": [
+          "Papadam",
+          "Pappadom"
+        ],
+        "f": "Kepingan kacang dal yang mengembang rangup bila digoreng."
+      },
+      {
+        "n": "Telur pindang",
+        "t": 85,
+        "a": [],
+        "f": "Telur rebus direndam dan direbus lama dengan daun jambu dan rempah. Wajib kenduri Johor dan Jawa."
+      },
+      {
+        "n": "Bihun goreng",
+        "t": 30,
+        "a": [
+          "Mihun goreng",
+          "Meehoon goreng"
+        ],
+        "f": "Bihun goreng ringkas yang selalu ada untuk sarapan kenduri dan majlis."
+      },
+      {
+        "n": "Mee goreng",
+        "t": 60,
+        "a": [
+          "Mi goreng"
+        ]
+      },
+      {
+        "n": "Roti jala",
+        "t": 60,
+        "a": [],
+        "f": "Adunan tepung dituang berpintal seperti jala nelayan, dimakan dengan kari ayam."
+      },
+      {
+        "n": "Sate",
+        "t": 60,
+        "a": [
+          "Satay",
+          "Sate ayam",
+          "Sate daging"
+        ],
+        "f": "Daging bakar bercucuk dengan kuah kacang. Kenduri besar kadang upah tukang sate."
+      },
+      {
+        "n": "Asam pedas",
+        "t": 60,
+        "a": [
+          "Ikan asam pedas",
+          "Asam pedas ikan"
+        ],
+        "f": "Ikan dalam kuah asam jawa dan cili. Lauk kenduri biasa di Melaka dan Johor."
+      },
+      {
+        "n": "Masak lemak cili api",
+        "t": 60,
+        "a": [
+          "Lemak cili api",
+          "Gulai lemak cili api",
+          "Daging salai masak lemak"
+        ],
+        "f": "Kuah santan kuning pedas cili padi, lauk wajib kenduri Negeri Sembilan."
+      },
+      {
+        "n": "Kerutuk daging",
+        "t": 85,
+        "a": [
+          "Daging kerutuk",
+          "Kerutuk"
+        ],
+        "f": "Gulai daging pekat dengan kelapa sangrai. Hidangan kenduri Kelantan."
+      },
+      {
+        "n": "Nasi putih",
+        "t": 30,
+        "a": []
+      },
+      {
+        "n": "Nasi arab",
+        "t": 60,
+        "a": [
+          "Nasi mandy",
+          "Nasi kabsah"
+        ],
+        "f": "Pilihan katering kenduri yang semakin popular sejak 2010-an."
+      },
+      {
+        "n": "Tembikai",
+        "t": 30,
+        "a": [
+          "Buah tembikai",
+          "Semangka"
+        ],
+        "f": "Hirisan tembikai sejuk, pencuci mulut paling murah untuk ratusan tetamu."
+      },
+      {
+        "n": "Bubur pulut hitam",
+        "t": 60,
+        "a": [
+          "Pulut hitam"
+        ]
+      },
+      {
+        "n": "Puding jagung",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Puding karamel",
+        "t": 60,
+        "a": [
+          "Kastard karamel",
+          "Caramel pudding"
+        ]
+      },
+      {
+        "n": "Sambal belacan",
+        "t": 60,
+        "a": [
+          "Belacan"
+        ]
+      },
+      {
+        "n": "Ikan masin",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Air oren",
+        "t": 60,
+        "a": [
+          "Air sunquick",
+          "Sunquick",
+          "Jus oren"
+        ],
+        "f": "Air oren pekat dibancuh dalam tong besar dengan ais."
+      },
+      {
+        "n": "Kopi",
+        "t": 85,
+        "a": [
+          "Air kopi",
+          "Kopi O"
+        ]
+      },
+      {
+        "n": "Teh",
+        "t": 60,
+        "a": [
+          "Air teh",
+          "Teh O"
+        ]
+      },
+      {
+        "n": "Daging masak kicap",
+        "t": 60,
+        "a": [
+          "Daging kicap"
+        ]
+      },
+      {
+        "n": "Ayam masak lemak",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Kek coklat",
+        "t": 85,
+        "a": []
+      },
+      {
+        "n": "Cendol",
+        "t": 60,
+        "a": [],
+        "f": "Kenduri moden kadang ada gerai cendol percuma untuk tetamu."
+      }
+    ]
+  },
+  "manual-kuihraya": {
+    "add": [
+      {
+        "n": "Biskut Nestum",
+        "t": 30,
+        "a": [
+          "Nestum"
+        ],
+        "f": "Biskut rangup bersalut bijirin Nestum. Antara biskut raya paling laku sejak 2010-an."
+      },
+      {
+        "n": "Biskut Milo",
+        "t": 60,
+        "a": [
+          "Milo"
+        ],
+        "f": "Biskut coklat berperisa Milo, selalu ditabur serbuk Milo di atasnya."
+      },
+      {
+        "n": "Biskut red velvet",
+        "t": 60,
+        "a": [
+          "Red velvet"
+        ],
+        "f": "Biskut merah berperisa koko dengan inti atau tompok krim keju."
+      },
+      {
+        "n": "Biskut Florentine",
+        "t": 60,
+        "a": [
+          "Florentine"
+        ],
+        "f": "Kepingan nipis badam dan kacang bercaramel yang rangup."
+      },
+      {
+        "n": "Biskut coklat rice",
+        "t": 60,
+        "a": [
+          "Chocolate rice",
+          "Biskut coklat rice"
+        ],
+        "f": "Biskut mentega bersalut meses coklat."
+      },
+      {
+        "n": "Biskut bunga cengkih",
+        "t": 85,
+        "a": [
+          "Bunga cengkih"
+        ],
+        "f": "Biskut kecil berbentuk bunga dengan sebiji cengkih di tengahnya."
+      },
+      {
+        "n": "Biskut lidah kucing",
+        "t": 60,
+        "a": [
+          "Lidah kucing"
+        ],
+        "f": "Biskut nipis panjang yang rangup, bentuknya macam lidah kucing."
+      },
+      {
+        "n": "Biskut cheese",
+        "t": 60,
+        "a": [
+          "Biskut keju",
+          "Cheese"
+        ],
+        "f": "Biskut rangup berperisa keju cheddar."
+      },
+      {
+        "n": "Kek buah",
+        "t": 60,
+        "a": [
+          "Fruit cake"
+        ],
+        "f": "Kek padat penuh buah kering dan kacang, tahan lama untuk musim raya."
+      },
+      {
+        "n": "Kek batik",
+        "t": 30,
+        "a": [
+          "Batik"
+        ],
+        "f": "Biskut Marie dilapis coklat tanpa dibakar. Wajib ada di meja raya."
+      },
+      {
+        "n": "Kek gula hangus",
+        "t": 60,
+        "a": [
+          "Kek sarang semut",
+          "Sarang semut"
+        ],
+        "f": "Kek karamel yang penuh lubang di dalam seperti sarang semut."
+      },
+      {
+        "n": "Kek lapis legit",
+        "t": 60,
+        "a": [
+          "Lapis legit"
+        ],
+        "f": "Kek berlapis-lapis yang dibakar satu lapis demi satu lapis, kaya dengan telur dan mentega."
+      },
+      {
+        "n": "Wajik",
+        "t": 60,
+        "a": [],
+        "f": "Pulut dimasak dengan gula melaka dan santan sampai pekat dan berkilat."
+      },
+      {
+        "n": "Kuih koya",
+        "t": 85,
+        "a": [
+          "Koya"
+        ],
+        "f": "Kuih kering daripada tepung kacang hijau dan gula yang ditekan dalam acuan. Popular di Pantai Timur."
+      },
+      {
+        "n": "Rengginang",
+        "t": 60,
+        "a": [],
+        "f": "Pulut dikeringkan berbentuk bulat lalu digoreng sampai mengembang. Biasa di rumah orang Jawa."
+      },
+      {
+        "n": "Murukku",
+        "t": 60,
+        "a": [
+          "Muruku",
+          "Kuih muruku"
+        ],
+        "f": "Snek rangup berpintal dari tepung beras, kini biasa juga di meja raya."
+      }
+    ]
+  },
+  "manual-mamak": {
+    "add": [
+      {
+        "n": "Roti cheese",
+        "t": 30,
+        "a": [
+          "Roti keju",
+          "Roti cheese telur"
+        ],
+        "f": "Roti canai dengan keju cair. Ramai order dengan kari campur."
+      },
+      {
+        "n": "Roti bawang",
+        "t": 30,
+        "a": [
+          "Roti telur bawang"
+        ],
+        "f": "Roti canai dengan bawang besar hiris di dalamnya."
+      },
+      {
+        "n": "Roti tampal",
+        "t": 60,
+        "a": [
+          "Roti telur tampal"
+        ],
+        "f": "Telur ditampal di luar roti, bukan dibungkus di dalam."
+      },
+      {
+        "n": "Roti sarang burung",
+        "t": 85,
+        "a": [
+          "Roti sarang"
+        ],
+        "f": "Roti canai dengan telur mata diletak di tengah-tengah, seperti telur dalam sarang."
+      },
+      {
+        "n": "Roti banjir",
+        "t": 30,
+        "a": [
+          "Roti canai banjir"
+        ],
+        "f": "Roti canai yang disiram kuah dal dan kari sampai tenggelam."
+      },
+      {
+        "n": "Tosai masala",
+        "t": 60,
+        "a": [
+          "Thosai masala",
+          "Masala dosa",
+          "Tosai kentang"
+        ],
+        "f": "Tosai berinti kentang masala."
+      },
+      {
+        "n": "Tosai telur",
+        "t": 60,
+        "a": [
+          "Thosai telur"
+        ],
+        "f": "Tosai dengan telur dipecah atas kulitnya ketika dimasak."
+      },
+      {
+        "n": "Nasi goreng",
+        "t": 30,
+        "a": [
+          "Nasi goreng ayam",
+          "Nasi goreng mamak"
+        ],
+        "f": "Nasi goreng pedas manis cara mamak, digoreng atas tawa besar."
+      },
+      {
+        "n": "Nasi goreng pattaya",
+        "t": 60,
+        "a": [
+          "Pattaya"
+        ],
+        "f": "Nasi goreng dibungkus telur dadar nipis."
+      },
+      {
+        "n": "Bihun goreng",
+        "t": 30,
+        "a": [
+          "Mihun goreng",
+          "Meehoon goreng",
+          "Bihun goreng mamak"
+        ],
+        "f": "Bihun goreng dengan sos cili, kentang dan sayur."
+      },
+      {
+        "n": "Kuey teow goreng",
+        "t": 60,
+        "a": [
+          "Kuey teow goreng mamak",
+          "Kueh teow goreng"
+        ],
+        "f": "Kuey teow goreng cara mamak dengan sos cili pekat."
+      },
+      {
+        "n": "Mee rebus",
+        "t": 60,
+        "a": [
+          "Mi rebus"
+        ],
+        "f": "Mi kuning dalam kuah keledek yang pekat dan manis."
+      },
+      {
+        "n": "Pasembur",
+        "t": 60,
+        "a": [
+          "Rojak mamak",
+          "Mamak rojak"
+        ],
+        "f": "Cucur, tauhu, sotong dan timun disiram kuah kacang manis pedas."
+      },
+      {
+        "n": "Ayam goreng",
+        "t": 30,
+        "a": [
+          "Ayam goreng mamak",
+          "Ayam goreng berempah"
+        ],
+        "f": "Ayam goreng merah berempah yang sentiasa ada di dulang nasi kandar."
+      },
+      {
+        "n": "Telur separuh masak",
+        "t": 30,
+        "a": [
+          "Half boiled egg",
+          "Telur setengah masak",
+          "Telur rebus separuh masak"
+        ],
+        "f": "Dua biji telur separuh masak dengan kicap dan lada sulah."
+      },
+      {
+        "n": "Kari kepala ikan",
+        "t": 85,
+        "a": [
+          "Kepala ikan",
+          "Fish head curry"
+        ],
+        "f": "Kepala ikan merah besar dimasak dalam kari pekat dengan bendi dan terung."
+      },
+      {
+        "n": "Kari ayam",
+        "t": 60,
+        "a": [
+          "Ayam kari"
+        ]
+      },
+      {
+        "n": "Dhal",
+        "t": 85,
+        "a": [
+          "Kuah dal",
+          "Dal"
+        ],
+        "f": "Kuah kacang dal kuning, teman setia roti canai."
+      },
+      {
+        "n": "Sup ekor",
+        "t": 60,
+        "a": [
+          "Sup buntut"
+        ]
+      },
+      {
+        "n": "Sup ayam",
+        "t": 60,
+        "a": []
+      },
+      {
+        "n": "Teh O",
+        "t": 30,
+        "a": [
+          "Teh O panas",
+          "Teh o ais"
+        ],
+        "f": "Teh tanpa susu, dengan gula."
+      },
+      {
+        "n": "Teh",
+        "t": 30,
+        "a": [
+          "Teh susu",
+          "Teh ais"
+        ]
+      },
+      {
+        "n": "Teh C",
+        "t": 60,
+        "a": [
+          "Teh C special",
+          "Teh si"
+        ],
+        "f": "Teh dengan susu cair, bukan susu pekat manis."
+      },
+      {
+        "n": "Milo godzilla",
+        "t": 85,
+        "a": [
+          "Milo Godzila"
+        ],
+        "f": "Milo dinosaur yang ditambah aiskrim di atasnya."
+      },
+      {
+        "n": "Sirap",
+        "t": 30,
+        "a": [
+          "Sirap ais",
+          "Air sirap"
+        ]
+      },
+      {
+        "n": "Sirap limau",
+        "t": 60,
+        "a": [
+          "Sirap limau ais"
+        ]
+      },
+      {
+        "n": "Limau",
+        "t": 30,
+        "a": [
+          "Air limau",
+          "Limau ais",
+          "Limau suam",
+          "Laimau"
+        ]
+      },
+      {
+        "n": "Barli",
+        "t": 60,
+        "a": [
+          "Barli ais",
+          "Air barli",
+          "Barley"
+        ]
+      },
+      {
+        "n": "Air kosong",
+        "t": 60,
+        "a": [
+          "Air suam",
+          "Ais kosong"
+        ],
+        "f": "Order paling murah: kadang percuma, kadang 50 sen."
+      },
+      {
+        "n": "Roti bakar",
+        "t": 60,
+        "a": [
+          "Roti bakar kaya"
+        ]
+      }
+    ]
+  },
   "masjid": {
     "edit": {
       "Masjid Tuanku Mizan Zainal Abidin": {
@@ -2461,188 +3618,6 @@
           "Masjid Langkawi"
         ],
         "f": "Masjid utama di pekan Kuah, Langkawi."
-      }
-    ]
-  },
-  "pantai": {
-    "add": [
-      {
-        "n": "Pantai Cenang",
-        "t": 60,
-        "a": [
-          "Cenang",
-          "Chenang",
-          "Pantai Chenang"
-        ],
-        "f": "Pantai paling sibuk di Langkawi, penuh dengan kedai, restoran dan aktiviti air."
-      },
-      {
-        "n": "Pantai Port Dickson",
-        "t": 60,
-        "a": [
-          "Port Dickson",
-          "PD",
-          "Pantai PD"
-        ],
-        "f": "Bandar peranginan pantai di Negeri Sembilan, destinasi pantai paling dekat dari Kuala Lumpur."
-      },
-      {
-        "n": "Pantai Cahaya Bulan",
-        "t": 60,
-        "a": [
-          "PCB",
-          "Pantai Cinta Berahi"
-        ],
-        "f": "Pantai di Kota Bharu, Kelantan, dahulunya dikenali sebagai Pantai Cinta Berahi."
-      },
-      {
-        "n": "Pantai Damai",
-        "t": 60,
-        "a": [
-          "Damai",
-          "Damai Beach"
-        ],
-        "f": "Pantai di kaki Gunung Santubong, Kuching, berhampiran Kampung Budaya Sarawak."
-      },
-      {
-        "n": "Pantai Irama",
-        "t": 60,
-        "a": [
-          "Irama"
-        ],
-        "f": "Pantai di Bachok, Kelantan."
-      },
-      {
-        "n": "Teluk Batik",
-        "t": 60,
-        "a": [
-          "Pantai Teluk Batik"
-        ],
-        "f": "Pantai di Lumut, Perak, popular untuk berkelah."
-      },
-      {
-        "n": "Tanjung Rhu",
-        "t": 60,
-        "a": [
-          "Pantai Tanjung Rhu"
-        ],
-        "f": "Pantai di utara Langkawi yang terkenal dengan airnya yang jernih dan barisan pokok rhu."
-      },
-      {
-        "n": "Pasir Bogak",
-        "t": 60,
-        "a": [
-          "Pantai Pasir Bogak"
-        ],
-        "f": "Pantai utama di Pulau Pangkor, Perak."
-      },
-      {
-        "n": "Teluk Nipah",
-        "t": 60,
-        "a": [
-          "Pantai Teluk Nipah"
-        ],
-        "f": "Pantai di sebelah barat Pulau Pangkor, Perak."
-      },
-      {
-        "n": "Batu Buruk",
-        "t": 60,
-        "a": [
-          "Pantai Batu Buruk",
-          "Batu Burok"
-        ],
-        "f": "Pantai di tengah bandar Kuala Terengganu."
-      },
-      {
-        "n": "Teluk Kemang",
-        "t": 60,
-        "a": [
-          "Pantai Teluk Kemang"
-        ],
-        "f": "Antara pantai paling popular di Port Dickson, Negeri Sembilan."
-      },
-      {
-        "n": "Pantai Tengah",
-        "t": 60,
-        "a": [
-          "Tengah"
-        ],
-        "f": "Pantai di Langkawi bersebelahan Pantai Cenang, tetapi lebih tenang."
-      },
-      {
-        "n": "Pantai Kok",
-        "t": 60,
-        "a": [
-          "Kok"
-        ],
-        "f": "Pantai di barat Langkawi, berhampiran Gunung Machinchang."
-      },
-      {
-        "n": "Pantai Pasir Hitam",
-        "t": 60,
-        "a": [
-          "Pasir Hitam",
-          "Black Sand Beach"
-        ],
-        "f": "Pantai di utara Langkawi yang pasirnya berwarna hitam."
-      },
-      {
-        "n": "Pantai Balok",
-        "t": 60,
-        "a": [
-          "Balok"
-        ],
-        "f": "Pantai di utara Kuantan, Pahang."
-      },
-      {
-        "n": "Pantai Penarik",
-        "t": 60,
-        "a": [
-          "Penarik"
-        ],
-        "f": "Pantai panjang di Setiu, Terengganu."
-      },
-      {
-        "n": "Pantai Kemasik",
-        "t": 60,
-        "a": [
-          "Kemasik"
-        ],
-        "f": "Pantai di Kemaman, Terengganu, dengan batu-batu besar di gigi air."
-      },
-      {
-        "n": "Pantai Similajau",
-        "t": 60,
-        "a": [
-          "Similajau"
-        ],
-        "f": "Pantai di Taman Negara Similajau, Bintulu, Sarawak."
-      },
-      {
-        "n": "Tanjung Lobang",
-        "t": 60,
-        "a": [
-          "Pantai Tanjung Lobang"
-        ],
-        "f": "Pantai di Miri, Sarawak."
-      },
-      {
-        "n": "Pantai Minyak Beku",
-        "t": 60,
-        "a": [
-          "Minyak Beku",
-          "Minyak Bekuk"
-        ],
-        "f": "Pantai di Batu Pahat, Johor."
-      },
-      {
-        "n": "Pantai Pasir Tengkorak",
-        "t": 85,
-        "a": [
-          "Pasir Tengkorak",
-          "Pasir Tengkerak"
-        ],
-        "f": "Pantai tersembunyi di utara Langkawi."
       }
     ]
   },
@@ -3229,1024 +4204,199 @@
       }
     ]
   },
-  "manis": {
-    "remove": [
-      "Pie tee",
-      "Rempah udang"
-    ],
-    "edit": {
-      "Air batu kacang": {
-        "a": [
-          "ABC",
-          "Ais batu campur"
-        ]
-      },
-      "Cendol": {
-        "a": [
-          "Cendol durian"
-        ]
-      }
-    },
+  "pantai": {
     "add": [
       {
-        "n": "Bubur kacang hijau",
-        "t": 30,
-        "a": [
-          "Bubur kacang",
-          "Bubur kacang hijau santan"
-        ],
-        "f": "Kacang hijau dimasak dengan santan dan gula, kadang-kadang dengan sagu atau durian."
-      },
-      {
-        "n": "Bubur pulut hitam",
-        "t": 30,
-        "a": [
-          "Pulut hitam",
-          "Bubur pulut hitam santan"
-        ],
-        "f": "Bubur pulut hitam dimasak manis dan dimakan dengan santan."
-      },
-      {
-        "n": "Pengat pisang",
-        "t": 30,
-        "a": [
-          "Pengat"
-        ],
-        "f": "Pisang direbus dalam santan dan gula melaka. Juadah berbuka puasa."
-      },
-      {
-        "n": "Sagu gula melaka",
-        "t": 30,
-        "a": [
-          "Sago gula melaka",
-          "Puding sagu"
-        ],
-        "f": "Sagu dikukus dan disejukkan, dimakan dengan santan dan sirap gula melaka."
-      },
-      {
-        "n": "Puding roti",
-        "t": 30,
-        "a": [
-          "Bread pudding",
-          "Puding roti kastard"
-        ],
-        "f": "Roti lebihan dibakar dengan telur, susu dan kismis."
-      },
-      {
-        "n": "Puding karamel",
-        "t": 30,
-        "a": [
-          "Puding karamel kastard",
-          "Kastard karamel"
-        ],
-        "f": "Kastard telur yang lembut, disiram karamel di atasnya. Antara puding paling popular di majlis."
-      },
-      {
-        "n": "Agar-agar",
-        "t": 30,
-        "a": [
-          "Agar agar",
-          "Jeli"
-        ],
-        "f": "Pencuci mulut daripada rumpai laut, selalu dibuat berlapis-lapis dan berwarna-warni."
-      },
-      {
-        "n": "Kek gula hangus",
+        "n": "Pantai Cenang",
         "t": 60,
         "a": [
-          "Kek sarang semut",
-          "Kek sarang lebah"
+          "Cenang",
+          "Chenang",
+          "Pantai Chenang"
         ],
-        "f": "Kek karamel yang penuh lubang di dalam seperti sarang semut."
+        "f": "Pantai paling sibuk di Langkawi, penuh dengan kedai, restoran dan aktiviti air."
       },
       {
-        "n": "Bubur sum-sum",
+        "n": "Pantai Port Dickson",
         "t": 60,
         "a": [
-          "Bubur som som",
-          "Bubur sumsum"
+          "Port Dickson",
+          "PD",
+          "Pantai PD"
         ],
-        "f": "Bubur tepung beras dan santan yang lembut, dimakan dengan sirap gula melaka."
+        "f": "Bandar peranginan pantai di Negeri Sembilan, destinasi pantai paling dekat dari Kuala Lumpur."
       },
       {
-        "n": "Bubur jagung",
-        "t": 60,
-        "a": [],
-        "f": "Jagung dimasak dengan santan, gula dan sagu."
-      },
-      {
-        "n": "Bubur gandum",
-        "t": 60,
-        "a": [],
-        "f": "Bijirin gandum dimasak dengan santan dan gula melaka. Juadah berbuka."
-      },
-      {
-        "n": "Pengat durian",
+        "n": "Pantai Cahaya Bulan",
         "t": 60,
         "a": [
-          "Serawa durian",
-          "Bubur durian"
+          "PCB",
+          "Pantai Cinta Berahi"
         ],
-        "f": "Isi durian dimasak dalam santan dan gula. Dimakan dengan pulut atau roti."
+        "f": "Pantai di Kota Bharu, Kelantan, dahulunya dikenali sebagai Pantai Cinta Berahi."
       },
       {
-        "n": "Pulut durian",
+        "n": "Pantai Damai",
         "t": 60,
         "a": [
-          "Pulut serawa durian"
+          "Damai",
+          "Damai Beach"
         ],
-        "f": "Pulut santan dimakan bersama kuah serawa durian."
+        "f": "Pantai di kaki Gunung Santubong, Kuching, berhampiran Kampung Budaya Sarawak."
       },
       {
-        "n": "Puding jagung",
-        "t": 60,
-        "a": [],
-        "f": "Puding jagung manis dan santan yang dipotong empat segi."
-      },
-      {
-        "n": "Puding trifle",
+        "n": "Pantai Irama",
         "t": 60,
         "a": [
-          "Trifle"
+          "Irama"
         ],
-        "f": "Lapisan kek, jeli, kastard dan buah. Muncul di kenduri dan majlis harijadi."
+        "f": "Pantai di Bachok, Kelantan."
       },
       {
-        "n": "Puding buih",
+        "n": "Teluk Batik",
+        "t": 60,
+        "a": [
+          "Pantai Teluk Batik"
+        ],
+        "f": "Pantai di Lumut, Perak, popular untuk berkelah."
+      },
+      {
+        "n": "Tanjung Rhu",
+        "t": 60,
+        "a": [
+          "Pantai Tanjung Rhu"
+        ],
+        "f": "Pantai di utara Langkawi yang terkenal dengan airnya yang jernih dan barisan pokok rhu."
+      },
+      {
+        "n": "Pasir Bogak",
+        "t": 60,
+        "a": [
+          "Pantai Pasir Bogak"
+        ],
+        "f": "Pantai utama di Pulau Pangkor, Perak."
+      },
+      {
+        "n": "Teluk Nipah",
+        "t": 60,
+        "a": [
+          "Pantai Teluk Nipah"
+        ],
+        "f": "Pantai di sebelah barat Pulau Pangkor, Perak."
+      },
+      {
+        "n": "Batu Buruk",
+        "t": 60,
+        "a": [
+          "Pantai Batu Buruk",
+          "Batu Burok"
+        ],
+        "f": "Pantai di tengah bandar Kuala Terengganu."
+      },
+      {
+        "n": "Teluk Kemang",
+        "t": 60,
+        "a": [
+          "Pantai Teluk Kemang"
+        ],
+        "f": "Antara pantai paling popular di Port Dickson, Negeri Sembilan."
+      },
+      {
+        "n": "Pantai Tengah",
+        "t": 60,
+        "a": [
+          "Tengah"
+        ],
+        "f": "Pantai di Langkawi bersebelahan Pantai Cenang, tetapi lebih tenang."
+      },
+      {
+        "n": "Pantai Kok",
+        "t": 60,
+        "a": [
+          "Kok"
+        ],
+        "f": "Pantai di barat Langkawi, berhampiran Gunung Machinchang."
+      },
+      {
+        "n": "Pantai Pasir Hitam",
+        "t": 60,
+        "a": [
+          "Pasir Hitam",
+          "Black Sand Beach"
+        ],
+        "f": "Pantai di utara Langkawi yang pasirnya berwarna hitam."
+      },
+      {
+        "n": "Pantai Balok",
+        "t": 60,
+        "a": [
+          "Balok"
+        ],
+        "f": "Pantai di utara Kuantan, Pahang."
+      },
+      {
+        "n": "Pantai Penarik",
+        "t": 60,
+        "a": [
+          "Penarik"
+        ],
+        "f": "Pantai panjang di Setiu, Terengganu."
+      },
+      {
+        "n": "Pantai Kemasik",
+        "t": 60,
+        "a": [
+          "Kemasik"
+        ],
+        "f": "Pantai di Kemaman, Terengganu, dengan batu-batu besar di gigi air."
+      },
+      {
+        "n": "Pantai Similajau",
+        "t": 60,
+        "a": [
+          "Similajau"
+        ],
+        "f": "Pantai di Taman Negara Similajau, Bintulu, Sarawak."
+      },
+      {
+        "n": "Tanjung Lobang",
+        "t": 60,
+        "a": [
+          "Pantai Tanjung Lobang"
+        ],
+        "f": "Pantai di Miri, Sarawak."
+      },
+      {
+        "n": "Pantai Minyak Beku",
+        "t": 60,
+        "a": [
+          "Minyak Beku",
+          "Minyak Bekuk"
+        ],
+        "f": "Pantai di Batu Pahat, Johor."
+      },
+      {
+        "n": "Pantai Pasir Tengkorak",
         "t": 85,
         "a": [
-          "Puding buih susu"
+          "Pasir Tengkorak",
+          "Pasir Tengkerak"
         ],
-        "f": "Puding lembut dengan lapisan buih putih telur yang ringan di atas kastard."
-      },
-      {
-        "n": "Leng chee kang",
-        "t": 60,
-        "a": [
-          "Laici kang",
-          "Lengchikang"
-        ],
-        "f": "Sup manis sejuk dengan laici, longan, kembang semangkuk dan biji teratai."
-      },
-      {
-        "n": "Tau fu fah",
-        "t": 60,
-        "a": [
-          "Tauhu fa",
-          "Taufufa",
-          "Tau foo fah",
-          "Taufu fah",
-          "Tau huay"
-        ],
-        "f": "Tauhu sutera yang sangat lembut, dimakan dengan sirap gula."
-      },
-      {
-        "n": "Bubur kacang merah",
-        "t": 85,
-        "a": [
-          "Red bean soup",
-          "Tong sui kacang merah"
-        ],
-        "f": "Sup kacang merah manis, dimakan panas atau sejuk."
-      },
-      {
-        "n": "Muah chee",
-        "t": 85,
-        "a": [
-          "Muachee",
-          "Mua chee"
-        ],
-        "f": "Kepingan pulut lembut digaul kacang tanah tumbuk dan gula."
-      },
-      {
-        "n": "Aiskrim Malaysia",
-        "t": 30,
-        "a": [
-          "Ais krim Malaysia",
-          "Aiskrim malaysia",
-          "Ice cream malaysia",
-          "Ais malaysia"
-        ],
-        "f": "Air manis dibekukan dalam plastik panjang. Dijual dari peti sejuk rumah dengan harga 20 sen hingga RM1."
-      },
-      {
-        "n": "Aiskrim potong",
-        "t": 30,
-        "a": [
-          "Ais krim potong",
-          "Ais potong"
-        ],
-        "f": "Aiskrim kotak dipotong dan dicucuk batang kayu. Perisa kacang merah dan jagung paling klasik."
-      },
-      {
-        "n": "Ais kepal",
-        "t": 60,
-        "a": [
-          "Ais kepal Milo"
-        ],
-        "f": "Ais serut dikepal jadi bola dan disiram Milo atau sirap."
-      },
-      {
-        "n": "Onde-onde",
-        "t": 30,
-        "a": [
-          "Buah melaka",
-          "Ondeh ondeh"
-        ],
-        "f": "Bebola pulut berinti gula melaka yang meletus dalam mulut, disalut kelapa parut."
-      },
-      {
-        "n": "Kuih lapis",
-        "t": 60,
-        "a": [
-          "Lapis"
-        ],
-        "f": "Kuih kukus berlapis-lapis warna yang dikopek satu demi satu."
-      },
-      {
-        "n": "Tapai",
-        "t": 60,
-        "a": [
-          "Tapai pulut",
-          "Tapai ubi"
-        ],
-        "f": "Pulut atau ubi yang diperam dengan ragi sampai manis dan sedikit masam."
-      },
-      {
-        "n": "Dodol",
-        "t": 60,
-        "a": [],
-        "f": "Manisan pekat daripada santan, tepung pulut dan gula melaka yang dikacau berjam-jam."
-      },
-      {
-        "n": "Halwa maskat",
-        "t": 85,
-        "a": [
-          "Halua maskat"
-        ],
-        "f": "Manisan kenyal berminyak sapi, dibawa pedagang dari Muscat, Oman."
-      },
-      {
-        "n": "Jeli kelapa",
-        "t": 60,
-        "a": [
-          "Agar-agar kelapa",
-          "Puding kelapa"
-        ],
-        "f": "Agar-agar dibuat dengan air dan isi kelapa muda, dihidang dalam tempurung."
-      },
-      {
-        "n": "Air mata kucing",
-        "t": 85,
-        "a": [],
-        "f": "Minuman manis daripada longan kering, buah monk dan kundur. Terkenal di Petaling Street."
-      },
-      {
-        "n": "Kek pisang",
-        "t": 85,
-        "a": [
-          "Banana cake"
-        ],
-        "f": "Kek mentega dengan pisang lenyek, wajib kedai kek kampung."
+        "f": "Pantai tersembunyi di utara Langkawi."
       }
-    ]
-  },
-  "snek": {
-    "remove": [
-      "Kuih",
-      "Roti"
-    ],
-    "add": [
-      {
-        "n": "Kacang putih",
-        "t": 30,
-        "a": [],
-        "f": "Kacang dan kekacang goreng atau rebus dalam kon kertas. Kacang putih Buntong, Ipoh paling terkenal."
-      },
-      {
-        "n": "Kerepek ubi",
-        "t": 30,
-        "a": [
-          "Kerepek ubi kayu",
-          "Kerepek ubi pedas"
-        ],
-        "f": "Hirisan ubi kayu digoreng rangup, kadang-kadang disalut sambal manis pedas."
-      },
-      {
-        "n": "Muruku",
-        "t": 30,
-        "a": [
-          "Murukku",
-          "Muruku pedas"
-        ],
-        "f": "Snek rangup berbentuk lingkaran dari tepung beras dan urad dal. Wajib waktu Deepavali."
-      },
-      {
-        "n": "Karipap",
-        "t": 30,
-        "a": [
-          "Kari pap",
-          "Epok-epok",
-          "Curry puff"
-        ],
-        "f": "Pastri berinti kentang kari, digoreng. Snek petang paling biasa di Malaysia."
-      },
-      {
-        "n": "Popia",
-        "t": 30,
-        "a": [
-          "Popiah",
-          "Popia goreng",
-          "Popia basah"
-        ],
-        "f": "Kulit nipis digulung dengan sengkuang, taugeh dan telur, dimakan basah atau digoreng."
-      },
-      {
-        "n": "Cempedak goreng",
-        "t": 30,
-        "a": [
-          "Goreng cempedak"
-        ],
-        "f": "Ulas cempedak disalut tepung dan digoreng. Antara item gerai goreng pisang."
-      },
-      {
-        "n": "Keledek goreng",
-        "t": 60,
-        "a": [
-          "Ubi keledek goreng",
-          "Goreng keledek"
-        ],
-        "f": "Hirisan keledek bersalut tepung yang digoreng."
-      },
-      {
-        "n": "Sukun goreng",
-        "t": 85,
-        "a": [],
-        "f": "Hirisan buah sukun digoreng, rangup di luar dan lembut di dalam."
-      },
-      {
-        "n": "Otak-otak",
-        "t": 30,
-        "a": [
-          "Otak otak"
-        ],
-        "f": "Isi ikan berempah dibalut daun nipah lalu dibakar. Otak-otak Muar paling terkenal."
-      },
-      {
-        "n": "Rojak buah",
-        "t": 30,
-        "a": [
-          "Rojak"
-        ],
-        "f": "Buah-buahan hiris dengan kuah petis udang yang pekat dan kacang tumbuk."
-      },
-      {
-        "n": "Pisang salai",
-        "t": 85,
-        "a": [],
-        "f": "Pisang yang dikeringkan dengan asap. Snek terkenal dari Perak."
-      },
-      {
-        "n": "Jagung bakar",
-        "t": 60,
-        "a": [
-          "Jagung rebus",
-          "Jagung cawan"
-        ],
-        "f": "Jagung dibakar dan disapu mentega, atau dipipil dalam cawan."
-      },
-      {
-        "n": "Sosej bakar",
-        "t": 30,
-        "a": [
-          "Sosej cucuk",
-          "Sosej goreng",
-          "Sosej"
-        ],
-        "f": "Sosej dicucuk lidi lalu dibakar atau digoreng. Snek wajib depan sekolah dan pasar malam."
-      },
-      {
-        "n": "Mamee Monster",
-        "t": 30,
-        "a": [
-          "Mamee",
-          "Mee Mamee"
-        ],
-        "f": "Mi ringan berperisa yang dimakan terus dari paket. Keluaran Mamee-Double Decker dari Melaka."
-      },
-      {
-        "n": "Twisties",
-        "t": 30,
-        "a": [],
-        "f": "Snek jagung berpintal perisa keju atau ayam. Antara snek paket paling dikenali."
-      },
-      {
-        "n": "Super Ring",
-        "t": 30,
-        "a": [
-          "Superring"
-        ],
-        "f": "Snek cincin rangup bersalut serbuk keju, keluaran Oriental Food Industries."
-      },
-      {
-        "n": "Mister Potato",
-        "t": 30,
-        "a": [
-          "Mr Potato"
-        ],
-        "f": "Kerepek kentang dalam tin bulat, jenama Malaysia di bawah Mamee."
-      },
-      {
-        "n": "Choki-choki",
-        "t": 60,
-        "a": [
-          "Choki choki"
-        ],
-        "f": "Coklat lembut dalam tiub panjang yang dihisap. Snek kegemaran budak sekolah."
-      },
-      {
-        "n": "Oat Krunch",
-        "t": 60,
-        "a": [
-          "Oat crunch",
-          "Munchy's"
-        ],
-        "f": "Biskut oat keluaran Munchy's, syarikat biskut dari Batu Pahat."
-      },
-      {
-        "n": "Asam boi",
-        "t": 60,
-        "a": [
-          "Asam boy",
-          "Buah asam boi",
-          "Sour plum"
-        ],
-        "f": "Buah plum kering yang masin, masam dan manis."
-      },
-      {
-        "n": "Jeruk",
-        "t": 60,
-        "a": [
-          "Jeruk mangga",
-          "Jeruk buah",
-          "Jeruk pala"
-        ],
-        "f": "Buah dijeruk dengan gula, garam dan cuka. Jeruk Pulau Pinang paling terkenal."
-      },
-      {
-        "n": "Pisang goreng cheese",
-        "t": 60,
-        "a": [
-          "Goreng pisang cheese",
-          "Pisang cheese"
-        ],
-        "f": "Pisang goreng disiram keju parut dan susu pekat. Trend gerai sejak 2010-an."
-      },
-      {
-        "n": "Kerepek tempe",
-        "t": 85,
-        "a": [],
-        "f": "Hirisan tempe nipis digoreng rangup. Snek orang Jawa di Johor."
-      },
-      {
-        "n": "Cucur udang",
-        "t": 30,
-        "a": [
-          "Cucur"
-        ],
-        "f": "Cucur tepung dengan udang, taugeh dan daun kucai. Dicicah sos cili."
-      },
-      {
-        "n": "Tauhu bakar",
-        "t": 60,
-        "a": [
-          "Tauhu sumbat"
-        ],
-        "f": "Tauhu goreng diisi sayur dan dimakan dengan kuah kacang pedas."
-      }
-    ],
-    "edit": {
-      "Fish cracker": {
-        "a": [
-          "Keropok",
-          "Keropok goreng"
-        ]
-      },
-      "Peyek": {
-        "a": [
-          "Peyek kacang"
-        ]
-      }
-    }
-  },
-  "manual-kenduri": {
-    "add": [
-      {
-        "n": "Kurma ayam",
-        "t": 30,
-        "a": [
-          "Ayam kurma",
-          "Kurma"
-        ],
-        "f": "Ayam dalam kuah kurma berempah lembut dan bersantan atau susu."
-      },
-      {
-        "n": "Kurma daging",
-        "t": 60,
-        "a": [
-          "Daging kurma"
-        ],
-        "f": "Daging dalam kuah kurma yang lembut rempahnya, selalu bersama nasi minyak."
-      },
-      {
-        "n": "Gulai kambing",
-        "t": 60,
-        "a": [
-          "Kambing gulai",
-          "Kari kambing"
-        ],
-        "f": "Daging kambing dimasak gulai pekat dengan rempah kari."
-      },
-      {
-        "n": "Kambing golek",
-        "t": 60,
-        "a": [
-          "Kambing panggang",
-          "Kambing bakar"
-        ],
-        "f": "Kambing sekor dipanggang perlahan atas bara. Tarikan kenduri besar."
-      },
-      {
-        "n": "Ayam masak kicap",
-        "t": 30,
-        "a": [
-          "Ayam kicap"
-        ],
-        "f": "Ayam dimasak dengan kicap manis, bawang dan cili kering."
-      },
-      {
-        "n": "Pajeri terung",
-        "t": 60,
-        "a": [
-          "Terung pajeri"
-        ],
-        "f": "Terung goreng dimasak dalam kuah kari manis. Teman nasi minyak."
-      },
-      {
-        "n": "Jelatah",
-        "t": 60,
-        "a": [
-          "Acar mentah"
-        ],
-        "f": "Hirisan timun, bawang dan cili mentah dengan cuka. Dimakan bersama beriani."
-      },
-      {
-        "n": "Papadom",
-        "t": 60,
-        "a": [
-          "Papadam",
-          "Pappadom"
-        ],
-        "f": "Kepingan kacang dal yang mengembang rangup bila digoreng."
-      },
-      {
-        "n": "Telur pindang",
-        "t": 85,
-        "a": [],
-        "f": "Telur rebus direndam dan direbus lama dengan daun jambu dan rempah. Wajib kenduri Johor dan Jawa."
-      },
-      {
-        "n": "Bihun goreng",
-        "t": 30,
-        "a": [
-          "Mihun goreng",
-          "Meehoon goreng"
-        ],
-        "f": "Bihun goreng ringkas yang selalu ada untuk sarapan kenduri dan majlis."
-      },
-      {
-        "n": "Mee goreng",
-        "t": 60,
-        "a": [
-          "Mi goreng"
-        ]
-      },
-      {
-        "n": "Roti jala",
-        "t": 60,
-        "a": [],
-        "f": "Adunan tepung dituang berpintal seperti jala nelayan, dimakan dengan kari ayam."
-      },
-      {
-        "n": "Sate",
-        "t": 60,
-        "a": [
-          "Satay",
-          "Sate ayam",
-          "Sate daging"
-        ],
-        "f": "Daging bakar bercucuk dengan kuah kacang. Kenduri besar kadang upah tukang sate."
-      },
-      {
-        "n": "Asam pedas",
-        "t": 60,
-        "a": [
-          "Ikan asam pedas",
-          "Asam pedas ikan"
-        ],
-        "f": "Ikan dalam kuah asam jawa dan cili. Lauk kenduri biasa di Melaka dan Johor."
-      },
-      {
-        "n": "Masak lemak cili api",
-        "t": 60,
-        "a": [
-          "Lemak cili api",
-          "Gulai lemak cili api",
-          "Daging salai masak lemak"
-        ],
-        "f": "Kuah santan kuning pedas cili padi, lauk wajib kenduri Negeri Sembilan."
-      },
-      {
-        "n": "Kerutuk daging",
-        "t": 85,
-        "a": [
-          "Daging kerutuk",
-          "Kerutuk"
-        ],
-        "f": "Gulai daging pekat dengan kelapa sangrai. Hidangan kenduri Kelantan."
-      },
-      {
-        "n": "Nasi putih",
-        "t": 30,
-        "a": []
-      },
-      {
-        "n": "Nasi arab",
-        "t": 60,
-        "a": [
-          "Nasi mandy",
-          "Nasi kabsah"
-        ],
-        "f": "Pilihan katering kenduri yang semakin popular sejak 2010-an."
-      },
-      {
-        "n": "Tembikai",
-        "t": 30,
-        "a": [
-          "Buah tembikai",
-          "Semangka"
-        ],
-        "f": "Hirisan tembikai sejuk, pencuci mulut paling murah untuk ratusan tetamu."
-      },
-      {
-        "n": "Bubur pulut hitam",
-        "t": 60,
-        "a": [
-          "Pulut hitam"
-        ]
-      },
-      {
-        "n": "Puding jagung",
-        "t": 85,
-        "a": []
-      },
-      {
-        "n": "Puding karamel",
-        "t": 60,
-        "a": [
-          "Kastard karamel",
-          "Caramel pudding"
-        ]
-      },
-      {
-        "n": "Sambal belacan",
-        "t": 60,
-        "a": [
-          "Belacan"
-        ]
-      },
-      {
-        "n": "Ikan masin",
-        "t": 85,
-        "a": []
-      },
-      {
-        "n": "Air oren",
-        "t": 60,
-        "a": [
-          "Air sunquick",
-          "Sunquick",
-          "Jus oren"
-        ],
-        "f": "Air oren pekat dibancuh dalam tong besar dengan ais."
-      },
-      {
-        "n": "Kopi",
-        "t": 85,
-        "a": [
-          "Air kopi",
-          "Kopi O"
-        ]
-      },
-      {
-        "n": "Teh",
-        "t": 60,
-        "a": [
-          "Air teh",
-          "Teh O"
-        ]
-      },
-      {
-        "n": "Daging masak kicap",
-        "t": 60,
-        "a": [
-          "Daging kicap"
-        ]
-      },
-      {
-        "n": "Ayam masak lemak",
-        "t": 85,
-        "a": []
-      },
-      {
-        "n": "Kek coklat",
-        "t": 85,
-        "a": []
-      },
-      {
-        "n": "Cendol",
-        "t": 60,
-        "a": [],
-        "f": "Kenduri moden kadang ada gerai cendol percuma untuk tetamu."
-      }
-    ]
-  },
-  "manual-mamak": {
-    "add": [
-      {
-        "n": "Roti cheese",
-        "t": 30,
-        "a": [
-          "Roti keju",
-          "Roti cheese telur"
-        ],
-        "f": "Roti canai dengan keju cair. Ramai order dengan kari campur."
-      },
-      {
-        "n": "Roti bawang",
-        "t": 30,
-        "a": [
-          "Roti telur bawang"
-        ],
-        "f": "Roti canai dengan bawang besar hiris di dalamnya."
-      },
-      {
-        "n": "Roti tampal",
-        "t": 60,
-        "a": [
-          "Roti telur tampal"
-        ],
-        "f": "Telur ditampal di luar roti, bukan dibungkus di dalam."
-      },
-      {
-        "n": "Roti sarang burung",
-        "t": 85,
-        "a": [
-          "Roti sarang"
-        ],
-        "f": "Roti canai dengan telur mata diletak di tengah-tengah, seperti telur dalam sarang."
-      },
-      {
-        "n": "Roti banjir",
-        "t": 30,
-        "a": [
-          "Roti canai banjir"
-        ],
-        "f": "Roti canai yang disiram kuah dal dan kari sampai tenggelam."
-      },
-      {
-        "n": "Tosai masala",
-        "t": 60,
-        "a": [
-          "Thosai masala",
-          "Masala dosa",
-          "Tosai kentang"
-        ],
-        "f": "Tosai berinti kentang masala."
-      },
-      {
-        "n": "Tosai telur",
-        "t": 60,
-        "a": [
-          "Thosai telur"
-        ],
-        "f": "Tosai dengan telur dipecah atas kulitnya ketika dimasak."
-      },
-      {
-        "n": "Nasi goreng",
-        "t": 30,
-        "a": [
-          "Nasi goreng ayam",
-          "Nasi goreng mamak"
-        ],
-        "f": "Nasi goreng pedas manis cara mamak, digoreng atas tawa besar."
-      },
-      {
-        "n": "Nasi goreng pattaya",
-        "t": 60,
-        "a": [
-          "Pattaya"
-        ],
-        "f": "Nasi goreng dibungkus telur dadar nipis."
-      },
-      {
-        "n": "Bihun goreng",
-        "t": 30,
-        "a": [
-          "Mihun goreng",
-          "Meehoon goreng",
-          "Bihun goreng mamak"
-        ],
-        "f": "Bihun goreng dengan sos cili, kentang dan sayur."
-      },
-      {
-        "n": "Kuey teow goreng",
-        "t": 60,
-        "a": [
-          "Kuey teow goreng mamak",
-          "Kueh teow goreng"
-        ],
-        "f": "Kuey teow goreng cara mamak dengan sos cili pekat."
-      },
-      {
-        "n": "Mee rebus",
-        "t": 60,
-        "a": [
-          "Mi rebus"
-        ],
-        "f": "Mi kuning dalam kuah keledek yang pekat dan manis."
-      },
-      {
-        "n": "Pasembur",
-        "t": 60,
-        "a": [
-          "Rojak mamak",
-          "Mamak rojak"
-        ],
-        "f": "Cucur, tauhu, sotong dan timun disiram kuah kacang manis pedas."
-      },
-      {
-        "n": "Ayam goreng",
-        "t": 30,
-        "a": [
-          "Ayam goreng mamak",
-          "Ayam goreng berempah"
-        ],
-        "f": "Ayam goreng merah berempah yang sentiasa ada di dulang nasi kandar."
-      },
-      {
-        "n": "Telur separuh masak",
-        "t": 30,
-        "a": [
-          "Half boiled egg",
-          "Telur setengah masak",
-          "Telur rebus separuh masak"
-        ],
-        "f": "Dua biji telur separuh masak dengan kicap dan lada sulah."
-      },
-      {
-        "n": "Kari kepala ikan",
-        "t": 85,
-        "a": [
-          "Kepala ikan",
-          "Fish head curry"
-        ],
-        "f": "Kepala ikan merah besar dimasak dalam kari pekat dengan bendi dan terung."
-      },
-      {
-        "n": "Kari ayam",
-        "t": 60,
-        "a": [
-          "Ayam kari"
-        ]
-      },
-      {
-        "n": "Dhal",
-        "t": 85,
-        "a": [
-          "Kuah dal",
-          "Dal"
-        ],
-        "f": "Kuah kacang dal kuning, teman setia roti canai."
-      },
-      {
-        "n": "Sup ekor",
-        "t": 60,
-        "a": [
-          "Sup buntut"
-        ]
-      },
-      {
-        "n": "Sup ayam",
-        "t": 60,
-        "a": []
-      },
-      {
-        "n": "Teh O",
-        "t": 30,
-        "a": [
-          "Teh O panas",
-          "Teh o ais"
-        ],
-        "f": "Teh tanpa susu, dengan gula."
-      },
-      {
-        "n": "Teh",
-        "t": 30,
-        "a": [
-          "Teh susu",
-          "Teh ais"
-        ]
-      },
-      {
-        "n": "Teh C",
-        "t": 60,
-        "a": [
-          "Teh C special",
-          "Teh si"
-        ],
-        "f": "Teh dengan susu cair, bukan susu pekat manis."
-      },
-      {
-        "n": "Milo godzilla",
-        "t": 85,
-        "a": [
-          "Milo Godzila"
-        ],
-        "f": "Milo dinosaur yang ditambah aiskrim di atasnya."
-      },
-      {
-        "n": "Sirap",
-        "t": 30,
-        "a": [
-          "Sirap ais",
-          "Air sirap"
-        ]
-      },
-      {
-        "n": "Sirap limau",
-        "t": 60,
-        "a": [
-          "Sirap limau ais"
-        ]
-      },
-      {
-        "n": "Limau",
-        "t": 30,
-        "a": [
-          "Air limau",
-          "Limau ais",
-          "Limau suam",
-          "Laimau"
-        ]
-      },
-      {
-        "n": "Barli",
-        "t": 60,
-        "a": [
-          "Barli ais",
-          "Air barli",
-          "Barley"
-        ]
-      },
-      {
-        "n": "Air kosong",
-        "t": 60,
-        "a": [
-          "Air suam",
-          "Ais kosong"
-        ],
-        "f": "Order paling murah: kadang percuma, kadang 50 sen."
-      },
-      {
-        "n": "Roti bakar",
-        "t": 60,
-        "a": [
-          "Roti bakar kaya"
-        ]
-      }
-    ]
-  },
-  "seram": {
-    "remove": [
-      "Geng: Pengembaraan Bermula",
-      "Pakalppooram"
     ]
   },
   "pelawak": {
     "remove": [
       "Hishamuddin Rais"
     ]
+  },
+  "penyanyi": {
+    "edit": {
+      "Mona Fandey": {
+        "t": 85
+      }
+    }
   },
   "pulau": {
     "remove": [
@@ -4261,439 +4411,6 @@
       "Pertikaian Pulau Ligitan dan Sipadan",
       "Taman Laut Pulau Penyu",
       "Tiga Island National Park"
-    ]
-  },
-  "uni": {
-    "remove": [
-      "Crescendo International College",
-      "Johns Hopkins University in Malaysia",
-      "KTG Education Group",
-      "Perdana University-Royal College of Surgeons in Ireland School of Medicine",
-      "Sentral College Penang",
-      "UCSI University, Sarawak Campus"
-    ],
-    "edit": {
-      "Universiti Putra Malaysia": {
-        "a": [
-          "UPM"
-        ]
-      },
-      "Universiti Sains Malaysia": {
-        "a": [
-          "USM"
-        ]
-      },
-      "Universiti Teknologi Malaysia": {
-        "a": [
-          "UTM"
-        ]
-      },
-      "Universiti Malaya": {
-        "a": [
-          "UM"
-        ]
-      },
-      "Universiti Utara Malaysia": {
-        "a": [
-          "UUM"
-        ]
-      },
-      "Universiti Islam Antarabangsa Malaysia": {
-        "a": [
-          "UIAM",
-          "IIUM",
-          "UIA"
-        ]
-      },
-      "Universiti Malaysia Sabah": {
-        "a": [
-          "UMS"
-        ]
-      },
-      "Universiti Teknologi Petronas": {
-        "a": [
-          "UTP"
-        ]
-      },
-      "Universiti Multimedia": {
-        "a": [
-          "MMU"
-        ]
-      },
-      "Monash University Malaysia": {
-        "a": [
-          "Monash",
-          "Universiti Monash"
-        ]
-      },
-      "Asia Pacific University of Technology & Innovation": {
-        "a": [
-          "APU"
-        ]
-      },
-      "Universiti Kuala Lumpur": {
-        "a": [
-          "UniKL"
-        ]
-      },
-      "Universiti Pendidikan Sultan Idris": {
-        "a": [
-          "UPSI"
-        ]
-      },
-      "Universiti Malaysia Terengganu": {
-        "a": [
-          "UMT"
-        ]
-      },
-      "Universiti Malaysia Pahang Al-Sultan Abdullah": {
-        "a": [
-          "UMP",
-          "UMPSA"
-        ]
-      },
-      "Universiti Sains Islam Malaysia": {
-        "a": [
-          "USIM"
-        ]
-      },
-      "Universiti Malaysia Kelantan": {
-        "a": [
-          "UMK"
-        ]
-      }
-    },
-    "add": [
-      {
-        "n": "Universiti Kebangsaan Malaysia",
-        "t": 30,
-        "a": [
-          "UKM",
-          "National University of Malaysia"
-        ],
-        "f": "Universiti awam yang ditubuhkan pada 1970. Kampus utamanya di Bangi, Selangor."
-      }
-    ]
-  },
-  "airport": {
-    "remove": [
-      "KKIA@Kimanis"
-    ],
-    "edit": {
-      "Lapangan Terbang Mulu, WBMU": {
-        "n": "Lapangan Terbang Mulu"
-      },
-      "Lapangan Terbang Antarabangsa Kota Kinabalu": {
-        "a": [
-          "KKIA"
-        ]
-      }
-    }
-  },
-  "stesen": {
-    "remove": [
-      "Stesen ERL KLIA T1",
-      "Stesen ERL KLIA T2",
-      "Stesen Kepong Sentral",
-      "Stesen Komuter Bank Negara",
-      "Stesen Komuter Jalan Kastam",
-      "Stesen Komuter Jalan Templer",
-      "Stesen Komuter Kampung Dato Harun",
-      "Stesen Komuter Kampung Raja Uda",
-      "Stesen Komuter Klang",
-      "Stesen Komuter Kuala Kubu Bharu",
-      "Stesen Komuter Mid Valley",
-      "Stesen Komuter Padang Jawa",
-      "Stesen Komuter Serendah",
-      "Stesen Komuter Seri Setia",
-      "Stesen Komuter Teluk Gadong",
-      "Stesen Setia Jaya",
-      "Stesen kereta api Bandar Malaysia",
-      "Stesen kereta api Batang Kali",
-      "Stesen kereta api Kuala Lumpur",
-      "Stesen kereta api Rawang"
-    ],
-    "add": [
-      {
-        "n": "Stesen KLCC",
-        "t": 60,
-        "a": [
-          "KLCC",
-          "LRT KLCC"
-        ]
-      },
-      {
-        "n": "Stesen Masjid Jamek",
-        "t": 60,
-        "a": [
-          "Masjid Jamek",
-          "LRT Masjid Jamek"
-        ]
-      },
-      {
-        "n": "Stesen Pasar Seni",
-        "t": 60,
-        "a": [
-          "Pasar Seni",
-          "LRT Pasar Seni"
-        ]
-      },
-      {
-        "n": "Stesen Ampang Park",
-        "t": 60,
-        "a": [
-          "Ampang Park",
-          "LRT Ampang Park"
-        ]
-      },
-      {
-        "n": "Stesen Gombak",
-        "t": 60,
-        "a": [
-          "Gombak",
-          "LRT Gombak"
-        ]
-      },
-      {
-        "n": "Stesen Plaza Rakyat",
-        "t": 60,
-        "a": [
-          "Plaza Rakyat",
-          "LRT Plaza Rakyat"
-        ]
-      },
-      {
-        "n": "Stesen Bangsar",
-        "t": 60,
-        "a": [
-          "Bangsar",
-          "LRT Bangsar"
-        ]
-      },
-      {
-        "n": "Stesen Universiti",
-        "t": 60,
-        "a": [
-          "Universiti",
-          "LRT Universiti"
-        ]
-      },
-      {
-        "n": "Stesen Kerinchi",
-        "t": 60,
-        "a": [
-          "Kerinchi",
-          "LRT Kerinchi"
-        ]
-      },
-      {
-        "n": "Stesen Abdullah Hukum",
-        "t": 60,
-        "a": [
-          "Abdullah Hukum",
-          "LRT Abdullah Hukum"
-        ]
-      },
-      {
-        "n": "Stesen Taman Bahagia",
-        "t": 60,
-        "a": [
-          "Taman Bahagia",
-          "LRT Taman Bahagia"
-        ]
-      },
-      {
-        "n": "Stesen Taman Paramount",
-        "t": 60,
-        "a": [
-          "Taman Paramount",
-          "LRT Taman Paramount"
-        ]
-      },
-      {
-        "n": "Stesen Asia Jaya",
-        "t": 60,
-        "a": [
-          "Asia Jaya",
-          "LRT Asia Jaya"
-        ]
-      },
-      {
-        "n": "Stesen Taman Jaya",
-        "t": 60,
-        "a": [
-          "Taman Jaya",
-          "LRT Taman Jaya"
-        ]
-      },
-      {
-        "n": "Stesen Dang Wangi",
-        "t": 60,
-        "a": [
-          "Dang Wangi",
-          "LRT Dang Wangi"
-        ]
-      },
-      {
-        "n": "Stesen Kampung Baru",
-        "t": 60,
-        "a": [
-          "Kampung Baru",
-          "LRT Kampung Baru"
-        ]
-      },
-      {
-        "n": "Stesen Damai",
-        "t": 60,
-        "a": [
-          "Damai",
-          "LRT Damai"
-        ]
-      },
-      {
-        "n": "Stesen Dato' Keramat",
-        "t": 60,
-        "a": [
-          "Dato' Keramat",
-          "LRT Dato' Keramat"
-        ]
-      },
-      {
-        "n": "Stesen Jelatek",
-        "t": 60,
-        "a": [
-          "Jelatek",
-          "LRT Jelatek"
-        ]
-      },
-      {
-        "n": "Stesen Setiawangsa",
-        "t": 60,
-        "a": [
-          "Setiawangsa",
-          "LRT Setiawangsa"
-        ]
-      },
-      {
-        "n": "Stesen Sri Rampai",
-        "t": 60,
-        "a": [
-          "Sri Rampai",
-          "LRT Sri Rampai"
-        ]
-      },
-      {
-        "n": "Stesen Wangsa Maju",
-        "t": 60,
-        "a": [
-          "Wangsa Maju",
-          "LRT Wangsa Maju"
-        ]
-      },
-      {
-        "n": "Stesen Taman Melati",
-        "t": 60,
-        "a": [
-          "Taman Melati",
-          "LRT Taman Melati"
-        ]
-      },
-      {
-        "n": "Stesen Lembah Subang",
-        "t": 60,
-        "a": [
-          "Lembah Subang",
-          "LRT Lembah Subang"
-        ]
-      },
-      {
-        "n": "Stesen Ara Damansara",
-        "t": 60,
-        "a": [
-          "Ara Damansara",
-          "LRT Ara Damansara"
-        ]
-      },
-      {
-        "n": "Stesen Glenmarie",
-        "t": 60,
-        "a": [
-          "Glenmarie",
-          "LRT Glenmarie"
-        ]
-      },
-      {
-        "n": "Stesen SS18",
-        "t": 60,
-        "a": [
-          "SS18",
-          "LRT SS18"
-        ]
-      },
-      {
-        "n": "Stesen SS15",
-        "t": 60,
-        "a": [
-          "SS15",
-          "LRT SS15"
-        ]
-      },
-      {
-        "n": "Stesen Sentul Timur",
-        "t": 60,
-        "a": [
-          "Sentul Timur",
-          "LRT Sentul Timur"
-        ]
-      },
-      {
-        "n": "Stesen Sentul",
-        "t": 60,
-        "a": [
-          "Sentul",
-          "LRT Sentul"
-        ]
-      },
-      {
-        "n": "Stesen PWTC",
-        "t": 60,
-        "a": [
-          "PWTC",
-          "LRT PWTC"
-        ]
-      },
-      {
-        "n": "Stesen Sultan Ismail",
-        "t": 60,
-        "a": [
-          "Sultan Ismail",
-          "LRT Sultan Ismail"
-        ]
-      },
-      {
-        "n": "Stesen Bandaraya",
-        "t": 60,
-        "a": [
-          "Bandaraya",
-          "LRT Bandaraya"
-        ]
-      },
-      {
-        "n": "Stesen Kelana Jaya",
-        "t": 60,
-        "a": [
-          "Kelana Jaya",
-          "LRT Kelana Jaya"
-        ]
-      },
-      {
-        "n": "Stesen Wawasan",
-        "t": 60,
-        "a": [
-          "Wawasan",
-          "LRT Wawasan"
-        ]
-      }
     ]
   },
   "realiti": {
@@ -4823,704 +4540,6 @@
         ]
       }
     }
-  },
-  "manual-kuihraya": {
-    "add": [
-      {
-        "n": "Biskut Nestum",
-        "t": 30,
-        "a": [
-          "Nestum"
-        ],
-        "f": "Biskut rangup bersalut bijirin Nestum. Antara biskut raya paling laku sejak 2010-an."
-      },
-      {
-        "n": "Biskut Milo",
-        "t": 60,
-        "a": [
-          "Milo"
-        ],
-        "f": "Biskut coklat berperisa Milo, selalu ditabur serbuk Milo di atasnya."
-      },
-      {
-        "n": "Biskut red velvet",
-        "t": 60,
-        "a": [
-          "Red velvet"
-        ],
-        "f": "Biskut merah berperisa koko dengan inti atau tompok krim keju."
-      },
-      {
-        "n": "Biskut Florentine",
-        "t": 60,
-        "a": [
-          "Florentine"
-        ],
-        "f": "Kepingan nipis badam dan kacang bercaramel yang rangup."
-      },
-      {
-        "n": "Biskut coklat rice",
-        "t": 60,
-        "a": [
-          "Chocolate rice",
-          "Biskut coklat rice"
-        ],
-        "f": "Biskut mentega bersalut meses coklat."
-      },
-      {
-        "n": "Biskut bunga cengkih",
-        "t": 85,
-        "a": [
-          "Bunga cengkih"
-        ],
-        "f": "Biskut kecil berbentuk bunga dengan sebiji cengkih di tengahnya."
-      },
-      {
-        "n": "Biskut lidah kucing",
-        "t": 60,
-        "a": [
-          "Lidah kucing"
-        ],
-        "f": "Biskut nipis panjang yang rangup, bentuknya macam lidah kucing."
-      },
-      {
-        "n": "Biskut cheese",
-        "t": 60,
-        "a": [
-          "Biskut keju",
-          "Cheese"
-        ],
-        "f": "Biskut rangup berperisa keju cheddar."
-      },
-      {
-        "n": "Kek buah",
-        "t": 60,
-        "a": [
-          "Fruit cake"
-        ],
-        "f": "Kek padat penuh buah kering dan kacang, tahan lama untuk musim raya."
-      },
-      {
-        "n": "Kek batik",
-        "t": 30,
-        "a": [
-          "Batik"
-        ],
-        "f": "Biskut Marie dilapis coklat tanpa dibakar. Wajib ada di meja raya."
-      },
-      {
-        "n": "Kek gula hangus",
-        "t": 60,
-        "a": [
-          "Kek sarang semut",
-          "Sarang semut"
-        ],
-        "f": "Kek karamel yang penuh lubang di dalam seperti sarang semut."
-      },
-      {
-        "n": "Kek lapis legit",
-        "t": 60,
-        "a": [
-          "Lapis legit"
-        ],
-        "f": "Kek berlapis-lapis yang dibakar satu lapis demi satu lapis, kaya dengan telur dan mentega."
-      },
-      {
-        "n": "Wajik",
-        "t": 60,
-        "a": [],
-        "f": "Pulut dimasak dengan gula melaka dan santan sampai pekat dan berkilat."
-      },
-      {
-        "n": "Kuih koya",
-        "t": 85,
-        "a": [
-          "Koya"
-        ],
-        "f": "Kuih kering daripada tepung kacang hijau dan gula yang ditekan dalam acuan. Popular di Pantai Timur."
-      },
-      {
-        "n": "Rengginang",
-        "t": 60,
-        "a": [],
-        "f": "Pulut dikeringkan berbentuk bulat lalu digoreng sampai mengembang. Biasa di rumah orang Jawa."
-      },
-      {
-        "n": "Murukku",
-        "t": 60,
-        "a": [
-          "Muruku",
-          "Kuih muruku"
-        ],
-        "f": "Snek rangup berpintal dari tepung beras, kini biasa juga di meja raya."
-      }
-    ]
-  },
-  "mall-kuala-lumpur": {
-    "add": [
-      {
-        "n": "Nu Sentral",
-        "t": 30,
-        "a": [
-          "NU Sentral"
-        ],
-        "f": "Mall yang bersambung terus dengan stesen KL Sentral."
-      },
-      {
-        "n": "MyTown",
-        "t": 30,
-        "a": [
-          "MyTown Shopping Centre"
-        ],
-        "f": "Mall di Cheras bersebelahan IKEA Cheras."
-      },
-      {
-        "n": "Bangsar Shopping Centre",
-        "t": 60,
-        "a": [
-          "BSC"
-        ],
-        "f": "Mall di Bangsar yang terkenal dengan kafe dan restoran."
-      },
-      {
-        "n": "Bangsar Village",
-        "t": 60,
-        "a": [
-          "Bangsar Village I",
-          "Bangsar Village II"
-        ],
-        "f": "Dua bangunan mall di Bangsar yang disambung jejantas."
-      },
-      {
-        "n": "Sogo",
-        "t": 30,
-        "a": [
-          "Sogo KL",
-          "Sogo Kuala Lumpur"
-        ],
-        "f": "Gedung beli-belah di Jalan Tuanku Abdul Rahman, popular untuk membeli baju raya."
-      },
-      {
-        "n": "Pertama Complex",
-        "t": 60,
-        "a": [
-          "Kompleks Pertama"
-        ],
-        "f": "Kompleks lama di Jalan TAR, terkenal dengan kedai kasut, jeans dan barang murah."
-      },
-      {
-        "n": "Campbell Complex",
-        "t": 85,
-        "a": [
-          "Kompleks Campbell"
-        ],
-        "f": "Kompleks beli-belah lama di Jalan Dang Wangi."
-      },
-      {
-        "n": "Maju Junction",
-        "t": 85,
-        "a": [],
-        "f": "Mall di Jalan Sultan Ismail, berhampiran stesen Monorel Medan Tuanku."
-      },
-      {
-        "n": "Semua House",
-        "t": 60,
-        "a": [],
-        "f": "Kompleks di Masjid India, pusat kain, tudung dan barang raya."
-      },
-      {
-        "n": "KL East Mall",
-        "t": 60,
-        "a": [],
-        "f": "Mall di Setiawangsa, Kuala Lumpur."
-      },
-      {
-        "n": "Wangsa Walk Mall",
-        "t": 60,
-        "a": [
-          "Wangsa Walk"
-        ],
-        "f": "Mall di Wangsa Maju."
-      },
-      {
-        "n": "Melawati Mall",
-        "t": 60,
-        "a": [],
-        "f": "Mall di Taman Melawati, Hulu Klang."
-      },
-      {
-        "n": "Avenue K",
-        "t": 60,
-        "a": [],
-        "f": "Mall di Jalan Ampang yang bersambung dengan stesen LRT KLCC."
-      },
-      {
-        "n": "The Intermark",
-        "t": 85,
-        "a": [
-          "Intermark",
-          "Intermark Mall"
-        ],
-        "f": "Mall dan menara pejabat di simpang Jalan Tun Razak dan Jalan Ampang."
-      },
-      {
-        "n": "Publika",
-        "t": 60,
-        "a": [
-          "Publika Shopping Gallery"
-        ],
-        "f": "Mall di Solaris Dutamas, terkenal dengan galeri seni dan acara komuniti."
-      },
-      {
-        "n": "Plaza Damas",
-        "t": 85,
-        "a": [],
-        "f": "Kompleks kedai dan pejabat di Sri Hartamas."
-      },
-      {
-        "n": "163 Retail Park",
-        "t": 85,
-        "a": [
-          "163 Mall"
-        ],
-        "f": "Mall di Mont Kiara."
-      },
-      {
-        "n": "The Waterfront ParkCity",
-        "t": 85,
-        "a": [
-          "Waterfront ParkCity",
-          "Waterfront Desa ParkCity"
-        ],
-        "f": "Kompleks kedai tepi tasik di Desa ParkCity."
-      },
-      {
-        "n": "AEON Taman Maluri",
-        "t": 60,
-        "a": [
-          "AEON Maluri",
-          "Jusco Maluri"
-        ],
-        "f": "Mall AEON di Cheras, bersebelahan stesen MRT Maluri."
-      },
-      {
-        "n": "Endah Parade",
-        "t": 85,
-        "a": [],
-        "f": "Mall di Sri Petaling."
-      },
-      {
-        "n": "Leisure Mall",
-        "t": 85,
-        "a": [],
-        "f": "Mall di Cheras, berhampiran Taman Connaught."
-      },
-      {
-        "n": "EkoCheras Mall",
-        "t": 60,
-        "a": [
-          "EkoCheras"
-        ],
-        "f": "Mall di Cheras yang bersambung dengan stesen MRT Taman Mutiara."
-      },
-      {
-        "n": "Cheras Sentral",
-        "t": 85,
-        "a": [
-          "Cheras Sentral Mall"
-        ],
-        "f": "Mall di Cheras, Kuala Lumpur."
-      },
-      {
-        "n": "Brem Mall",
-        "t": 85,
-        "a": [],
-        "f": "Mall di Kepong."
-      },
-      {
-        "n": "KL Gateway Mall",
-        "t": 85,
-        "a": [
-          "KL Gateway"
-        ],
-        "f": "Mall di Kerinchi, bersambung dengan stesen LRT Universiti."
-      }
-    ],
-    "edit": {
-      "Pavilion Kuala Lumpur": {
-        "a": [
-          "Pavilion",
-          "Pavilion KL"
-        ]
-      },
-      "Suria KLCC": {
-        "a": [
-          "KLCC"
-        ]
-      },
-      "Berjaya Times Square": {
-        "a": [
-          "Times Square"
-        ]
-      },
-      "Plaza Sungei Wang": {
-        "a": [
-          "Sungei Wang",
-          "Sungai Wang"
-        ]
-      },
-      "Plaza Low Yat": {
-        "a": [
-          "Low Yat",
-          "Lowyat"
-        ]
-      },
-      "LaLaport Bukit Bintang City Centre": {
-        "a": [
-          "LaLaport",
-          "BBCC"
-        ]
-      }
-    }
-  },
-  "tasik": {
-    "add": [
-      {
-        "n": "Tasik Bukit Merah",
-        "t": 30,
-        "a": [
-          "Bukit Merah"
-        ],
-        "f": "Tasik empangan tertua di Malaysia, di Kerian, Perak. Terkenal dengan pulau orang utan."
-      },
-      {
-        "n": "Tasik Raban",
-        "t": 60,
-        "a": [],
-        "f": "Tasik empangan di Lenggong, Perak."
-      },
-      {
-        "n": "Tasik Banding",
-        "t": 60,
-        "a": [
-          "Pulau Banding"
-        ],
-        "f": "Kawasan tasik di Temenggor, Perak, laluan Lebuhraya Timur-Barat."
-      },
-      {
-        "n": "Tasik Timah Tasoh",
-        "t": 60,
-        "a": [
-          "Timah Tasoh"
-        ],
-        "f": "Tasik empangan terbesar di Perlis."
-      },
-      {
-        "n": "Tasik Muda",
-        "t": 85,
-        "a": [
-          "Empangan Muda"
-        ],
-        "f": "Tasik empangan di Kedah yang membekalkan air untuk sawah padi MADA."
-      },
-      {
-        "n": "Empangan Batang Ai",
-        "t": 60,
-        "a": [
-          "Batang Ai"
-        ],
-        "f": "Empangan hidroelektrik di Sri Aman, Sarawak, dengan rumah panjang di tepi tasiknya."
-      },
-      {
-        "n": "Empangan Bakun",
-        "t": 30,
-        "a": [
-          "Bakun"
-        ],
-        "f": "Empangan hidroelektrik terbesar di Malaysia, di Sungai Balui, Sarawak."
-      },
-      {
-        "n": "Empangan Murum",
-        "t": 85,
-        "a": [
-          "Murum"
-        ],
-        "f": "Empangan hidroelektrik di Belaga, Sarawak, hulu Empangan Bakun."
-      },
-      {
-        "n": "Tasik Dayang Bunting",
-        "t": 30,
-        "a": [
-          "Dayang Bunting"
-        ],
-        "f": "Tasik air tawar di Pulau Dayang Bunting, Langkawi, dengan lagenda puteri mengandung."
-      },
-      {
-        "n": "Tasik Cermin",
-        "t": 60,
-        "a": [],
-        "f": "Tasik di dalam gua batu kapur di Ipoh yang airnya sejernih cermin."
-      },
-      {
-        "n": "Taman Tasik Perdana",
-        "t": 60,
-        "a": [
-          "Tasik Perdana",
-          "Lake Gardens KL"
-        ],
-        "f": "Taman tasik tertua di Kuala Lumpur, kini sebahagian Taman Botani Perdana."
-      },
-      {
-        "n": "Taman Tasik Taiping",
-        "t": 30,
-        "a": [
-          "Tasik Taiping",
-          "Taiping Lake Gardens"
-        ],
-        "f": "Taman tasik awam pertama di Malaysia, dibina pada 1880 di atas bekas lombong bijih timah."
-      },
-      {
-        "n": "Tasik Cempaka",
-        "t": 85,
-        "a": [
-          "Taman Tasik Cempaka"
-        ],
-        "f": "Taman tasik di Bandar Baru Bangi."
-      },
-      {
-        "n": "Taman Tasik Metropolitan Kepong",
-        "t": 85,
-        "a": [
-          "Tasik Kepong",
-          "Tasik Metropolitan Kepong"
-        ],
-        "f": "Taman tasik besar di Kepong, Kuala Lumpur."
-      },
-      {
-        "n": "Empangan Semenyih",
-        "t": 85,
-        "a": [
-          "Semenyih"
-        ],
-        "f": "Empangan bekalan air di Hulu Langat, Selangor."
-      },
-      {
-        "n": "Empangan Klang Gates",
-        "t": 85,
-        "a": [
-          "Klang Gates"
-        ],
-        "f": "Empangan bekalan air di Gombak, berhampiran Bukit Tabur."
-      },
-      {
-        "n": "Empangan Batu",
-        "t": 85,
-        "a": [],
-        "f": "Empangan bekalan air di Gombak, Selangor."
-      },
-      {
-        "n": "Empangan Sungai Selangor",
-        "t": 85,
-        "a": [],
-        "f": "Empangan bekalan air terbesar untuk Lembah Klang, di Kuala Kubu Bharu."
-      },
-      {
-        "n": "Empangan Pergau",
-        "t": 85,
-        "a": [
-          "Pergau"
-        ],
-        "f": "Empangan hidroelektrik di Jeli, Kelantan."
-      },
-      {
-        "n": "Empangan Mengkuang",
-        "t": 85,
-        "a": [
-          "Mengkuang"
-        ],
-        "f": "Empangan bekalan air terbesar di Pulau Pinang."
-      },
-      {
-        "n": "Empangan Air Itam",
-        "t": 85,
-        "a": [],
-        "f": "Empangan bekalan air di bukit Air Itam, Pulau Pinang."
-      },
-      {
-        "n": "Empangan Teluk Bahang",
-        "t": 85,
-        "a": [],
-        "f": "Empangan di Teluk Bahang, Pulau Pinang."
-      },
-      {
-        "n": "Empangan Linggiu",
-        "t": 85,
-        "a": [
-          "Linggiu"
-        ],
-        "f": "Empangan di Kota Tinggi, Johor, yang membekalkan air ke Singapura."
-      },
-      {
-        "n": "Tasik Ringlet",
-        "t": 85,
-        "a": [
-          "Ringlet",
-          "Empangan Sultan Abu Bakar"
-        ],
-        "f": "Tasik empangan di Cameron Highlands."
-      },
-      {
-        "n": "Air Terjun Telaga Tujuh",
-        "t": 30,
-        "a": [
-          "Telaga Tujuh",
-          "Seven Wells"
-        ],
-        "f": "Air terjun tujuh kolam di Langkawi, berhampiran Oriental Village."
-      },
-      {
-        "n": "Air Terjun Temurun",
-        "t": 60,
-        "a": [
-          "Temurun"
-        ],
-        "f": "Air terjun tiga tingkat di Datai, Langkawi."
-      },
-      {
-        "n": "Air Terjun Durian Perangin",
-        "t": 60,
-        "a": [
-          "Durian Perangin"
-        ],
-        "f": "Air terjun 14 tingkat di Langkawi."
-      },
-      {
-        "n": "Air Terjun Lata Kinjang",
-        "t": 30,
-        "a": [
-          "Lata Kinjang"
-        ],
-        "f": "Air terjun di Chenderiang, Perak, boleh dilihat dari Lebuhraya Utara-Selatan."
-      },
-      {
-        "n": "Air Terjun Lata Iskandar",
-        "t": 30,
-        "a": [
-          "Lata Iskandar"
-        ],
-        "f": "Air terjun di tepi jalan ke Cameron Highlands."
-      },
-      {
-        "n": "Lata Kekabu",
-        "t": 60,
-        "a": [
-          "Air Terjun Lata Kekabu"
-        ],
-        "f": "Air terjun dan kawasan rekreasi di Lawin, Perak."
-      },
-      {
-        "n": "Air Terjun Sekayu",
-        "t": 60,
-        "a": [
-          "Sekayu"
-        ],
-        "f": "Air terjun dan taman rekreasi di Hulu Terengganu."
-      },
-      {
-        "n": "Air Terjun Lata Tembakah",
-        "t": 85,
-        "a": [
-          "Lata Tembakah"
-        ],
-        "f": "Air terjun di Besut, Terengganu."
-      },
-      {
-        "n": "Air Terjun Jeram Pasu",
-        "t": 85,
-        "a": [
-          "Jeram Pasu"
-        ],
-        "f": "Air terjun di Pasir Puteh, Kelantan."
-      },
-      {
-        "n": "Air Terjun Jeram Linang",
-        "t": 85,
-        "a": [
-          "Jeram Linang"
-        ],
-        "f": "Kawasan air terjun dan rekreasi di Machang, Kelantan."
-      },
-      {
-        "n": "Air Terjun Ulu Bendul",
-        "t": 60,
-        "a": [
-          "Ulu Bendul"
-        ],
-        "f": "Kawasan rekreasi air terjun di Kuala Pilah, Negeri Sembilan."
-      },
-      {
-        "n": "Air Terjun Jeram Toi",
-        "t": 60,
-        "a": [
-          "Jeram Toi"
-        ],
-        "f": "Air terjun di Jelebu, Negeri Sembilan."
-      },
-      {
-        "n": "Air Terjun Gunung Pulai",
-        "t": 85,
-        "a": [],
-        "f": "Air terjun di kaki Gunung Pulai, Kulai, Johor."
-      },
-      {
-        "n": "Air Terjun Titi Kerawang",
-        "t": 85,
-        "a": [
-          "Titi Kerawang"
-        ],
-        "f": "Air terjun di tepi jalan Teluk Bahang-Balik Pulau, Pulau Pinang."
-      },
-      {
-        "n": "Air Terjun Bukit Hijau",
-        "t": 85,
-        "a": [
-          "Bukit Hijau"
-        ],
-        "f": "Air terjun dan hutan lipur di Baling, Kedah."
-      },
-      {
-        "n": "Air Terjun Chamang",
-        "t": 60,
-        "a": [
-          "Chamang"
-        ],
-        "f": "Air terjun di Bentong, Pahang."
-      },
-      {
-        "n": "Air Terjun Sungai Tekala",
-        "t": 85,
-        "a": [
-          "Sungai Tekala"
-        ],
-        "f": "Hutan lipur dan air terjun di Hulu Langat, Selangor."
-      },
-      {
-        "n": "Imbak Falls",
-        "t": 85,
-        "a": [
-          "Air Terjun Imbak"
-        ],
-        "f": "Air terjun lebar di Imbak Canyon, Sabah."
-      },
-      {
-        "n": "Air Terjun Julan",
-        "t": 85,
-        "a": [
-          "Julan Falls"
-        ],
-        "f": "Air terjun di pedalaman Baram, Sarawak, antara yang tertinggi di Malaysia."
-      }
-    ]
   },
   "restoran": {
     "add": [
@@ -6188,10 +5207,237 @@
     },
     "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman di Malaysia"
   },
-  "penyanyi": {
+  "seram": {
+    "remove": [
+      "Geng: Pengembaraan Bermula",
+      "Pakalppooram"
+    ]
+  },
+  "snek": {
+    "remove": [
+      "Kuih",
+      "Roti"
+    ],
+    "add": [
+      {
+        "n": "Kacang putih",
+        "t": 30,
+        "a": [],
+        "f": "Kacang dan kekacang goreng atau rebus dalam kon kertas. Kacang putih Buntong, Ipoh paling terkenal."
+      },
+      {
+        "n": "Kerepek ubi",
+        "t": 30,
+        "a": [
+          "Kerepek ubi kayu",
+          "Kerepek ubi pedas"
+        ],
+        "f": "Hirisan ubi kayu digoreng rangup, kadang-kadang disalut sambal manis pedas."
+      },
+      {
+        "n": "Muruku",
+        "t": 30,
+        "a": [
+          "Murukku",
+          "Muruku pedas"
+        ],
+        "f": "Snek rangup berbentuk lingkaran dari tepung beras dan urad dal. Wajib waktu Deepavali."
+      },
+      {
+        "n": "Karipap",
+        "t": 30,
+        "a": [
+          "Kari pap",
+          "Epok-epok",
+          "Curry puff"
+        ],
+        "f": "Pastri berinti kentang kari, digoreng. Snek petang paling biasa di Malaysia."
+      },
+      {
+        "n": "Popia",
+        "t": 30,
+        "a": [
+          "Popiah",
+          "Popia goreng",
+          "Popia basah"
+        ],
+        "f": "Kulit nipis digulung dengan sengkuang, taugeh dan telur, dimakan basah atau digoreng."
+      },
+      {
+        "n": "Cempedak goreng",
+        "t": 30,
+        "a": [
+          "Goreng cempedak"
+        ],
+        "f": "Ulas cempedak disalut tepung dan digoreng. Antara item gerai goreng pisang."
+      },
+      {
+        "n": "Keledek goreng",
+        "t": 60,
+        "a": [
+          "Ubi keledek goreng",
+          "Goreng keledek"
+        ],
+        "f": "Hirisan keledek bersalut tepung yang digoreng."
+      },
+      {
+        "n": "Sukun goreng",
+        "t": 85,
+        "a": [],
+        "f": "Hirisan buah sukun digoreng, rangup di luar dan lembut di dalam."
+      },
+      {
+        "n": "Otak-otak",
+        "t": 30,
+        "a": [
+          "Otak otak"
+        ],
+        "f": "Isi ikan berempah dibalut daun nipah lalu dibakar. Otak-otak Muar paling terkenal."
+      },
+      {
+        "n": "Rojak buah",
+        "t": 30,
+        "a": [
+          "Rojak"
+        ],
+        "f": "Buah-buahan hiris dengan kuah petis udang yang pekat dan kacang tumbuk."
+      },
+      {
+        "n": "Pisang salai",
+        "t": 85,
+        "a": [],
+        "f": "Pisang yang dikeringkan dengan asap. Snek terkenal dari Perak."
+      },
+      {
+        "n": "Jagung bakar",
+        "t": 60,
+        "a": [
+          "Jagung rebus",
+          "Jagung cawan"
+        ],
+        "f": "Jagung dibakar dan disapu mentega, atau dipipil dalam cawan."
+      },
+      {
+        "n": "Sosej bakar",
+        "t": 30,
+        "a": [
+          "Sosej cucuk",
+          "Sosej goreng",
+          "Sosej"
+        ],
+        "f": "Sosej dicucuk lidi lalu dibakar atau digoreng. Snek wajib depan sekolah dan pasar malam."
+      },
+      {
+        "n": "Mamee Monster",
+        "t": 30,
+        "a": [
+          "Mamee",
+          "Mee Mamee"
+        ],
+        "f": "Mi ringan berperisa yang dimakan terus dari paket. Keluaran Mamee-Double Decker dari Melaka."
+      },
+      {
+        "n": "Twisties",
+        "t": 30,
+        "a": [],
+        "f": "Snek jagung berpintal perisa keju atau ayam. Antara snek paket paling dikenali."
+      },
+      {
+        "n": "Super Ring",
+        "t": 30,
+        "a": [
+          "Superring"
+        ],
+        "f": "Snek cincin rangup bersalut serbuk keju, keluaran Oriental Food Industries."
+      },
+      {
+        "n": "Mister Potato",
+        "t": 30,
+        "a": [
+          "Mr Potato"
+        ],
+        "f": "Kerepek kentang dalam tin bulat, jenama Malaysia di bawah Mamee."
+      },
+      {
+        "n": "Choki-choki",
+        "t": 60,
+        "a": [
+          "Choki choki"
+        ],
+        "f": "Coklat lembut dalam tiub panjang yang dihisap. Snek kegemaran budak sekolah."
+      },
+      {
+        "n": "Oat Krunch",
+        "t": 60,
+        "a": [
+          "Oat crunch",
+          "Munchy's"
+        ],
+        "f": "Biskut oat keluaran Munchy's, syarikat biskut dari Batu Pahat."
+      },
+      {
+        "n": "Asam boi",
+        "t": 60,
+        "a": [
+          "Asam boy",
+          "Buah asam boi",
+          "Sour plum"
+        ],
+        "f": "Buah plum kering yang masin, masam dan manis."
+      },
+      {
+        "n": "Jeruk",
+        "t": 60,
+        "a": [
+          "Jeruk mangga",
+          "Jeruk buah",
+          "Jeruk pala"
+        ],
+        "f": "Buah dijeruk dengan gula, garam dan cuka. Jeruk Pulau Pinang paling terkenal."
+      },
+      {
+        "n": "Pisang goreng cheese",
+        "t": 60,
+        "a": [
+          "Goreng pisang cheese",
+          "Pisang cheese"
+        ],
+        "f": "Pisang goreng disiram keju parut dan susu pekat. Trend gerai sejak 2010-an."
+      },
+      {
+        "n": "Kerepek tempe",
+        "t": 85,
+        "a": [],
+        "f": "Hirisan tempe nipis digoreng rangup. Snek orang Jawa di Johor."
+      },
+      {
+        "n": "Cucur udang",
+        "t": 30,
+        "a": [
+          "Cucur"
+        ],
+        "f": "Cucur tepung dengan udang, taugeh dan daun kucai. Dicicah sos cili."
+      },
+      {
+        "n": "Tauhu bakar",
+        "t": 60,
+        "a": [
+          "Tauhu sumbat"
+        ],
+        "f": "Tauhu goreng diisi sayur dan dimakan dengan kuah kacang pedas."
+      }
+    ],
     "edit": {
-      "Mona Fandey": {
-        "t": 85
+      "Fish cracker": {
+        "a": [
+          "Keropok",
+          "Keropok goreng"
+        ]
+      },
+      "Peyek": {
+        "a": [
+          "Peyek kacang"
+        ]
       }
     }
   },
@@ -6203,5 +5449,762 @@
         ]
       }
     }
+  },
+  "stesen": {
+    "remove": [
+      "Stesen ERL KLIA T1",
+      "Stesen ERL KLIA T2",
+      "Stesen Kepong Sentral",
+      "Stesen Komuter Bank Negara",
+      "Stesen Komuter Jalan Kastam",
+      "Stesen Komuter Jalan Templer",
+      "Stesen Komuter Kampung Dato Harun",
+      "Stesen Komuter Kampung Raja Uda",
+      "Stesen Komuter Klang",
+      "Stesen Komuter Kuala Kubu Bharu",
+      "Stesen Komuter Mid Valley",
+      "Stesen Komuter Padang Jawa",
+      "Stesen Komuter Serendah",
+      "Stesen Komuter Seri Setia",
+      "Stesen Komuter Teluk Gadong",
+      "Stesen Setia Jaya",
+      "Stesen kereta api Bandar Malaysia",
+      "Stesen kereta api Batang Kali",
+      "Stesen kereta api Kuala Lumpur",
+      "Stesen kereta api Rawang"
+    ],
+    "add": [
+      {
+        "n": "Stesen KLCC",
+        "t": 60,
+        "a": [
+          "KLCC",
+          "LRT KLCC"
+        ]
+      },
+      {
+        "n": "Stesen Masjid Jamek",
+        "t": 60,
+        "a": [
+          "Masjid Jamek",
+          "LRT Masjid Jamek"
+        ]
+      },
+      {
+        "n": "Stesen Pasar Seni",
+        "t": 60,
+        "a": [
+          "Pasar Seni",
+          "LRT Pasar Seni"
+        ]
+      },
+      {
+        "n": "Stesen Ampang Park",
+        "t": 60,
+        "a": [
+          "Ampang Park",
+          "LRT Ampang Park"
+        ]
+      },
+      {
+        "n": "Stesen Gombak",
+        "t": 60,
+        "a": [
+          "Gombak",
+          "LRT Gombak"
+        ]
+      },
+      {
+        "n": "Stesen Plaza Rakyat",
+        "t": 60,
+        "a": [
+          "Plaza Rakyat",
+          "LRT Plaza Rakyat"
+        ]
+      },
+      {
+        "n": "Stesen Bangsar",
+        "t": 60,
+        "a": [
+          "Bangsar",
+          "LRT Bangsar"
+        ]
+      },
+      {
+        "n": "Stesen Universiti",
+        "t": 60,
+        "a": [
+          "Universiti",
+          "LRT Universiti"
+        ]
+      },
+      {
+        "n": "Stesen Kerinchi",
+        "t": 60,
+        "a": [
+          "Kerinchi",
+          "LRT Kerinchi"
+        ]
+      },
+      {
+        "n": "Stesen Abdullah Hukum",
+        "t": 60,
+        "a": [
+          "Abdullah Hukum",
+          "LRT Abdullah Hukum"
+        ]
+      },
+      {
+        "n": "Stesen Taman Bahagia",
+        "t": 60,
+        "a": [
+          "Taman Bahagia",
+          "LRT Taman Bahagia"
+        ]
+      },
+      {
+        "n": "Stesen Taman Paramount",
+        "t": 60,
+        "a": [
+          "Taman Paramount",
+          "LRT Taman Paramount"
+        ]
+      },
+      {
+        "n": "Stesen Asia Jaya",
+        "t": 60,
+        "a": [
+          "Asia Jaya",
+          "LRT Asia Jaya"
+        ]
+      },
+      {
+        "n": "Stesen Taman Jaya",
+        "t": 60,
+        "a": [
+          "Taman Jaya",
+          "LRT Taman Jaya"
+        ]
+      },
+      {
+        "n": "Stesen Dang Wangi",
+        "t": 60,
+        "a": [
+          "Dang Wangi",
+          "LRT Dang Wangi"
+        ]
+      },
+      {
+        "n": "Stesen Kampung Baru",
+        "t": 60,
+        "a": [
+          "Kampung Baru",
+          "LRT Kampung Baru"
+        ]
+      },
+      {
+        "n": "Stesen Damai",
+        "t": 60,
+        "a": [
+          "Damai",
+          "LRT Damai"
+        ]
+      },
+      {
+        "n": "Stesen Dato' Keramat",
+        "t": 60,
+        "a": [
+          "Dato' Keramat",
+          "LRT Dato' Keramat"
+        ]
+      },
+      {
+        "n": "Stesen Jelatek",
+        "t": 60,
+        "a": [
+          "Jelatek",
+          "LRT Jelatek"
+        ]
+      },
+      {
+        "n": "Stesen Setiawangsa",
+        "t": 60,
+        "a": [
+          "Setiawangsa",
+          "LRT Setiawangsa"
+        ]
+      },
+      {
+        "n": "Stesen Sri Rampai",
+        "t": 60,
+        "a": [
+          "Sri Rampai",
+          "LRT Sri Rampai"
+        ]
+      },
+      {
+        "n": "Stesen Wangsa Maju",
+        "t": 60,
+        "a": [
+          "Wangsa Maju",
+          "LRT Wangsa Maju"
+        ]
+      },
+      {
+        "n": "Stesen Taman Melati",
+        "t": 60,
+        "a": [
+          "Taman Melati",
+          "LRT Taman Melati"
+        ]
+      },
+      {
+        "n": "Stesen Lembah Subang",
+        "t": 60,
+        "a": [
+          "Lembah Subang",
+          "LRT Lembah Subang"
+        ]
+      },
+      {
+        "n": "Stesen Ara Damansara",
+        "t": 60,
+        "a": [
+          "Ara Damansara",
+          "LRT Ara Damansara"
+        ]
+      },
+      {
+        "n": "Stesen Glenmarie",
+        "t": 60,
+        "a": [
+          "Glenmarie",
+          "LRT Glenmarie"
+        ]
+      },
+      {
+        "n": "Stesen SS18",
+        "t": 60,
+        "a": [
+          "SS18",
+          "LRT SS18"
+        ]
+      },
+      {
+        "n": "Stesen SS15",
+        "t": 60,
+        "a": [
+          "SS15",
+          "LRT SS15"
+        ]
+      },
+      {
+        "n": "Stesen Sentul Timur",
+        "t": 60,
+        "a": [
+          "Sentul Timur",
+          "LRT Sentul Timur"
+        ]
+      },
+      {
+        "n": "Stesen Sentul",
+        "t": 60,
+        "a": [
+          "Sentul",
+          "LRT Sentul"
+        ]
+      },
+      {
+        "n": "Stesen PWTC",
+        "t": 60,
+        "a": [
+          "PWTC",
+          "LRT PWTC"
+        ]
+      },
+      {
+        "n": "Stesen Sultan Ismail",
+        "t": 60,
+        "a": [
+          "Sultan Ismail",
+          "LRT Sultan Ismail"
+        ]
+      },
+      {
+        "n": "Stesen Bandaraya",
+        "t": 60,
+        "a": [
+          "Bandaraya",
+          "LRT Bandaraya"
+        ]
+      },
+      {
+        "n": "Stesen Kelana Jaya",
+        "t": 60,
+        "a": [
+          "Kelana Jaya",
+          "LRT Kelana Jaya"
+        ]
+      },
+      {
+        "n": "Stesen Wawasan",
+        "t": 60,
+        "a": [
+          "Wawasan",
+          "LRT Wawasan"
+        ]
+      }
+    ]
+  },
+  "tasik": {
+    "add": [
+      {
+        "n": "Tasik Bukit Merah",
+        "t": 30,
+        "a": [
+          "Bukit Merah"
+        ],
+        "f": "Tasik empangan tertua di Malaysia, di Kerian, Perak. Terkenal dengan pulau orang utan."
+      },
+      {
+        "n": "Tasik Raban",
+        "t": 60,
+        "a": [],
+        "f": "Tasik empangan di Lenggong, Perak."
+      },
+      {
+        "n": "Tasik Banding",
+        "t": 60,
+        "a": [
+          "Pulau Banding"
+        ],
+        "f": "Kawasan tasik di Temenggor, Perak, laluan Lebuhraya Timur-Barat."
+      },
+      {
+        "n": "Tasik Timah Tasoh",
+        "t": 60,
+        "a": [
+          "Timah Tasoh"
+        ],
+        "f": "Tasik empangan terbesar di Perlis."
+      },
+      {
+        "n": "Tasik Muda",
+        "t": 85,
+        "a": [
+          "Empangan Muda"
+        ],
+        "f": "Tasik empangan di Kedah yang membekalkan air untuk sawah padi MADA."
+      },
+      {
+        "n": "Empangan Batang Ai",
+        "t": 60,
+        "a": [
+          "Batang Ai"
+        ],
+        "f": "Empangan hidroelektrik di Sri Aman, Sarawak, dengan rumah panjang di tepi tasiknya."
+      },
+      {
+        "n": "Empangan Bakun",
+        "t": 30,
+        "a": [
+          "Bakun"
+        ],
+        "f": "Empangan hidroelektrik terbesar di Malaysia, di Sungai Balui, Sarawak."
+      },
+      {
+        "n": "Empangan Murum",
+        "t": 85,
+        "a": [
+          "Murum"
+        ],
+        "f": "Empangan hidroelektrik di Belaga, Sarawak, hulu Empangan Bakun."
+      },
+      {
+        "n": "Tasik Dayang Bunting",
+        "t": 30,
+        "a": [
+          "Dayang Bunting"
+        ],
+        "f": "Tasik air tawar di Pulau Dayang Bunting, Langkawi, dengan lagenda puteri mengandung."
+      },
+      {
+        "n": "Tasik Cermin",
+        "t": 60,
+        "a": [],
+        "f": "Tasik di dalam gua batu kapur di Ipoh yang airnya sejernih cermin."
+      },
+      {
+        "n": "Taman Tasik Perdana",
+        "t": 60,
+        "a": [
+          "Tasik Perdana",
+          "Lake Gardens KL"
+        ],
+        "f": "Taman tasik tertua di Kuala Lumpur, kini sebahagian Taman Botani Perdana."
+      },
+      {
+        "n": "Taman Tasik Taiping",
+        "t": 30,
+        "a": [
+          "Tasik Taiping",
+          "Taiping Lake Gardens"
+        ],
+        "f": "Taman tasik awam pertama di Malaysia, dibina pada 1880 di atas bekas lombong bijih timah."
+      },
+      {
+        "n": "Tasik Cempaka",
+        "t": 85,
+        "a": [
+          "Taman Tasik Cempaka"
+        ],
+        "f": "Taman tasik di Bandar Baru Bangi."
+      },
+      {
+        "n": "Taman Tasik Metropolitan Kepong",
+        "t": 85,
+        "a": [
+          "Tasik Kepong",
+          "Tasik Metropolitan Kepong"
+        ],
+        "f": "Taman tasik besar di Kepong, Kuala Lumpur."
+      },
+      {
+        "n": "Empangan Semenyih",
+        "t": 85,
+        "a": [
+          "Semenyih"
+        ],
+        "f": "Empangan bekalan air di Hulu Langat, Selangor."
+      },
+      {
+        "n": "Empangan Klang Gates",
+        "t": 85,
+        "a": [
+          "Klang Gates"
+        ],
+        "f": "Empangan bekalan air di Gombak, berhampiran Bukit Tabur."
+      },
+      {
+        "n": "Empangan Batu",
+        "t": 85,
+        "a": [],
+        "f": "Empangan bekalan air di Gombak, Selangor."
+      },
+      {
+        "n": "Empangan Sungai Selangor",
+        "t": 85,
+        "a": [],
+        "f": "Empangan bekalan air terbesar untuk Lembah Klang, di Kuala Kubu Bharu."
+      },
+      {
+        "n": "Empangan Pergau",
+        "t": 85,
+        "a": [
+          "Pergau"
+        ],
+        "f": "Empangan hidroelektrik di Jeli, Kelantan."
+      },
+      {
+        "n": "Empangan Mengkuang",
+        "t": 85,
+        "a": [
+          "Mengkuang"
+        ],
+        "f": "Empangan bekalan air terbesar di Pulau Pinang."
+      },
+      {
+        "n": "Empangan Air Itam",
+        "t": 85,
+        "a": [],
+        "f": "Empangan bekalan air di bukit Air Itam, Pulau Pinang."
+      },
+      {
+        "n": "Empangan Teluk Bahang",
+        "t": 85,
+        "a": [],
+        "f": "Empangan di Teluk Bahang, Pulau Pinang."
+      },
+      {
+        "n": "Empangan Linggiu",
+        "t": 85,
+        "a": [
+          "Linggiu"
+        ],
+        "f": "Empangan di Kota Tinggi, Johor, yang membekalkan air ke Singapura."
+      },
+      {
+        "n": "Tasik Ringlet",
+        "t": 85,
+        "a": [
+          "Ringlet",
+          "Empangan Sultan Abu Bakar"
+        ],
+        "f": "Tasik empangan di Cameron Highlands."
+      },
+      {
+        "n": "Air Terjun Telaga Tujuh",
+        "t": 30,
+        "a": [
+          "Telaga Tujuh",
+          "Seven Wells"
+        ],
+        "f": "Air terjun tujuh kolam di Langkawi, berhampiran Oriental Village."
+      },
+      {
+        "n": "Air Terjun Temurun",
+        "t": 60,
+        "a": [
+          "Temurun"
+        ],
+        "f": "Air terjun tiga tingkat di Datai, Langkawi."
+      },
+      {
+        "n": "Air Terjun Durian Perangin",
+        "t": 60,
+        "a": [
+          "Durian Perangin"
+        ],
+        "f": "Air terjun 14 tingkat di Langkawi."
+      },
+      {
+        "n": "Air Terjun Lata Kinjang",
+        "t": 30,
+        "a": [
+          "Lata Kinjang"
+        ],
+        "f": "Air terjun di Chenderiang, Perak, boleh dilihat dari Lebuhraya Utara-Selatan."
+      },
+      {
+        "n": "Air Terjun Lata Iskandar",
+        "t": 30,
+        "a": [
+          "Lata Iskandar"
+        ],
+        "f": "Air terjun di tepi jalan ke Cameron Highlands."
+      },
+      {
+        "n": "Lata Kekabu",
+        "t": 60,
+        "a": [
+          "Air Terjun Lata Kekabu"
+        ],
+        "f": "Air terjun dan kawasan rekreasi di Lawin, Perak."
+      },
+      {
+        "n": "Air Terjun Sekayu",
+        "t": 60,
+        "a": [
+          "Sekayu"
+        ],
+        "f": "Air terjun dan taman rekreasi di Hulu Terengganu."
+      },
+      {
+        "n": "Air Terjun Lata Tembakah",
+        "t": 85,
+        "a": [
+          "Lata Tembakah"
+        ],
+        "f": "Air terjun di Besut, Terengganu."
+      },
+      {
+        "n": "Air Terjun Jeram Pasu",
+        "t": 85,
+        "a": [
+          "Jeram Pasu"
+        ],
+        "f": "Air terjun di Pasir Puteh, Kelantan."
+      },
+      {
+        "n": "Air Terjun Jeram Linang",
+        "t": 85,
+        "a": [
+          "Jeram Linang"
+        ],
+        "f": "Kawasan air terjun dan rekreasi di Machang, Kelantan."
+      },
+      {
+        "n": "Air Terjun Ulu Bendul",
+        "t": 60,
+        "a": [
+          "Ulu Bendul"
+        ],
+        "f": "Kawasan rekreasi air terjun di Kuala Pilah, Negeri Sembilan."
+      },
+      {
+        "n": "Air Terjun Jeram Toi",
+        "t": 60,
+        "a": [
+          "Jeram Toi"
+        ],
+        "f": "Air terjun di Jelebu, Negeri Sembilan."
+      },
+      {
+        "n": "Air Terjun Gunung Pulai",
+        "t": 85,
+        "a": [],
+        "f": "Air terjun di kaki Gunung Pulai, Kulai, Johor."
+      },
+      {
+        "n": "Air Terjun Titi Kerawang",
+        "t": 85,
+        "a": [
+          "Titi Kerawang"
+        ],
+        "f": "Air terjun di tepi jalan Teluk Bahang-Balik Pulau, Pulau Pinang."
+      },
+      {
+        "n": "Air Terjun Bukit Hijau",
+        "t": 85,
+        "a": [
+          "Bukit Hijau"
+        ],
+        "f": "Air terjun dan hutan lipur di Baling, Kedah."
+      },
+      {
+        "n": "Air Terjun Chamang",
+        "t": 60,
+        "a": [
+          "Chamang"
+        ],
+        "f": "Air terjun di Bentong, Pahang."
+      },
+      {
+        "n": "Air Terjun Sungai Tekala",
+        "t": 85,
+        "a": [
+          "Sungai Tekala"
+        ],
+        "f": "Hutan lipur dan air terjun di Hulu Langat, Selangor."
+      },
+      {
+        "n": "Imbak Falls",
+        "t": 85,
+        "a": [
+          "Air Terjun Imbak"
+        ],
+        "f": "Air terjun lebar di Imbak Canyon, Sabah."
+      },
+      {
+        "n": "Air Terjun Julan",
+        "t": 85,
+        "a": [
+          "Julan Falls"
+        ],
+        "f": "Air terjun di pedalaman Baram, Sarawak, antara yang tertinggi di Malaysia."
+      }
+    ]
+  },
+  "uni": {
+    "remove": [
+      "Crescendo International College",
+      "Johns Hopkins University in Malaysia",
+      "KTG Education Group",
+      "Perdana University-Royal College of Surgeons in Ireland School of Medicine",
+      "Sentral College Penang",
+      "UCSI University, Sarawak Campus"
+    ],
+    "edit": {
+      "Universiti Putra Malaysia": {
+        "a": [
+          "UPM"
+        ]
+      },
+      "Universiti Sains Malaysia": {
+        "a": [
+          "USM"
+        ]
+      },
+      "Universiti Teknologi Malaysia": {
+        "a": [
+          "UTM"
+        ]
+      },
+      "Universiti Malaya": {
+        "a": [
+          "UM"
+        ]
+      },
+      "Universiti Utara Malaysia": {
+        "a": [
+          "UUM"
+        ]
+      },
+      "Universiti Islam Antarabangsa Malaysia": {
+        "a": [
+          "UIAM",
+          "IIUM",
+          "UIA"
+        ]
+      },
+      "Universiti Malaysia Sabah": {
+        "a": [
+          "UMS"
+        ]
+      },
+      "Universiti Teknologi Petronas": {
+        "a": [
+          "UTP"
+        ]
+      },
+      "Universiti Multimedia": {
+        "a": [
+          "MMU"
+        ]
+      },
+      "Monash University Malaysia": {
+        "a": [
+          "Monash",
+          "Universiti Monash"
+        ]
+      },
+      "Asia Pacific University of Technology & Innovation": {
+        "a": [
+          "APU"
+        ]
+      },
+      "Universiti Kuala Lumpur": {
+        "a": [
+          "UniKL"
+        ]
+      },
+      "Universiti Pendidikan Sultan Idris": {
+        "a": [
+          "UPSI"
+        ]
+      },
+      "Universiti Malaysia Terengganu": {
+        "a": [
+          "UMT"
+        ]
+      },
+      "Universiti Malaysia Pahang Al-Sultan Abdullah": {
+        "a": [
+          "UMP",
+          "UMPSA"
+        ]
+      },
+      "Universiti Sains Islam Malaysia": {
+        "a": [
+          "USIM"
+        ]
+      },
+      "Universiti Malaysia Kelantan": {
+        "a": [
+          "UMK"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Universiti Kebangsaan Malaysia",
+        "t": 30,
+        "a": [
+          "UKM",
+          "National University of Malaysia"
+        ],
+        "f": "Universiti awam yang ditubuhkan pada 1970. Kampus utamanya di Bangi, Selangor."
+      }
+    ]
   }
 }
