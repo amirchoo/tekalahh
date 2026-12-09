@@ -1,0 +1,408 @@
+{
+ "id": "agensi-penguatkuasa",
+ "q": "Namakan satu pihak penguatkuasa di Malaysia (nama penuh atau singkatan)",
+ "strip": [
+  "malaysia"
+ ],
+ "answers": [
+  {
+   "n": "Polis Diraja Malaysia (PDRM)",
+   "a": [
+    "pdrm",
+    "polis",
+    "polis diraja malaysia",
+    "police",
+    "royal malaysia police",
+    "rmp",
+    "polis trafik",
+    "pga",
+    "fru",
+    "polis marin"
+   ],
+   "t": 10,
+   "f": "Pasukan polis negara, ditubuhkan pada tahun 1807. Ibu pejabatnya di Bukit Aman."
+  },
+  {
+   "n": "Jabatan Bomba dan Penyelamat Malaysia",
+   "a": [
+    "bomba",
+    "jbpm",
+    "fire department",
+    "bomba dan penyelamat"
+   ],
+   "t": 10,
+   "f": "Memadam kebakaran dan menjalankan operasi menyelamat. Talian kecemasan 994."
+  },
+  {
+   "n": "Jabatan Pengangkutan Jalan (JPJ)",
+   "a": [
+    "jpj",
+    "jabatan pengangkutan jalan",
+    "rtd"
+   ],
+   "t": 10,
+   "f": "Menguatkuasakan undang-undang jalan raya. Terkenal dengan sekatan jalan raya ketika musim perayaan."
+  },
+  {
+   "n": "Jabatan Imigresen Malaysia",
+   "a": [
+    "imigresen",
+    "jim",
+    "immigration",
+    "jabatan imigresen"
+   ],
+   "t": 30,
+   "f": "Menahan pendatang tanpa izin dan mengawal pintu masuk negara."
+  },
+  {
+   "n": "Jabatan Kastam Diraja Malaysia",
+   "a": [
+    "kastam",
+    "jkdm",
+    "customs",
+    "jabatan kastam"
+   ],
+   "t": 30,
+   "f": "Membanteras penyeludupan rokok, arak dan barang larangan."
+  },
+  {
+   "n": "Suruhanjaya Pencegahan Rasuah Malaysia (SPRM)",
+   "a": [
+    "sprm",
+    "macc",
+    "bpr",
+    "badan pencegah rasuah",
+    "suruhanjaya pencegahan rasuah malaysia"
+   ],
+   "t": 30,
+   "f": "Menyiasat dan menangkap pesalah rasuah."
+  },
+  {
+   "n": "Agensi Penguatkuasaan Maritim Malaysia (APMM)",
+   "a": [
+    "apmm",
+    "maritim",
+    "maritim malaysia",
+    "mmea",
+    "agensi penguatkuasaan maritim malaysia",
+    "coast guard"
+   ],
+   "t": 30,
+   "f": "Pengawal pantai Malaysia. Menguatkuasakan undang-undang di perairan negara."
+  },
+  {
+   "n": "Jabatan Sukarelawan Malaysia (RELA)",
+   "a": [
+    "rela",
+    "jabatan sukarelawan malaysia"
+   ],
+   "t": 30,
+   "f": "Pasukan sukarelawan yang membantu polis dan imigresen dalam operasi."
+  },
+  {
+   "n": "Agensi Antidadah Kebangsaan (AADK)",
+   "a": [
+    "aadk",
+    "agensi antidadah kebangsaan"
+   ],
+   "t": 30,
+   "f": "Menjalankan ujian air kencing dan operasi terhadap penagih dadah."
+  },
+  {
+   "n": "Kementerian Perdagangan Dalam Negeri dan Kos Sara Hidup (KPDN)",
+   "a": [
+    "kpdn",
+    "kpdnhep",
+    "kpdnkk",
+    "penguatkuasa kpdn",
+    "kementerian perdagangan dalam negeri"
+   ],
+   "t": 30,
+   "f": "Bahagian Penguatkuasanya memeriksa harga barang, timbangan dan barang tiruan."
+  },
+  {
+   "n": "Pihak Berkuasa Tempatan (PBT)",
+   "a": [
+    "pbt",
+    "majlis perbandaran",
+    "majlis bandaraya",
+    "dewan bandaraya",
+    "dbkl",
+    "penguatkuasa majlis",
+    "majlis daerah",
+    "pihak berkuasa tempatan"
+   ],
+   "t": 30,
+   "f": "Penguatkuasa majlis tempatan menyaman kenderaan, merampas gerai haram dan memeriksa lesen premis."
+  },
+  {
+   "n": "Jabatan Agama Islam Negeri",
+   "a": [
+    "jabatan agama islam",
+    "jais",
+    "jawi",
+    "jaij",
+    "jaik",
+    "jaipk",
+    "jaim",
+    "jaipp",
+    "jainj",
+    "penguatkuasa agama",
+    "pegawai agama"
+   ],
+   "t": 30,
+   "f": "Penguatkuasa agama menguatkuasakan undang-undang syariah di setiap negeri."
+  },
+  {
+   "n": "Angkatan Pertahanan Awam Malaysia (APM)",
+   "a": [
+    "apm",
+    "jpam",
+    "pertahanan awam",
+    "civil defence",
+    "angkatan pertahanan awam"
+   ],
+   "t": 60,
+   "f": "Membantu operasi menyelamat ketika banjir dan bencana."
+  },
+  {
+   "n": "Jabatan Penjara Malaysia",
+   "a": [
+    "penjara",
+    "jabatan penjara",
+    "prison department"
+   ],
+   "t": 60,
+   "f": "Menjaga banduan dan keselamatan penjara."
+  },
+  {
+   "n": "Jabatan Perlindungan Hidupan Liar dan Taman Negara (PERHILITAN)",
+   "a": [
+    "perhilitan",
+    "wildlife department"
+   ],
+   "t": 60,
+   "f": "Menangkap pemburu haram dan haiwan liar yang mengganggu penduduk."
+  },
+  {
+   "n": "Jabatan Perhutanan",
+   "a": [
+    "perhutanan",
+    "jabatan perhutanan",
+    "forestry department"
+   ],
+   "t": 60,
+   "f": "Membanteras pembalakan haram."
+  },
+  {
+   "n": "Jabatan Perikanan Malaysia",
+   "a": [
+    "perikanan",
+    "jabatan perikanan"
+   ],
+   "t": 60,
+   "f": "Menahan bot nelayan asing yang menceroboh perairan negara."
+  },
+  {
+   "n": "Jabatan Alam Sekitar (JAS)",
+   "a": [
+    "jas",
+    "doe",
+    "jabatan alam sekitar",
+    "alam sekitar"
+   ],
+   "t": 60,
+   "f": "Mengambil tindakan terhadap kilang yang mencemarkan sungai dan udara."
+  },
+  {
+   "n": "Jabatan Keselamatan dan Kesihatan Pekerjaan (JKKP)",
+   "a": [
+    "jkkp",
+    "dosh"
+   ],
+   "t": 60,
+   "f": "Menyiasat kemalangan di tempat kerja dan memeriksa jentera."
+  },
+  {
+   "n": "Jabatan Tenaga Kerja (JTK)",
+   "a": [
+    "jtk",
+    "jabatan tenaga kerja",
+    "labour department"
+   ],
+   "t": 85,
+   "f": "Mengambil tindakan terhadap majikan yang melanggar undang-undang buruh."
+  },
+  {
+   "n": "Agensi Pengangkutan Awam Darat (APAD)",
+   "a": [
+    "apad",
+    "spad",
+    "agensi pengangkutan awam darat"
+   ],
+   "t": 60,
+   "f": "Menguatkuasakan peraturan bas, teksi dan lori perdagangan."
+  },
+  {
+   "n": "Kementerian Kesihatan Malaysia (KKM)",
+   "a": [
+    "kkm",
+    "kementerian kesihatan",
+    "penguatkuasa kesihatan",
+    "penguatkuasa farmasi",
+    "moh"
+   ],
+   "t": 60,
+   "f": "Pegawai kesihatan menutup premis makanan yang kotor dan menyaman perokok di kawasan larangan."
+  },
+  {
+   "n": "Lembaga Hasil Dalam Negeri (LHDN)",
+   "a": [
+    "lhdn",
+    "lhdnm",
+    "irb",
+    "hasil"
+   ],
+   "t": 85,
+   "f": "Menyiasat pengelakan cukai dan boleh menghalang pembayar cukai tertunggak ke luar negara."
+  },
+  {
+   "n": "Bank Negara Malaysia",
+   "a": [
+    "bnm",
+    "bank negara"
+   ],
+   "t": 85,
+   "f": "Mengambil tindakan terhadap pengambilan deposit haram dan pengurup wang tanpa lesen."
+  },
+  {
+   "n": "Suruhanjaya Sekuriti Malaysia",
+   "a": [
+    "suruhanjaya sekuriti",
+    "sc",
+    "securities commission"
+   ],
+   "t": 85,
+   "f": "Menyiasat penipuan pasaran saham dan skim pelaburan haram."
+  },
+  {
+   "n": "Suruhanjaya Komunikasi dan Multimedia Malaysia (MCMC)",
+   "a": [
+    "mcmc",
+    "skmm"
+   ],
+   "t": 60,
+   "f": "Menyiasat penyalahgunaan media sosial dan kandungan dalam talian."
+  },
+  {
+   "n": "Jabatan Laut Malaysia",
+   "a": [
+    "jabatan laut",
+    "marine department"
+   ],
+   "t": 85,
+   "f": "Memeriksa keselamatan kapal dan menguatkuasakan undang-undang perkapalan."
+  },
+  {
+   "n": "Pihak Berkuasa Penerbangan Awam Malaysia (CAAM)",
+   "a": [
+    "caam",
+    "jabatan penerbangan awam",
+    "dca"
+   ],
+   "t": 85,
+   "f": "Menguatkuasakan peraturan penerbangan, termasuk penggunaan dron."
+  },
+  {
+   "n": "Suruhanjaya Tenaga",
+   "a": [
+    "suruhanjaya tenaga",
+    "st",
+    "energy commission"
+   ],
+   "t": 85,
+   "f": "Mengambil tindakan terhadap pencuri elektrik dan barangan elektrik tidak selamat."
+  },
+  {
+   "n": "Suruhanjaya Perkhidmatan Air Negara (SPAN)",
+   "a": [
+    "span"
+   ],
+   "t": 100,
+   "f": "Mengambil tindakan terhadap pencurian air dan pencemaran sumber air."
+  },
+  {
+   "n": "Polis Bantuan",
+   "a": [
+    "polis bantuan",
+    "auxiliary police"
+   ],
+   "t": 85,
+   "f": "Pasukan polis yang berkhidmat di syarikat seperti pelabuhan, lapangan terbang dan universiti."
+  },
+  {
+   "n": "Agensi Kawalan dan Perlindungan Sempadan Malaysia (AKPS)",
+   "a": [
+    "akps",
+    "agensi kawalan dan perlindungan sempadan"
+   ],
+   "t": 85,
+   "f": "Mengawal pintu masuk sempadan negara."
+  },
+  {
+   "n": "Jabatan Perkhidmatan Veterinar (DVS)",
+   "a": [
+    "dvs",
+    "veterinar",
+    "jabatan perkhidmatan veterinar"
+   ],
+   "t": 85,
+   "f": "Merampas daging dan haiwan yang dibawa masuk secara haram."
+  },
+  {
+   "n": "Jabatan Perkhidmatan Kuarantin dan Pemeriksaan Malaysia (MAQIS)",
+   "a": [
+    "maqis",
+    "kuarantin"
+   ],
+   "t": 85,
+   "f": "Memeriksa tumbuhan, haiwan dan makanan di pintu masuk negara."
+  },
+  {
+   "n": "Suruhanjaya Syarikat Malaysia (SSM)",
+   "a": [
+    "ssm",
+    "suruhanjaya syarikat malaysia"
+   ],
+   "t": 85,
+   "f": "Mengambil tindakan terhadap perniagaan yang tidak berdaftar."
+  },
+  {
+   "n": "Suruhanjaya Persaingan Malaysia (MyCC)",
+   "a": [
+    "mycc",
+    "suruhanjaya persaingan"
+   ],
+   "t": 100,
+   "f": "Mengenakan denda terhadap kartel harga."
+  },
+  {
+   "n": "Jabatan Mineral dan Geosains (JMG)",
+   "a": [
+    "jmg",
+    "jabatan mineral dan geosains"
+   ],
+   "t": 100,
+   "f": "Menguatkuasakan undang-undang perlombongan dan kuari."
+  },
+  {
+   "n": "Majlis Keselamatan Negara (MKN)",
+   "a": [
+    "mkn",
+    "majlis keselamatan negara"
+   ],
+   "t": 85,
+   "f": "Menetapkan SOP yang dikuatkuasakan ketika Perintah Kawalan Pergerakan (PKP)."
+  }
+ ]
+}

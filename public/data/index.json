@@ -2,6 +2,20 @@
  "source": "Wikipedia (CC BY-SA 4.0)",
  "prompts": [
   {
+   "id": "agensi-kerajaan",
+   "q": "Namakan satu agensi, jabatan atau badan berkanun kerajaan persekutuan Malaysia (bukan kementerian; nama penuh atau singkatan)",
+   "count": 88,
+   "cat": "kerajaan",
+   "since": 4
+  },
+  {
+   "id": "agensi-penguatkuasa",
+   "q": "Namakan satu pihak penguatkuasa di Malaysia (nama penuh atau singkatan)",
+   "count": 38,
+   "cat": "kerajaan",
+   "since": 4
+  },
+  {
    "id": "airport",
    "q": "Namakan satu lapangan terbang di Malaysia (termasuk lapangan terbang lama yang telah ditutup)",
    "count": 62,
@@ -12,6 +26,13 @@
    "q": "Namakan satu aplikasi mudah alih yang dibangunkan oleh syarikat Malaysia (bukan syarikat luar negara seperti Shopee atau Grab)",
    "count": 80,
    "cat": "syarikat"
+  },
+  {
+   "id": "artis",
+   "q": "Namakan satu artis Malaysia (penyanyi atau pelakon)",
+   "count": 100,
+   "cat": "hiburan",
+   "since": 4
   },
   {
    "id": "badminton",
@@ -42,12 +63,6 @@
    "q": "Namakan satu jenama yang berasal dari Malaysia",
    "count": 262,
    "cat": "syarikat"
-  },
-  {
-   "id": "daerah-sarawak",
-   "q": "Namakan satu daerah di negeri Sarawak",
-   "count": 45,
-   "cat": "geografi"
   },
   {
    "id": "daerah",
@@ -102,6 +117,20 @@
    "q": "Namakan satu jenis kuih tradisional",
    "count": 138,
    "cat": "makanan"
+  },
+  {
+   "id": "kumpulan",
+   "q": "Namakan satu kumpulan muzik atau band dari Malaysia",
+   "count": 49,
+   "cat": "hiburan",
+   "since": 4
+  },
+  {
+   "id": "lagu-siti",
+   "q": "Namakan satu lagu nyanyian Dato' Sri Siti Nurhaliza",
+   "count": 269,
+   "cat": "hiburan",
+   "since": 4
   },
   {
    "id": "lebuhraya",
@@ -164,6 +193,20 @@
    "cat": "makanan"
   },
   {
+   "id": "menteri",
+   "q": "Namakan seorang menteri kabinet Malaysia (semasa atau bekas, termasuk Perdana Menteri)",
+   "count": 207,
+   "cat": "politik",
+   "since": 4
+  },
+  {
+   "id": "menteribesar",
+   "q": "Namakan seorang Menteri Besar atau Ketua Menteri sesebuah negeri di Malaysia (semasa atau bekas)",
+   "count": 102,
+   "cat": "politik",
+   "since": 4
+  },
+  {
    "id": "mrsm",
    "q": "Namakan satu Maktab Rendah Sains MARA (MRSM)",
    "count": 60,
@@ -180,6 +223,20 @@
    "q": "Namakan satu pantai di Malaysia",
    "count": 65,
    "cat": "geografi"
+  },
+  {
+   "id": "parlimen",
+   "q": "Namakan seorang Ahli Dewan Rakyat dalam Parlimen ke-15 (dipilih dalam PRU15 pada 2022 atau pilihan raya kecil selepasnya)",
+   "count": 222,
+   "cat": "politik",
+   "since": 4
+  },
+  {
+   "id": "parti",
+   "q": "Namakan satu parti politik atau gabungan politik di Malaysia (termasuk yang telah dibubarkan)",
+   "count": 118,
+   "cat": "politik",
+   "since": 4
   },
   {
    "id": "pelawak",
@@ -216,12 +273,6 @@
    "q": "Namakan satu haiwan yang terdapat dalam peribahasa Melayu",
    "count": 81,
    "cat": "budaya"
-  },
-  {
-   "id": "pulau-sabah",
-   "q": "Namakan satu pulau di negeri Sabah",
-   "count": 70,
-   "cat": "geografi"
   },
   {
    "id": "pulau",
@@ -286,12 +337,18 @@
   {
    "id": "uni",
    "q": "Namakan satu universiti awam atau swasta di Malaysia",
-   "count": 75,
+   "count": 93,
    "cat": "tempat"
   }
  ],
  "hidden": [],
  "deleted": [
+  {
+   "id": "daerah-sarawak",
+   "q": "Namakan satu daerah di negeri Sarawak",
+   "count": 45,
+   "cat": "geografi"
+  },
   {
    "id": "jambatan",
    "q": "Namakan satu jambatan di Malaysia",
@@ -303,6 +360,12 @@
    "q": "Namakan satu pusat beli-belah di Malaysia",
    "count": 125,
    "cat": "tempat"
+  },
+  {
+   "id": "pulau-sabah",
+   "q": "Namakan satu pulau di negeri Sabah",
+   "count": 70,
+   "cat": "geografi"
   }
  ],
  "schedule": {}

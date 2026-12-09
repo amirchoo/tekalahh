@@ -9,6 +9,8 @@ export const CATEGORIES = [
   ['budaya', 'Bahasa & Budaya'],
   ['syarikat', 'Syarikat & Jenama'],
   ['sukan', 'Sukan'],
+  ['kerajaan', 'Kerajaan & Agensi'],
+  ['politik', 'Politik'],
   ['sejarah', 'Sejarah'],
 ]
 export const CAT_LABEL = Object.fromEntries(CATEGORIES)

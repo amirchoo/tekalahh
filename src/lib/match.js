@@ -59,7 +59,9 @@ export function findAnswer(input, index) {
     if (t.length >= 2 && index.exact.has(t)) return index.exact.get(t)
   }
   const q = tries[0]
-  const max = q.length >= 9 ? 2 : q.length >= 5 ? 1 : 0
+  // 5-letter guesses must be exact: one typo there turns real names into other answers
+  // ("najib" -> "nasib"). suggestAnswer still offers those as "Maksud kau ...?".
+  const max = q.length >= 9 ? 2 : q.length >= 6 ? 1 : 0
   if (!max) return null
   let best = null
   let bestD = max + 1

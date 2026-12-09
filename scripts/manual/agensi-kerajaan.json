@@ -1,0 +1,873 @@
+{
+ "id": "agensi-kerajaan",
+ "q": "Namakan satu agensi, jabatan atau badan berkanun kerajaan persekutuan Malaysia (bukan kementerian; nama penuh atau singkatan)",
+ "strip": [
+  "malaysia"
+ ],
+ "answers": [
+  {
+   "n": "Jabatan Pengangkutan Jalan (JPJ)",
+   "a": [
+    "jpj",
+    "jabatan pengangkutan jalan",
+    "road transport department",
+    "rtd"
+   ],
+   "t": 10,
+   "f": "Mengeluarkan lesen memandu dan cukai jalan, serta menguatkuasakan undang-undang jalan raya."
+  },
+  {
+   "n": "Lembaga Hasil Dalam Negeri (LHDN)",
+   "a": [
+    "lhdn",
+    "lhdnm",
+    "irb",
+    "irbm",
+    "hasil",
+    "lembaga hasil dalam negeri",
+    "inland revenue board"
+   ],
+   "t": 10,
+   "f": "Mengutip cukai pendapatan. Borang e-Filing dihantar setiap tahun sebelum 30 April."
+  },
+  {
+   "n": "Kumpulan Wang Simpanan Pekerja (KWSP)",
+   "a": [
+    "kwsp",
+    "epf",
+    "kumpulan wang simpanan pekerja",
+    "employees provident fund"
+   ],
+   "t": 10,
+   "f": "Simpanan persaraan pekerja sektor swasta. Ditubuhkan pada tahun 1951."
+  },
+  {
+   "n": "Jabatan Pendaftaran Negara (JPN)",
+   "a": [
+    "jpn",
+    "nrd",
+    "jabatan pendaftaran negara",
+    "national registration department"
+   ],
+   "t": 30,
+   "f": "Mengeluarkan MyKad, sijil kelahiran dan mendaftarkan perkahwinan bukan Islam."
+  },
+  {
+   "n": "Polis Diraja Malaysia (PDRM)",
+   "a": [
+    "pdrm",
+    "polis",
+    "polis diraja malaysia",
+    "royal malaysia police",
+    "rmp"
+   ],
+   "t": 30,
+   "f": "Pasukan polis negara. Ibu pejabatnya di Bukit Aman, Kuala Lumpur."
+  },
+  {
+   "n": "Jabatan Imigresen Malaysia",
+   "a": [
+    "imigresen",
+    "jim",
+    "immigration",
+    "jabatan imigresen"
+   ],
+   "t": 30,
+   "f": "Mengeluarkan pasport dan mengawal keluar masuk orang di sempadan negara."
+  },
+  {
+   "n": "Jabatan Bomba dan Penyelamat Malaysia",
+   "a": [
+    "bomba",
+    "jbpm",
+    "fire department",
+    "bomba dan penyelamat"
+   ],
+   "t": 30,
+   "f": "Memadam kebakaran dan menjalankan operasi menyelamat. Talian kecemasan 999 atau 994."
+  },
+  {
+   "n": "Pertubuhan Keselamatan Sosial (PERKESO)",
+   "a": [
+    "perkeso",
+    "socso",
+    "pertubuhan keselamatan sosial"
+   ],
+   "t": 30,
+   "f": "Melindungi pekerja yang cedera atau hilang upaya akibat kerja."
+  },
+  {
+   "n": "Majlis Amanah Rakyat (MARA)",
+   "a": [
+    "mara",
+    "majlis amanah rakyat"
+   ],
+   "t": 30,
+   "f": "Agensi pembangunan Bumiputera. Menaja pelajar dan mengendalikan MRSM."
+  },
+  {
+   "n": "Perbadanan Tabung Pendidikan Tinggi Nasional (PTPTN)",
+   "a": [
+    "ptptn",
+    "perbadanan tabung pendidikan tinggi nasional"
+   ],
+   "t": 30,
+   "f": "Memberi pinjaman pendidikan kepada pelajar institusi pengajian tinggi."
+  },
+  {
+   "n": "Suruhanjaya Pencegahan Rasuah Malaysia (SPRM)",
+   "a": [
+    "sprm",
+    "macc",
+    "bpr",
+    "badan pencegah rasuah",
+    "suruhanjaya pencegahan rasuah malaysia"
+   ],
+   "t": 30,
+   "f": "Menyiasat kes rasuah. Sebelum tahun 2009 dikenali sebagai Badan Pencegah Rasuah (BPR)."
+  },
+  {
+   "n": "Jabatan Kastam Diraja Malaysia",
+   "a": [
+    "kastam",
+    "jkdm",
+    "customs",
+    "jabatan kastam"
+   ],
+   "t": 30,
+   "f": "Mengutip duti dan cukai barangan serta mengawal penyeludupan di pintu masuk negara."
+  },
+  {
+   "n": "Bank Negara Malaysia",
+   "a": [
+    "bnm",
+    "bank negara",
+    "central bank of malaysia"
+   ],
+   "t": 30,
+   "f": "Bank pusat Malaysia. Mengeluarkan wang kertas dan menetapkan Kadar Dasar Semalaman (OPR)."
+  },
+  {
+   "n": "Suruhanjaya Pilihan Raya (SPR)",
+   "a": [
+    "spr",
+    "ec",
+    "suruhanjaya pilihan raya",
+    "election commission"
+   ],
+   "t": 30,
+   "f": "Mengendalikan pilihan raya umum dan pilihan raya kecil."
+  },
+  {
+   "n": "Jabatan Kebajikan Masyarakat (JKM)",
+   "a": [
+    "jkm",
+    "kebajikan masyarakat",
+    "jabatan kebajikan masyarakat"
+   ],
+   "t": 30,
+   "f": "Membantu golongan miskin, warga emas, orang kurang upaya dan kanak-kanak."
+  },
+  {
+   "n": "Dewan Bahasa dan Pustaka (DBP)",
+   "a": [
+    "dbp",
+    "dewan bahasa",
+    "dewan bahasa dan pustaka"
+   ],
+   "t": 30,
+   "f": "Membina dan memperkembangkan bahasa Melayu. Menerbitkan Kamus Dewan."
+  },
+  {
+   "n": "Jabatan Meteorologi Malaysia (MetMalaysia)",
+   "a": [
+    "metmalaysia",
+    "met malaysia",
+    "jabatan meteorologi",
+    "meteorologi",
+    "metmalaysia"
+   ],
+   "t": 30,
+   "f": "Membuat ramalan cuaca dan mengeluarkan amaran hujan lebat."
+  },
+  {
+   "n": "Suruhanjaya Komunikasi dan Multimedia Malaysia (MCMC)",
+   "a": [
+    "mcmc",
+    "skmm",
+    "suruhanjaya komunikasi dan multimedia"
+   ],
+   "t": 30,
+   "f": "Mengawal selia telekomunikasi, penyiaran dan internet."
+  },
+  {
+   "n": "Angkatan Tentera Malaysia (ATM)",
+   "a": [
+    "atm",
+    "tentera",
+    "angkatan tentera malaysia",
+    "malaysian armed forces",
+    "maf"
+   ],
+   "t": 30,
+   "f": "Terdiri daripada Tentera Darat, Tentera Laut Diraja Malaysia dan Tentera Udara Diraja Malaysia."
+  },
+  {
+   "n": "Agensi Penguatkuasaan Maritim Malaysia (APMM)",
+   "a": [
+    "apmm",
+    "maritim",
+    "maritim malaysia",
+    "mmea",
+    "agensi penguatkuasaan maritim malaysia"
+   ],
+   "t": 30,
+   "f": "Menjaga keselamatan perairan Malaysia. Juga dikenali sebagai Maritim Malaysia."
+  },
+  {
+   "n": "Jabatan Kemajuan Islam Malaysia (JAKIM)",
+   "a": [
+    "jakim",
+    "jabatan kemajuan islam malaysia"
+   ],
+   "t": 30,
+   "f": "Menyelaras hal ehwal Islam peringkat persekutuan dan mengeluarkan sijil halal."
+  },
+  {
+   "n": "Jabatan Kerja Raya (JKR)",
+   "a": [
+    "jkr",
+    "pwd",
+    "jabatan kerja raya",
+    "public works department"
+   ],
+   "t": 30,
+   "f": "Membina dan menyelenggara jalan serta bangunan kerajaan."
+  },
+  {
+   "n": "Lembaga Tabung Haji",
+   "a": [
+    "tabung haji",
+    "th",
+    "lembaga tabung haji"
+   ],
+   "t": 30,
+   "f": "Menguruskan simpanan dan perjalanan haji umat Islam Malaysia sejak tahun 1963."
+  },
+  {
+   "n": "Lembaga Kemajuan Tanah Persekutuan (FELDA)",
+   "a": [
+    "felda",
+    "lembaga kemajuan tanah persekutuan"
+   ],
+   "t": 30,
+   "f": "Membuka tanah rancangan untuk peneroka sejak tahun 1956."
+  },
+  {
+   "n": "Radio Televisyen Malaysia (RTM)",
+   "a": [
+    "rtm",
+    "radio televisyen malaysia"
+   ],
+   "t": 30,
+   "f": "Penyiar milik kerajaan. Mengendalikan TV1, TV2 dan banyak stesen radio."
+  },
+  {
+   "n": "Agensi Pengurusan Bencana Negara (NADMA)",
+   "a": [
+    "nadma",
+    "agensi pengurusan bencana negara"
+   ],
+   "t": 60,
+   "f": "Menyelaras pengurusan bencana seperti banjir di peringkat negara."
+  },
+  {
+   "n": "Jabatan Perangkaan Malaysia (DOSM)",
+   "a": [
+    "dosm",
+    "perangkaan",
+    "jabatan perangkaan",
+    "statistik",
+    "department of statistics"
+   ],
+   "t": 60,
+   "f": "Mengumpul statistik rasmi negara dan menjalankan Banci Penduduk."
+  },
+  {
+   "n": "Suruhanjaya Syarikat Malaysia (SSM)",
+   "a": [
+    "ssm",
+    "suruhanjaya syarikat malaysia",
+    "companies commission"
+   ],
+   "t": 60,
+   "f": "Mendaftarkan syarikat dan perniagaan di Malaysia."
+  },
+  {
+   "n": "Jabatan Audit Negara",
+   "a": [
+    "audit negara",
+    "jabatan audit negara",
+    "national audit department"
+   ],
+   "t": 60,
+   "f": "Mengaudit perbelanjaan kerajaan dan menerbitkan Laporan Ketua Audit Negara."
+  },
+  {
+   "n": "Jabatan Perkhidmatan Awam (JPA)",
+   "a": [
+    "jpa",
+    "psd",
+    "jabatan perkhidmatan awam"
+   ],
+   "t": 60,
+   "f": "Menguruskan perjawatan penjawat awam dan menaja biasiswa JPA."
+  },
+  {
+   "n": "Suruhanjaya Perkhidmatan Awam (SPA)",
+   "a": [
+    "spa",
+    "suruhanjaya perkhidmatan awam"
+   ],
+   "t": 60,
+   "f": "Melantik penjawat awam. Permohonan kerja kerajaan dibuat melalui SPA9."
+  },
+  {
+   "n": "Agensi Antidadah Kebangsaan (AADK)",
+   "a": [
+    "aadk",
+    "agensi antidadah kebangsaan"
+   ],
+   "t": 60,
+   "f": "Mencegah penyalahgunaan dadah dan memulihkan penagih."
+  },
+  {
+   "n": "Jabatan Penjara Malaysia",
+   "a": [
+    "penjara",
+    "jabatan penjara",
+    "prison department"
+   ],
+   "t": 60,
+   "f": "Menguruskan penjara dan pemulihan banduan."
+  },
+  {
+   "n": "Angkatan Pertahanan Awam Malaysia (APM)",
+   "a": [
+    "apm",
+    "jpam",
+    "pertahanan awam",
+    "civil defence",
+    "angkatan pertahanan awam"
+   ],
+   "t": 60,
+   "f": "Membantu ketika bencana dan kecemasan. Dahulu dikenali sebagai JPAM."
+  },
+  {
+   "n": "Jabatan Sukarelawan Malaysia (RELA)",
+   "a": [
+    "rela",
+    "jabatan sukarelawan malaysia"
+   ],
+   "t": 60,
+   "f": "Pasukan sukarelawan yang membantu keselamatan awam."
+  },
+  {
+   "n": "Jabatan Alam Sekitar (JAS)",
+   "a": [
+    "jas",
+    "doe",
+    "jabatan alam sekitar",
+    "alam sekitar"
+   ],
+   "t": 60,
+   "f": "Mengawal pencemaran udara, air dan tanah serta memantau Indeks Pencemaran Udara."
+  },
+  {
+   "n": "Jabatan Perlindungan Hidupan Liar dan Taman Negara (PERHILITAN)",
+   "a": [
+    "perhilitan",
+    "jabatan perlindungan hidupan liar dan taman negara",
+    "wildlife department"
+   ],
+   "t": 60,
+   "f": "Melindungi hidupan liar dan menguruskan taman negara di Semenanjung."
+  },
+  {
+   "n": "Jabatan Pengairan dan Saliran (JPS)",
+   "a": [
+    "jps",
+    "did",
+    "jabatan pengairan dan saliran",
+    "pengairan dan saliran"
+   ],
+   "t": 60,
+   "f": "Menguruskan sungai, saliran dan tebatan banjir."
+  },
+  {
+   "n": "Jabatan Tenaga Kerja (JTK)",
+   "a": [
+    "jtk",
+    "jabatan tenaga kerja",
+    "labour department"
+   ],
+   "t": 60,
+   "f": "Menguatkuasakan undang-undang buruh seperti gaji minimum dan waktu bekerja."
+  },
+  {
+   "n": "Jabatan Keselamatan dan Kesihatan Pekerjaan (JKKP)",
+   "a": [
+    "jkkp",
+    "dosh",
+    "jabatan keselamatan dan kesihatan pekerjaan"
+   ],
+   "t": 60,
+   "f": "Menjaga keselamatan dan kesihatan pekerja di tempat kerja."
+  },
+  {
+   "n": "Pihak Berkuasa Penerbangan Awam Malaysia (CAAM)",
+   "a": [
+    "caam",
+    "pihak berkuasa penerbangan awam malaysia",
+    "jabatan penerbangan awam",
+    "dca"
+   ],
+   "t": 60,
+   "f": "Mengawal selia keselamatan penerbangan awam. Dahulu Jabatan Penerbangan Awam (DCA)."
+  },
+  {
+   "n": "Agensi Pengangkutan Awam Darat (APAD)",
+   "a": [
+    "apad",
+    "spad",
+    "agensi pengangkutan awam darat"
+   ],
+   "t": 60,
+   "f": "Mengawal selia pengangkutan awam darat. Mengambil alih tugas SPAD pada tahun 2018."
+  },
+  {
+   "n": "Lembaga Lebuhraya Malaysia (LLM)",
+   "a": [
+    "llm",
+    "lembaga lebuhraya malaysia",
+    "malaysian highway authority"
+   ],
+   "t": 60,
+   "f": "Mengawal selia lebuh raya bertol dan syarikat konsesinya."
+  },
+  {
+   "n": "Suruhanjaya Tenaga",
+   "a": [
+    "suruhanjaya tenaga",
+    "st",
+    "energy commission"
+   ],
+   "t": 60,
+   "f": "Mengawal selia bekalan elektrik dan gas berpaip."
+  },
+  {
+   "n": "Suruhanjaya Sekuriti Malaysia",
+   "a": [
+    "suruhanjaya sekuriti",
+    "sc",
+    "securities commission"
+   ],
+   "t": 60,
+   "f": "Mengawal selia pasaran modal dan memberi amaran tentang skim pelaburan haram."
+  },
+  {
+   "n": "Jabatan Peguam Negara",
+   "a": [
+    "peguam negara",
+    "agc",
+    "jabatan peguam negara",
+    "attorney general chambers"
+   ],
+   "t": 60,
+   "f": "Penasihat undang-undang kerajaan dan pihak pendakwaan."
+  },
+  {
+   "n": "Jabatan Insolvensi Malaysia",
+   "a": [
+    "insolvensi",
+    "mdi",
+    "jabatan insolvensi",
+    "jabatan insolvensi malaysia"
+   ],
+   "t": 60,
+   "f": "Menguruskan kes kebankrapan dan penggulungan syarikat."
+  },
+  {
+   "n": "Jabatan Perikanan Malaysia",
+   "a": [
+    "perikanan",
+    "jabatan perikanan",
+    "department of fisheries"
+   ],
+   "t": 60,
+   "f": "Membangunkan sektor perikanan dan mengawal penangkapan ikan."
+  },
+  {
+   "n": "Jabatan Pertanian",
+   "a": [
+    "pertanian",
+    "jabatan pertanian",
+    "doa"
+   ],
+   "t": 60,
+   "f": "Membantu petani dan menjalankan perkhidmatan pengembangan pertanian."
+  },
+  {
+   "n": "Jabatan Perkhidmatan Veterinar (DVS)",
+   "a": [
+    "dvs",
+    "veterinar",
+    "jabatan perkhidmatan veterinar"
+   ],
+   "t": 60,
+   "f": "Menjaga kesihatan haiwan ternakan dan keselamatan produk haiwan."
+  },
+  {
+   "n": "Lembaga Pemasaran Pertanian Persekutuan (FAMA)",
+   "a": [
+    "fama",
+    "lembaga pemasaran pertanian persekutuan"
+   ],
+   "t": 60,
+   "f": "Memasarkan hasil pertanian. Terkenal dengan Pasar Tani."
+  },
+  {
+   "n": "Pihak Berkuasa Kemajuan Pekebun Kecil Perusahaan Getah (RISDA)",
+   "a": [
+    "risda"
+   ],
+   "t": 60,
+   "f": "Membantu pekebun kecil getah meningkatkan pendapatan."
+  },
+  {
+   "n": "Institut Penyelidikan dan Kemajuan Pertanian Malaysia (MARDI)",
+   "a": [
+    "mardi"
+   ],
+   "t": 60,
+   "f": "Menjalankan penyelidikan pertanian dan membangunkan baka tanaman baharu."
+  },
+  {
+   "n": "Lembaga Minyak Sawit Malaysia (MPOB)",
+   "a": [
+    "mpob",
+    "lembaga minyak sawit malaysia"
+   ],
+   "t": 60,
+   "f": "Mengawal selia dan menjalankan penyelidikan industri sawit."
+  },
+  {
+   "n": "Lembaga Getah Malaysia (LGM)",
+   "a": [
+    "lgm",
+    "mrb",
+    "lembaga getah malaysia"
+   ],
+   "t": 85,
+   "f": "Membangunkan industri getah negara melalui penyelidikan dan pelesenan."
+  },
+  {
+   "n": "SIRIM",
+   "a": [
+    "sirim",
+    "sirim berhad"
+   ],
+   "t": 60,
+   "f": "Badan standard dan pensijilan. Label SIRIM wajib pada banyak barangan elektrik."
+  },
+  {
+   "n": "Perbadanan Pembangunan Perdagangan Luar Malaysia (MATRADE)",
+   "a": [
+    "matrade"
+   ],
+   "t": 85,
+   "f": "Mempromosikan eksport produk Malaysia ke luar negara."
+  },
+  {
+   "n": "Lembaga Pembangunan Pelaburan Malaysia (MIDA)",
+   "a": [
+    "mida",
+    "lembaga pembangunan pelaburan malaysia"
+   ],
+   "t": 85,
+   "f": "Menarik pelaburan asing dan tempatan ke dalam sektor pembuatan dan perkhidmatan."
+  },
+  {
+   "n": "Perbadanan Perusahaan Kecil dan Sederhana Malaysia (SME Corp)",
+   "a": [
+    "sme corp",
+    "smecorp",
+    "perbadanan perusahaan kecil dan sederhana"
+   ],
+   "t": 85,
+   "f": "Menyelaras program pembangunan perusahaan kecil dan sederhana."
+  },
+  {
+   "n": "TEKUN Nasional",
+   "a": [
+    "tekun",
+    "tekun nasional"
+   ],
+   "t": 85,
+   "f": "Memberi pembiayaan kepada usahawan kecil."
+  },
+  {
+   "n": "Jabatan Ukur dan Pemetaan Malaysia (JUPEM)",
+   "a": [
+    "jupem",
+    "jabatan ukur dan pemetaan"
+   ],
+   "t": 85,
+   "f": "Menyediakan peta rasmi dan ukuran sempadan tanah."
+  },
+  {
+   "n": "Jabatan Mineral dan Geosains (JMG)",
+   "a": [
+    "jmg",
+    "jabatan mineral dan geosains"
+   ],
+   "t": 85,
+   "f": "Mengkaji geologi dan memantau risiko tanah runtuh."
+  },
+  {
+   "n": "Jabatan Laut Malaysia",
+   "a": [
+    "jabatan laut",
+    "marine department"
+   ],
+   "t": 85,
+   "f": "Mengawal selia keselamatan perkapalan dan pelabuhan."
+  },
+  {
+   "n": "Suruhanjaya Perkhidmatan Air Negara (SPAN)",
+   "a": [
+    "span",
+    "suruhanjaya perkhidmatan air negara"
+   ],
+   "t": 85,
+   "f": "Mengawal selia bekalan air dan pembetungan di Semenanjung dan Labuan."
+  },
+  {
+   "n": "Suruhanjaya Persaingan Malaysia (MyCC)",
+   "a": [
+    "mycc",
+    "suruhanjaya persaingan"
+   ],
+   "t": 85,
+   "f": "Mencegah kartel dan amalan perniagaan yang tidak adil."
+  },
+  {
+   "n": "Suruhanjaya Hak Asasi Manusia Malaysia (SUHAKAM)",
+   "a": [
+    "suhakam",
+    "suruhanjaya hak asasi manusia"
+   ],
+   "t": 85,
+   "f": "Memantau dan melindungi hak asasi manusia di Malaysia."
+  },
+  {
+   "n": "Perbadanan Insurans Deposit Malaysia (PIDM)",
+   "a": [
+    "pidm",
+    "perbadanan insurans deposit malaysia"
+   ],
+   "t": 85,
+   "f": "Melindungi simpanan pendeposit bank sehingga RM250,000."
+  },
+  {
+   "n": "Jabatan Penerangan Malaysia",
+   "a": [
+    "penerangan",
+    "japen",
+    "jabatan penerangan"
+   ],
+   "t": 85,
+   "f": "Menyampaikan maklumat dasar kerajaan kepada rakyat."
+  },
+  {
+   "n": "Pertubuhan Berita Nasional Malaysia (BERNAMA)",
+   "a": [
+    "bernama",
+    "pertubuhan berita nasional malaysia"
+   ],
+   "t": 60,
+   "f": "Agensi berita nasional. Ditubuhkan pada tahun 1967."
+  },
+  {
+   "n": "Perpustakaan Negara Malaysia",
+   "a": [
+    "perpustakaan negara",
+    "pnm",
+    "national library"
+   ],
+   "t": 85,
+   "f": "Perpustakaan kebangsaan yang menyimpan bahan terbitan Malaysia."
+  },
+  {
+   "n": "Arkib Negara Malaysia",
+   "a": [
+    "arkib negara",
+    "national archives"
+   ],
+   "t": 85,
+   "f": "Menyimpan rekod sejarah negara."
+  },
+  {
+   "n": "Jabatan Muzium Malaysia",
+   "a": [
+    "jabatan muzium",
+    "muzium negara"
+   ],
+   "t": 85,
+   "f": "Menguruskan muzium persekutuan termasuk Muzium Negara."
+  },
+  {
+   "n": "Lembaga Kemajuan Ikan Malaysia (LKIM)",
+   "a": [
+    "lkim",
+    "lembaga kemajuan ikan malaysia"
+   ],
+   "t": 85,
+   "f": "Membangunkan komuniti nelayan dan pemasaran ikan."
+  },
+  {
+   "n": "Majlis Sukan Negara (MSN)",
+   "a": [
+    "msn",
+    "majlis sukan negara"
+   ],
+   "t": 60,
+   "f": "Membangunkan atlet berprestasi tinggi negara."
+  },
+  {
+   "n": "Institut Sukan Negara (ISN)",
+   "a": [
+    "isn",
+    "institut sukan negara"
+   ],
+   "t": 85,
+   "f": "Menyediakan sains sukan dan perubatan sukan untuk atlet negara."
+  },
+  {
+   "n": "Jabatan Pembangunan Kemahiran (JPK)",
+   "a": [
+    "jpk",
+    "jabatan pembangunan kemahiran"
+   ],
+   "t": 85,
+   "f": "Mengeluarkan Sijil Kemahiran Malaysia (SKM)."
+  },
+  {
+   "n": "Lembaga Peperiksaan",
+   "a": [
+    "lembaga peperiksaan",
+    "lp"
+   ],
+   "t": 60,
+   "f": "Mengendalikan peperiksaan sekolah seperti SPM."
+  },
+  {
+   "n": "Majlis Peperiksaan Malaysia (MPM)",
+   "a": [
+    "mpm",
+    "majlis peperiksaan malaysia"
+   ],
+   "t": 85,
+   "f": "Mengendalikan peperiksaan STPM dan MUET."
+  },
+  {
+   "n": "Agensi Kelayakan Malaysia (MQA)",
+   "a": [
+    "mqa",
+    "agensi kelayakan malaysia"
+   ],
+   "t": 85,
+   "f": "Mengakreditasi program pengajian tinggi."
+  },
+  {
+   "n": "Jabatan Kemajuan Orang Asli (JAKOA)",
+   "a": [
+    "jakoa",
+    "jheoa",
+    "jabatan kemajuan orang asli"
+   ],
+   "t": 85,
+   "f": "Membangunkan masyarakat Orang Asli. Dahulu dikenali sebagai JHEOA."
+  },
+  {
+   "n": "Jabatan Kemajuan Masyarakat (KEMAS)",
+   "a": [
+    "kemas",
+    "jabatan kemajuan masyarakat"
+   ],
+   "t": 60,
+   "f": "Terkenal dengan tadika KEMAS di seluruh negara."
+  },
+  {
+   "n": "Lembaga Penduduk dan Pembangunan Keluarga Negara (LPPKN)",
+   "a": [
+    "lppkn"
+   ],
+   "t": 100,
+   "f": "Menjalankan kajian penduduk dan program kesihatan keluarga."
+  },
+  {
+   "n": "Lembaga Pembangunan Industri Pembinaan (CIDB)",
+   "a": [
+    "cidb",
+    "lembaga pembangunan industri pembinaan"
+   ],
+   "t": 85,
+   "f": "Mendaftarkan kontraktor dan mengawal selia industri pembinaan."
+  },
+  {
+   "n": "Agensi Keselamatan Siber Negara (NACSA)",
+   "a": [
+    "nacsa",
+    "agensi keselamatan siber negara"
+   ],
+   "t": 85,
+   "f": "Agensi peneraju keselamatan siber negara di bawah Majlis Keselamatan Negara."
+  },
+  {
+   "n": "CyberSecurity Malaysia",
+   "a": [
+    "cybersecurity malaysia",
+    "cyber security malaysia"
+   ],
+   "t": 85,
+   "f": "Pakar keselamatan siber negara. Mengendalikan pusat aduan Cyber999."
+  },
+  {
+   "n": "Majlis Keselamatan Negara (MKN)",
+   "a": [
+    "mkn",
+    "majlis keselamatan negara"
+   ],
+   "t": 60,
+   "f": "Menyelaras dasar keselamatan negara. Menetapkan SOP ketika PKP."
+  },
+  {
+   "n": "Jabatan Wakaf, Zakat dan Haji (JAWHAR)",
+   "a": [
+    "jawhar"
+   ],
+   "t": 100,
+   "f": "Menyelaras pengurusan wakaf, zakat dan haji di peringkat persekutuan."
+  },
+  {
+   "n": "Agensi Kawalan dan Perlindungan Sempadan Malaysia (AKPS)",
+   "a": [
+    "akps",
+    "agensi kawalan dan perlindungan sempadan"
+   ],
+   "t": 85,
+   "f": "Agensi baharu yang mengawal pintu masuk sempadan negara."
+  }
+ ]
+}

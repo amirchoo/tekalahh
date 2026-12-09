@@ -132,6 +132,30 @@ PROMPTS = [
     dict(id="penyanyi", q="Namakan satu penyanyi pop Malaysia",
          sources=[("en", "Malaysian male pop singers", 0), ("en", "Malaysian women pop singers", 0)],
          take="pages", person=True, strip=[]),
+    # top: keep only the N most viewed (Cho, 2026-12-09: "top 100 Malaysian artists by Wikipedia")
+    dict(id="artis", q="Namakan satu artis Malaysia (penyanyi atau pelakon)", top=100,
+         sources=[("en", "Malaysian singers", 1), ("en", "Malaysian film actresses", 0),
+                  ("en", "Malaysian male film actors", 0), ("en", "Malaysian television actresses", 0),
+                  ("en", "Malaysian male television actors", 0)],
+         take="pages", descend=r"Malaysian (male |women |female )?(pop |rock |child )?singers$",
+         exclude=r"^List of", person=True, strip=[]),
+    dict(id="kumpulan", q="Namakan satu kumpulan muzik atau band dari Malaysia",
+         sources=[("en", "Malaysian musical groups", 2)], take="pages",
+         descend=r"Malaysian .*(groups|bands)", exclude=r"^List of|discography", strip=["band", "kumpulan", "the"]),
+    # Politics (Cho, 2026-12-09). "Malaysian MPs 2022–" = everyone elected to the 15th Parliament (PRU15 + by-elections)
+    dict(id="parlimen", q="Namakan seorang Ahli Dewan Rakyat dalam Parlimen ke-15 (dipilih dalam PRU15 pada 2022 atau pilihan raya kecil selepasnya)",
+         sources=[("en", "Malaysian MPs 2022–", 0)], take="pages", exclude=r"^List of", person=True, strip=[]),
+    dict(id="menteri", q="Namakan seorang menteri kabinet Malaysia (semasa atau bekas, termasuk Perdana Menteri)",
+         sources=[("en", "Government ministers of Malaysia", 1)], take="pages", descend=r"ministers of",
+         skipcat=r"^Category:Lists of", exclude=r"^List of|^Ministry|^Minister of|^Ministers? ", person=True, strip=[]),
+    dict(id="menteribesar", q="Namakan seorang Menteri Besar atau Ketua Menteri sesebuah negeri di Malaysia (semasa atau bekas)",
+         sources=[("en", "Chief ministers of Malaysian states", 1)], take="pages",
+         descend=r"(Chief ministers|Menteris Besar|Premiers?) of", skipcat=r"Deputy",
+         exclude=r"^List of|^Chief Minister|^Menteri Besar|^Premier of", person=True, strip=[]),
+    dict(id="parti", q="Namakan satu parti politik atau gabungan politik di Malaysia (termasuk yang telah dibubarkan)",
+         sources=[("en", "Political parties in Malaysia", 1)], take="pages", descend=r"(political parties|coalitions)",
+         skipcat=r"politicians|members|leaders|wing|youth|elections|logos|people|by ideology|Lists",
+         exclude=r"^List of|^Politics of|^Registrar|wing$|^Youth|^Women", strip=["parti", "party"]),
     dict(id="seram", descend=r"horror films", q="Namakan satu filem seram Malaysia",
          sources=[("en", "Malaysian horror films", 1)], take="pages", strip=["filem", "film"]),
     dict(id="kereta", q="Namakan satu model kereta Proton atau Perodua",
@@ -372,6 +396,9 @@ def build(p):
                 if tok_count[t] == 1 and t not in owner:
                     a["k"].add(t)
                     owner[t] = a
+
+    if p.get("top"):  # merged is most viewed first
+        merged = merged[:p["top"]]
 
     n = len(merged)
     if n < MIN_ANSWERS:

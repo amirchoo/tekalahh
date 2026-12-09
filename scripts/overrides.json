@@ -2126,7 +2126,8 @@
       "Baram District"
     ],
     "cat": "geografi",
-    "q": "Namakan satu daerah di negeri Sarawak"
+    "q": "Namakan satu daerah di negeri Sarawak",
+    "hide": true
   },
   "drama": {
     "remove": [
@@ -10607,7 +10608,8 @@
       }
     ],
     "cat": "geografi",
-    "q": "Namakan satu pulau di negeri Sabah"
+    "q": "Namakan satu pulau di negeri Sabah",
+    "hide": true
   },
   "realiti": {
     "add": [
@@ -12982,20 +12984,549 @@
         "a": [
           "UMK"
         ]
+      },
+      "Universiti Malaysia Sarawak": {
+        "a": [
+          "UNIMAS"
+        ]
+      },
+      "Universiti Tun Hussein Onn Malaysia": {
+        "a": [
+          "UTHM"
+        ]
+      },
+      "Universiti Teknikal Malaysia Melaka": {
+        "a": [
+          "UTeM"
+        ]
+      },
+      "Universiti Malaysia Perlis": {
+        "a": [
+          "UniMAP"
+        ]
+      },
+      "Universiti Sultan Zainal Abidin": {
+        "a": [
+          "UniSZA"
+        ]
+      },
+      "Universiti Teknologi MARA": {
+        "a": [
+          "UiTM"
+        ]
+      },
+      "Universiti Pertahanan Nasional Malaysia": {
+        "a": [
+          "UPNM"
+        ]
       }
     },
     "add": [
       {
         "n": "Universiti Kebangsaan Malaysia",
-        "t": 30,
+        "t": 10,
         "a": [
           "UKM",
           "National University of Malaysia"
         ],
         "f": "Universiti awam yang ditubuhkan pada 1970. Kampus utamanya di Bangi, Selangor."
+      },
+      {
+        "n": "Universiti Poly-Tech Malaysia",
+        "a": [
+          "UPTM",
+          "KUPTM",
+          "Universiti Polytech Malaysia",
+          "Kolej Universiti Poly-Tech MARA",
+          "Poly-Tech MARA"
+        ],
+        "t": 60,
+        "f": "Universiti swasta milik MARA di Cheras, Kuala Lumpur. Dinaik taraf daripada KUPTM pada tahun 2022."
+      },
+      {
+        "n": "UNITAR International University",
+        "a": [
+          "UNITAR",
+          "Universiti Tun Abdul Razak International",
+          "UNITAR International"
+        ],
+        "t": 60,
+        "f": "Universiti swasta di Petaling Jaya yang terkenal dengan pengajian jarak jauh."
+      },
+      {
+        "n": "Universiti MAHSA",
+        "a": [
+          "MAHSA",
+          "MAHSA University"
+        ],
+        "t": 60,
+        "f": "Universiti swasta perubatan dan sains kesihatan di Jenjarom, Selangor."
+      },
+      {
+        "n": "Heriot-Watt University Malaysia",
+        "a": [
+          "Heriot-Watt",
+          "Heriot Watt",
+          "Heriot-Watt Malaysia"
+        ],
+        "t": 85,
+        "f": "Kampus cawangan universiti Scotland di Putrajaya."
+      },
+      {
+        "n": "University of Southampton Malaysia",
+        "a": [
+          "Southampton",
+          "Southampton Malaysia"
+        ],
+        "t": 85,
+        "f": "Kampus cawangan universiti England di EduCity, Iskandar Puteri, Johor."
+      },
+      {
+        "n": "University of Reading Malaysia",
+        "a": [
+          "Reading",
+          "Reading Malaysia"
+        ],
+        "t": 85,
+        "f": "Kampus cawangan universiti England di EduCity, Iskandar Puteri, Johor."
+      },
+      {
+        "n": "Newcastle University Medicine Malaysia",
+        "a": [
+          "NUMed",
+          "Newcastle",
+          "Newcastle University Malaysia"
+        ],
+        "t": 85,
+        "f": "Kampus perubatan universiti England di EduCity, Iskandar Puteri, Johor."
+      },
+      {
+        "n": "Quest International University",
+        "a": [
+          "QIU",
+          "Quest International University Perak"
+        ],
+        "t": 85,
+        "f": "Universiti swasta di Ipoh, Perak."
+      },
+      {
+        "n": "Universiti Antarabangsa Albukhary",
+        "a": [
+          "AIU",
+          "Albukhary",
+          "Al-Bukhary",
+          "Albukhary International University"
+        ],
+        "t": 85,
+        "f": "Universiti swasta di Alor Setar yang menaja pelajar kurang berkemampuan dari seluruh dunia."
+      },
+      {
+        "n": "DRB-HICOM University of Automotive Malaysia",
+        "a": [
+          "DHU",
+          "DRB-HICOM University"
+        ],
+        "t": 100,
+        "f": "Universiti swasta automotif di Pekan, Pahang."
+      },
+      {
+        "n": "Universiti Geomatika Malaysia",
+        "a": [
+          "UGM",
+          "Geomatika",
+          "Kolej Universiti Geomatika"
+        ],
+        "t": 85,
+        "f": "Universiti swasta di Setiawangsa, Kuala Lumpur."
+      },
+      {
+        "n": "Universiti Malaysia of Computer Science and Engineering",
+        "a": [
+          "UniMy",
+          "University Malaysia of Computer Science and Engineering"
+        ],
+        "t": 100,
+        "f": "Universiti swasta di Putrajaya yang memberi tumpuan kepada sains komputer."
+      },
+      {
+        "n": "Universiti Islam Pahang Sultan Ahmad Shah",
+        "a": [
+          "UnIPSAS",
+          "KUIPSAS",
+          "Kolej Universiti Islam Pahang Sultan Ahmad Shah"
+        ],
+        "t": 85,
+        "f": "Universiti Islam milik kerajaan Pahang di Kuantan. Dinaik taraf daripada KUIPSAS pada tahun 2021."
+      },
+      {
+        "n": "Universiti Islam Antarabangsa Tuanku Syed Sirajuddin",
+        "a": [
+          "UniSIRAJ",
+          "KUIPs",
+          "Kolej Universiti Islam Perlis"
+        ],
+        "t": 85,
+        "f": "Universiti Islam milik kerajaan Perlis. Dinaik taraf daripada KUIPs pada tahun 2024."
+      },
+      {
+        "n": "Universiti Islam Antarabangsa Sultan Abdul Halim Mu'adzam Shah",
+        "a": [
+          "UniSHAMS",
+          "INSANIAH",
+          "Kolej Universiti INSANIAH"
+        ],
+        "t": 85,
+        "f": "Universiti Islam milik kerajaan Kedah di Kuala Ketil. Dahulu Kolej Universiti INSANIAH."
+      },
+      {
+        "n": "Universiti Islam Melaka",
+        "a": [
+          "UNIMEL",
+          "KUIM",
+          "Kolej Universiti Islam Melaka"
+        ],
+        "t": 85,
+        "f": "Universiti Islam milik kerajaan Melaka. Dahulu dikenali sebagai KUIM."
+      },
+      {
+        "n": "Kolej Universiti Islam Johor Sultan Ibrahim",
+        "a": [
+          "KUIJSI",
+          "MARSAH"
+        ],
+        "t": 100,
+        "f": "Institusi pengajian tinggi Islam milik kerajaan Johor."
+      },
+      {
+        "n": "Asia Metropolitan University",
+        "a": [
+          "AMU",
+          "Masterskill"
+        ],
+        "t": 100,
+        "f": "Universiti swasta di Cheras, dahulu Masterskill University College."
       }
     ],
     "cat": "tempat",
     "q": "Namakan satu universiti awam atau swasta di Malaysia"
+  },
+  "agensi-kerajaan": {
+    "cat": "kerajaan"
+  },
+  "agensi-penguatkuasa": {
+    "cat": "kerajaan"
+  },
+  "lagu-siti": {
+    "cat": "hiburan"
+  },
+  "artis": {
+    "cat": "hiburan",
+    "edit": {
+      "Siti Nurhaliza": {
+        "a": [
+          "Siti",
+          "Dato Siti",
+          "Datuk Siti",
+          "Tok Ti",
+          "Dato' Sri Siti Nurhaliza"
+        ]
+      }
+    }
+  },
+  "kumpulan": {
+    "cat": "hiburan",
+    "remove": [
+      "Malaysian choirs",
+      "Cradle"
+    ],
+    "add": [
+      {
+        "n": "Search",
+        "a": [
+          "Search band",
+          "kumpulan Search"
+        ],
+        "f": "Kumpulan rock legenda yang ditubuhkan pada tahun 1981 dan dianggotai Amy Search."
+      },
+      {
+        "n": "XPDC",
+        "a": [
+          "X.P.D.C"
+        ],
+        "f": "Kumpulan rock yang terkenal dengan lagu Semangat Yang Hilang."
+      },
+      {
+        "n": "Iklim",
+        "a": [],
+        "f": "Kumpulan slow rock yang terkenal dengan lagu Satu Kesan Abadi, dianggotai Saleem."
+      },
+      {
+        "n": "Spider",
+        "a": [],
+        "f": "Kumpulan pop rock yang terkenal dengan lagu Relaku Pujuk."
+      },
+      {
+        "n": "Hujan",
+        "a": [],
+        "f": "Kumpulan indie rock yang terkenal dengan lagu Bila Aku Sudah Tiada."
+      },
+      {
+        "n": "Bunkface",
+        "a": [],
+        "f": "Kumpulan pop punk yang terkenal dengan lagu Situasi."
+      },
+      {
+        "n": "May",
+        "a": [
+          "kumpulan May"
+        ],
+        "f": "Kumpulan rock yang dianggotai Mus May."
+      },
+      {
+        "n": "Lestari",
+        "a": [],
+        "f": "Kumpulan pop yang terkenal dengan lagu Kau Kekasihku."
+      },
+      {
+        "n": "Feminin",
+        "a": [],
+        "f": "Kumpulan wanita tahun 1990-an yang terkenal dengan lagu Takkan Hilang Cinta."
+      },
+      {
+        "n": "Elite",
+        "a": [],
+        "f": "Kumpulan vokal wanita yang popular pada akhir tahun 1990-an."
+      },
+      {
+        "n": "UNIC",
+        "a": [
+          "Unic"
+        ],
+        "f": "Kumpulan nasyid yang terkenal dengan lagu Bila Tiba."
+      },
+      {
+        "n": "Hijjaz",
+        "a": [],
+        "f": "Kumpulan nasyid yang popular sejak akhir tahun 1990-an."
+      },
+      {
+        "n": "Estranged",
+        "a": [],
+        "f": "Kumpulan pop rock yang terkenal dengan lagu Untukmu Ibu."
+      },
+      {
+        "n": "Data",
+        "a": [],
+        "f": "Kumpulan slow rock tahun 1990-an."
+      },
+      {
+        "n": "Gersang",
+        "a": [],
+        "f": "Kumpulan rock tahun 1990-an yang terkenal dengan lagu Gadis Melayu."
+      },
+      {
+        "n": "Bumiputra Rockers",
+        "a": [],
+        "f": "Kumpulan rock tahun 1980-an yang terkenal dengan lagu Mentari Merah di Ufuk Timur."
+      }
+    ]
+  },
+  "parlimen": {
+    "cat": "politik"
+  },
+  "menteri": {
+    "cat": "politik",
+    "remove": [
+      "Prime Minister of Malaysia",
+      "Deputy Prime Minister of Malaysia",
+      "Ethnic Indians in the Cabinet of Malaysia",
+      "Deputy Minister of Investment, Trade and Industry",
+      "Deputy Minister of Domestic Trade and Costs of Living"
+    ],
+    "edit": {
+      "Khairy Jamaluddin": {
+        "a": [
+          "KJ"
+        ]
+      }
+    }
+  },
+  "menteribesar": {
+    "cat": "politik",
+    "remove": [
+      "Heads of state governments of Malaysia",
+      "Deputy Chief Minister of Penang"
+    ],
+    "add": [
+      {
+        "n": "Muhammad Sanusi Md Nor",
+        "a": [
+          "Sanusi",
+          "Sanusi Md Nor"
+        ],
+        "f": "Menteri Besar Kedah sejak 2020."
+      },
+      {
+        "n": "Mohd Nassuruddin Daud",
+        "a": [
+          "Nassuruddin",
+          "Nassuruddin Daud"
+        ],
+        "f": "Menteri Besar Kelantan sejak 2023."
+      },
+      {
+        "n": "Wan Rosdy Wan Ismail",
+        "a": [
+          "Wan Rosdy"
+        ],
+        "f": "Menteri Besar Pahang sejak 2018."
+      },
+      {
+        "n": "Saarani Mohamad",
+        "a": [
+          "Saarani"
+        ],
+        "f": "Menteri Besar Perak sejak 2020."
+      },
+      {
+        "n": "Hajiji Noor",
+        "a": [
+          "Hajiji",
+          "Hajiji Mohd Noor"
+        ],
+        "f": "Ketua Menteri Sabah sejak 2020."
+      }
+    ]
+  },
+  "parti": {
+    "cat": "politik",
+    "remove": [
+      "Dayaks in politics",
+      "UMNO of Sabah"
+    ],
+    "add": [
+      {
+        "n": "Barisan Nasional",
+        "a": [
+          "BN",
+          "Barisan",
+          "National Front"
+        ],
+        "f": "Gabungan yang memerintah Malaysia dari 1974 hingga 2018. Diketuai UMNO."
+      },
+      {
+        "n": "Pakatan Harapan",
+        "a": [
+          "PH",
+          "Harapan",
+          "Alliance of Hope"
+        ],
+        "f": "Gabungan PKR, DAP dan Amanah. Diketuai Anwar Ibrahim."
+      },
+      {
+        "n": "Perikatan Nasional",
+        "a": [
+          "PN",
+          "Perikatan"
+        ],
+        "f": "Gabungan Bersatu dan PAS yang dibentuk pada tahun 2020."
+      },
+      {
+        "n": "Gabungan Parti Sarawak",
+        "a": [
+          "GPS"
+        ],
+        "f": "Gabungan parti tempatan yang memerintah Sarawak sejak 2018."
+      },
+      {
+        "n": "Gabungan Rakyat Sabah",
+        "a": [
+          "GRS"
+        ],
+        "f": "Gabungan yang memerintah Sabah sejak 2020."
+      },
+      {
+        "n": "Perikatan (Parti Perikatan)",
+        "a": [
+          "Parti Perikatan",
+          "Alliance Party"
+        ],
+        "f": "Gabungan UMNO, MCA dan MIC yang memimpin Malaya ke arah kemerdekaan pada tahun 1957."
+      },
+      {
+        "n": "Pakatan Rakyat",
+        "a": [
+          "PR"
+        ],
+        "f": "Gabungan PKR, DAP dan PAS dari 2008 hingga 2015."
+      },
+      {
+        "n": "Barisan Alternatif",
+        "a": [
+          "BA"
+        ],
+        "f": "Gabungan pembangkang yang bertanding dalam PRU 1999."
+      },
+      {
+        "n": "Gagasan Sejahtera",
+        "a": [],
+        "f": "Gabungan PAS dan IKATAN yang bertanding dalam PRU 2018."
+      }
+    ],
+    "edit": {
+      "Parti Islam Se-Malaysia": {
+        "a": [
+          "PAS",
+          "Malaysian Islamic Party",
+          "PAS party"
+        ]
+      },
+      "Parti Keadilan Rakyat": {
+        "a": [
+          "PKR",
+          "Keadilan",
+          "People's Justice Party"
+        ]
+      },
+      "Parti Tindakan Demokratik": {
+        "a": [
+          "DAP",
+          "Democratic Action Party"
+        ]
+      },
+      "Persatuan Cina Malaysia": {
+        "a": [
+          "MCA",
+          "Malaysian Chinese Association"
+        ]
+      },
+      "Kongres India Malaysia": {
+        "a": [
+          "MIC",
+          "Malaysian Indian Congress"
+        ]
+      },
+      "Pertubuhan Kebangsaan Melayu Bersatu": {
+        "a": [
+          "UMNO",
+          "United Malays National Organisation"
+        ]
+      },
+      "Parti Pesaka Bumiputera Bersatu Sarawak": {
+        "a": [
+          "PBB"
+        ]
+      },
+      "Parti Bersatu Sabah": {
+        "a": [
+          "PBS"
+        ]
+      },
+      "Ikatan Demokratik Malaysia": {
+        "a": [
+          "MUDA"
+        ]
+      }
+    }
   }
 }
