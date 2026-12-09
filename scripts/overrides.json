@@ -2173,9 +2173,6 @@
         "n": "Parkson"
       },
       {
-        "n": "Popular"
-      },
-      {
         "n": "Carsome"
       },
       {
@@ -2263,9 +2260,6 @@
       },
       {
         "n": "Fashion Valet"
-      },
-      {
-        "n": "Warrix"
       },
       {
         "n": "Carlo Rino"
@@ -2370,9 +2364,6 @@
         "n": "SVG Worldwide"
       },
       {
-        "n": "Hundred"
-      },
-      {
         "n": "Hwa Tai"
       },
       {
@@ -2384,9 +2375,6 @@
           "beras jasmine",
           "jasmine"
         ]
-      },
-      {
-        "n": "OWL"
       },
       {
         "n": "Sabah Tea"
@@ -2437,13 +2425,7 @@
         "n": "Apacs"
       },
       {
-        "n": "Pazzion"
-      },
-      {
         "n": "Tomaz"
-      },
-      {
-        "n": "Bio-Essence"
       },
       {
         "n": "Hai-O"
@@ -2510,9 +2492,6 @@
       },
       {
         "n": "INTI"
-      },
-      {
-        "n": "Dakasi"
       },
       {
         "n": "VCR"
@@ -3013,6 +2992,40 @@
         "n": "MyCar",
         "t": 85,
         "f": "Perkhidmatan e-hailing dari Malaysia."
+      },
+      {
+        "n": "Dododots",
+        "t": 60,
+        "a": [
+          "dodo dots",
+          "dodoskin"
+        ],
+        "f": "Jenama pelekat jerawat Malaysia yang tular, diasaskan oleh Esther Erin dan Ethan Wong pada 2021."
+      },
+      {
+        "n": "Machino",
+        "t": 85,
+        "a": [
+          "machino shoes"
+        ],
+        "f": "Jenama kasut wanita yang diasaskan pada 2020 oleh adik-beradik dari Melaka; tersenarai dalam Forbes 30 Under 30 Asia 2026."
+      },
+      {
+        "n": "Applecrumby",
+        "t": 85,
+        "a": [
+          "apple crumby"
+        ],
+        "f": "Jenama penjagaan bayi dari Petaling Jaya yang diasaskan pada 2012."
+      },
+      {
+        "n": "Chuck's",
+        "t": 85,
+        "a": [
+          "chucks",
+          "chuck s"
+        ],
+        "f": "Jenama penjagaan kulit yang diasaskan oleh pempengaruh Jane Chuck pada 2019."
       }
     ],
     "order": [
@@ -3313,7 +3326,8 @@
           "mamee slurp"
         ]
       }
-    }
+    },
+    "remove": []
   },
   "daerah": {
     "add": [
@@ -10038,12 +10052,187 @@
   },
   "kereta": {
     "remove": [
+      "Audi A4",
+      "Audi Q5",
+      "BMW 3 Series",
+      "BMW 5 Series",
+      "BMW 7 Series",
+      "BMW X1",
+      "BMW X3",
+      "BMW X5",
+      "BYD Atto 2",
+      "BYD Atto 3",
+      "BYD Dolphin",
+      "BYD M6",
+      "BYD Seal",
+      "BYD Sealion 7",
+      "BYD e6",
+      "Chery Omoda 5",
+      "Chery Tiggo 7",
+      "Chery Tiggo 8",
+      "Chery Tiggo 9",
+      "Daihatsu Charade",
+      "Daihatsu Delta",
+      "Daihatsu Gran Max",
+      "Daihatsu Hijet",
+      "Daihatsu Mira",
+      "Ford Everest",
+      "Ford Fiesta",
+      "Ford Focus",
+      "Ford Laser",
+      "Ford Ranger",
+      "Geely Galaxy Starship 7",
+      "Haval H6",
+      "Haval Jolion",
+      "Honda Accord",
+      "Honda BR-V",
+      "Honda CR-V",
+      "Honda CR-Z",
+      "Honda City",
+      "Honda Civic",
+      "Honda Freed",
+      "Honda HR-V",
+      "Honda Insight",
+      "Honda Jazz",
+      "Honda Odyssey",
+      "Honda Stream",
+      "Honda WR-V",
+      "Hyundai Accent",
+      "Hyundai Atos",
+      "Hyundai Creta",
+      "Hyundai Elantra",
+      "Hyundai Getz",
+      "Hyundai Ioniq 5",
+      "Hyundai Ioniq 6",
+      "Hyundai Kona",
+      "Hyundai Santa Fe",
+      "Hyundai Sonata",
+      "Hyundai Starex",
+      "Hyundai Staria",
+      "Hyundai Tucson",
+      "Isuzu D-Max",
+      "Isuzu MU-X",
+      "Jaecoo J7",
+      "Kia Carens",
+      "Kia Carnival",
+      "Kia Cerato",
+      "Kia EV6",
+      "Kia Picanto",
+      "Kia Rio",
+      "Kia Seltos",
+      "Kia Sorento",
+      "Kia Sportage",
+      "Leapmotor C10",
+      "Lexus NX",
+      "Lexus RX",
+      "Mazda 2",
+      "Mazda 3",
+      "Mazda 6",
+      "Mazda BT-50",
+      "Mazda Biante",
+      "Mazda CX-3",
+      "Mazda CX-30",
+      "Mazda CX-5",
+      "Mazda CX-8",
+      "Mazda MX-5",
+      "Mercedes-Benz A-Class",
+      "Mercedes-Benz C-Class",
+      "Mercedes-Benz CLA",
+      "Mercedes-Benz E-Class",
+      "Mercedes-Benz GLA",
+      "Mercedes-Benz GLC",
+      "Mercedes-Benz S-Class",
+      "Mini Cooper",
+      "Mini Countryman",
+      "Mitsubishi ASX",
+      "Mitsubishi Attrage",
+      "Mitsubishi Grandis",
+      "Mitsubishi Lancer",
+      "Mitsubishi Lancer Evolution",
+      "Mitsubishi Outlander",
+      "Mitsubishi Pajero",
+      "Mitsubishi Pajero Sport",
+      "Mitsubishi Triton",
+      "Mitsubishi Xpander",
+      "Nissan Almera",
+      "Nissan Cefiro",
+      "Nissan Grand Livina",
+      "Nissan Kicks",
+      "Nissan Latio",
+      "Nissan Leaf",
+      "Nissan Livina",
+      "Nissan Navara",
+      "Nissan Note",
+      "Nissan Sentra",
+      "Nissan Serena",
+      "Nissan Sunny",
+      "Nissan Sylphy",
+      "Nissan Teana",
+      "Nissan Urvan",
+      "Nissan Vanette",
+      "Nissan X-Trail",
+      "Ora Good Cat",
+      "Perodua QV-E",
+      "Peugeot 2008",
+      "Peugeot 208",
+      "Peugeot 3008",
+      "Peugeot 308",
+      "Peugeot 408",
+      "Peugeot 5008",
       "Proton Holdings Berhad",
+      "Proton Iriz R5",
       "Proton R3",
       "Proton RESS",
-      "Proton Iriz R5",
-      "Perodua QV-E",
-      "Geely Galaxy Starship 7"
+      "Subaru Forester",
+      "Subaru Impreza",
+      "Subaru XV",
+      "Suzuki Alto",
+      "Suzuki Carry",
+      "Suzuki Jimny",
+      "Suzuki Swift",
+      "Suzuki Vitara",
+      "Tesla Model 3",
+      "Tesla Model S",
+      "Tesla Model Y",
+      "Toyota Alphard",
+      "Toyota Avanza",
+      "Toyota C-HR",
+      "Toyota Camry",
+      "Toyota Corolla",
+      "Toyota Corolla Cross",
+      "Toyota Crown",
+      "Toyota Estima",
+      "Toyota Fortuner",
+      "Toyota Granvia",
+      "Toyota Harrier",
+      "Toyota Hiace",
+      "Toyota Hilux",
+      "Toyota Innova",
+      "Toyota Land Cruiser",
+      "Toyota Prius",
+      "Toyota Sienta",
+      "Toyota Unser",
+      "Toyota Vellfire",
+      "Toyota Veloz",
+      "Toyota Vios",
+      "Toyota Wish",
+      "Toyota Yaris",
+      "Toyota Yaris Cross",
+      "Toyota bZ4X",
+      "Volkswagen Arteon",
+      "Volkswagen Beetle",
+      "Volkswagen Golf",
+      "Volkswagen Jetta",
+      "Volkswagen Passat",
+      "Volkswagen Polo",
+      "Volkswagen Tiguan",
+      "Volkswagen Transporter",
+      "Volkswagen Vento",
+      "Volvo S60",
+      "Volvo XC40",
+      "Volvo XC60",
+      "Volvo XC90",
+      "Zeekr X"
     ],
     "edit": {
       "Daihatsu Rocky": {
@@ -10119,1472 +10308,413 @@
     },
     "add": [
       {
-        "n": "Perodua Kembara",
-        "t": 85,
+        "n": "Perodua Myvi",
+        "t": 10,
         "a": [
-          "Kembara",
-          "Perodua Nautica",
-          "Nautica"
+          "myvi",
+          "myvi se"
+        ],
+        "f": "Perodua Myvi ialah sebuah kereta subkompak/supermini yang dikeluarkan oleh pengeluar kenderaan Malaysia, Perodua sejak tahun 2005."
+      },
+      {
+        "n": "Proton Saga",
+        "t": 10,
+        "a": [
+          "1 3",
+          "1 5",
+          "iswara",
+          "saga",
+          "saga blm",
+          "saga flx"
+        ],
+        "f": "Proton Saga; merupakan model pertama syarikat automotif pertama Malaysia iaitu Proton, berasaskan model Mitsubishi Lancer Fiore. Ia dibangunkan buat pertama kali di Shah Alam pada bulan September 1985."
+      },
+      {
+        "n": "Perodua Axia",
+        "t": 10,
+        "a": [
+          "axia"
+        ],
+        "f": "Perodua Axia ialah kereta hatchback empat pintu yang dibangunkan oleh pengilang kereta Malaysia Perodua. Ia dilancarkan pada September 2014 sebagai pengganti pada Perodua Viva."
+      },
+      {
+        "n": "Perodua Bezza",
+        "t": 30,
+        "a": [
+          "bezza",
+          "bezza gxtra"
+        ],
+        "f": "Perodua Bezza merupakan kereta sedan empat pintu yang dihasilkan Perodua. Ia telah dilancarkan pada 21 Julai sebagai rakan sedan kepada Perodua Axia."
+      },
+      {
+        "n": "Proton Wira",
+        "t": 30,
+        "a": [
+          "400",
+          "natura",
+          "wira",
+          "wira aeroback"
+        ],
+        "f": "Proton Wira, juga dikenali sebagai Proton Persona, 400, dan Natura di UK, ialah model kereta yang dikeluarkan oleh Proton, pengilang kereta negara Malaysia."
+      },
+      {
+        "n": "Perodua Alza",
+        "t": 30,
+        "a": [
+          "alza"
+        ],
+        "f": "Perodua Alza merupakan MPV Kompak daripada perodua. Perodua menekankan Alza menjadi kereta pilihan bagi keluarga muda dengan anak-anak."
+      },
+      {
+        "n": "Proton X70",
+        "t": 30,
+        "a": [
+          "x70",
+          "x700"
+        ],
+        "f": "Proton X70 merupakan model Proton jenis SUV Segmen C yang dilancarkan pada 12 Disember 2018 . Proton X70 merupakan SUV segmen C terlaris di pasaran Malaysia ."
+      },
+      {
+        "n": "Proton X50",
+        "t": 30,
+        "a": [
+          "x50"
+        ],
+        "f": "Proton X50 merupakan model Proton jenis SUV bersaiz segmen B. Proton X50 mula dilancarkan pada 27 Oktober 2020 dan selepas 3 tahun pengeluaran, jualan X50 kini melebihi 100 ribu unit dan merupakan model SUV terlaris di Malaysia."
+      },
+      {
+        "n": "Proton Persona",
+        "t": 30,
+        "a": [
+          "gen 2 persona",
+          "persona"
+        ],
+        "f": "Proton Persona merupakan siri kereta padat dan subpadat keluaran syarikat pengeluar kereta Malaysia, Proton. Generasi pertama Proton Persona merujuk kepada model eksport bagi Proton Wira."
+      },
+      {
+        "n": "Perodua Kancil",
+        "t": 30,
+        "a": [
+          "kancil",
+          "nippa"
+        ],
+        "f": "Perodua Kancil merupakan sebuah kereta kecil yang pertama dikeluarkan oleh Perusahaan Automobil Kedua.Ia mula dilancarkan pada tahun 1994."
+      },
+      {
+        "n": "Proton Waja",
+        "t": 30,
+        "a": [
+          "chancellor",
+          "impian",
+          "waja",
+          "waja cps"
+        ],
+        "f": "Proton Waja, juga dipanggil Proton Impian di Eropah, merupakan kereta sedan keluaran syarikat automotif nasional Malaysia, Proton, yang juga merupakan kereta pertama direka sendiri tetapi dengan casis yang direka berpandukan…"
+      },
+      {
+        "n": "Proton Iriz",
+        "t": 30,
+        "a": [
+          "iriz",
+          "p2 30a"
+        ],
+        "f": "Proton Iriz;, yang dikenali sebagai Proton Global Small Car dan Proton Compact Car melalui nama kod dalamam ialah supermini yang dibangunkan oleh syarikat automobil Malaysia, Proton."
+      },
+      {
+        "n": "Proton Exora",
+        "t": 30,
+        "a": [
+          "exora"
+        ],
+        "f": "Proton Exora merupakan model Proton jenis MPV bersaiz segmen C yang dilancarkan pada 15 April 2009 dan pengeluaran terakhirnya pada 18 Oktober 2023 . Sebanyak 196,583 unit Proton Exora dijual sepanjang 14 tahun pengeluarannya."
+      },
+      {
+        "n": "Perodua Ativa",
+        "t": 30,
+        "a": [
+          "ativa"
+        ],
+        "f": "SUV kompak Perodua yang dilancarkan pada 2021, berasaskan Daihatsu Rocky."
+      },
+      {
+        "n": "Perodua Aruz",
+        "t": 30,
+        "a": [
+          "aruz",
+          "d38l"
+        ],
+        "f": "SUV tujuh tempat duduk Perodua yang dilancarkan pada 2019, berasaskan Daihatsu Terios."
+      },
+      {
+        "n": "Perodua Kelisa",
+        "t": 30,
+        "a": [
+          "kelisa"
+        ],
+        "f": "Perodua Kelisa merupakan sebuah kereta bandar yang dihasilkan oleh pembuat kereta Malaysia, Perodua. Model ini dilancarkan pada tahun 2001 bagi meggantikan Perodua Kancil."
+      },
+      {
+        "n": "Perodua Kenari",
+        "t": 30,
+        "a": [
+          "kenari"
+        ],
+        "f": "Perodua Kenari merupakan kereta keempat keluaran Perodua. Kenari dibina berdasakan Daihatsu Move dan mempunyai sebuah enjin 3 silinder 989cc."
+      },
+      {
+        "n": "Perodua Viva",
+        "t": 30,
+        "a": [
+          "viva"
+        ],
+        "f": "Perodua Viva atau Cipet Viva merupakan kereta terbaru yang dihasilkan oleh Perodua atau Perusahaan Otomobil Kedua Sdn. Bhd."
+      },
+      {
+        "n": "Proton Satria",
+        "t": 30,
+        "a": [
+          "300",
+          "compact",
+          "neo",
+          "persona compact",
+          "satria",
+          "satria gti",
+          "satria neo",
+          "satria neo s2000"
+        ],
+        "f": "Proton Satria ialah model kereta hatchback 3 pintu keluaran Proton. Satria generasi pertama berasaskan Mitsubishi Mirage Cyborg, dikeluarkan semenjak 1994 sehingga 2006."
+      },
+      {
+        "n": "Proton Perdana",
+        "t": 30,
+        "a": [
+          "perdana"
+        ],
+        "f": "The Proton Perdana is a series of four-door mid-size sedan cars produced by Malaysian automobile manufacturer Proton."
+      },
+      {
+        "n": "Proton Gen-2",
+        "t": 30,
+        "a": [
+          "gen 2",
+          "gen2"
+        ],
+        "f": "Proton Gen-2 ialah sebuah kereta keluaran PROTON. Ia dilancarkan pada suku ketiga tahun 2004. Model ini adalah model pertama keluaran Proton yang menggunakan enjin buatan Malaysia sepenuhnya iaitu Enjin CamPro."
+      },
+      {
+        "n": "Proton Savvy",
+        "t": 30,
+        "a": [
+          "savvy"
+        ],
+        "f": "Proton Savvy merupakan model Proton jenis Hatchback bersaiz segmen A. Model ini dilancarkan pada 5 Jun 2005 dan merupakan model pertama Proton selepas Proton membeli syarikat Lotus Cars ."
+      },
+      {
+        "n": "Proton Prevé",
+        "t": 30,
+        "a": [
+          "p3 21a",
+          "preve"
+        ],
+        "f": "Proton Prevé merupakan kereta sedan padat empat pintu yang dibangunkan oleh pengeluar kereta Malaysia, Proton. Ia dilancarkan pada 16 April 2012 sebagai pengganti kepada Proton Persona dan Proton Gen-2."
+      },
+      {
+        "n": "Proton Inspira",
+        "t": 30,
+        "a": [
+          "inspira"
+        ],
+        "f": "Proton Inspira, sebelum ini dikenali sebagai Proton Sedan Baru, atau nama kodnya P390A, adalah model sedan baru untuk menggantikan Proton Waja yang dikeluarkan oleh Proton berasaskan Mitsubishi Lancer GT."
+      },
+      {
+        "n": "Proton X90",
+        "t": 30,
+        "a": [
+          "x90"
+        ],
+        "f": "Proton X90 merupakan model Proton jenis SUV bersaiz segmen D. Proton X90 dilancarkan pada 7 Mei 2023 . Proton X90 merupakan model keluaran Proton yang terbesar dan termahal dalam sejarah sejak pengeluarannya pada tahun 1985 ."
+      },
+      {
+        "n": "Proton S70",
+        "t": 30,
+        "a": [
+          "s70",
+          "s70 rs",
+          "s70 lite",
+          "s70 prime"
+        ],
+        "f": "Proton S70 merupakan model Proton jenis Sedan bersaiz Segmen C. Ia dilancarkan pada 28 November 2023. Proton S70 merupakan pengganti kepada Proton Preve yang ditamatkan pengeluaran pada tahun 2018."
+      },
+      {
+        "n": "Proton Putra",
+        "t": 30,
+        "a": [
+          "418 lrs",
+          "coupe",
+          "coupe m21",
+          "m21",
+          "m21 coupe",
+          "putra"
+        ],
+        "f": "Proton Putra ialah sebuah automobil coupé yang dikeluarkan oleh syarikat automobil Proton."
+      },
+      {
+        "n": "Proton Arena",
+        "t": 30,
+        "a": [
+          "arena",
+          "jumbuck"
+        ],
+        "f": "Proton Arena merupakan sebuah coupe utiliti kecil yang dihasilkan oleh pengeluar kereta Malaysia, Proton."
+      },
+      {
+        "n": "Proton Suprima S",
+        "t": 30,
+        "a": [
+          "p3 22a",
+          "suprima",
+          "suprima s"
+        ],
+        "f": "Proton Suprima S, nama kod P3-22A ialah sebuah kereta kompak model \"hatchback\" berpintu lima yang dijurutera oleh pengeluar kereta Malaysia, Proton."
+      },
+      {
+        "n": "Perodua Rusa",
+        "t": 30,
+        "a": [
+          "rusa"
+        ],
+        "f": "Perodua Rusa ialah sebuah mikrovan dan MPV pertama Perodua. Rekaannya diambil dari model Daihatsu D-130 Jumbo yang memiliki rekabentuk seperti Daihatsu Hijet Maxx."
+      },
+      {
+        "n": "Perodua Kembara",
+        "t": 30,
+        "a": [
+          "kembara",
+          "nautica"
         ],
         "f": "SUV kecil pertama Perodua (1998), berasaskan Daihatsu Terios; versi akhirnya dinamakan Nautica."
       },
       {
-        "n": "Honda City",
+        "n": "Proton Tiara",
         "t": 30,
         "a": [
-          "City"
+          "tiara"
         ],
-        "f": "Sedan kecil Honda yang antara paling laris di Malaysia."
+        "f": "Proton Tiara merupakan sebuah kereta kompak berasaskan Citroën AX, direka di bawah lesen Proton dari 1996 hingga 2000."
       },
       {
-        "n": "Honda Civic",
+        "n": "Proton Ertiga",
         "t": 30,
         "a": [
-          "Civic",
-          "Civic Type R",
-          "Type R"
-        ]
+          "ertiga",
+          "ertiga xtra"
+        ],
+        "f": "MPV Suzuki yang dijual sebagai Proton Ertiga di Malaysia mulai 2016."
       },
       {
-        "n": "Honda Accord",
-        "t": 60,
-        "a": [
-          "Accord"
-        ]
-      },
-      {
-        "n": "Honda CR-V",
+        "n": "Proton e.MAS 5",
         "t": 30,
         "a": [
-          "CR-V",
-          "CRV"
-        ]
+          "e mas 5",
+          "emas 5"
+        ],
+        "f": "Kereta elektrik jenama e.MAS milik Proton, berasaskan Geely EX2."
       },
       {
-        "n": "Honda HR-V",
+        "n": "Proton e.MAS 7",
         "t": 30,
         "a": [
-          "HR-V",
-          "HRV"
-        ]
-      },
-      {
-        "n": "Honda Jazz",
-        "t": 60,
-        "a": [
-          "Jazz"
-        ]
-      },
-      {
-        "n": "Honda BR-V",
-        "t": 85,
-        "a": [
-          "BR-V",
-          "BRV"
-        ]
-      },
-      {
-        "n": "Honda WR-V",
-        "t": 85,
-        "a": [
-          "WR-V",
-          "WRV"
-        ]
-      },
-      {
-        "n": "Toyota Vios",
-        "t": 30,
-        "a": [
-          "Vios"
+          "e mas",
+          "e mas 7",
+          "emas 7",
+          "e mas 7 phev",
+          "emas 7 phev",
+          "emas 7 hybrid"
         ],
-        "f": "Sedan kecil Toyota, pesaing utama Honda City."
+        "f": "SUV elektrik pertama jenama e.MAS milik Proton, berasaskan Geely EX5."
       },
       {
-        "n": "Toyota Camry",
-        "t": 30,
-        "a": [
-          "Camry"
-        ]
-      },
-      {
-        "n": "Toyota Corolla",
+        "n": "Proton Satria R3",
         "t": 60,
         "a": [
-          "Altis",
-          "Corolla",
-          "Corolla Altis"
-        ]
-      },
-      {
-        "n": "Toyota Corolla Cross",
-        "t": 60,
-        "a": [
-          "Corolla Cross"
-        ]
-      },
-      {
-        "n": "Toyota Hilux",
-        "t": 30,
-        "a": [
-          "Hilux"
+          "satria r3"
         ],
-        "f": "Pikap paling biasa di jalan kampung dan ladang Malaysia."
-      },
-      {
-        "n": "Toyota Innova",
-        "t": 60,
-        "a": [
-          "Innova"
-        ]
-      },
-      {
-        "n": "Toyota Alphard",
-        "t": 30,
-        "a": [
-          "Alphard",
-          "alfa",
-          "alpard"
-        ]
-      },
-      {
-        "n": "Toyota Vellfire",
-        "t": 30,
-        "a": [
-          "Vellfire",
-          "velfire"
-        ]
-      },
-      {
-        "n": "Toyota Fortuner",
-        "t": 60,
-        "a": [
-          "Fortuner"
-        ]
-      },
-      {
-        "n": "Toyota Yaris",
-        "t": 60,
-        "a": [
-          "Yaris"
-        ]
-      },
-      {
-        "n": "Toyota Avanza",
-        "t": 60,
-        "a": [
-          "Avanza"
-        ]
-      },
-      {
-        "n": "Toyota Veloz",
-        "t": 85,
-        "a": [
-          "Veloz"
-        ]
-      },
-      {
-        "n": "Toyota Hiace",
-        "t": 60,
-        "a": [
-          "Hiace"
-        ]
-      },
-      {
-        "n": "Toyota Prius",
-        "t": 85,
-        "a": [
-          "Prius"
-        ]
-      },
-      {
-        "n": "Nissan Almera",
-        "t": 30,
-        "a": [
-          "Almera"
-        ]
-      },
-      {
-        "n": "Nissan X-Trail",
-        "t": 60,
-        "a": [
-          "X-Trail",
-          "XTrail"
-        ]
-      },
-      {
-        "n": "Nissan Navara",
-        "t": 60,
-        "a": [
-          "Navara"
-        ]
-      },
-      {
-        "n": "Nissan Serena",
-        "t": 60,
-        "a": [
-          "Serena"
-        ]
-      },
-      {
-        "n": "Nissan Grand Livina",
-        "t": 85,
-        "a": [
-          "Grand Livina",
-          "Livina"
-        ]
-      },
-      {
-        "n": "Nissan Urvan",
-        "t": 85,
-        "a": [
-          "Urvan"
-        ]
-      },
-      {
-        "n": "Mazda 2",
-        "t": 85,
-        "a": [
-          "2",
-          "Mazda2"
-        ]
-      },
-      {
-        "n": "Mazda 3",
-        "t": 60,
-        "a": [
-          "3",
-          "Mazda3"
-        ]
-      },
-      {
-        "n": "Mazda CX-5",
-        "t": 60,
-        "a": [
-          "CX-5",
-          "CX5"
-        ]
-      },
-      {
-        "n": "Mazda CX-30",
-        "t": 85,
-        "a": [
-          "CX-30",
-          "CX30"
-        ]
-      },
-      {
-        "n": "Mitsubishi Triton",
-        "t": 60,
-        "a": [
-          "Triton"
-        ]
-      },
-      {
-        "n": "Mitsubishi Xpander",
-        "t": 60,
-        "a": [
-          "Xpander",
-          "xpander cross"
-        ]
-      },
-      {
-        "n": "Mitsubishi Pajero",
-        "t": 85,
-        "a": [
-          "Pajero"
-        ]
-      },
-      {
-        "n": "Mitsubishi ASX",
-        "t": 85,
-        "a": [
-          "ASX"
-        ]
-      },
-      {
-        "n": "Isuzu D-Max",
-        "t": 60,
-        "a": [
-          "D-Max",
-          "DMax"
-        ]
-      },
-      {
-        "n": "Ford Ranger",
-        "t": 60,
-        "a": [
-          "Ranger"
-        ]
-      },
-      {
-        "n": "Suzuki Swift",
-        "t": 60,
-        "a": [
-          "Swift"
-        ]
-      },
-      {
-        "n": "Volkswagen Polo",
-        "t": 60,
-        "a": [
-          "Polo",
-          "VW Polo"
-        ]
-      },
-      {
-        "n": "Volkswagen Golf",
-        "t": 60,
-        "a": [
-          "Golf",
-          "VW Golf"
-        ]
-      },
-      {
-        "n": "Volkswagen Passat",
-        "t": 85,
-        "a": [
-          "Passat",
-          "VW Passat"
-        ]
-      },
-      {
-        "n": "Hyundai Elantra",
-        "t": 85,
-        "a": [
-          "Elantra"
-        ]
-      },
-      {
-        "n": "Kia Carnival",
-        "t": 85,
-        "a": [
-          "Carnival",
-          "naza ria",
-          "ria"
-        ]
-      },
-      {
-        "n": "BMW 3 Series",
-        "t": 60,
-        "a": [
-          "3 Series",
-          "BMW 3",
-          "BMW 320i",
-          "BMW 330e"
-        ]
-      },
-      {
-        "n": "BMW 5 Series",
-        "t": 85,
-        "a": [
-          "5 Series",
-          "BMW 5",
-          "BMW 530e"
-        ]
-      },
-      {
-        "n": "BMW X1",
-        "t": 85,
-        "a": [
-          "X1"
-        ]
-      },
-      {
-        "n": "Mercedes-Benz C-Class",
-        "t": 60,
-        "a": [
-          "C-Class",
-          "C Class",
-          "Mercedes C",
-          "Mercedes C200",
-          "C200",
-          "C300"
-        ]
-      },
-      {
-        "n": "Mercedes-Benz E-Class",
-        "t": 85,
-        "a": [
-          "E-Class",
-          "E Class",
-          "Mercedes E",
-          "E300"
-        ]
-      },
-      {
-        "n": "Mercedes-Benz A-Class",
-        "t": 85,
-        "a": [
-          "A-Class",
-          "A Class",
-          "A200"
-        ]
-      },
-      {
-        "n": "Tesla Model 3",
-        "t": 60,
-        "a": [
-          "Model 3"
-        ]
-      },
-      {
-        "n": "Tesla Model Y",
-        "t": 60,
-        "a": [
-          "Model Y"
-        ]
-      },
-      {
-        "n": "BYD Atto 3",
-        "t": 60,
-        "a": [
-          "Atto 3"
-        ],
-        "f": "SUV elektrik China yang antara EV paling laris di Malaysia."
-      },
-      {
-        "n": "BYD Seal",
-        "t": 85,
-        "a": [
-          "Seal"
-        ]
-      },
-      {
-        "n": "BYD Dolphin",
-        "t": 85,
-        "a": [
-          "Dolphin"
-        ]
-      },
-      {
-        "n": "Chery Omoda 5",
-        "t": 85,
-        "a": [
-          "Omoda 5",
-          "Omoda"
-        ]
-      },
-      {
-        "n": "Mini Cooper",
-        "t": 85,
-        "a": [
-          "Mini",
-          "Cooper"
-        ]
-      },
-      {
-        "n": "Daihatsu Gran Max",
-        "t": 85,
-        "a": [
-          "Gran Max",
-          "Granmax"
-        ]
-      },
-      {
-        "n": "Toyota Harrier",
-        "t": 30,
-        "a": [
-          "harrier"
-        ],
-        "f": "Model SUV keluaran Toyota."
-      },
-      {
-        "n": "Toyota Wish",
-        "t": 60,
-        "a": [
-          "wish"
-        ],
-        "f": "Model MPV keluaran Toyota."
-      },
-      {
-        "n": "Toyota Estima",
-        "t": 60,
-        "a": [
-          "estima",
-          "toyota previa",
-          "previa"
-        ],
-        "f": "Model MPV keluaran Toyota."
-      },
-      {
-        "n": "Toyota Land Cruiser",
-        "t": 60,
-        "a": [
-          "land cruiser",
-          "landcruiser",
-          "lc"
-        ],
-        "f": "Model SUV keluaran Toyota."
-      },
-      {
-        "n": "Toyota C-HR",
-        "t": 60,
-        "a": [
-          "c-hr",
-          "chr",
-          "toyota chr"
-        ],
-        "f": "Model SUV kompak keluaran Toyota."
-      },
-      {
-        "n": "Toyota Yaris Cross",
-        "t": 60,
-        "a": [
-          "yaris cross"
-        ],
-        "f": "Model SUV kompak keluaran Toyota."
-      },
-      {
-        "n": "Toyota Sienta",
-        "t": 60,
-        "a": [
-          "sienta"
-        ],
-        "f": "Model MPV kompak keluaran Toyota."
-      },
-      {
-        "n": "Toyota Unser",
-        "t": 60,
-        "a": [
-          "unser",
-          "toyota kijang",
-          "kijang"
-        ],
-        "f": "Model MPV keluaran Toyota."
-      },
-      {
-        "n": "Toyota Crown",
-        "t": 85,
-        "a": [
-          "crown"
-        ],
-        "f": "Model sedan keluaran Toyota."
-      },
-      {
-        "n": "Toyota Granvia",
-        "t": 85,
-        "a": [
-          "granvia"
-        ],
-        "f": "Model MPV keluaran Toyota."
-      },
-      {
-        "n": "Toyota bZ4X",
-        "t": 100,
-        "a": [
-          "bz4x"
-        ],
-        "f": "Model SUV elektrik keluaran Toyota."
-      },
-      {
-        "n": "Honda Stream",
-        "t": 60,
-        "a": [
-          "stream"
-        ],
-        "f": "Model MPV keluaran Honda."
-      },
-      {
-        "n": "Honda Odyssey",
-        "t": 60,
-        "a": [
-          "odyssey"
-        ],
-        "f": "Model MPV keluaran Honda."
-      },
-      {
-        "n": "Honda Freed",
-        "t": 60,
-        "a": [
-          "freed"
-        ],
-        "f": "Model MPV kompak keluaran Honda."
-      },
-      {
-        "n": "Honda Insight",
-        "t": 85,
-        "a": [
-          "insight"
-        ],
-        "f": "Model kereta hibrid keluaran Honda."
-      },
-      {
-        "n": "Honda CR-Z",
-        "t": 85,
-        "a": [
-          "cr-z",
-          "crz"
-        ],
-        "f": "Model kereta hibrid keluaran Honda."
-      },
-      {
-        "n": "Nissan Sylphy",
-        "t": 60,
-        "a": [
-          "sylphy"
-        ],
-        "f": "Model sedan keluaran Nissan."
-      },
-      {
-        "n": "Nissan Teana",
-        "t": 60,
-        "a": [
-          "teana"
-        ],
-        "f": "Model sedan keluaran Nissan."
-      },
-      {
-        "n": "Nissan Sentra",
-        "t": 60,
-        "a": [
-          "sentra"
-        ],
-        "f": "Model sedan keluaran Nissan."
-      },
-      {
-        "n": "Nissan Cefiro",
-        "t": 60,
-        "a": [
-          "cefiro"
-        ],
-        "f": "Model sedan keluaran Nissan."
-      },
-      {
-        "n": "Nissan Sunny",
-        "t": 60,
-        "a": [
-          "sunny"
-        ],
-        "f": "Model sedan keluaran Nissan."
-      },
-      {
-        "n": "Nissan Latio",
-        "t": 60,
-        "a": [
-          "latio",
-          "nissan tiida",
-          "tiida"
-        ],
-        "f": "Model kereta keluaran Nissan."
-      },
-      {
-        "n": "Nissan Note",
-        "t": 85,
-        "a": [
-          "note"
-        ],
-        "f": "Model hatchback keluaran Nissan."
-      },
-      {
-        "n": "Nissan Kicks",
-        "t": 85,
-        "a": [
-          "kicks"
-        ],
-        "f": "Model SUV kompak keluaran Nissan."
-      },
-      {
-        "n": "Nissan Leaf",
-        "t": 85,
-        "a": [
-          "leaf"
-        ],
-        "f": "Model kereta elektrik keluaran Nissan."
-      },
-      {
-        "n": "Nissan Vanette",
-        "t": 60,
-        "a": [
-          "vanette"
-        ],
-        "f": "Model van keluaran Nissan."
-      },
-      {
-        "n": "Nissan Livina",
-        "t": 60,
-        "f": "Model MPV keluaran Nissan."
-      },
-      {
-        "n": "Hyundai Atos",
-        "t": 60,
-        "a": [
-          "atos",
-          "inokom atos"
-        ],
-        "f": "Model kereta kecil keluaran Hyundai."
-      },
-      {
-        "n": "Hyundai Getz",
-        "t": 60,
-        "a": [
-          "getz"
-        ],
-        "f": "Model hatchback keluaran Hyundai."
-      },
-      {
-        "n": "Hyundai Accent",
-        "t": 85,
-        "a": [
-          "accent"
-        ],
-        "f": "Model sedan keluaran Hyundai."
-      },
-      {
-        "n": "Hyundai Sonata",
-        "t": 60,
-        "a": [
-          "sonata"
-        ],
-        "f": "Model sedan keluaran Hyundai."
-      },
-      {
-        "n": "Hyundai Starex",
-        "t": 30,
-        "a": [
-          "starex",
-          "hyundai h-1",
-          "h-1",
-          "h1"
-        ],
-        "f": "Model van keluaran Hyundai."
-      },
-      {
-        "n": "Hyundai Staria",
-        "t": 85,
-        "a": [
-          "staria"
-        ],
-        "f": "Model MPV keluaran Hyundai."
-      },
-      {
-        "n": "Hyundai Santa Fe",
-        "t": 60,
-        "a": [
-          "santa fe",
-          "santafe"
-        ],
-        "f": "Model SUV keluaran Hyundai."
-      },
-      {
-        "n": "Hyundai Tucson",
-        "t": 60,
-        "a": [
-          "tucson"
-        ],
-        "f": "Model SUV keluaran Hyundai."
-      },
-      {
-        "n": "Hyundai Kona",
-        "t": 85,
-        "a": [
-          "kona"
-        ],
-        "f": "Model SUV kompak keluaran Hyundai."
-      },
-      {
-        "n": "Hyundai Creta",
-        "t": 85,
-        "a": [
-          "creta"
-        ],
-        "f": "Model SUV kompak keluaran Hyundai."
-      },
-      {
-        "n": "Hyundai Ioniq 5",
-        "t": 85,
-        "a": [
-          "ioniq 5",
-          "ioniq5",
-          "ioniq"
-        ],
-        "f": "Model kereta elektrik keluaran Hyundai."
-      },
-      {
-        "n": "Kia Picanto",
-        "t": 60,
-        "a": [
-          "picanto"
-        ],
-        "f": "Model kereta kecil keluaran Kia."
-      },
-      {
-        "n": "Kia Rio",
-        "t": 85,
-        "a": [
-          "rio"
-        ],
-        "f": "Model kereta keluaran Kia."
-      },
-      {
-        "n": "Kia Cerato",
-        "t": 60,
-        "a": [
-          "cerato",
-          "kia forte",
-          "forte"
-        ],
-        "f": "Model sedan keluaran Kia."
-      },
-      {
-        "n": "Kia Sportage",
-        "t": 60,
-        "a": [
-          "sportage"
-        ],
-        "f": "Model SUV keluaran Kia."
-      },
-      {
-        "n": "Kia Sorento",
-        "t": 85,
-        "a": [
-          "sorento"
-        ],
-        "f": "Model SUV keluaran Kia."
-      },
-      {
-        "n": "Kia Carens",
-        "t": 85,
-        "a": [
-          "carens",
-          "naza citra",
-          "citra"
-        ],
-        "f": "Model MPV keluaran Kia."
-      },
-      {
-        "n": "Kia Seltos",
-        "t": 85,
-        "a": [
-          "seltos"
-        ],
-        "f": "Model SUV kompak keluaran Kia."
-      },
-      {
-        "n": "Kia EV6",
-        "t": 85,
-        "a": [
-          "ev6"
-        ],
-        "f": "Model kereta elektrik keluaran Kia."
+        "f": "The Proton Satria R3 is a 3-door hot hatchback introduced in late 2004 by Malaysian automaker Proton. It was conceived as a run-out model of the successful Satria GTi, and was positioned at the top of the Satria range."
       },
       {
         "n": "Naza Sutera",
-        "t": 85,
+        "t": 60,
         "a": [
+          "forza",
+          "naza forza",
+          "naza sutera",
           "sutera"
         ],
         "f": "Model kereta kecil keluaran Naza."
       },
       {
-        "n": "Peugeot 208",
-        "t": 85,
+        "n": "Proton Juara",
+        "t": 100,
         "a": [
-          "208"
+          "juara"
         ],
-        "f": "Model hatchback keluaran Peugeot."
+        "f": "Proton Juara merupakan sebuah MPV yang ringkas dan kecil berasaskan Mitsubishi Town Box."
       },
       {
-        "n": "Peugeot 2008",
-        "t": 85,
-        "a": [
-          "2008"
-        ],
-        "f": "Model SUV kompak keluaran Peugeot."
-      },
-      {
-        "n": "Peugeot 3008",
-        "t": 60,
-        "a": [
-          "3008"
-        ],
-        "f": "Model SUV keluaran Peugeot."
-      },
-      {
-        "n": "Peugeot 5008",
-        "t": 85,
-        "a": [
-          "5008"
-        ],
-        "f": "Model SUV keluaran Peugeot."
-      },
-      {
-        "n": "Peugeot 308",
-        "t": 85,
-        "a": [
-          "308"
-        ],
-        "f": "Model kereta keluaran Peugeot."
-      },
-      {
-        "n": "Peugeot 408",
-        "t": 85,
-        "a": [
-          "408"
-        ],
-        "f": "Model kereta keluaran Peugeot."
-      },
-      {
-        "n": "Volvo XC40",
-        "t": 85,
-        "a": [
-          "xc40"
-        ],
-        "f": "Model SUV keluaran Volvo."
-      },
-      {
-        "n": "Volvo XC60",
-        "t": 85,
-        "a": [
-          "xc60"
-        ],
-        "f": "Model SUV keluaran Volvo."
-      },
-      {
-        "n": "Volvo XC90",
-        "t": 85,
-        "a": [
-          "xc90"
-        ],
-        "f": "Model SUV keluaran Volvo."
-      },
-      {
-        "n": "Volvo S60",
-        "t": 85,
-        "a": [
-          "s60"
-        ],
-        "f": "Model sedan keluaran Volvo."
-      },
-      {
-        "n": "BMW X3",
-        "t": 60,
-        "a": [
-          "x3"
-        ],
-        "f": "Model SUV keluaran BMW."
-      },
-      {
-        "n": "BMW X5",
-        "t": 60,
-        "a": [
-          "x5"
-        ],
-        "f": "Model SUV keluaran BMW."
-      },
-      {
-        "n": "BMW 7 Series",
-        "t": 85,
-        "a": [
-          "7 series",
-          "bmw 7"
-        ],
-        "f": "Model sedan mewah keluaran BMW."
-      },
-      {
-        "n": "Mercedes-Benz GLC",
-        "t": 60,
-        "a": [
-          "glc",
-          "mercedes glc"
-        ],
-        "f": "Model SUV keluaran Mercedes-Benz."
-      },
-      {
-        "n": "Mercedes-Benz GLA",
-        "t": 85,
-        "a": [
-          "gla",
-          "mercedes gla"
-        ],
-        "f": "Model SUV kompak keluaran Mercedes-Benz."
-      },
-      {
-        "n": "Mercedes-Benz S-Class",
-        "t": 60,
-        "a": [
-          "s-class",
-          "s class",
-          "mercedes s-class"
-        ],
-        "f": "Model sedan mewah keluaran Mercedes-Benz."
-      },
-      {
-        "n": "Mercedes-Benz CLA",
-        "t": 85,
-        "a": [
-          "cla",
-          "mercedes cla"
-        ],
-        "f": "Model sedan keluaran Mercedes-Benz."
-      },
-      {
-        "n": "Audi A4",
-        "t": 85,
-        "a": [
-          "a4"
-        ],
-        "f": "Model sedan keluaran Audi."
-      },
-      {
-        "n": "Audi Q5",
-        "t": 85,
-        "a": [
-          "q5"
-        ],
-        "f": "Model SUV keluaran Audi."
-      },
-      {
-        "n": "Lexus RX",
-        "t": 85,
-        "a": [
-          "rx"
-        ],
-        "f": "Model SUV mewah keluaran Lexus."
-      },
-      {
-        "n": "Lexus NX",
-        "t": 85,
-        "a": [
-          "nx"
-        ],
-        "f": "Model SUV mewah keluaran Lexus."
-      },
-      {
-        "n": "Ford Fiesta",
-        "t": 85,
-        "a": [
-          "fiesta"
-        ],
-        "f": "Model hatchback keluaran Ford."
-      },
-      {
-        "n": "Ford Focus",
-        "t": 85,
-        "a": [
-          "focus"
-        ],
-        "f": "Model kereta keluaran Ford."
-      },
-      {
-        "n": "Ford Everest",
-        "t": 60,
-        "a": [
-          "everest"
-        ],
-        "f": "Model SUV keluaran Ford."
-      },
-      {
-        "n": "Ford Laser",
-        "t": 85,
-        "a": [
-          "laser"
-        ],
-        "f": "Model kereta keluaran Ford."
-      },
-      {
-        "n": "Subaru XV",
-        "t": 85,
-        "a": [
-          "xv",
-          "subaru crosstrek",
-          "crosstrek"
-        ],
-        "f": "Model SUV kompak keluaran Subaru."
-      },
-      {
-        "n": "Subaru Forester",
-        "t": 85,
-        "a": [
-          "forester"
-        ],
-        "f": "Model SUV keluaran Subaru."
-      },
-      {
-        "n": "Subaru Impreza",
-        "t": 85,
-        "a": [
-          "impreza",
-          "wrx"
-        ],
-        "f": "Model kereta keluaran Subaru."
-      },
-      {
-        "n": "Volkswagen Vento",
-        "t": 85,
-        "a": [
-          "vento",
-          "vw vento"
-        ],
-        "f": "Model sedan keluaran Volkswagen."
-      },
-      {
-        "n": "Volkswagen Jetta",
-        "t": 85,
-        "a": [
-          "jetta",
-          "vw jetta"
-        ],
-        "f": "Model sedan keluaran Volkswagen."
-      },
-      {
-        "n": "Volkswagen Beetle",
+        "n": "Perodua Traz",
         "t": 30,
         "a": [
-          "beetle",
-          "vw beetle",
-          "kereta kura-kura"
+          "traz",
+          "d66b",
+          "nexis"
         ],
-        "f": "Model kereta keluaran Volkswagen."
+        "f": "SUV B-segmen Perodua yang dilancarkan pada Disember 2025."
       },
       {
-        "n": "Volkswagen Tiguan",
-        "t": 85,
-        "a": [
-          "tiguan",
-          "vw tiguan"
-        ],
-        "f": "Model SUV keluaran Volkswagen."
-      },
-      {
-        "n": "Volkswagen Arteon",
-        "t": 100,
-        "a": [
-          "arteon",
-          "vw arteon"
-        ],
-        "f": "Model sedan keluaran Volkswagen."
-      },
-      {
-        "n": "Volkswagen Transporter",
-        "t": 85,
-        "a": [
-          "transporter",
-          "vw kombi",
-          "kombi",
-          "vw transporter"
-        ],
-        "f": "Model van keluaran Volkswagen."
-      },
-      {
-        "n": "Mini Countryman",
-        "t": 85,
-        "a": [
-          "countryman"
-        ],
-        "f": "Model SUV kompak keluaran Mini."
-      },
-      {
-        "n": "Chery Tiggo 7",
-        "t": 85,
-        "a": [
-          "tiggo 7",
-          "tiggo 7 pro",
-          "chery tiggo 7 pro"
-        ],
-        "f": "Model SUV keluaran Chery."
-      },
-      {
-        "n": "Chery Tiggo 8",
-        "t": 85,
-        "a": [
-          "tiggo 8",
-          "tiggo 8 pro",
-          "chery tiggo 8 pro"
-        ],
-        "f": "Model SUV keluaran Chery."
-      },
-      {
-        "n": "Chery Tiggo 9",
-        "t": 100,
-        "a": [
-          "tiggo 9"
-        ],
-        "f": "Model SUV keluaran Chery."
-      },
-      {
-        "n": "Jaecoo J7",
+        "n": "Perodua QV-E",
         "t": 60,
         "a": [
-          "j7",
-          "jaecoo"
+          "qv e",
+          "qve",
+          "qv-e"
         ],
-        "f": "Model SUV keluaran Jaecoo (Chery)."
+        "f": "Kereta elektrik pertama Perodua, dilancarkan pada 1 Disember 2025 dan dibuat di Sungai Choh, Selangor."
       },
       {
-        "n": "Ora Good Cat",
-        "t": 85,
+        "n": "Naza Ria",
+        "t": 60,
         "a": [
-          "good cat",
-          "gwm ora",
-          "ora"
+          "ria"
         ],
-        "f": "Model kereta elektrik keluaran GWM Ora."
+        "f": "MPV Naza yang mula dikeluarkan di kilang Gurun pada 2003."
       },
       {
-        "n": "Haval H6",
-        "t": 85,
+        "n": "Naza Citra",
+        "t": 60,
         "a": [
-          "h6",
-          "gwm haval h6"
+          "citra"
         ],
-        "f": "Model SUV keluaran Haval."
+        "f": "Model Naza paling laris, dengan hampir 50,000 unit didaftarkan."
       },
       {
-        "n": "Haval Jolion",
-        "t": 85,
-        "a": [
-          "jolion"
-        ],
-        "f": "Model SUV kompak keluaran Haval."
-      },
-      {
-        "n": "BYD Sealion 7",
-        "t": 85,
-        "a": [
-          "sealion 7",
-          "sealion"
-        ],
-        "f": "Model SUV elektrik keluaran BYD."
-      },
-      {
-        "n": "BYD Atto 2",
-        "t": 85,
-        "a": [
-          "atto 2"
-        ],
-        "f": "Model SUV elektrik keluaran BYD."
-      },
-      {
-        "n": "BYD M6",
-        "t": 85,
-        "a": [
-          "m6",
-          "byd song max"
-        ],
-        "f": "Model MPV elektrik keluaran BYD."
-      },
-      {
-        "n": "BYD e6",
+        "n": "Bufori La Joya",
         "t": 100,
         "a": [
-          "e6"
+          "la joya",
+          "bufori"
         ],
-        "f": "Model MPV elektrik keluaran BYD."
+        "f": "Kereta buatan tangan jenama Malaysia Bufori, dengan badan gentian karbon dan Kevlar."
       },
       {
-        "n": "Zeekr X",
+        "n": "Bufori CS8",
         "t": 100,
         "a": [
-          "zeekr"
+          "cs8"
         ],
-        "f": "Model SUV elektrik keluaran Zeekr."
-      },
-      {
-        "n": "Leapmotor C10",
-        "t": 100,
-        "a": [
-          "c10",
-          "leapmotor"
-        ],
-        "f": "Model SUV elektrik keluaran Leapmotor."
-      },
-      {
-        "n": "Tesla Model S",
-        "t": 85,
-        "a": [
-          "model s"
-        ],
-        "f": "Model sedan elektrik keluaran Tesla."
-      },
-      {
-        "n": "Mitsubishi Lancer",
-        "t": 60,
-        "a": [
-          "lancer"
-        ],
-        "f": "Model sedan keluaran Mitsubishi."
-      },
-      {
-        "n": "Mitsubishi Lancer Evolution",
-        "t": 60,
-        "a": [
-          "lancer evo",
-          "evo",
-          "lancer evolution"
-        ],
-        "f": "Model sedan prestasi keluaran Mitsubishi."
-      },
-      {
-        "n": "Mitsubishi Attrage",
-        "t": 85,
-        "a": [
-          "attrage",
-          "mitsubishi mirage",
-          "mirage"
-        ],
-        "f": "Model kereta keluaran Mitsubishi."
-      },
-      {
-        "n": "Mitsubishi Outlander",
-        "t": 85,
-        "a": [
-          "outlander"
-        ],
-        "f": "Model SUV keluaran Mitsubishi."
-      },
-      {
-        "n": "Mitsubishi Grandis",
-        "t": 85,
-        "a": [
-          "grandis"
-        ],
-        "f": "Model MPV keluaran Mitsubishi."
-      },
-      {
-        "n": "Mitsubishi Pajero Sport",
-        "t": 85,
-        "a": [
-          "pajero sport"
-        ],
-        "f": "Model SUV keluaran Mitsubishi."
-      },
-      {
-        "n": "Mazda 6",
-        "t": 85,
-        "a": [
-          "mazda6"
-        ],
-        "f": "Model sedan keluaran Mazda."
-      },
-      {
-        "n": "Mazda CX-3",
-        "t": 85,
-        "a": [
-          "cx-3",
-          "cx3"
-        ],
-        "f": "Model SUV kompak keluaran Mazda."
-      },
-      {
-        "n": "Mazda CX-8",
-        "t": 85,
-        "a": [
-          "cx-8",
-          "cx8"
-        ],
-        "f": "Model SUV keluaran Mazda."
-      },
-      {
-        "n": "Mazda BT-50",
-        "t": 85,
-        "a": [
-          "bt-50",
-          "bt50"
-        ],
-        "f": "Model pikap keluaran Mazda."
-      },
-      {
-        "n": "Mazda MX-5",
-        "t": 85,
-        "a": [
-          "mx-5",
-          "mx5",
-          "miata"
-        ],
-        "f": "Model kereta sport keluaran Mazda."
-      },
-      {
-        "n": "Mazda Biante",
-        "t": 85,
-        "a": [
-          "biante"
-        ],
-        "f": "Model MPV keluaran Mazda."
-      },
-      {
-        "n": "Suzuki Vitara",
-        "t": 85,
-        "a": [
-          "vitara",
-          "grand vitara"
-        ],
-        "f": "Model SUV keluaran Suzuki."
-      },
-      {
-        "n": "Suzuki Jimny",
-        "t": 60,
-        "a": [
-          "jimny"
-        ],
-        "f": "Model SUV kecil keluaran Suzuki."
-      },
-      {
-        "n": "Suzuki Carry",
-        "t": 60,
-        "a": [
-          "carry"
-        ],
-        "f": "Model van/trak kecil keluaran Suzuki."
-      },
-      {
-        "n": "Suzuki Alto",
-        "t": 85,
-        "a": [
-          "alto"
-        ],
-        "f": "Model kereta kecil keluaran Suzuki."
-      },
-      {
-        "n": "Daihatsu Hijet",
-        "t": 85,
-        "a": [
-          "hijet"
-        ],
-        "f": "Model van/trak kecil keluaran Daihatsu."
-      },
-      {
-        "n": "Daihatsu Delta",
-        "t": 60,
-        "a": [
-          "delta"
-        ],
-        "f": "Model lori ringan keluaran Daihatsu."
-      },
-      {
-        "n": "Daihatsu Charade",
-        "t": 85,
-        "a": [
-          "charade"
-        ],
-        "f": "Model kereta keluaran Daihatsu."
-      },
-      {
-        "n": "Daihatsu Mira",
-        "t": 85,
-        "a": [
-          "mira"
-        ],
-        "f": "Model kereta kecil keluaran Daihatsu."
-      },
-      {
-        "n": "Isuzu MU-X",
-        "t": 85,
-        "a": [
-          "mu-x",
-          "mux"
-        ],
-        "f": "Model SUV keluaran Isuzu."
-      },
-      {
-        "n": "Hyundai Ioniq 6",
-        "t": 100,
-        "a": [
-          "ioniq 6"
-        ],
-        "f": "Model sedan elektrik keluaran Hyundai."
+        "f": "Sedan mewah buatan tangan Bufori, berharga lebih RM2 juta."
       }
     ],
-    "q": "Namakan satu model kereta yang biasa dilihat di jalan raya Malaysia",
+    "q": "Namakan satu model kereta buatan Malaysia (jenama Malaysia seperti Proton, Perodua atau Naza)",
     "cat": "pengangkutan"
   },
   "kuih": {
@@ -17536,7 +16666,8 @@
         "a": [
           "curry mee",
           "mee curry",
-          "mee kari"
+          "mee kari",
+          "bihun kari"
         ]
       },
       "Mi wantan": {
@@ -17865,70 +16996,6 @@
         "f": "Laksa berkuah asam ikan cara Kedah, dimakan dengan telur rebus dan ulam."
       },
       {
-        "n": "Ramen",
-        "t": 30,
-        "a": [
-          "Mee ramen",
-          "Ramen Jepun"
-        ],
-        "f": "Mi gandum Jepun dalam sup panas. Kedai ramen halal makin banyak di Malaysia."
-      },
-      {
-        "n": "Ramyeon",
-        "t": 30,
-        "a": [
-          "Mi Korea",
-          "Ramyun",
-          "Samyang",
-          "Shin Ramyun",
-          "korean instant noodles"
-        ],
-        "f": "Mi segera Korea. Samyang buldak terkenal di Malaysia kerana cabaran pedasnya."
-      },
-      {
-        "n": "Udon",
-        "t": 60,
-        "a": [
-          "Mee udon",
-          "kitsune udon"
-        ],
-        "f": "Mi gandum Jepun yang tebal dan lembut, dimakan dalam sup atau digoreng."
-      },
-      {
-        "n": "Pad thai",
-        "t": 60,
-        "a": [
-          "Phad thai"
-        ],
-        "f": "Kuey teow goreng Thai dengan asam jawa, kacang tumbuk, telur dan taugeh."
-      },
-      {
-        "n": "Pho",
-        "t": 85,
-        "a": [
-          "Mee pho",
-          "Pho Vietnam"
-        ],
-        "f": "Sup mi beras Vietnam dengan hirisan daging lembu dan daun selasih."
-      },
-      {
-        "n": "Japchae",
-        "t": 85,
-        "a": [
-          "Chapchae"
-        ],
-        "f": "Suun ubi keledek Korea digoreng dengan sayur dan minyak bijan."
-      },
-      {
-        "n": "Jjajangmyeon",
-        "t": 85,
-        "a": [
-          "Jajangmyeon",
-          "Jjajang"
-        ],
-        "f": "Mi Korea bersos taucu hitam. Popular di Malaysia sejak drama Korea."
-      },
-      {
         "n": "Bihun sup",
         "t": 30,
         "a": [
@@ -17938,179 +17005,6 @@
           "bihun sup utara",
           "mee hoon soup"
         ]
-      },
-      {
-        "n": "Mie Aceh",
-        "t": 30,
-        "a": [
-          "Mi Aceh",
-          "mie aceh goreng"
-        ],
-        "f": "Mi pedas dari Aceh, popular di kedai mamak dan restoran Indonesia di Malaysia."
-      },
-      {
-        "n": "Mie ayam",
-        "t": 30,
-        "a": [
-          "Mi ayam"
-        ]
-      },
-      {
-        "n": "Soba",
-        "t": 60,
-        "a": []
-      },
-      {
-        "n": "Yakisoba",
-        "t": 60,
-        "a": [
-          "yaki soba"
-        ]
-      },
-      {
-        "n": "Tsukemen",
-        "t": 60,
-        "a": []
-      },
-      {
-        "n": "Naengmyeon",
-        "t": 60,
-        "a": [
-          "Naeng myeon"
-        ],
-        "f": "Mi sejuk Korea dalam kuah ais, sedap bila cuaca panas."
-      },
-      {
-        "n": "Jjamppong",
-        "t": 60,
-        "a": [
-          "Jjambbong"
-        ]
-      },
-      {
-        "n": "Kalguksu",
-        "t": 85,
-        "a": []
-      },
-      {
-        "n": "Dandan noodles",
-        "t": 60,
-        "a": [
-          "Dan dan mian",
-          "dan dan noodles",
-          "tantanmen"
-        ]
-      },
-      {
-        "n": "Lanzhou beef noodle soup",
-        "t": 60,
-        "a": [
-          "Lanzhou lamian"
-        ]
-      },
-      {
-        "n": "Chow mein",
-        "t": 60,
-        "a": []
-      },
-      {
-        "n": "Lo mein",
-        "t": 60,
-        "a": []
-      },
-      {
-        "n": "Zhajiangmian",
-        "t": 85,
-        "a": []
-      },
-      {
-        "n": "Pad see ew",
-        "t": 60,
-        "a": [
-          "Pad siew",
-          "pad see yew",
-          "pad si ew",
-          "phat si-io"
-        ]
-      },
-      {
-        "n": "Pad kee mao",
-        "t": 60,
-        "a": [
-          "Drunken noodles"
-        ]
-      },
-      {
-        "n": "Khao soi",
-        "t": 85,
-        "a": [],
-        "f": "Mi kari berkrim dari utara Thailand."
-      },
-      {
-        "n": "Boat noodles",
-        "t": 85,
-        "a": [
-          "Kuay teow reua"
-        ]
-      },
-      {
-        "n": "Katong laksa",
-        "t": 60,
-        "a": []
-      },
-      {
-        "n": "Satay bee hoon",
-        "t": 60,
-        "a": [
-          "satay beehoon",
-          "satay mee hoon"
-        ]
-      },
-      {
-        "n": "Singapore noodles",
-        "t": 60,
-        "a": [
-          "Singapore-style noodles"
-        ]
-      },
-      {
-        "n": "Bun bo Hue",
-        "t": 85,
-        "a": [
-          "Bún bò Huế"
-        ]
-      },
-      {
-        "n": "Mi Quang",
-        "t": 85,
-        "a": [
-          "Mì Quảng"
-        ]
-      },
-      {
-        "n": "Mie celor",
-        "t": 85,
-        "a": [
-          "Mi celor"
-        ]
-      },
-      {
-        "n": "Mie Tarempa",
-        "t": 85,
-        "a": [
-          "Mi Tarempa"
-        ]
-      },
-      {
-        "n": "Okinawa soba",
-        "t": 85,
-        "a": []
-      },
-      {
-        "n": "Champon",
-        "t": 85,
-        "a": [],
-        "f": "Mi berkuah dari Nagasaki, Jepun, dengan makanan laut dan sayur."
       },
       {
         "n": "Mi segera",
@@ -18140,262 +17034,6 @@
         "f": "Kuey teow ialah mi nipis pipih daripada tepung beras yang digunakan dalam banyak hidangan."
       },
       {
-        "n": "Bakmi",
-        "t": 85,
-        "a": [
-          "bakmie",
-          "bakmi goreng",
-          "mi bakmi"
-        ],
-        "f": "Bakmi ialah mi telur gaya Cina-Indonesia, biasanya disajikan dengan daging ayam atau babi."
-      },
-      {
-        "n": "Bakmi jawa",
-        "t": 60,
-        "a": [
-          "mie jawa",
-          "bakmi jowo"
-        ],
-        "f": "Bakmi jawa ialah mi bergaya Jawa yang dimasak dengan bumbu kemiri, bawang putih dan kicap manis."
-      },
-      {
-        "n": "Rad na",
-        "t": 85,
-        "a": [
-          "kuey teow lad na",
-          "lad na",
-          "lard na",
-          "lat nar",
-          "rad naa",
-          "rat na"
-        ],
-        "f": "Rad na ialah mi pipih Thai goreng yang disiram kuah pekat dengan sayur dan daging."
-      },
-      {
-        "n": "Kuaitiao khua kai",
-        "t": 100,
-        "a": [
-          "khua kai",
-          "kuay tiao khua gai"
-        ],
-        "f": "Kuaitiao khua kai ialah mi beras goreng Thai dengan ayam, telur dan sotong."
-      },
-      {
-        "n": "Khao poon",
-        "t": 100,
-        "a": [
-          "khao poun",
-          "khao piak sen"
-        ],
-        "f": "Khao poon ialah sup mi beras Laos yang pedas dengan santan."
-      },
-      {
-        "n": "Nam ngiao",
-        "t": 100,
-        "a": [
-          "nam ngiew",
-          "khanom jeen nam ngiao",
-          "kanom jeen nam ngiao"
-        ],
-        "f": "Nam ngiao ialah sup mi pedas dari utara Thailand dengan tomato dan darah babi."
-      },
-      {
-        "n": "Khanom chin",
-        "t": 100,
-        "a": [
-          "khanom jeen",
-          "kanom jeen",
-          "kanom chin"
-        ],
-        "f": "Khanom chin ialah mi beras Thai yang dibuat melalui penapaian, dimakan dengan pelbagai kuah."
-      },
-      {
-        "n": "Kuyteav",
-        "t": 100,
-        "a": [
-          "kuy teav",
-          "hu tieu phnom penh",
-          "kuy teav phnom penh"
-        ],
-        "f": "Kuyteav ialah sup mi beras Kemboja yang dimakan sebagai sarapan."
-      },
-      {
-        "n": "Num banhchok",
-        "t": 100,
-        "a": [
-          "nom banh chok",
-          "num banh chok",
-          "khmer noodles"
-        ],
-        "f": "Num banhchok ialah mi beras Kemboja dimakan dengan kuah ikan dan sayur segar."
-      },
-      {
-        "n": "Hủ tiếu",
-        "t": 85,
-        "a": [
-          "hu tieu",
-          "hu tiu",
-          "hu tieu nam vang"
-        ],
-        "f": "Hủ tiếu ialah sup mi Vietnam selatan yang dipengaruhi masakan Teochew dan Kemboja."
-      },
-      {
-        "n": "Bun cha",
-        "t": 85,
-        "a": [
-          "bún chả",
-          "bun cha hanoi"
-        ],
-        "f": "Bún chả ialah bihun dengan daging babi panggang dan kuah manis masam dari Hanoi."
-      },
-      {
-        "n": "Bún riêu",
-        "t": 100,
-        "a": [
-          "bun rieu",
-          "bun rieu cua"
-        ],
-        "f": "Bún riêu ialah sup bihun Vietnam dengan kuah tomato dan ketam sawah."
-      },
-      {
-        "n": "Cao lầu",
-        "t": 100,
-        "a": [
-          "cao lau"
-        ],
-        "f": "Cao lầu ialah mi tebal khas Hoi An, Vietnam, dengan daging babi dan sayur."
-      },
-      {
-        "n": "Mohinga",
-        "t": 85,
-        "a": [
-          "mohinga burma",
-          "moh hin gar"
-        ],
-        "f": "Mohinga ialah sup mi ikan dan dianggap hidangan kebangsaan Myanmar."
-      },
-      {
-        "n": "Ohn no khao swè",
-        "t": 100,
-        "a": [
-          "ohn no khauk swe",
-          "ohn no khao swe",
-          "khao swe"
-        ],
-        "f": "Ohn no khao swè ialah mi dalam kuah santan ayam dari Myanmar."
-      },
-      {
-        "n": "Beef chow fun",
-        "t": 60,
-        "a": [
-          "gon chao ngau ho",
-          "ganchao niu he",
-          "beef ho fun",
-          "dry fried beef hor fun"
-        ],
-        "f": "Beef chow fun ialah kuey teow goreng dengan daging lembu dan tauge, hidangan Kantonis."
-      },
-      {
-        "n": "Biangbiang noodles",
-        "t": 85,
-        "a": [
-          "biang biang mian",
-          "biangbiang mian",
-          "biang biang noodles"
-        ],
-        "f": "Biangbiang ialah mi lebar ditarik tangan dari Shaanxi, China, dengan minyak cili panas."
-      },
-      {
-        "n": "Lamian",
-        "t": 85,
-        "a": [
-          "la mian",
-          "hand-pulled noodles",
-          "mee tarik"
-        ],
-        "f": "Lamian ialah mi tarik tangan Cina yang dibuat dengan menarik dan melipat doh."
-      },
-      {
-        "n": "Liangpi",
-        "t": 100,
-        "a": [
-          "liang pi",
-          "cold skin noodles"
-        ],
-        "f": "Liangpi ialah mi sejuk daripada tepung beras atau gandum dari Shaanxi, China."
-      },
-      {
-        "n": "Hot dry noodles",
-        "t": 100,
-        "a": [
-          "reganmian",
-          "re gan mian"
-        ],
-        "f": "Hot dry noodles ialah hidangan mi gandum kering berempah dari Wuhan, China."
-      },
-      {
-        "n": "Knife-cut noodles",
-        "t": 100,
-        "a": [
-          "dao xiao mian",
-          "daoxiaomian",
-          "shaved noodles"
-        ],
-        "f": "Mi potong pisau ialah mi yang dihiris terus dari doh ke dalam air mendidih, khas Shanxi."
-      },
-      {
-        "n": "Crossing-the-bridge noodles",
-        "t": 100,
-        "a": [
-          "guoqiao mixian",
-          "guo qiao mi xian",
-          "crossing the bridge noodles"
-        ],
-        "f": "Hidangan mi dari Yunnan, China, dengan sup panas dan bahan mentah yang dimasak di meja."
-      },
-      {
-        "n": "Taiwanese beef noodle soup",
-        "t": 85,
-        "a": [
-          "taiwan beef noodle",
-          "niu rou mian",
-          "beef noodle soup"
-        ],
-        "f": "Sup mi daging lembu Taiwan dengan kuah kicap atau pedas dan daging reput."
-      },
-      {
-        "n": "Chongqing noodles",
-        "t": 100,
-        "a": [
-          "chongqing xiaomian",
-          "chongqing xiao mian",
-          "xiaomian"
-        ],
-        "f": "Mi pedas dari Chongqing, China, dengan cili dan lada Sichuan."
-      },
-      {
-        "n": "Cart noodle",
-        "t": 100,
-        "a": [
-          "che zai mian",
-          "cart noodles",
-          "hong kong cart noodle"
-        ],
-        "f": "Cart noodle ialah mi gaya Hong Kong yang asalnya dijual dari kereta sorong dengan pilihan topping."
-      },
-      {
-        "n": "Yi mein",
-        "t": 60,
-        "a": [
-          "e-fu noodles",
-          "ee fu mee",
-          "longevity noodles",
-          "yi mian",
-          "e fu mee"
-        ],
-        "f": "Yi mein ialah mi telur goreng kemudian dikeringkan, disajikan sebagai mi panjang umur."
-      },
-      {
         "n": "Fish soup bee hoon",
         "t": 60,
         "a": [
@@ -18405,187 +17043,6 @@
           "fish bee hoon"
         ],
         "f": "Bihun sup ikan ialah hidangan Singapura-Malaysia dengan kuah ikan putih dan susu."
-      },
-      {
-        "n": "Lai fun",
-        "t": 85,
-        "a": [
-          "lai fan",
-          "lai fen",
-          "laifen"
-        ],
-        "f": "Lai fun ialah mi beras bulat dan licin, popular di Hong Kong dan Malaysia."
-      },
-      {
-        "n": "Oyster vermicelli",
-        "t": 100,
-        "a": [
-          "mee sua oyster",
-          "o-a mi-sua",
-          "oyster mee sua",
-          "oh ah mee sua"
-        ],
-        "f": "Oyster vermicelli ialah mi sua dalam sup pekat dengan tiram, dari Taiwan dan Fujian."
-      },
-      {
-        "n": "Mie caluk",
-        "t": 100,
-        "a": [
-          "mie celuk",
-          "mie caluk bangka"
-        ],
-        "f": "Mie caluk ialah mi dari Kepulauan Bangka Belitung dengan kuah ikan dan udang."
-      },
-      {
-        "n": "Mie gomak",
-        "t": 100,
-        "a": [
-          "mi gomak",
-          "mie gomak batak",
-          "spageti batak"
-        ],
-        "f": "Mie gomak ialah mi tebal Batak dari Sumatera Utara dalam kuah andaliman."
-      },
-      {
-        "n": "Mie kocok",
-        "t": 100,
-        "a": [
-          "mi kocok",
-          "mie kocok bandung"
-        ],
-        "f": "Mie kocok ialah sup mi Bandung dengan kikil lembu dan tauge."
-      },
-      {
-        "n": "Mie lethek",
-        "t": 100,
-        "a": [
-          "mi lethek",
-          "mie lethek bantul"
-        ],
-        "f": "Mie lethek ialah mi tradisional dari Bantul, Yogyakarta, dibuat daripada ubi kayu."
-      },
-      {
-        "n": "Pancit",
-        "t": 85,
-        "a": [
-          "pansit",
-          "pancit canton",
-          "pancit bihon",
-          "pancit palabok"
-        ],
-        "f": "Pancit ialah mi Filipina yang dipengaruhi masakan Cina, dimasak dengan sayur dan daging."
-      },
-      {
-        "n": "Lomi",
-        "t": 100,
-        "a": [
-          "lomi batangas",
-          "batchoy lomi"
-        ],
-        "f": "Lomi ialah sup mi telur tebal Filipina dengan kuah pekat."
-      },
-      {
-        "n": "Laghman",
-        "t": 100,
-        "a": [
-          "lagman",
-          "lag'mon",
-          "lagmon"
-        ],
-        "f": "Laghman ialah mi tarik Asia Tengah dalam sup atau goreng dengan daging dan sayur."
-      },
-      {
-        "n": "Thukpa",
-        "t": 100,
-        "a": [
-          "thupka",
-          "tibetan noodle soup"
-        ],
-        "f": "Thukpa ialah sup mi Tibet yang popular di Nepal dan timur laut India."
-      },
-      {
-        "n": "Tonkotsu ramen",
-        "t": 60,
-        "a": [
-          "tonkotsu",
-          "hakata ramen",
-          "pork bone ramen"
-        ],
-        "f": "Ramen tonkotsu ialah ramen kuah putih pekat daripada tulang babi, berasal dari Fukuoka."
-      },
-      {
-        "n": "Hiyashi chūka",
-        "t": 85,
-        "a": [
-          "hiyashi chuka",
-          "chilled ramen",
-          "cold ramen"
-        ],
-        "f": "Hiyashi chūka ialah ramen sejuk Jepun dengan sayur dan telur, dimakan pada musim panas."
-      },
-      {
-        "n": "Sōmen",
-        "t": 85,
-        "a": [
-          "somen",
-          "soumen",
-          "sumen"
-        ],
-        "f": "Sōmen ialah mi gandum Jepun yang sangat nipis, biasanya dimakan sejuk."
-      },
-      {
-        "n": "Hōtō",
-        "t": 100,
-        "a": [
-          "houtou",
-          "hoto noodles"
-        ],
-        "f": "Hōtō ialah mi lebar dalam sup miso dengan labu, hidangan wilayah Yamanashi."
-      },
-      {
-        "n": "Sara udon",
-        "t": 100,
-        "a": [
-          "sara udon nagasaki"
-        ],
-        "f": "Sara udon ialah mi nipis rangup dengan sayur dan makanan laut berkuah pekat, dari Nagasaki."
-      },
-      {
-        "n": "Jjolmyeon",
-        "t": 85,
-        "a": [
-          "jjolmyun",
-          "spicy chewy noodles"
-        ],
-        "f": "Jjolmyeon ialah mi Korea yang kenyal, dimakan sejuk dengan sos gochujang pedas."
-      },
-      {
-        "n": "Bibim-guksu",
-        "t": 85,
-        "a": [
-          "bibim guksu",
-          "bibim naengmyeon",
-          "spicy cold noodles"
-        ],
-        "f": "Bibim-guksu ialah mi sejuk Korea yang digaul dengan sos pedas gochujang."
-      },
-      {
-        "n": "Kong-guksu",
-        "t": 85,
-        "a": [
-          "kongguksu",
-          "soy milk noodles"
-        ],
-        "f": "Kong-guksu ialah mi sejuk Korea dalam sup susu kacang soya."
-      },
-      {
-        "n": "Janchi-guksu",
-        "t": 85,
-        "a": [
-          "janchi guksu",
-          "banquet noodles"
-        ],
-        "f": "Janchi-guksu ialah mi Korea dalam sup ikan bilis hangat, dihidang pada majlis."
       },
       {
         "n": "White curry mee",
@@ -18612,10 +17069,18 @@
           "mee hoon sup"
         ],
         "f": "Bihun sup gaya mamak atau utara."
+      },
+      {
+        "n": "Laksa Kuala Kangsar",
+        "a": [
+          "laksa kk"
+        ],
+        "t": 85,
+        "f": "Laksa berkuah ikan dari Kuala Kangsar, Perak."
       }
     ],
     "cat": "makanan",
-    "q": "Namakan satu hidangan mi, bihun atau kuey teow"
+    "q": "Namakan satu hidangan mi, bihun atau kuey teow Malaysia (bukan masakan luar negara seperti ramen)"
   },
   "mrsm": {
     "cat": "tempat",
@@ -18721,7 +17186,10 @@
       "Apam johol",
       "Coconut rice",
       "Putu mayam",
-      "Sinangag"
+      "Sinangag",
+      "Nasi katok",
+      "Kimchi fried rice",
+      "Hokkien fried rice"
     ],
     "edit": {
       "Nasi ayam Hainan": {
@@ -18929,28 +17397,6 @@
         "f": "Nasi putih dengan lauk gulai ikan tongkol dan sayur. Sarapan orang Kelantan."
       },
       {
-        "n": "Nasi kabsah",
-        "t": 60,
-        "a": [
-          "Kabsah",
-          "Nasi arab",
-          "Nasi kabsa",
-          "nasi kabsah arab"
-        ],
-        "f": "Nasi Arab berempah dengan daging atau ayam, dibawa oleh masyarakat Arab Malaysia."
-      },
-      {
-        "n": "Nasi mandy",
-        "t": 30,
-        "a": [
-          "Mandy",
-          "Nasi mandi",
-          "nasi mandhi",
-          "nasi mandi arab"
-        ],
-        "f": "Nasi Arab dari Yaman, daging atau ayamnya dimasak perlahan. Kedai nasi mandy ada di merata Malaysia."
-      },
-      {
         "n": "Nasi bukhari",
         "t": 85,
         "a": [
@@ -18958,33 +17404,6 @@
           "nasi bukhara"
         ],
         "f": "Nasi Arab berempah ringan, berwarna kuning keperangan, dengan ayam atau kambing."
-      },
-      {
-        "n": "Nasi kebuli",
-        "t": 85,
-        "a": [
-          "Kebuli"
-        ],
-        "f": "Nasi berempah dimasak dengan kuah kambing. Dibawa oleh komuniti Arab Hadhrami."
-      },
-      {
-        "n": "Nasi ayam penyet",
-        "t": 30,
-        "a": [
-          "Ayam penyet",
-          "Nasi penyet",
-          "nasi ayam penyet indonesia"
-        ],
-        "f": "Ayam goreng ditumbuk lembut, dimakan dengan sambal pedas. Asal Indonesia, ramai peminat di Malaysia."
-      },
-      {
-        "n": "Nasi padang",
-        "t": 60,
-        "a": [
-          "nasi kapau padang",
-          "nasi padang sumatera"
-        ],
-        "f": "Nasi dengan pelbagai lauk Minang seperti rendang dan gulai. Asal Sumatera Barat."
       },
       {
         "n": "Nasi ambeng",
@@ -18999,14 +17418,6 @@
         "t": 85,
         "a": [],
         "f": "Nasi kunyit bersantan dengan ikan masak, sarapan biasa di Tawau dan Sabah."
-      },
-      {
-        "n": "Nasi vanggey",
-        "t": 85,
-        "a": [
-          "Nasi kandar vanggey"
-        ],
-        "f": "Nasi kandar terkenal di Alor Setar, Kedah."
       },
       {
         "n": "Nasi hujan panas",
@@ -19076,39 +17487,6 @@
         "f": "Nasi daging ialah hidangan terkenal dari Kedah, nasi dimakan bersama daging masak kuah."
       },
       {
-        "n": "Nasi tumpeng",
-        "t": 60,
-        "a": [
-          "nasi tumpeng indonesia"
-        ],
-        "f": "Nasi tumpeng ialah nasi berbentuk kon dari Jawa yang dihidang pada upacara dan kenduri."
-      },
-      {
-        "n": "Nasi uduk",
-        "t": 60,
-        "a": [
-          "nasi uduk betawi",
-          "nasi uduk jakarta"
-        ]
-      },
-      {
-        "n": "Nasi liwet",
-        "t": 60,
-        "a": [
-          "nasi liwet solo",
-          "sega liwet"
-        ]
-      },
-      {
-        "n": "Nasi kucing",
-        "t": 60,
-        "a": [
-          "nasi kucing angkringan",
-          "sega kucing"
-        ],
-        "f": "Nasi kucing ialah nasi bungkus kecil murah dari Jawa Tengah, lauknya sikit sahaja, sesuai untuk makan malam."
-      },
-      {
         "n": "Nasi goreng seafood",
         "t": 30,
         "a": []
@@ -19147,174 +17525,6 @@
         ]
       },
       {
-        "n": "Yeung chow fried rice",
-        "t": 60,
-        "a": [
-          "nasi goreng yangzhou",
-          "yang chow fried rice",
-          "yangzhou fried rice"
-        ]
-      },
-      {
-        "n": "Nasi jinggo",
-        "t": 85,
-        "a": [
-          "nasi jenggo",
-          "nasi jinggo bali",
-          "nasi kucing bali"
-        ]
-      },
-      {
-        "n": "Nasi timbel",
-        "t": 85,
-        "a": [
-          "nasi timbel sunda",
-          "tutug oncom"
-        ]
-      },
-      {
-        "n": "Nasi kapau",
-        "t": 85,
-        "a": [],
-        "f": "Nasi kapau ialah masakan Minangkabau dari Bukittinggi, nasi dihidang dengan banyak lauk pedas."
-      },
-      {
-        "n": "Sushi",
-        "t": 10,
-        "a": [
-          "susyi",
-          "sushi roll",
-          "maki"
-        ],
-        "f": "Sushi ialah hidangan Jepun daripada nasi cuka dengan ikan mentah, makanan laut atau sayur."
-      },
-      {
-        "n": "Bibimbap",
-        "t": 30,
-        "a": [
-          "bibim bap",
-          "bibimbab",
-          "nasi campur korea"
-        ],
-        "f": "Bibimbap ialah nasi Korea dengan sayur, daging, telur dan gochujang, digaul sebelum dimakan."
-      },
-      {
-        "n": "Onigiri",
-        "t": 60,
-        "a": [
-          "nasi kepal",
-          "rice ball",
-          "omusubi",
-          "nasi kepal jepun"
-        ],
-        "f": "Onigiri ialah nasi Jepun yang dikepal berbentuk segi tiga, selalunya berintikan umeboshi atau tuna."
-      },
-      {
-        "n": "Gimbap",
-        "t": 60,
-        "a": [
-          "gimbab",
-          "kimbab",
-          "kimbap",
-          "korean sushi"
-        ],
-        "f": "Gimbap ialah nasi Korea yang digulung dengan rumpai laut dan sayur."
-      },
-      {
-        "n": "Donburi",
-        "t": 60,
-        "a": [
-          "don",
-          "rice bowl",
-          "donburi jepun"
-        ],
-        "f": "Donburi ialah semangkuk nasi Jepun dengan lauk di atasnya."
-      },
-      {
-        "n": "Gyūdon",
-        "t": 60,
-        "a": [
-          "gyudon",
-          "beef bowl",
-          "yoshinoya"
-        ],
-        "f": "Gyūdon ialah donburi daging lembu dan bawang yang dimasak dalam kuah manis kicap."
-      },
-      {
-        "n": "Katsudon",
-        "t": 85,
-        "a": [
-          "katsu don",
-          "pork cutlet bowl"
-        ],
-        "f": "Katsudon ialah nasi dengan kutlet babi goreng tepung dan telur."
-      },
-      {
-        "n": "Oyakodon",
-        "t": 85,
-        "a": [
-          "oyako don",
-          "chicken and egg bowl"
-        ],
-        "f": "Oyakodon ialah donburi ayam dan telur dalam kuah dashi dan kicap."
-      },
-      {
-        "n": "Omurice",
-        "t": 85,
-        "a": [
-          "omuraisu",
-          "omelette rice",
-          "nasi omelet"
-        ],
-        "f": "Omurice ialah telur dadar membalut nasi goreng sos tomato, hidangan Jepun gaya Barat."
-      },
-      {
-        "n": "Risotto",
-        "t": 60,
-        "a": [
-          "risoto"
-        ],
-        "f": "Risotto ialah nasi Itali yang dimasak perlahan dalam sup sehingga berkrim."
-      },
-      {
-        "n": "Paella",
-        "t": 60,
-        "a": [
-          "paela",
-          "paella valenciana"
-        ],
-        "f": "Paella ialah hidangan nasi Sepanyol dari Valencia, dimasak dengan kunyit dan makanan laut atau daging."
-      },
-      {
-        "n": "Pilaf",
-        "t": 85,
-        "a": [
-          "pilau",
-          "pulao",
-          "palaw",
-          "plov"
-        ],
-        "f": "Pilaf ialah nasi yang dimasak dalam stok berempah, popular di Asia Tengah dan Timur Tengah."
-      },
-      {
-        "n": "Jollof rice",
-        "t": 85,
-        "a": [
-          "jollof",
-          "jolof rice"
-        ],
-        "f": "Jollof rice ialah nasi tomato pedas dari Afrika Barat."
-      },
-      {
-        "n": "Chahan",
-        "t": 85,
-        "a": [
-          "japanese fried rice",
-          "yakimeshi"
-        ],
-        "f": "Chahan ialah nasi goreng gaya Jepun yang dipengaruhi masakan Cina."
-      },
-      {
         "n": "Hokkien fried rice",
         "t": 100,
         "a": [
@@ -19330,51 +17540,6 @@
           "nasi goreng kimchi"
         ],
         "f": "Nasi goreng kimchi ialah nasi Korea digoreng dengan kimchi, biasanya dengan telur mata."
-      },
-      {
-        "n": "Mango sticky rice",
-        "t": 60,
-        "a": [
-          "khao niao mamuang",
-          "pulut mangga",
-          "pulut mempelam",
-          "pulut durian"
-        ],
-        "f": "Pulut mangga ialah pencuci mulut Thai daripada pulut santan dan mangga masak."
-      },
-      {
-        "n": "Lu rou fan",
-        "t": 85,
-        "a": [
-          "lu rou fan taiwan",
-          "braised pork rice",
-          "lor bak png",
-          "nasi daging babi"
-        ],
-        "f": "Lu rou fan ialah nasi dengan daging babi masak kicap, hidangan Taiwan."
-      },
-      {
-        "n": "Hyderabadi biryani",
-        "t": 85,
-        "a": [
-          "hyderabad biryani",
-          "dum biryani"
-        ],
-        "f": "Biryani Hyderabadi ialah nasi biryani daging berlapis yang dimasak secara dum dari India."
-      },
-      {
-        "n": "Congee",
-        "t": 60,
-        "a": [
-          "bubur cina",
-          "bubur nasi",
-          "jook",
-          "zhou",
-          "bubur putih",
-          "bubur ayam cina",
-          "porridge"
-        ],
-        "f": "Congee ialah bubur nasi yang dimasak lembut, dimakan di seluruh Asia."
       },
       {
         "n": "Bubur ayam",
@@ -19445,42 +17610,6 @@
         "f": "Pulut tai tai ialah pulut Nyonya biru yang dimakan dengan kaya."
       },
       {
-        "n": "Lemper",
-        "t": 85,
-        "a": [
-          "lemper ayam",
-          "lemper abon"
-        ],
-        "f": "Lemper ialah pulut berintikan ayam suwir yang dibungkus daun pisang, dari Indonesia."
-      },
-      {
-        "n": "Arem-arem",
-        "t": 100,
-        "a": [
-          "lontong isi",
-          "arem arem"
-        ],
-        "f": "Arem-arem ialah nasi berintikan sayur atau daging yang dibungkus daun pisang, dari Jawa."
-      },
-      {
-        "n": "Buras",
-        "t": 100,
-        "a": [
-          "burasa",
-          "burasa makassar"
-        ],
-        "f": "Buras ialah nasi bersantan yang dibungkus daun pisang, hidangan Bugis dan Makassar."
-      },
-      {
-        "n": "Lontong cap go meh",
-        "t": 100,
-        "a": [
-          "lontong capgomeh",
-          "lontong cap go meh jawa"
-        ],
-        "f": "Lontong cap go meh ialah lontong dengan opor ayam dan sambal goreng, hidangan Cina-Jawa."
-      },
-      {
         "n": "Nasi bakar",
         "t": 60,
         "a": [
@@ -19499,125 +17628,104 @@
         "f": "Nasi kari ialah nasi putih disiram kari, popular di Malaysia dan Singapura."
       },
       {
-        "n": "Nasi pecel",
-        "t": 85,
-        "a": [
-          "pecel",
-          "nasi pecel madiun"
-        ],
-        "f": "Nasi pecel ialah nasi dengan sayur rebus dan sos kacang pedas dari Jawa Timur."
-      },
-      {
-        "n": "Nasi gurih",
-        "t": 85,
-        "a": [
-          "nasi gurih aceh",
-          "nasi uduk aceh"
-        ],
-        "f": "Nasi gurih ialah nasi bersantan dari Aceh, dimakan dengan lauk kari."
-      },
-      {
-        "n": "Nasi gandul",
-        "t": 100,
-        "a": [
-          "nasi gandul pati"
-        ],
-        "f": "Nasi gandul ialah nasi dengan kuah santan daging dari Pati, Jawa Tengah."
-      },
-      {
-        "n": "Nasi bogana",
-        "t": 100,
-        "a": [
-          "nasi begana",
-          "nasi bogana tegal"
-        ],
-        "f": "Nasi bogana ialah nasi beralas daun pisang dengan pelbagai lauk, dari Tegal."
-      },
-      {
-        "n": "Nasi lengko",
-        "t": 100,
-        "a": [
-          "nasi lengko cirebon"
-        ],
-        "f": "Nasi lengko ialah nasi dengan tempe, tauhu, timun dan sos kacang dari Cirebon."
-      },
-      {
-        "n": "Nasi tempong",
-        "t": 100,
-        "a": [
-          "nasi tempong banyuwangi"
-        ],
-        "f": "Nasi tempong ialah nasi dengan sambal pedas dari Banyuwangi."
-      },
-      {
-        "n": "Nasi tim",
-        "t": 100,
-        "a": [
-          "nasi tim ayam"
-        ],
-        "f": "Nasi tim ialah nasi yang dikukus dengan ayam, biasa dimakan bayi dan orang sakit."
-      },
-      {
-        "n": "Nasi grombyang",
-        "t": 100,
-        "a": [
-          "nasi gromyang",
-          "grombyang"
-        ],
-        "f": "Nasi grombyang ialah nasi dengan kuah daging bening dari Pemalang."
-      },
-      {
-        "n": "Nasi jamblang",
-        "t": 100,
-        "a": [
-          "sega jamblang",
-          "nasi jamblang cirebon"
-        ],
-        "f": "Nasi jamblang ialah nasi berlauk beralas daun jati dari Cirebon."
-      },
-      {
         "n": "Nasi maduri",
         "t": 85,
         "f": "Variasi nasi kandar gaya Madurai di Pulau Pinang."
       },
       {
-        "n": "Khao pad",
+        "n": "Nasi kerutuk",
+        "a": [
+          "nasi berlauk kerutuk"
+        ],
         "t": 60,
-        "a": [
-          "nasi goreng thai",
-          "thai fried rice"
-        ],
-        "f": "Nasi goreng Thai, biasa dengan udang atau ayam."
+        "f": "Nasi berlauk kari kerutuk (kari kelapa gongseng) dari Kelantan."
       },
       {
-        "n": "Unadon",
-        "t": 85,
-        "a": [
-          "unagi don"
-        ],
-        "f": "Nasi Jepun bersama belut panggang."
-      },
-      {
-        "n": "Tendon",
-        "t": 85,
-        "a": [
-          "tempura don"
-        ],
-        "f": "Nasi Jepun bersama tempura."
-      },
-      {
-        "n": "Japanese curry rice",
+        "n": "Pulut udang",
+        "a": [],
         "t": 60,
+        "f": "Pulut berintikan sambal udang kering, dibungkus daun pisang dan dipanggang."
+      },
+      {
+        "n": "Pulut durian",
         "a": [
-          "kare raisu",
-          "nasi kari jepun",
-          "curry rice"
+          "pulut serawa durian"
         ],
-        "f": "Nasi bersama kari Jepun, dipanggil kare raisu."
+        "t": 60,
+        "f": "Pulut santan dimakan dengan serawa durian, juadah musim durian."
+      },
+      {
+        "n": "Bubur nasi",
+        "a": [
+          "bubur kosong",
+          "bubur"
+        ],
+        "t": 60,
+        "f": ""
+      },
+      {
+        "n": "Bubur pulut hitam",
+        "a": [
+          "pulut hitam"
+        ],
+        "t": 60,
+        "f": "Bubur manis daripada beras pulut hitam dan santan."
+      },
+      {
+        "n": "Tapai pulut",
+        "a": [
+          "tapai",
+          "tapai beras",
+          "tapai nasi"
+        ],
+        "t": 60,
+        "f": "Pulut yang diperam dengan ragi sehingga manis dan sedikit masam."
+      },
+      {
+        "n": "Ketupat sotong",
+        "a": [
+          "sotong sumbat pulut"
+        ],
+        "t": 85,
+        "f": "Sotong disumbat pulut dan dimasak dalam kuah santan manis. Hidangan Terengganu."
+      },
+      {
+        "n": "Pulut inti",
+        "a": [],
+        "t": 60,
+        "f": "Pulut santan bertopping inti kelapa manis, dibungkus daun pisang bentuk piramid."
+      },
+      {
+        "n": "Kelupis",
+        "a": [],
+        "t": 85,
+        "f": "Pulut santan dibungkus daun dan dikukus, juadah di Sabah, Sarawak dan Johor."
+      },
+      {
+        "n": "Burasak",
+        "a": [
+          "burasa"
+        ],
+        "t": 100,
+        "f": "Nasi santan berbungkus daun pisang, juadah masyarakat Bugis di Sabah dan Johor."
+      },
+      {
+        "n": "Nasi goreng ikan bilis",
+        "a": [],
+        "t": 60,
+        "f": ""
+      },
+      {
+        "n": "Nasi goreng daging",
+        "a": [
+          "nasi goreng daging merah"
+        ],
+        "t": 60,
+        "f": ""
       }
     ],
     "cat": "makanan",
-    "q": "Namakan satu hidangan berasaskan nasi"
+    "q": "Namakan satu hidangan nasi Malaysia (bukan masakan luar negara seperti sushi)"
   },
   "pantai": {
     "add": [
@@ -25685,91 +23793,6 @@
   "restoran": {
     "add": [
       {
-        "n": "McDonald's",
-        "t": 30,
-        "a": [
-          "McD",
-          "McDonalds",
-          "Mcdonald",
-          "Mekdi",
-          "mc donald",
-          "mc donalds"
-        ],
-        "f": "Cawangan pertama di Malaysia dibuka pada 1982 di Jalan Bukit Bintang, Kuala Lumpur."
-      },
-      {
-        "n": "KFC",
-        "t": 30,
-        "a": [
-          "Kentucky",
-          "Kentucky Fried Chicken"
-        ],
-        "f": "Cawangan pertama di Malaysia dibuka pada 1973 di Jalan Tuanku Abdul Rahman, Kuala Lumpur."
-      },
-      {
-        "n": "Pizza Hut",
-        "t": 30,
-        "a": [
-          "pizzahut"
-        ]
-      },
-      {
-        "n": "Domino's",
-        "t": 30,
-        "a": [
-          "Domino's Pizza",
-          "Dominos",
-          "dominos pizza"
-        ]
-      },
-      {
-        "n": "Burger King",
-        "t": 30,
-        "a": [
-          "BK"
-        ]
-      },
-      {
-        "n": "Texas Chicken",
-        "t": 30,
-        "a": [
-          "Texas",
-          "texas chicken malaysia"
-        ]
-      },
-      {
-        "n": "A&W",
-        "t": 30,
-        "a": [
-          "A and W",
-          "AW",
-          "a&w malaysia"
-        ],
-        "f": "Restoran makanan segera pertama di Malaysia, dibuka pada 1963. Terkenal dengan root beer float."
-      },
-      {
-        "n": "Subway",
-        "t": 30,
-        "a": [
-          "subway sandwich"
-        ]
-      },
-      {
-        "n": "Nando's",
-        "t": 60,
-        "a": [
-          "Nandos"
-        ]
-      },
-      {
-        "n": "Starbucks",
-        "t": 30,
-        "a": [
-          "sbux",
-          "starbuck"
-        ]
-      },
-      {
         "n": "Tealive",
         "t": 30,
         "a": [
@@ -25787,127 +23810,11 @@
         ]
       },
       {
-        "n": "Chatime",
-        "t": 60,
-        "a": [
-          "cha time",
-          "chatime malaysia"
-        ]
-      },
-      {
-        "n": "Mixue",
-        "t": 30,
-        "a": [
-          "mi xue",
-          "mixue ice cream",
-          "mixue ice cream & tea"
-        ]
-      },
-      {
-        "n": "Coffee Bean",
-        "t": 60,
-        "a": [
-          "The Coffee Bean & Tea Leaf",
-          "bean",
-          "bean and leaf",
-          "cbtl",
-          "coffee bean & tea leaf",
-          "coffee bean and tea leaf",
-          "the coffee bean"
-        ]
-      },
-      {
-        "n": "Dunkin'",
-        "t": 60,
-        "a": [
-          "Dunkin",
-          "Dunkin Donuts"
-        ]
-      },
-      {
-        "n": "Carl's Jr.",
-        "t": 85,
-        "a": [
-          "Carl's Jr",
-          "Carls Jr",
-          "carls junior"
-        ]
-      },
-      {
-        "n": "4Fingers",
-        "t": 60,
-        "a": [
-          "4 Fingers",
-          "Four Fingers"
-        ]
-      },
-      {
         "n": "Sushi Zanmai",
         "t": 60,
         "a": [
           "Zanmai"
         ]
-      },
-      {
-        "n": "Sukiya",
-        "t": 60,
-        "a": []
-      },
-      {
-        "n": "Sakae Sushi",
-        "t": 85,
-        "a": [
-          "Sakae"
-        ]
-      },
-      {
-        "n": "Pepper Lunch",
-        "t": 60,
-        "a": [
-          "pepperlunch"
-        ]
-      },
-      {
-        "n": "Ippudo",
-        "t": 85,
-        "a": [
-          "ippudo ramen"
-        ]
-      },
-      {
-        "n": "Seoul Garden",
-        "t": 60,
-        "a": [
-          "seoulgarden"
-        ]
-      },
-      {
-        "n": "Din Tai Fung",
-        "t": 60,
-        "a": [
-          "dintaifung",
-          "dtf"
-        ]
-      },
-      {
-        "n": "Haidilao",
-        "t": 60,
-        "a": [
-          "Hai Di Lao",
-          "haidilao hot pot"
-        ]
-      },
-      {
-        "n": "Kim Gary",
-        "t": 85,
-        "a": [
-          "kimgary"
-        ]
-      },
-      {
-        "n": "Paradise Dynasty",
-        "t": 85,
-        "a": []
       },
       {
         "n": "The Manhattan Fish Market",
@@ -25916,32 +23823,6 @@
           "Manhattan",
           "Manhattan Fish Market",
           "mfm"
-        ]
-      },
-      {
-        "n": "Fish & Co.",
-        "t": 85,
-        "a": [
-          "Fish & Co",
-          "Fish and Co",
-          "fish n co"
-        ]
-      },
-      {
-        "n": "Chili's",
-        "t": 85,
-        "a": [
-          "Chilis"
-        ]
-      },
-      {
-        "n": "TGI Fridays",
-        "t": 85,
-        "a": [
-          "TGI Friday's",
-          "TGIF",
-          "fridays",
-          "tgi friday"
         ]
       },
       {
@@ -25994,58 +23875,6 @@
         ]
       },
       {
-        "n": "Kenangan Coffee",
-        "t": 60,
-        "a": [
-          "Kopi Kenangan",
-          "Kenangan"
-        ]
-      },
-      {
-        "n": "Luckin Coffee",
-        "t": 60,
-        "a": [
-          "Luckin"
-        ]
-      },
-      {
-        "n": "Chagee",
-        "t": 60,
-        "a": [
-          "chaji",
-          "霸王茶姬"
-        ]
-      },
-      {
-        "n": "Tim Hortons",
-        "t": 30,
-        "a": [
-          "tim horton",
-          "tim hortons",
-          "timmies",
-          "tims"
-        ],
-        "f": "Rangkaian kopi dan donut dari Kanada, diasaskan pada 1964 oleh pemain hoki ais Tim Horton."
-      },
-      {
-        "n": "Tiger Sugar",
-        "t": 30,
-        "a": [
-          "tiger sugar",
-          "tigersugar"
-        ],
-        "f": "Jenama teh susu gula perang dari Taichung, Taiwan, terkenal dengan corak 'belang harimau' dalam cawan."
-      },
-      {
-        "n": "Gong Cha",
-        "t": 30,
-        "a": [
-          "gong cha",
-          "gongcha"
-        ],
-        "f": "Jenama teh bubble dari Taiwan yang diasaskan pada 2006."
-      },
-      {
         "n": "San Francisco Coffee",
         "t": 30,
         "a": [
@@ -26054,38 +23883,6 @@
           "sf coffee"
         ],
         "f": "Walaupun namanya Amerika, jenama kafe ini lahir di Malaysia."
-      },
-      {
-        "n": "CoCo",
-        "t": 30,
-        "a": [
-          "coco",
-          "coco bubble tea",
-          "coco fresh",
-          "coco fresh and juice",
-          "coco fresh tea",
-          "coco tea"
-        ],
-        "f": "Jenama teh bubble dari Taiwan yang diasaskan pada 1997."
-      },
-      {
-        "n": "Xing Fu Tang",
-        "t": 60,
-        "a": [
-          "xft",
-          "xing fu tang",
-          "xingfutang"
-        ],
-        "f": "Jenama teh susu gula perang dari Taiwan yang terkenal dengan gula dimasak di depan pelanggan."
-      },
-      {
-        "n": "KOI Thé",
-        "t": 60,
-        "a": [
-          "koi",
-          "koi tea"
-        ],
-        "f": "Jenama teh bubble dari Taiwan, terkenal dengan teh susu dan mutiara emas."
       },
       {
         "n": "Daboba",
@@ -26104,15 +23901,6 @@
         "f": "Rangkaian bubble tea dari Malaysia."
       },
       {
-        "n": "Each A Cup",
-        "t": 60,
-        "a": [
-          "eac",
-          "each a cup"
-        ],
-        "f": "Rangkaian bubble tea yang banyak di kawasan Lembah Klang."
-      },
-      {
         "n": "Coolblog",
         "t": 60,
         "a": [
@@ -26120,23 +23908,6 @@
           "coolblog"
         ],
         "f": "Rangkaian minuman sejuk dari Malaysia yang banyak di mall dan pasar raya."
-      },
-      {
-        "n": "The Alley",
-        "t": 60,
-        "a": [
-          "alley"
-        ],
-        "f": "Jenama teh dari Taiwan yang dikenali dengan logo rusa."
-      },
-      {
-        "n": "%Arabica",
-        "t": 60,
-        "a": [
-          "arabica",
-          "percent arabica"
-        ],
-        "f": "Jenama kopi dari Kyoto, Jepun, dengan logo simbol peratus dan reka bentuk kedai yang minimalis."
       },
       {
         "n": "Hailam Kopitiam",
@@ -26173,71 +23944,6 @@
           "richiamo"
         ],
         "f": "Rangkaian kedai kopi dari Malaysia."
-      },
-      {
-        "n": "Presotea",
-        "t": 60,
-        "a": [
-          "preso tea",
-          "presotea"
-        ],
-        "f": "Rangkaian teh Taiwan yang membancuh teh secara espresso."
-      },
-      {
-        "n": "Machi Machi",
-        "t": 85,
-        "a": [
-          "machi machi"
-        ],
-        "f": "Jenama bubble tea Taiwan yang terkenal dengan minuman berasaskan susu."
-      },
-      {
-        "n": "Sharetea",
-        "t": 85,
-        "a": [
-          "share tea",
-          "sharetea"
-        ],
-        "f": "Rangkaian bubble tea dari Taiwan."
-      },
-      {
-        "n": "Yi Fang",
-        "t": 85,
-        "a": [
-          "yi fang",
-          "yi fang taiwan fruit",
-          "yifang"
-        ],
-        "f": "Rangkaian teh buah dari Taiwan."
-      },
-      {
-        "n": "R&B Tea",
-        "t": 85,
-        "a": [
-          "r and b",
-          "rb",
-          "rnb tea"
-        ],
-        "f": "Rangkaian bubble tea dari Taiwan."
-      },
-      {
-        "n": "Killiney Kopitiam",
-        "t": 85,
-        "a": [
-          "killiney",
-          "killiney kopitiam"
-        ],
-        "f": "Kopitiam dari Singapura yang terkenal dengan roti bakar kaya."
-      },
-      {
-        "n": "Ya Kun Kaya Toast",
-        "t": 85,
-        "a": [
-          "ya kun",
-          "ya kun kaya toast",
-          "yakun"
-        ],
-        "f": "Rangkaian roti kaya dan kopi dari Singapura, bermula 1944."
       },
       {
         "n": "Hock Kee Kopitiam",
@@ -26377,237 +24083,6 @@
         "f": "Rangkaian restoran stimbot dan masakan Thai dari Malaysia."
       },
       {
-        "n": "Wendy's",
-        "t": 30,
-        "a": [
-          "wendys",
-          "wendy"
-        ],
-        "f": "Rangkaian burger segera Amerika yang pernah beroperasi di Malaysia sehingga sekitar 2019."
-      },
-      {
-        "n": "Papa John's",
-        "t": 30,
-        "a": [
-          "papa johns",
-          "papajohns"
-        ],
-        "f": "Rangkaian piza Amerika yang pernah membuka cawangan di Malaysia."
-      },
-      {
-        "n": "Baskin-Robbins",
-        "t": 30,
-        "a": [
-          "baskin robbins",
-          "baskin",
-          "br ice cream"
-        ],
-        "f": "Rangkaian aiskrim Amerika yang beroperasi di Malaysia."
-      },
-      {
-        "n": "Krispy Kreme",
-        "t": 30,
-        "a": [
-          "krispy kream"
-        ],
-        "f": "Rangkaian donat Amerika yang beroperasi di Malaysia."
-      },
-      {
-        "n": "Auntie Anne's",
-        "t": 30,
-        "a": [
-          "aunty annes",
-          "auntie annes",
-          "auntie anne"
-        ],
-        "f": "Rangkaian pretzel Amerika yang beroperasi di Malaysia."
-      },
-      {
-        "n": "Cinnabon",
-        "t": 60,
-        "a": [
-          "cinnabon"
-        ],
-        "f": "Rangkaian kedai roti cinnamon Amerika yang kembali ke Malaysia di Exchange TRX."
-      },
-      {
-        "n": "Popeyes",
-        "t": 30,
-        "a": [
-          "popeye's",
-          "popeyes louisiana kitchen"
-        ],
-        "f": "Rangkaian ayam goreng Amerika yang pernah beroperasi di Malaysia."
-      },
-      {
-        "n": "Jollibee",
-        "t": 30,
-        "a": [
-          "jolibee"
-        ],
-        "f": "Rangkaian makanan segera Filipina; outlet Malaysia pertama dibuka di Kota Kinabalu pada 2018."
-      },
-      {
-        "n": "Taco Bell",
-        "t": 60,
-        "a": [
-          "tacobell"
-        ],
-        "f": "Rangkaian makanan segera Mexico-Amerika; outlet pertama Malaysia dibuka di Cyberjaya pada 2021."
-      },
-      {
-        "n": "Dairy Queen",
-        "t": 60,
-        "a": [
-          "dq"
-        ],
-        "f": "Rangkaian aiskrim dan makanan segera Amerika yang beroperasi di Malaysia."
-      },
-      {
-        "n": "Shake Shack",
-        "t": 60,
-        "a": [
-          "shakeshack"
-        ],
-        "f": "Rangkaian burger Amerika yang beroperasi di Malaysia."
-      },
-      {
-        "n": "Hard Rock Cafe",
-        "t": 60,
-        "a": [
-          "hard rock cafe kl",
-          "hard rock"
-        ],
-        "f": "Rangkaian restoran bertema muzik Amerika, ada cawangan di Kuala Lumpur."
-      },
-      {
-        "n": "Gloria Jean's Coffees",
-        "t": 60,
-        "a": [
-          "gloria jeans",
-          "gloria jean's",
-          "gloria jeans coffees"
-        ],
-        "f": "Rangkaian kafe kopi Australia yang ada di Malaysia."
-      },
-      {
-        "n": "Costa Coffee",
-        "t": 60,
-        "a": [
-          "costa"
-        ],
-        "f": "Rangkaian kafe kopi British yang ada di Malaysia."
-      },
-      {
-        "n": "Cold Stone Creamery",
-        "t": 60,
-        "a": [
-          "cold stone"
-        ],
-        "f": "Rangkaian aiskrim Amerika yang beroperasi di Malaysia."
-      },
-      {
-        "n": "Marugame Udon",
-        "t": 60,
-        "a": [
-          "marugame",
-          "marugame seimen"
-        ],
-        "f": "Rangkaian restoran udon Jepun yang beroperasi di Malaysia."
-      },
-      {
-        "n": "Genki Sushi",
-        "t": 60,
-        "a": [
-          "genki"
-        ],
-        "f": "Rangkaian sushi berputar Jepun yang beroperasi di Malaysia."
-      },
-      {
-        "n": "Ajisen Ramen",
-        "t": 60,
-        "a": [
-          "ajisen"
-        ],
-        "f": "Rangkaian ramen Jepun yang beroperasi di Malaysia."
-      },
-      {
-        "n": "Bonchon",
-        "t": 60,
-        "a": [
-          "bonchon chicken"
-        ],
-        "f": "Rangkaian ayam goreng Korea yang beroperasi di Malaysia."
-      },
-      {
-        "n": "Kyochon",
-        "t": 60,
-        "a": [
-          "kyochon chicken",
-          "kyo chon"
-        ],
-        "f": "Rangkaian ayam goreng Korea yang beroperasi di Malaysia."
-      },
-      {
-        "n": "Délifrance",
-        "t": 85,
-        "a": [
-          "delifrance"
-        ],
-        "f": "Rangkaian kafe dan bakeri Perancis yang ada di Malaysia."
-      },
-      {
-        "n": "Swensen's",
-        "t": 60,
-        "a": [
-          "swensens"
-        ],
-        "f": "Rangkaian restoran dan aiskrim Amerika yang beroperasi di Malaysia."
-      },
-      {
-        "n": "Häagen-Dazs",
-        "t": 30,
-        "a": [
-          "haagen dazs",
-          "haagen-dazs",
-          "hagen daz"
-        ],
-        "f": "Jenama aiskrim premium dengan kedai di Malaysia."
-      },
-      {
-        "n": "Old Chang Kee",
-        "t": 60,
-        "a": [
-          "old chang keh"
-        ],
-        "f": "Rangkaian snek kari puff Singapura yang ada di Malaysia."
-      },
-      {
-        "n": "Boost Juice",
-        "t": 60,
-        "a": [
-          "boost juice bars"
-        ],
-        "f": "Rangkaian jus dan smoothie Australia yang ada di Malaysia."
-      },
-      {
-        "n": "Beard Papa's",
-        "t": 60,
-        "a": [
-          "beard papa",
-          "beard papas"
-        ],
-        "f": "Rangkaian kuih cream puff Jepun yang ada di Malaysia."
-      },
-      {
-        "n": "Little Caesars",
-        "t": 85,
-        "a": [
-          "little caesar"
-        ],
-        "f": "Rangkaian piza Amerika yang membuka outlet pertama di Malaysia pada 2026."
-      },
-      {
         "n": "Line Clear",
         "t": 60,
         "a": [
@@ -26626,102 +24101,9 @@
         "f": "Restoran nasi kandar Pulau Pinang berusia lebih 100 tahun, ada cawangan Ampang."
       },
       {
-        "n": "Cotti Coffee",
-        "t": 60,
-        "a": [
-          "cotti"
-        ],
-        "f": "Kopi dari China, cawangan pertama Malaysia dibuka di Johor Bahru Disember 2023."
-      },
-      {
-        "n": "Heytea",
-        "t": 60,
-        "a": [
-          "hey tea"
-        ],
-        "f": "Kedai teh China, outlet pertama Malaysia di Exchange TRX, Kuala Lumpur."
-      },
-      {
-        "n": "Naixue",
-        "t": 85,
-        "a": [
-          "nayuki",
-          "naixue's tea"
-        ],
-        "f": "Kedai teh China (dulu Nayuki), masuk Malaysia Disember 2024."
-      },
-      {
-        "n": "Wingstop",
-        "t": 60,
-        "f": "Rangkaian sayap ayam AS, perjanjian 30 cawangan Malaysia pada 2017."
-      },
-      {
-        "n": "Fatburger",
-        "t": 85,
-        "f": "Rangkaian burger AS, cawangan pertama Malaysia di Citta Mall, PJ."
-      },
-      {
-        "n": "Johnny Rockets",
-        "t": 60,
-        "a": [
-          "johnny rocket"
-        ],
-        "f": "Diner burger AS, dibuka di The Curve PJ pada Oktober 2013; kebanyakan sudah tutup."
-      },
-      {
-        "n": "Shakey's Pizza",
-        "t": 85,
-        "a": [
-          "shakeys pizza",
-          "shakey's"
-        ],
-        "f": "21 cawangan ditukar kepada Domino's pada 2005; kini hampir tiada."
-      },
-      {
-        "n": "Yellow Cab Pizza Co",
-        "t": 85,
-        "a": [
-          "yellow cab pizza",
-          "yellow cab"
-        ],
-        "f": "Rangkaian piza yang telah menutup semua cawangan Malaysia."
-      },
-      {
-        "n": "Long John Silver's",
-        "t": 85,
-        "a": [
-          "long john silvers"
-        ],
-        "f": "Rangkaian makanan laut AS, cawangan Malaysia telah tutup."
-      },
-      {
-        "n": "Hartz Chicken Buffet",
-        "t": 85,
-        "a": [
-          "hartz chicken"
-        ],
-        "f": "Rangkaian ayam goreng, kebanyakan cawangan tutup, satu di Kuching."
-      },
-      {
-        "n": "Bubba Gump Shrimp Co",
-        "t": 85,
-        "a": [
-          "bubba gump"
-        ],
-        "f": "Restoran udang AS, cawangan Malaysia tutup pada 2018."
-      },
-      {
         "n": "Victoria Station",
         "t": 85,
         "f": "Restoran stik gaya lama yang masih beroperasi di Malaysia."
-      },
-      {
-        "n": "Tutti Frutti",
-        "t": 85,
-        "a": [
-          "tutti frutti frozen yogurt"
-        ],
-        "f": "Kedai yogurt beku, hanya tinggal satu cawangan di Klang."
       },
       {
         "n": "Oriental Kopi",
@@ -26729,47 +24111,94 @@
         "f": "Rangkaian kafe gaya kopitiam dalam tren nostalgia kopitiam."
       },
       {
-        "n": "Sizzler",
+        "n": "Kopi Saigon",
         "t": 60,
-        "f": "Restoran stik dan salad bar, ada cawangan di Malaysia."
+        "a": [
+          "kopi saigon",
+          "saigon"
+        ],
+        "f": "Rangkaian kopi gaya Vietnam yang bermula sebagai gerai tepi jalan di Petaling Jaya pada 2021; kini lebih 200 cawangan."
       },
       {
-        "n": "Tim Ho Wan",
-        "t": 60,
-        "f": "Restoran dim sum Hong Kong, ada cawangan di Malaysia."
-      },
-      {
-        "n": "Crystal Jade",
-        "t": 85,
-        "f": "Restoran Cina Singapura, ada cawangan di Malaysia."
-      },
-      {
-        "n": "Tous les Jours",
-        "t": 60,
-        "f": "Kedai roti Korea, ada cawangan di Malaysia."
-      },
-      {
-        "n": "BreadTalk",
-        "t": 60,
-        "f": "Kedai roti Singapura, ada cawangan di Malaysia."
-      },
-      {
-        "n": "Gyu-Kaku",
+        "n": "Nasken Coffee",
         "t": 85,
         "a": [
-          "gyukaku"
+          "nasken",
+          "nasken kopi"
         ],
-        "f": "Restoran BBQ Jepun, ada cawangan di Malaysia."
+        "f": "Rangkaian kopi yang bermula di Kelantan dan diasaskan oleh dua anak muda Malaysia."
       },
       {
-        "n": "Saravana Bhavan",
-        "t": 60,
-        "f": "Rangkaian restoran vegetarian India, ada cawangan di Malaysia."
+        "n": "Sogno Coffee",
+        "t": 100,
+        "a": [
+          "sogno"
+        ],
+        "f": "Kafe kopi tempatan dengan cawangan di Kelantan dan Cheras."
       },
       {
-        "n": "Famous Amos",
+        "n": "Koppiku",
+        "t": 85,
+        "a": [
+          "koppiku latte",
+          "kopiku"
+        ],
+        "f": "Rangkaian kopi tempatan yang terkenal dengan Koppiku Latte dan siri buttercream."
+      },
+      {
+        "n": "Hometown Hainan Coffee",
+        "t": 85,
+        "a": [
+          "hometown hainan",
+          "hometown coffee",
+          "hometown"
+        ],
+        "f": "Rangkaian kopitiam Hainan Malaysia dengan lebih 20 cawangan, kebanyakannya di Lembah Klang."
+      },
+      {
+        "n": "Kee Nguyen",
+        "t": 85,
+        "a": [
+          "kee nguyen",
+          "kee nguyen coffee"
+        ],
+        "f": "Kopi Vietnam yang bermula dijual dari but kereta dan berkembang menjadi rangkaian berpuluh cawangan."
+      },
+      {
+        "n": "Bungkus Kaw Kaw",
+        "t": 85,
+        "a": [
+          "bungkus kaw",
+          "kaw kaw"
+        ],
+        "f": "Kedai minuman tradisional seperti teh tarik dan kopi; nama gabungan 'bungkus' (Melayu) dan 'kaw' (Hokkien, pekat)."
+      },
+      {
+        "n": "Kenny Hills Bakers",
+        "t": 85,
+        "a": [
+          "kenny hills"
+        ],
+        "f": "Kafe roti dan pastri yang bermula di Taman Tunku, Kuala Lumpur pada 2014."
+      },
+      {
+        "n": "Jom Chá",
         "t": 60,
-        "f": "Kedai biskut, ada kiosk di Malaysia."
+        "a": [
+          "jom cha",
+          "jomcha",
+          "jom cha by farm fresh"
+        ],
+        "f": "Jenama teh susu milik Farm Fresh; kedai pertamanya dibuka di 1 Utama pada Ogos 2022."
+      },
+      {
+        "n": "India Gate",
+        "t": 85,
+        "a": [
+          "india gate restaurant",
+          "restoran india gate"
+        ],
+        "f": "Rangkaian restoran India halal yang bermula di Cyberjaya pada 2017, diasaskan oleh anak kampung dari Batu Gajah."
       }
     ],
     "edit": {
@@ -26854,8 +24283,16 @@
         ]
       }
     },
-    "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman di Malaysia",
-    "cat": "syarikat"
+    "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman yang berasal dari Malaysia",
+    "cat": "syarikat",
+    "remove": [
+      "Don't Yell at Me",
+      "Dôme",
+      "KLG",
+      "Tony Roma's",
+      "Yihetang",
+      "Yoshinoya"
+    ]
   },
   "rnr": {
     "add": [
@@ -39602,7 +37039,25 @@
   },
   "pasaraya": {
     "cat": "syarikat",
-    "q": "Namakan satu rangkaian pasar raya, hypermarket atau kedai serbaneka (convenience store) di Malaysia, termasuk yang sudah ditutup"
+    "q": "Namakan satu rangkaian pasar raya, hypermarket atau kedai serbaneka (convenience store) yang berasal dari Malaysia, termasuk yang sudah ditutup",
+    "remove": [
+      "7-Eleven",
+      "AEON",
+      "AEON MaxValu",
+      "CU",
+      "Carrefour",
+      "Don Don Donki",
+      "Emart24",
+      "FamilyMart",
+      "Isetan Foodmarket",
+      "Lotus's",
+      "Lulu",
+      "Makro",
+      "Shell Select",
+      "Tesco",
+      "Tops",
+      "Yaohan"
+    ]
   },
   "permainan": {
     "cat": "budaya"

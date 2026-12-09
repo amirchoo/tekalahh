@@ -89,7 +89,7 @@
   {
    "id": "brand",
    "q": "Namakan satu jenama yang berasal dari Malaysia",
-   "count": 296,
+   "count": 293,
    "cat": "syarikat"
   },
   {
@@ -157,8 +157,8 @@
   },
   {
    "id": "kereta",
-   "q": "Namakan satu model kereta yang biasa dilihat di jalan raya Malaysia",
-   "count": 213,
+   "q": "Namakan satu model kereta buatan Malaysia (jenama Malaysia seperti Proton, Perodua atau Naza)",
+   "count": 44,
    "cat": "pengangkutan"
   },
   {
@@ -251,8 +251,8 @@
   },
   {
    "id": "mee",
-   "q": "Namakan satu hidangan mi, bihun atau kuey teow",
-   "count": 130,
+   "q": "Namakan satu hidangan mi, bihun atau kuey teow Malaysia (bukan masakan luar negara seperti ramen)",
+   "count": 53,
    "cat": "makanan"
   },
   {
@@ -284,8 +284,8 @@
   },
   {
    "id": "nasi",
-   "q": "Namakan satu hidangan berasaskan nasi",
-   "count": 108,
+   "q": "Namakan satu hidangan nasi Malaysia (bukan masakan luar negara seperti sushi)",
+   "count": 70,
    "cat": "makanan"
   },
   {
@@ -317,8 +317,8 @@
   },
   {
    "id": "pasaraya",
-   "q": "Namakan satu rangkaian pasar raya, hypermarket atau kedai serbaneka (convenience store) di Malaysia, termasuk yang sudah ditutup",
-   "count": 104,
+   "q": "Namakan satu rangkaian pasar raya, hypermarket atau kedai serbaneka (convenience store) yang berasal dari Malaysia, termasuk yang sudah ditutup",
+   "count": 88,
    "cat": "syarikat",
    "since": 5
   },
@@ -400,8 +400,8 @@
   },
   {
    "id": "restoran",
-   "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman di Malaysia",
-   "count": 150,
+   "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman yang berasal dari Malaysia",
+   "count": 60,
    "cat": "syarikat"
   },
   {
