@@ -1,8 +1,5 @@
 {
   "airport": {
-    "remove": [
-      "KKIA@Kimanis"
-    ],
     "edit": {
       "Lapangan Terbang Mulu, WBMU": {
         "n": "Lapangan Terbang Mulu"
