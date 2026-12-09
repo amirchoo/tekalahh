@@ -158,7 +158,7 @@ export default function App() {
           </div>
         </header>
         <main>{body}</main>
-        {!playing && <footer className="foot">Jawapan dan tahap kejarangan berdasarkan Wikipedia (CC BY-SA). Versi awal.</footer>}
+        {!playing && <footer className="foot">Jawapan daripada Wikipedia (CC BY-SA) dan sumber lain yang dipercayai. Versi awal.</footer>}
       </div>
     </>
   )

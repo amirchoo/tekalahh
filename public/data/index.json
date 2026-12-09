@@ -17,7 +17,7 @@
   },
   {
    "id": "airport",
-   "q": "Namakan satu lapangan terbang di Malaysia, termasuk yang telah ditutup, yang mempunyai halaman Wikipedia",
+   "q": "Namakan satu lapangan terbang di Malaysia, termasuk yang telah ditutup",
    "count": 67,
    "cat": "pengangkutan"
   },
@@ -29,20 +29,20 @@
   },
   {
    "id": "artis",
-   "q": "Namakan seorang artis Malaysia (penyanyi atau pelakon) yang mempunyai halaman Wikipedia",
-   "count": 574,
+   "q": "Namakan seorang artis Malaysia (penyanyi atau pelakon)",
+   "count": 898,
    "cat": "hiburan",
    "since": 4
   },
   {
    "id": "badminton",
-   "q": "Namakan satu pemain badminton yang pernah mewakili Malaysia dan mempunyai halaman Wikipedia",
-   "count": 217,
+   "q": "Namakan satu pemain badminton yang pernah mewakili Malaysia",
+   "count": 234,
    "cat": "sukan"
   },
   {
    "id": "bank",
-   "q": "Namakan satu bank yang beroperasi di Malaysia dan mempunyai halaman Wikipedia",
+   "q": "Namakan satu bank yang beroperasi di Malaysia",
    "count": 50,
    "cat": "syarikat"
   },
@@ -54,8 +54,8 @@
   },
   {
    "id": "bola",
-   "q": "Namakan satu pemain bola sepak kebangsaan Malaysia (Harimau Malaya) yang mempunyai halaman Wikipedia",
-   "count": 390,
+   "q": "Namakan satu pemain bola sepak kebangsaan Malaysia (Harimau Malaya)",
+   "count": 430,
    "cat": "sukan"
   },
   {
@@ -66,75 +66,75 @@
   },
   {
    "id": "daerah",
-   "q": "Namakan satu daerah pentadbiran di Malaysia yang mempunyai halaman Wikipedia",
+   "q": "Namakan satu daerah pentadbiran di Malaysia",
    "count": 162,
    "cat": "geografi"
   },
   {
    "id": "drama",
-   "q": "Namakan satu drama bersiri Melayu yang pernah disiarkan di Malaysia dan mempunyai halaman Wikipedia",
-   "count": 198,
+   "q": "Namakan satu drama bersiri Melayu yang pernah disiarkan di Malaysia",
+   "count": 295,
    "cat": "hiburan"
   },
   {
    "id": "gunung",
-   "q": "Namakan satu gunung di Malaysia yang mempunyai halaman Wikipedia (bukan bukit)",
-   "count": 299,
+   "q": "Namakan satu gunung di Malaysia (bukan bukit)",
+   "count": 300,
    "cat": "geografi"
   },
   {
    "id": "hantu",
-   "q": "Namakan satu hantu atau makhluk mistik Melayu yang mempunyai halaman Wikipedia",
-   "count": 41,
+   "q": "Namakan satu hantu atau makhluk mistik Melayu",
+   "count": 73,
    "cat": "budaya"
   },
   {
    "id": "hospital",
-   "q": "Namakan satu hospital kerajaan di Malaysia yang mempunyai halaman Wikipedia",
-   "count": 154,
+   "q": "Namakan satu hospital kerajaan di Malaysia",
+   "count": 158,
    "cat": "tempat"
   },
   {
    "id": "kartun",
-   "q": "Namakan satu siri kartun atau filem animasi terbitan Malaysia yang mempunyai halaman Wikipedia",
-   "count": 81,
+   "q": "Namakan satu siri kartun atau filem animasi terbitan Malaysia",
+   "count": 96,
    "cat": "hiburan"
   },
   {
    "id": "kelabbola",
-   "q": "Namakan satu kelab bola sepak dari Malaysia yang mempunyai halaman Wikipedia",
-   "count": 151,
+   "q": "Namakan satu kelab bola sepak dari Malaysia",
+   "count": 179,
    "cat": "sukan"
   },
   {
    "id": "kereta",
-   "q": "Namakan satu model kereta yang biasa dilihat di jalan raya Malaysia dan mempunyai halaman Wikipedia",
+   "q": "Namakan satu model kereta yang biasa dilihat di jalan raya Malaysia",
    "count": 213,
    "cat": "pengangkutan"
   },
   {
    "id": "kuih",
-   "q": "Namakan satu jenis kuih tradisional yang mempunyai halaman Wikipedia",
-   "count": 151,
+   "q": "Namakan satu jenis kuih tradisional",
+   "count": 162,
    "cat": "makanan"
   },
   {
    "id": "kumpulan",
-   "q": "Namakan satu kumpulan muzik atau band dari Malaysia yang mempunyai halaman Wikipedia",
-   "count": 65,
+   "q": "Namakan satu kumpulan muzik atau band dari Malaysia",
+   "count": 229,
    "cat": "hiburan",
    "since": 4
   },
   {
    "id": "lagu-siti",
-   "q": "Namakan satu lagu nyanyian Dato' Sri Siti Nurhaliza yang tersenarai di Wikipedia",
-   "count": 325,
+   "q": "Namakan satu lagu nyanyian Dato' Sri Siti Nurhaliza",
+   "count": 344,
    "cat": "hiburan",
    "since": 4
   },
   {
    "id": "lebuhraya",
-   "q": "Namakan satu lebuh raya di Malaysia yang mempunyai halaman Wikipedia",
+   "q": "Namakan satu lebuh raya di Malaysia",
    "count": 132,
    "cat": "pengangkutan"
   },
@@ -146,8 +146,8 @@
   },
   {
    "id": "manis",
-   "q": "Namakan satu pencuci mulut atau kuih manis Malaysia yang mempunyai halaman Wikipedia",
-   "count": 100,
+   "q": "Namakan satu pencuci mulut atau kuih manis Malaysia",
+   "count": 112,
    "cat": "makanan"
   },
   {
@@ -182,72 +182,72 @@
   },
   {
    "id": "masjid",
-   "q": "Namakan satu masjid negeri, masjid diraja atau masjid bandar raya di Malaysia yang mempunyai halaman Wikipedia",
+   "q": "Namakan satu masjid negeri, masjid diraja atau masjid bandar raya di Malaysia",
    "count": 32,
    "cat": "tempat"
   },
   {
    "id": "mee",
-   "q": "Namakan satu hidangan mi, bihun atau kuey teow yang mempunyai halaman Wikipedia",
-   "count": 127,
+   "q": "Namakan satu hidangan mi, bihun atau kuey teow",
+   "count": 130,
    "cat": "makanan"
   },
   {
    "id": "menteri",
-   "q": "Namakan seorang menteri kabinet Malaysia, semasa atau bekas, yang mempunyai halaman Wikipedia",
-   "count": 234,
+   "q": "Namakan seorang menteri kabinet Malaysia, semasa atau bekas",
+   "count": 258,
    "cat": "politik",
    "since": 4
   },
   {
    "id": "menteribesar",
-   "q": "Namakan seorang Menteri Besar atau Ketua Menteri, semasa atau bekas, yang mempunyai halaman Wikipedia",
+   "q": "Namakan seorang Menteri Besar atau Ketua Menteri, semasa atau bekas",
    "count": 153,
    "cat": "politik",
    "since": 4
   },
   {
    "id": "mrsm",
-   "q": "Namakan satu Maktab Rendah Sains MARA (MRSM) yang mempunyai halaman Wikipedia",
+   "q": "Namakan satu Maktab Rendah Sains MARA (MRSM)",
    "count": 60,
    "cat": "tempat"
   },
   {
    "id": "nasi",
-   "q": "Namakan satu hidangan berasaskan nasi yang mempunyai halaman Wikipedia",
-   "count": 103,
+   "q": "Namakan satu hidangan berasaskan nasi",
+   "count": 108,
    "cat": "makanan"
   },
   {
    "id": "pantai",
-   "q": "Namakan satu pantai di Malaysia yang mempunyai halaman Wikipedia",
-   "count": 76,
+   "q": "Namakan satu pantai di Malaysia",
+   "count": 118,
    "cat": "geografi"
   },
   {
    "id": "parlimen",
-   "q": "Namakan seorang Ahli Dewan Rakyat Parlimen ke-15 (sejak PRU15, 2022) yang mempunyai halaman Wikipedia",
+   "q": "Namakan seorang Ahli Dewan Rakyat Parlimen ke-15 (sejak PRU15, 2022)",
    "count": 225,
    "cat": "politik",
    "since": 4
   },
   {
    "id": "parti",
-   "q": "Namakan satu parti atau gabungan politik Malaysia, termasuk yang telah dibubarkan, yang mempunyai halaman Wikipedia",
-   "count": 128,
+   "q": "Namakan satu parti atau gabungan politik Malaysia, termasuk yang telah dibubarkan",
+   "count": 152,
    "cat": "politik",
    "since": 4
   },
   {
    "id": "pelawak",
-   "q": "Namakan satu pelawak atau komedian Malaysia yang mempunyai halaman Wikipedia",
-   "count": 156,
+   "q": "Namakan satu pelawak atau komedian Malaysia",
+   "count": 198,
    "cat": "hiburan"
   },
   {
    "id": "penyanyi",
-   "q": "Namakan satu penyanyi pop Malaysia yang mempunyai halaman Wikipedia",
-   "count": 127,
+   "q": "Namakan satu penyanyi pop Malaysia",
+   "count": 267,
    "cat": "hiburan"
   },
   {
@@ -276,20 +276,20 @@
   },
   {
    "id": "pulau",
-   "q": "Namakan satu pulau di Malaysia yang mempunyai halaman Wikipedia",
-   "count": 129,
+   "q": "Namakan satu pulau di Malaysia",
+   "count": 165,
    "cat": "geografi"
   },
   {
    "id": "realiti",
-   "q": "Namakan satu rancangan realiti atau hiburan TV Malaysia yang mempunyai halaman Wikipedia",
-   "count": 172,
+   "q": "Namakan satu rancangan realiti atau hiburan TV Malaysia",
+   "count": 186,
    "cat": "hiburan"
   },
   {
    "id": "restoran",
-   "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman di Malaysia yang mempunyai halaman Wikipedia",
-   "count": 126,
+   "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman di Malaysia",
+   "count": 150,
    "cat": "syarikat"
   },
   {
@@ -300,44 +300,44 @@
   },
   {
    "id": "seram",
-   "q": "Namakan satu filem seram terbitan Malaysia yang mempunyai halaman Wikipedia",
-   "count": 152,
+   "q": "Namakan satu filem seram terbitan Malaysia",
+   "count": 165,
    "cat": "hiburan"
   },
   {
    "id": "snek",
-   "q": "Namakan satu snek atau makanan ringan Malaysia yang mempunyai halaman Wikipedia",
-   "count": 83,
+   "q": "Namakan satu snek atau makanan ringan Malaysia",
+   "count": 98,
    "cat": "makanan"
   },
   {
    "id": "stadium",
-   "q": "Namakan satu stadium bola sepak di Malaysia yang mempunyai halaman Wikipedia",
+   "q": "Namakan satu stadium bola sepak di Malaysia",
    "count": 67,
    "cat": "tempat"
   },
   {
    "id": "stesen",
-   "q": "Namakan satu stesen LRT, MRT atau Monorel di Lembah Klang yang mempunyai halaman Wikipedia",
+   "q": "Namakan satu stesen LRT, MRT atau Monorel di Lembah Klang",
    "count": 158,
    "cat": "pengangkutan"
   },
   {
    "id": "sungai",
-   "q": "Namakan satu sungai di Malaysia yang mempunyai halaman Wikipedia",
-   "count": 103,
+   "q": "Namakan satu sungai di Malaysia",
+   "count": 192,
    "cat": "geografi"
   },
   {
    "id": "tasik",
-   "q": "Namakan satu empangan di Malaysia yang mempunyai halaman Wikipedia",
-   "count": 61,
+   "q": "Namakan satu empangan di Malaysia",
+   "count": 63,
    "cat": "geografi"
   },
   {
    "id": "uni",
-   "q": "Namakan satu universiti awam atau swasta di Malaysia yang mempunyai halaman Wikipedia",
-   "count": 102,
+   "q": "Namakan satu universiti awam atau swasta di Malaysia",
+   "count": 108,
    "cat": "tempat"
   }
  ],
