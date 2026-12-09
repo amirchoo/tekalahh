@@ -30,6 +30,7 @@ export default function App() {
   const [practice, setPractice] = useState(null) // { ids, results }
   const [live, setLive] = useState(0) // running score, drives the camera
   const [ride, setRide] = useState(null) // lift ride after an answer (World draws it)
+  const [asking, setAsking] = useState(false) // a question is open: the header shows Keluar
   const [dayIds, setDayIds] = useState([]) // locked when a daily mode is opened
   const day = todayNumber()
   const [saved, setSaved] = useState(() => ({ naik: loadDay('naik', day), turun: loadDay('turun', day) }))
@@ -90,15 +91,7 @@ export default function App() {
           recordFinish(mode, day, total(results))
           setScreen('result')
         }}
-        onQuit={() => {
-          // Leaving mid-question burns it, same as a refresh.
-          const cur = loadDay(mode, day)
-          if (cur) {
-            saveDay(mode, day, cur)
-            setSaved((all) => ({ ...all, [mode]: cur }))
-          }
-          goHome()
-        }}
+        onAsking={setAsking}
       />
     )
   } else if (screen === 'practice') {
@@ -112,7 +105,7 @@ export default function App() {
         onRide={setRide}
         onProgress={() => {}}
         onDone={(results) => { setPractice((p) => ({ ...p, results })); setScreen('result') }}
-        onQuit={goHome}
+        onAsking={setAsking}
       />
     )
   } else if (screen === 'result') {
@@ -133,6 +126,19 @@ export default function App() {
   }
 
   const playing = screen === 'play' || screen === 'practice'
+  const quit = () => {
+    if (!window.confirm('Keluar? Soalan ini akan dikira terlepas.')) return
+    if (screen === 'play') {
+      // Leaving mid-question burns it, same as a refresh.
+      const cur = loadDay(mode, day)
+      if (cur) {
+        saveDay(mode, day, cur)
+        setSaved((all) => ({ ...all, [mode]: cur }))
+      }
+    }
+    setAsking(false)
+    goHome()
+  }
   return (
     <>
       {/* The city stays behind play on every screen, dimmed, climbing with the score. */}
@@ -144,7 +150,8 @@ export default function App() {
             <span className="brand-tag">Trivia harian Malaysia</span>
           </div>
           <div className="top-right">
-            {screen !== 'home' && (
+            {playing && asking && <button className="quit" onClick={quit}>Keluar</button>}
+            {screen !== 'home' && ACTIVE_MODES.length > 1 && (
               <span className={`route ${mode}`}><SignArrow dir={MODES[mode].dir} size={14} />{MODES[mode].name}</span>
             )}
             <MuteButton />
@@ -194,11 +201,11 @@ function Home({ day, saved, promptCount, onOpen }) {
           <button key={m} className={`mode-card ${m}`} onClick={() => { sfx.tap(); onOpen(m) }}>
             <span className="mode-arrow"><SignArrow dir={M.dir} size={34} /></span>
             <span className="mode-body">
-              <span className="mode-name">{M.name}</span>
+              <span className="mode-name">Main</span>
               <span className="mode-tag">{M.tagline}</span>
               <span className="mode-goal">{M.goal}</span>
               <span className="mode-meta">
-                <span className="mode-cta">{done ? `Selesai  ${total(s.results)}/${MAX}` : started ? 'Sambung' : 'Main'}</span>
+                <span className="mode-cta">{done ? `Selesai  ${total(s.results)}/${MAX}` : started ? 'Sambung' : 'Mula'}</span>
                 {stats.streak > 0 && <span className="streak">{stats.streak} hari berturut-turut</span>}
               </span>
             </span>
@@ -226,7 +233,7 @@ function Countdown() {
   return <p className="note panel">Set baharu dalam {pad(h)}:{pad(m)}:{pad(s)}</p>
 }
 
-function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onRide, logDay = null }) {
+function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRide, logDay = null }) {
   const M = MODES[mode]
   const [results, setResults] = useState(initial) // finished prompts only
   const idx = results.length
@@ -248,6 +255,8 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onRide,
 
   useEffect(() => { ids.forEach((id) => loadPrompt(id).catch(() => {})) }, [ids])
   useEffect(() => { onScore(total(results)) }, [results, onScore])
+  useEffect(() => { onAsking(phase === 'asking') }, [phase, onAsking])
+  useEffect(() => () => onAsking(false), [onAsking])
 
   // Load the current prompt, mark it started (refresh = miss), start the timer.
   useEffect(() => {
@@ -482,7 +491,6 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onRide,
         <Reveal mode={mode} prompt={prompt} r={last} sum={total(results) + last.s} onNext={next} lastOne={idx === ids.length - 1} />
       )}
 
-      {phase === 'asking' && <button className="btn ghost small" onClick={onQuit}>Keluar. Soalan ini akan dikira terlepas.</button>}
       </div>
     </section>
   )

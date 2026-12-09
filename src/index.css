@@ -84,6 +84,11 @@ main { flex: 1; }
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
 }
 .top-right { display: flex; align-items: center; gap: 8px; }
+.quit {
+  background: rgba(14, 21, 17, 0.82); color: #ccd6d0; border: 0; border-radius: 8px; cursor: pointer;
+  font: inherit; font-weight: 800; font-size: 13px; padding: 8px 12px 6px; min-height: 36px;
+}
+.quit:hover { color: var(--white); }
 .route {
   display: inline-flex; align-items: center; gap: 5px;
   background: var(--yellow); color: var(--ink);
@@ -364,15 +369,13 @@ main { flex: 1; }
   .brand-tag { display: inline; color: var(--muted); font-weight: 700; font-size: 14px; letter-spacing: 0.02em; }
   .route { font-size: 14px; padding: 6px 11px 4px; }
 
-  /* home: big sign hero left, the modes right; the city fills the bottom of the screen */
-  .home { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: start; }
-  .home-sign { padding: 52px 40px 34px; }
-  .home-sign h1 { font-size: 104px; margin: 14px 0 12px; }
+  /* home: one centred column, the big sign first, Main under it; the city fills the bottom */
+  .home { max-width: 720px; margin: 0 auto; gap: 22px; }
+  .home-sign { padding: 60px 40px 38px; }
+  .home-sign h1 { font-size: 128px; margin: 14px 0 12px; }
   .home-sign .sign-sub { font-size: 19px; }
   .home-sign .sign-facts { font-size: 17px; gap: 26px; }
   .home-sign .sign-facts span + span::before { left: -14px; }
-  .home-side .note { text-align: left; }
-  .home-side > .note:last-child { align-self: flex-start; }
   .mode-card { padding: 24px 24px 22px; gap: 18px; }
   .mode-arrow { width: 64px; height: 64px; }
   .mode-name { font-size: 34px; }
