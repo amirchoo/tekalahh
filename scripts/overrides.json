@@ -10014,7 +10014,12 @@
       }
     ],
     "cat": "geografi",
-    "q": "Namakan satu pantai di Malaysia"
+    "q": "Namakan satu pantai di Malaysia",
+    "edit": {
+      "Teluk Assam Beach": {
+        "n": "Pantai Teluk Assam"
+      }
+    }
   },
   "pelawak": {
     "remove": [
