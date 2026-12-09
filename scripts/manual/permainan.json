@@ -1,0 +1,518 @@
+{
+ "id": "permainan",
+ "q": "Namakan satu permainan tradisional di Malaysia",
+ "strip": [
+  "main",
+  "permainan"
+ ],
+ "answers": [
+  {
+   "n": "Gasing",
+   "a": [
+    "main gasing",
+    "gasing uri",
+    "gasing pangkah",
+    "gasing melayu",
+    "gasing cina"
+   ],
+   "t": 10,
+   "f": "Gasing popular terutamanya di Terengganu, Kelantan dan Melaka."
+  },
+  {
+   "n": "Congkak",
+   "a": [
+    "main congkak",
+    "congkak melayu",
+    "tokak"
+   ],
+   "t": 10,
+   "f": "Permainan papan dua pemain; dipercayai dibawa masuk oleh pedagang Melayu-Polinesia pada abad ke-15."
+  },
+  {
+   "n": "Batu seremban",
+   "a": [
+    "seremban",
+    "batu lima",
+    "lima batu",
+    "selambut",
+    "serembat",
+    "five stones",
+    "jacks",
+    "main batu"
+   ],
+   "t": 10,
+   "f": "Permainan lima biji batu atau uncang kain yang dilambung dan disambut."
+  },
+  {
+   "n": "Sorok-sorok",
+   "a": [
+    "main sorok-sorok",
+    "sembunyi-sembunyi",
+    "main sembunyi",
+    "sembunyi",
+    "hide and seek",
+    "aci sorok",
+    "sorok sorok",
+    "acik sorok"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Guli",
+   "a": [
+    "main guli",
+    "goli",
+    "marbles",
+    "main goli"
+   ],
+   "t": 10,
+   "f": "Permainan memetik guli untuk menghalau guli lawan dari bulatan."
+  },
+  {
+   "n": "Lompat getah",
+   "a": [
+    "main getah",
+    "getah",
+    "lompat elastik",
+    "skipping elastic",
+    "chinese garter",
+    "main lompat getah"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Wau",
+   "a": [
+    "wau bulan",
+    "main wau",
+    "wau tradisi"
+   ],
+   "t": 10,
+   "f": "Wau tradisi Malaysia dikatakan bermula di Melaka dan banyak diterbangkan di Kelantan dan Terengganu."
+  },
+  {
+   "n": "Galah panjang",
+   "a": [
+    "galah hadang",
+    "main galah panjang",
+    "galah"
+   ],
+   "t": 10,
+   "f": "Permainan berpasukan di atas petak; pasukan penjaga mengawal garisan."
+  },
+  {
+   "n": "Ting-ting",
+   "a": [
+    "teng-teng",
+    "ketingting",
+    "ketinting",
+    "tingting",
+    "teng teng",
+    "ting ting",
+    "ketuk-ketuk",
+    "hopscotch",
+    "lompat kotak"
+   ],
+   "t": 10,
+   "f": "Melompat sebelah kaki di petak yang dilukis di tanah."
+  },
+  {
+   "n": "Polis sentri",
+   "a": [
+    "polis entri",
+    "polis sentri",
+    "polis dan pencuri",
+    "police sentry",
+    "polis pencuri",
+    "polis dan penjahat"
+   ],
+   "t": 10,
+   "f": "Permainan kejar-kejar antara polis dan pencuri."
+  },
+  {
+   "n": "Layang-layang",
+   "a": [
+    "layang layang",
+    "main layang-layang",
+    "kite",
+    "wau layang"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Sepak raga",
+   "a": [
+    "main sepak raga"
+   ],
+   "t": 10,
+   "f": "Pemain menyepak bola rotan supaya kekal di udara; asal usul sepak takraw."
+  },
+  {
+   "n": "Sepak takraw",
+   "a": [
+    "takraw",
+    "sepak takraw"
+   ],
+   "t": 10,
+   "f": "Sukan sepak bola rotan tiga lawan tiga melepasi jaring."
+  },
+  {
+   "n": "Baling selipar",
+   "a": [
+    "tuju selipar",
+    "tuju kasut",
+    "baling kasut",
+    "main baling selipar"
+   ],
+   "t": 10,
+   "f": "Pemain menjatuhkan timbunan selipar dengan baling kemudian berkejar-kejaran."
+  },
+  {
+   "n": "Chapteh",
+   "a": [
+    "capteh",
+    "chap teh",
+    "jianzi",
+    "main chapteh",
+    "chapteh"
+   ],
+   "t": 10,
+   "f": "Bulu ayam pada cakera getah ditendang dengan bahagian dalam kaki."
+  },
+  {
+   "n": "Masak-masak",
+   "a": [
+    "main masak-masak",
+    "masak masak",
+    "main pondok-pondok",
+    "pondok-pondok"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Kejar-kejar",
+   "a": [
+    "main kejar-kejar",
+    "tag",
+    "kejar kejar",
+    "tangkap-tangkap",
+    "main tangkap"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Lumba lari dalam guni",
+   "a": [
+    "lari dalam guni",
+    "lumba karung",
+    "sack race",
+    "lumba guni",
+    "lumba lari karung"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Tarik tali",
+   "a": [
+    "tug of war",
+    "main tarik tali"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Lompat tali",
+   "a": [
+    "main lompat tali",
+    "skipping rope",
+    "tali skip"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Ular tangga",
+   "a": [
+    "snake and ladder",
+    "snakes and ladders",
+    "ular naik",
+    "ular dan tangga"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Konda-kondi",
+   "a": [
+    "kondakondi",
+    "konda kondi",
+    "kuit",
+    "main kuit",
+    "kondi-kondi",
+    "kondi kondi"
+   ],
+   "t": 30,
+   "f": "Sebatang kayu pendek dipukul dengan kayu panjang untuk dilontar jauh."
+  },
+  {
+   "n": "Carrom",
+   "a": [
+    "karom",
+    "carom",
+    "carrom board",
+    "karum"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kabaddi",
+   "a": [
+    "kabbadi",
+    "kabadi",
+    "main kabaddi"
+   ],
+   "t": 30,
+   "f": "Sukan tradisi India yang turut dimainkan di Malaysia."
+  },
+  {
+   "n": "Meriam buluh",
+   "a": [
+    "main meriam buluh",
+    "meriam",
+    "bedil buluh",
+    "pelita buluh"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Lastik",
+   "a": [
+    "ketapel",
+    "main lastik",
+    "lastik getah",
+    "slingshot"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Bola beracun",
+   "a": [
+    "dodgeball",
+    "bola racun"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Dam haji",
+   "a": [
+    "dam aji",
+    "dam",
+    "main dam",
+    "dam ular",
+    "dam hajj"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Baling tin",
+   "a": [
+    "tuju tin",
+    "main baling tin",
+    "can knockdown"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Tarik upih",
+   "a": [
+    "upih"
+   ],
+   "t": 30,
+   "f": "Kanak-kanak duduk di atas pelepah pinang kering lalu ditarik seperti kereta luncur."
+  },
+  {
+   "n": "Tepuk amai-amai",
+   "a": [
+    "amai-amai",
+    "tepuk amai amai",
+    "amai amai"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Menyumpit",
+   "a": [
+    "sumpit",
+    "sumpitan",
+    "main sumpit",
+    "blowpipe"
+   ],
+   "t": 60,
+   "f": "Sumpit ialah senjata dan sukan tradisi masyarakat Borneo."
+  },
+  {
+   "n": "Rampanau",
+   "a": [
+    "kaki hantu",
+    "rampanau kaki hantu",
+    "kaki bakiak"
+   ],
+   "t": 60,
+   "f": "Permainan rakyat Dusun, terutama di Tambunan, Keningau dan Ranau di Sabah."
+  },
+  {
+   "n": "Tutup botol",
+   "a": [
+    "main tutup botol"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pallanguli",
+   "a": [
+    "pallanguzhi",
+    "pallankuzhi",
+    "pallangulli",
+    "pallanguzi",
+    "pallanguli"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Lumba kerbau",
+   "a": [
+    "lumba kerbau"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rebut negeri",
+   "a": [
+    "rebut negeri",
+    "rebut-rebut negeri"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Selotop",
+   "a": [
+    "pistol buluh",
+    "pestol buluh",
+    "selotop buluh"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ceper",
+   "a": [
+    "kuti-kuti",
+    "main ceper",
+    "ceper kuti kuti"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Enjut-enjut",
+   "a": [
+    "enjut-enjut semut",
+    "enjut enjut"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Katuk keli",
+   "a": [
+    "ketuk keli",
+    "katok keli"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Cari cucu",
+   "a": [
+    "cari cucu"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jala itik",
+   "a": [
+    "jala itik",
+    "jalar itik"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tating lawi",
+   "a": [
+    "tating lawi"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Hencang buah keras",
+   "a": [
+    "hencang buah keras"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kerchang",
+   "a": [
+    "kerchang",
+    "kerchang kerchang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Mintubow",
+   "a": [
+    "mintubow"
+   ],
+   "t": 85,
+   "f": "Permainan gasing tradisi masyarakat Bidayuh dan Melayu Sarawak."
+  },
+  {
+   "n": "Batak Lampung",
+   "a": [
+    "batak lampung"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bakuit",
+   "a": [
+    "bakuit"
+   ],
+   "t": 100,
+   "f": "Dikaji dalam kalangan masyarakat Dusun Tatana di Kuala Penyu, Sabah."
+  }
+ ]
+}

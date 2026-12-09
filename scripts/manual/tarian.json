@@ -1,0 +1,595 @@
+{
+ "id": "tarian",
+ "q": "Namakan satu tarian tradisional di Malaysia",
+ "strip": [
+  "tarian",
+  "tari",
+  "dance",
+  "the"
+ ],
+ "answers": [
+  {
+   "n": "Joget",
+   "a": [
+    "tarian joget",
+    "joget moden",
+    "joget tandak"
+   ],
+   "t": 10,
+   "f": "Joget ialah tarian sosial Melayu yang rancak, popular sejak abad ke-17."
+  },
+  {
+   "n": "Zapin",
+   "a": [
+    "tarian zapin",
+    "zapin johor",
+    "zapin pekajang",
+    "zapin lenga"
+   ],
+   "t": 10,
+   "f": "Zapin dipercayai dibawa oleh pendatang Arab ke Johor, dan berkembang ke seluruh Semenanjung."
+  },
+  {
+   "n": "Tarian Singa",
+   "a": [
+    "lion dance",
+    "singa",
+    "tarian singa",
+    "barongsai"
+   ],
+   "t": 10,
+   "f": "Tarian singa ialah persembahan tradisi masyarakat Cina, popular ketika Tahun Baru Cina."
+  },
+  {
+   "n": "Inang",
+   "a": [
+    "mak inang",
+    "tarian inang",
+    "makinang",
+    "mak enang"
+   ],
+   "t": 30,
+   "f": "Mak Inang ialah tarian istana yang berasal dari Melaka, kini lazim di majlis perkahwinan."
+  },
+  {
+   "n": "Mak Yong",
+   "a": [
+    "makyong",
+    "mak yung"
+   ],
+   "t": 30,
+   "f": "Mak Yong ialah tari-drama dari Kelantan yang menggabungkan tarian, muzik, lakonan dan cerita; diiktiraf UNESCO."
+  },
+  {
+   "n": "Ngajat",
+   "a": [
+    "tarian ngajat",
+    "ngajat iban",
+    "ngajat pahlawan",
+    "ngajat induk",
+    "ngajat lesong"
+   ],
+   "t": 30,
+   "f": "Ngajat ialah tarian kaum Iban Sarawak yang dipersembahkan ketika Hari Gawai."
+  },
+  {
+   "n": "Sumazau",
+   "a": [
+    "sumayau",
+    "tarian sumazau"
+   ],
+   "t": 30,
+   "f": "Sumazau ialah tarian masyarakat Kadazandusun Sabah, biasa dipersembahkan semasa Tadau Kaamatan."
+  },
+  {
+   "n": "Magunatip",
+   "a": [
+    "mangunatip",
+    "maguntip",
+    "tarian buluh",
+    "bamboo dance",
+    "magunatip murut"
+   ],
+   "t": 30,
+   "f": "Magunatip ialah tarian buluh kaum Murut Sabah, penari melompat antara buluh yang berlaga."
+  },
+  {
+   "n": "Kuda Kepang",
+   "a": [
+    "kuda lumping",
+    "tarian kuda kepang",
+    "kuda kepang johor"
+   ],
+   "t": 30,
+   "f": "Kuda kepang dibawa ke Johor oleh pendatang Jawa."
+  },
+  {
+   "n": "Tarian Naga",
+   "a": [
+    "dragon dance",
+    "naga",
+    "tarian naga"
+   ],
+   "t": 30,
+   "f": "Tarian naga ialah persembahan tradisi masyarakat Cina yang dikekalkan di Malaysia."
+  },
+  {
+   "n": "Tarian Lilin",
+   "a": [
+    "lilin",
+    "candle dance",
+    "tari lilin"
+   ],
+   "t": 30,
+   "f": "Tarian lilin dibawa oleh masyarakat Minangkabau ke Negeri Sembilan."
+  },
+  {
+   "n": "Tarian Piring",
+   "a": [
+    "piring",
+    "plate dance",
+    "tari piring",
+    "piring lambung",
+    "tarian piring lambung"
+   ],
+   "t": 30,
+   "f": "Tarian piring dibawa oleh masyarakat Minangkabau ke Negeri Sembilan dan dipersembahkan di majlis perkahwinan."
+  },
+  {
+   "n": "Ulek Mayang",
+   "a": [
+    "ulik mayang",
+    "tarian ulek mayang"
+   ],
+   "t": 30,
+   "f": "Ulek Mayang ialah tarian ritual dari Terengganu yang berkait dengan semangat laut."
+  },
+  {
+   "n": "Cinta Sayang",
+   "a": [
+    "tarian cinta sayang"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Bharatanatyam",
+   "a": [
+    "bharata natyam",
+    "bharathanatyam",
+    "bharatha natyam",
+    "bharata natyam"
+   ],
+   "t": 30,
+   "f": "Bharatanatyam ialah tarian klasik India yang diamalkan masyarakat India di Malaysia."
+  },
+  {
+   "n": "Dikir Barat",
+   "a": [
+    "dikir",
+    "zikir barat"
+   ],
+   "t": 30,
+   "f": "Dikir barat ialah persembahan berpantun berkumpulan dari Kelantan."
+  },
+  {
+   "n": "Asyik",
+   "a": [
+    "tarian asyik",
+    "asik"
+   ],
+   "t": 60,
+   "f": "Asyik ialah tarian istana Melayu."
+  },
+  {
+   "n": "Canggung",
+   "a": [
+    "tarian canggung"
+   ],
+   "t": 60,
+   "f": "Canggung ialah tarian rakyat dari Perlis."
+  },
+  {
+   "n": "Menora",
+   "a": [
+    "manora",
+    "mak yong menora",
+    "tarian menora"
+   ],
+   "t": 60,
+   "f": "Menora ialah tari-drama berasal dari selatan Thailand yang dipersembahkan di utara Semenanjung, berdasarkan legenda Manohara."
+  },
+  {
+   "n": "Bhangra",
+   "a": [
+    "tarian bhangra"
+   ],
+   "t": 60,
+   "f": "Bhangra berasal dari Punjab dan dibawa ke Malaysia oleh orang Sikh pada awal abad ke-20."
+  },
+  {
+   "n": "Ronggeng",
+   "a": [
+    "tarian ronggeng",
+    "ronggeng melaka"
+   ],
+   "t": 60,
+   "f": "Ronggeng ialah tarian rakyat yang diiringi muzik biola, gitar dan akordion di Melaka."
+  },
+  {
+   "n": "Randai",
+   "a": [
+    "tarian randai"
+   ],
+   "t": 60,
+   "f": "Randai ialah tari-drama dari Negeri Sembilan."
+  },
+  {
+   "n": "Boria",
+   "a": [
+    "tarian boria"
+   ],
+   "t": 60,
+   "f": "Boria ialah persembahan rakyat Melayu, terutamanya di Pulau Pinang."
+  },
+  {
+   "n": "Sewang",
+   "a": [
+    "tarian sewang",
+    "sewang orang asli"
+   ],
+   "t": 60,
+   "f": "Sewang ialah tarian masyarakat Orang Asli."
+  },
+  {
+   "n": "Joget Gamelan",
+   "a": [
+    "tarian gamelan",
+    "joget gamelan pahang",
+    "joget pahang"
+   ],
+   "t": 60,
+   "f": "Joget gamelan ialah tarian istana yang dipersembahkan oleh penari wanita sahaja, diiringi gamelan Melayu."
+  },
+  {
+   "n": "Inai",
+   "a": [
+    "tarian inai",
+    "tari inai"
+   ],
+   "t": 60,
+   "f": "Inai ialah tarian istana Melayu."
+  },
+  {
+   "n": "Asli",
+   "a": [
+    "tarian asli",
+    "melayu asli"
+   ],
+   "t": 60,
+   "f": "Asli ialah tarian Melayu yang paling perlahan, diiringi syair cinta."
+  },
+  {
+   "n": "Branyo",
+   "a": [
+    "tarian branyo",
+    "branyo portugis"
+   ],
+   "t": 60,
+   "f": "Branyo dibawa ke Melaka oleh orang Portugis, berasal daripada tarian rakyat Portugis."
+  },
+  {
+   "n": "Pangalay",
+   "a": [
+    "daling daling",
+    "mengalai",
+    "tarian pangalay",
+    "pangalay bajau",
+    "tarian daling-daling"
+   ],
+   "t": 60,
+   "f": "Pangalay (juga dipanggil daling-daling di Sabah) ialah tarian kuku orang Tausug dan Bajau pantai timur Sabah."
+  },
+  {
+   "n": "Kanjet",
+   "a": [
+    "kanjet ngeleput",
+    "kanjet lasan",
+    "kanjet tebengang madang",
+    "tuut",
+    "tarian kanjet"
+   ],
+   "t": 60,
+   "f": "Kanjet bermaksud tarian dalam bahasa Kenyah, dan merupakan tarian Orang Ulu Sarawak."
+  },
+  {
+   "n": "Kathak",
+   "a": [
+    "tarian kathak"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tarian Kipas",
+   "a": [
+    "fan dance",
+    "kipas"
+   ],
+   "t": 60,
+   "f": "Tarian kipas ialah tarian masyarakat Cina di Malaysia."
+  },
+  {
+   "n": "24 Festive Drums",
+   "a": [
+    "24 seasons drum",
+    "tarian gendang 24 perayaan",
+    "gendang 24",
+    "24 festive drum",
+    "24 solar terms drum"
+   ],
+   "t": 60,
+   "f": "Persembahan gendang 24 Festive Drums ialah tradisi masyarakat Cina di Malaysia."
+  },
+  {
+   "n": "Tarian Payung",
+   "a": [
+    "payung",
+    "umbrella dance"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Datun Julud",
+   "a": [
+    "datun",
+    "tarian datun julud",
+    "datun"
+   ],
+   "t": 85,
+   "f": "Datun Julud ialah tarian masyarakat Sabah."
+  },
+  {
+   "n": "Ceracap Inai",
+   "a": [
+    "cerecup inai",
+    "ceracap"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Terinai",
+   "a": [
+    "tarian terinai"
+   ],
+   "t": 85,
+   "f": "Terinai ialah tarian yang biasa dipersembahkan pada majlis berinai pengantin."
+  },
+  {
+   "n": "Masri",
+   "a": [
+    "tarian masri"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Hamdolok",
+   "a": [
+    "hamdolok johor"
+   ],
+   "t": 85,
+   "f": "Hamdolok ialah tari-drama dari Johor."
+  },
+  {
+   "n": "Jikey",
+   "a": [
+    "jikey kedah",
+    "tarian jikey"
+   ],
+   "t": 85,
+   "f": "Jikey ialah tari-drama dari Kedah dan Perlis yang berasaskan dialog dan legenda tempatan."
+  },
+  {
+   "n": "Mek Mulung",
+   "a": [
+    "mek mulong",
+    "makyung mulung"
+   ],
+   "t": 85,
+   "f": "Mek Mulung ialah tari-drama dari Kedah."
+  },
+  {
+   "n": "Dabus",
+   "a": [
+    "tarian dabus"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Rodat",
+   "a": [
+    "tarian rodat"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Joget Lambak",
+   "a": [
+    "lambak"
+   ],
+   "t": 85,
+   "f": "Joget lambak ialah bentuk joget secara beramai-ramai."
+  },
+  {
+   "n": "Barongan",
+   "a": [
+    "tarian barongan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Mongigol",
+   "a": [
+    "mongigol sumundai",
+    "sumundai",
+    "tarian mongigol"
+   ],
+   "t": 85,
+   "f": "Mongigol ialah tarian etnik Rungus di Kudat, Sabah."
+  },
+  {
+   "n": "Limbai",
+   "a": [
+    "tarian limbai",
+    "limbai bajau"
+   ],
+   "t": 85,
+   "f": "Limbai ialah tarian Bajau Kota Belud yang dipersembahkan untuk menyambut pengantin lelaki di rumah pengantin perempuan."
+  },
+  {
+   "n": "Runsai",
+   "a": [
+    "tarian runsai"
+   ],
+   "t": 85,
+   "f": "Runsai ialah tarian etnik Bajau di Sabah."
+  },
+  {
+   "n": "Alu-alu",
+   "a": [
+    "alu alu",
+    "tarian alu alu"
+   ],
+   "t": 85,
+   "f": "Alu-alu ialah tarian tradisional Melanau."
+  },
+  {
+   "n": "Odissi",
+   "a": [
+    "tarian odissi"
+   ],
+   "t": 85,
+   "f": "Odissi ialah tarian klasik India yang turut diamalkan masyarakat India di Malaysia."
+  },
+  {
+   "n": "Ghazal Parti",
+   "a": [
+    "ghazal",
+    "tarian ghazal"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Saba",
+   "a": [
+    "tarian saba"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Indang",
+   "a": [
+    "tarian indang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Rambong",
+   "a": [
+    "tarian rambong"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lansaran",
+   "a": [
+    "tarian lansaran"
+   ],
+   "t": 100,
+   "f": "Lansaran ialah persembahan kaum Murut Tahol di Sabah."
+  },
+  {
+   "n": "Langgie Pingadap",
+   "a": [
+    "langgi pingadap"
+   ],
+   "t": 100,
+   "f": "Langgie Pingadap ialah tarian masyarakat Bidayuh Bukar di Serian, Sarawak."
+  },
+  {
+   "n": "Layang Mas",
+   "a": [
+    "tarian layang mas"
+   ],
+   "t": 100,
+   "f": "Layang mas ialah tarian dari Perlis."
+  },
+  {
+   "n": "Dansa",
+   "a": [
+    "tarian dansa"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Magarang",
+   "a": [
+    "tarian magarang"
+   ],
+   "t": 100,
+   "f": "Magarang ialah tarian Dusun Liwan di Tambunan, Sabah."
+  },
+  {
+   "n": "Titikas",
+   "a": [
+    "tarian titikas"
+   ],
+   "t": 100,
+   "f": "Titikas ialah tarian Orang Sungai di Kinabatangan, Sabah."
+  },
+  {
+   "n": "Sumanggak",
+   "a": [
+    "tarian sumanggak"
+   ],
+   "t": 100,
+   "f": "Sumanggak ialah tarian etnik Tombonuo di Sabah."
+  },
+  {
+   "n": "Balai",
+   "a": [
+    "balai dance",
+    "tarian balai"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Adai-adai",
+   "a": [
+    "adai adai"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Labi-labi",
+   "a": [
+    "labi labi"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

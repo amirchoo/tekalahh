@@ -1,0 +1,678 @@
+{
+ "id": "pasukan",
+ "q": "Namakan satu pasukan, rejimen atau unit keselamatan di Malaysia (ATM, PDRM atau agensi lain)",
+ "strip": [
+  "pasukan",
+  "unit",
+  "diraja",
+  "malaysia",
+  "the"
+ ],
+ "answers": [
+  {
+   "n": "PDRM",
+   "a": [
+    "Polis Diraja Malaysia",
+    "Polis",
+    "Royal Malaysia Police",
+    "RMP",
+    "Polis DiRaja Malaysia"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Tentera Darat",
+   "a": [
+    "TDM",
+    "Tentera Darat Malaysia",
+    "Malaysian Army",
+    "Army"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "TLDM",
+   "a": [
+    "Tentera Laut Diraja Malaysia",
+    "Tentera Laut",
+    "Royal Malaysian Navy",
+    "Navy"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "TUDM",
+   "a": [
+    "Tentera Udara Diraja Malaysia",
+    "Tentera Udara",
+    "Royal Malaysian Air Force",
+    "RMAF",
+    "Air Force"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "ATM",
+   "a": [
+    "Angkatan Tentera Malaysia",
+    "Malaysian Armed Forces",
+    "MAF",
+    "Tentera Malaysia"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "PASKAL",
+   "a": [
+    "Pasukan Khas Laut",
+    "Paskal TLDM",
+    "Naval Special Forces"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "PASKAU",
+   "a": [
+    "Pasukan Khas Udara",
+    "Paskau TUDM",
+    "RMAF Special Forces"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "VAT 69",
+   "a": [
+    "Komando 69",
+    "69 Komando",
+    "Batalion 69 Komando",
+    "Pasukan Gerakan Khas 69",
+    "VAT69",
+    "69 Commando"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "UTK",
+   "a": [
+    "Unit Tindak Khas",
+    "Special Actions Unit",
+    "Special Action Unit"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Gerak Khas",
+   "a": [
+    "GGK",
+    "Grup Gerak Khas",
+    "21 GGK",
+    "21 Gerup Gerak Khas",
+    "21st Special Service Group",
+    "Army Special Forces",
+    "Pasukan Khas TD",
+    "Rejimen Gerak Khas",
+    "RGK",
+    "Commando Regiment",
+    "Rejimen Komando"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Pasukan Gerakan Am",
+   "a": [
+    "PGA",
+    "General Operations Force",
+    "GOF",
+    "Polis Hutan"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "FRU",
+   "a": [
+    "Pasukan Simpanan Persekutuan",
+    "PSP",
+    "Federal Reserve Unit",
+    "Unit Simpanan Persekutuan"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Rejimen Askar Melayu Diraja",
+   "a": [
+    "RAMD",
+    "Askar Melayu",
+    "Askar Melayu Diraja",
+    "Royal Malay Regiment",
+    "Rejimen Askar Melayu"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Rejimen Renjer Diraja",
+   "a": [
+    "RRD",
+    "Renjer",
+    "Renjer Diraja",
+    "Royal Ranger Regiment"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "10 Briged Para",
+   "a": [
+    "10 Para",
+    "10 Briged Payung Terjun",
+    "10th Parachute Brigade",
+    "Briged Para",
+    "10 PARA BDE"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Askar Wataniah",
+   "a": [
+    "Rejimen Askar Wataniah",
+    "Wataniah",
+    "Territorial Army",
+    "Tentera Wataniah"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Polis Marin",
+   "a": [
+    "PGM",
+    "Pasukan Gerakan Marin",
+    "Marine Operations Force",
+    "Marine Police",
+    "Polis Marin Malaysia"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Unit K9",
+   "a": [
+    "K9",
+    "Unit Anjing Pengesan",
+    "Unit K-9",
+    "K9 PDRM",
+    "Polis Anjing"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Cawangan Khas",
+   "a": [
+    "Special Branch",
+    "C/Khas",
+    "SB",
+    "Cawangan Khas PDRM"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "APMM",
+   "a": [
+    "Maritim Malaysia",
+    "Agensi Penguatkuasaan Maritim Malaysia",
+    "MMEA",
+    "Malaysia Coast Guard",
+    "Maritime Malaysia",
+    "Coast Guard"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "RELA",
+   "a": [
+    "Jabatan Sukarelawan Malaysia",
+    "Ikatan Relawan Rakyat",
+    "Ikatan Relawan Rakyat Malaysia",
+    "Relawan",
+    "Volunteer Corps"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "APM",
+   "a": [
+    "Angkatan Pertahanan Awam Malaysia",
+    "JPAM",
+    "Jabatan Pertahanan Awam Malaysia",
+    "Pertahanan Awam",
+    "Civil Defence",
+    "Civil Defence Force"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Bomba",
+   "a": [
+    "JBPM",
+    "Jabatan Bomba dan Penyelamat Malaysia",
+    "Fire and Rescue Department",
+    "Bomba dan Penyelamat",
+    "Fire Brigade"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Rejimen Sempadan",
+   "a": [
+    "RS",
+    "Border Regiment"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kor Armor Diraja",
+   "a": [
+    "KAD",
+    "Armor",
+    "Armor Diraja",
+    "Royal Armoured Corps"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rejimen Artileri Diraja",
+   "a": [
+    "RAD",
+    "Artileri",
+    "Artileri Diraja",
+    "Royal Artillery Regiment"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rejimen Askar Jurutera Diraja",
+   "a": [
+    "RAJD",
+    "Kor Jurutera",
+    "Jurutera Diraja",
+    "Kor Jurutera Diraja",
+    "Askar Jurutera",
+    "Royal Engineers"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kor Risik Diraja",
+   "a": [
+    "KRD",
+    "Kor Risik",
+    "Risik Diraja",
+    "Royal Intelligence Corps"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rejimen Semboyan Diraja",
+   "a": [
+    "RSD",
+    "Semboyan Diraja",
+    "Semboyan",
+    "Royal Signals Regiment"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kor Polis Tentera Diraja",
+   "a": [
+    "KPTD",
+    "Polis Tentera",
+    "Polis Tentera Diraja",
+    "Military Police",
+    "Royal Military Police Corps"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kor Kesihatan Diraja",
+   "a": [
+    "KKD",
+    "Kor Kesihatan",
+    "Royal Medical Corps"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pasukan Gerakan Khas",
+   "a": [
+    "PGK",
+    "Police SOCOM"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "UNGERIN",
+   "a": [
+    "Unit Gempur Marin",
+    "Ungerin",
+    "Unit Gempur Marin PDRM"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pasukan Gerakan Udara",
+   "a": [
+    "PGU",
+    "Unit Udara PDRM",
+    "Polis Udara",
+    "Air Operations Force",
+    "Air Wing Polis"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Unit Berkuda",
+   "a": [
+    "Polis Berkuda",
+    "Mounted Police",
+    "Mounted Police Unit"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jabatan Siasatan Jenayah",
+   "a": [
+    "JSJ",
+    "CID",
+    "Criminal Investigation Department"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jabatan Siasatan dan Penguatkuasaan Trafik",
+   "a": [
+    "JSPT",
+    "Polis Trafik",
+    "Cawangan Trafik",
+    "Trafik"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Polis Bantuan",
+   "a": [
+    "Auxiliary Police",
+    "Polis Bantuan Malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sukarelawan Simpanan Polis",
+   "a": [
+    "SSPDRM",
+    "Polis Sukarela",
+    "Police Volunteer Reserve",
+    "Sukarelawan Simpanan PDRM"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kadet Polis",
+   "a": [
+    "Cadet Police",
+    "Kadet Polis Sekolah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "STAR",
+   "a": [
+    "Special Task and Rescue",
+    "Pasukan Tindakan Khas dan Penyelamat",
+    "STAR APMM"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kor Perkhidmatan Diraja",
+   "a": [
+    "KPD",
+    "Kor Perkhidmatan",
+    "Royal Service Corps"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kor Ordnans Diraja",
+   "a": [
+    "KOD",
+    "Kor Ordnans",
+    "Royal Ordnance Corps"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kor Perkhidmatan Am",
+   "a": [
+    "KPA",
+    "Kor Perkhidmatan Am Tentera Darat"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kor Agama Angkatan Tentera",
+   "a": [
+    "KAGAT",
+    "Kor Agama",
+    "Kor Agama ATM"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kor Jurutera Letrik dan Jentera Diraja",
+   "a": [
+    "KJLJD",
+    "Kor Jurutera Letrik dan Jentera",
+    "Kor EME",
+    "Kor Letrik dan Jentera"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasukan Udara Tentera Darat",
+   "a": [
+    "PUTD",
+    "Army Aviation",
+    "Udara Tentera Darat"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "9 RAMD Para",
+   "a": [
+    "9 Rejimen Askar Melayu Diraja Para",
+    "9 RAMD",
+    "9 RAMD (Para)"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "8 RRD Para",
+   "a": [
+    "8 Rejimen Renjer Diraja Para",
+    "8 RRD",
+    "8 RRD (Para)"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jabatan Siasatan Jenayah Komersil",
+   "a": [
+    "JSJK",
+    "CCID",
+    "Commercial Crime Investigation Department"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Polis Tambahan",
+   "a": [
+    "Special Constable",
+    "Polis Tambahan PDRM"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bomba Sukarela",
+   "a": [
+    "Pasukan Bomba Sukarela",
+    "PBS",
+    "Pasukan Bomba Sukarela Malaysia"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Briged Mekanis",
+   "a": [
+    "4 Briged Mekanis",
+    "Mechanised Brigade"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Batalion Istiadat",
+   "a": [
+    "Batalion Pertama RAMD",
+    "1 RAMD",
+    "Batalion Istiadat RAMD"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "91 Rejimen Khas Perisikan Tempur",
+   "a": [
+    "91 RKPT",
+    "RKPT",
+    "Rejimen Khas Perisikan Tempur"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pasukan Petugas Khas",
+   "a": [
+    "Special Task Force",
+    "Pasukan Petugas Khas PDRM"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "STING",
+   "a": [
+    "Special Tactical Intelligence Narcotics Group",
+    "STING PDRM"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "PASPA",
+   "a": [
+    "Pasukan Penyelamat Khas APM",
+    "Pasukan Penyelamat"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "PASTAK",
+   "a": [
+    "Grup Taktikal Khas",
+    "Pasukan Taktikal Imigresen",
+    "PASTAK Imigresen"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "COBRA",
+   "a": [
+    "Customs Operational Battle Force Response Assault",
+    "COBRA Kastam",
+    "Pasukan COBRA"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Trup Tindakan Cepat",
+   "a": [
+    "Swift Actions Troop",
+    "TTC Penjara",
+    "Trup Tindakan Cepat Penjara"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tiger Platoon",
+   "a": [
+    "Platun Tiger",
+    "Platun Harimau",
+    "Tiger Platoon PGA"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

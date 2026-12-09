@@ -1,0 +1,2031 @@
+{
+ "id": "airterjun",
+ "q": "Namakan satu air terjun di Malaysia",
+ "strip": [
+  "air",
+  "terjun",
+  "lata",
+  "jeram",
+  "telaga",
+  "waterfall",
+  "waterfalls",
+  "falls",
+  "fall",
+  "ayer",
+  "the",
+  "cascade",
+  "cascades"
+ ],
+ "answers": [
+  {
+   "n": "Lata Kinjang",
+   "a": [
+    "Kinjan"
+   ],
+   "t": 10,
+   "f": "Air terjun di Perak."
+  },
+  {
+   "n": "Lata Iskandar",
+   "a": [],
+   "t": 10,
+   "f": "Air terjun di Tapah, Perak."
+  },
+  {
+   "n": "Kota Tinggi",
+   "a": [],
+   "t": 10,
+   "f": "Air terjun kira-kira 15 km barat laut pekan Kota Tinggi, Johor."
+  },
+  {
+   "n": "Temurun",
+   "a": [
+    "Temoran"
+   ],
+   "t": 30,
+   "f": "Air terjun tertinggi di Langkawi, dalam Taman Alam Mat Cincang, Datai."
+  },
+  {
+   "n": "Telaga Tujuh",
+   "a": [
+    "Telaga Tujoh",
+    "Seven Wells",
+    "Seven Wells Waterfall"
+   ],
+   "t": 30,
+   "f": "Air terjun tujuh kolam batu di Langkawi."
+  },
+  {
+   "n": "Sekayu",
+   "a": [],
+   "t": 30,
+   "f": "Taman air terjun selatan Kuala Berang, Terengganu."
+  },
+  {
+   "n": "Chamang",
+   "a": [],
+   "t": 30,
+   "f": "Berhampiran Bentong, Pahang. Arus deras dan pernah berlaku kemalangan di sini."
+  },
+  {
+   "n": "Mahua",
+   "a": [],
+   "t": 30,
+   "f": "Terletak 26 km dari pekan Tambunan, Sabah."
+  },
+  {
+   "n": "Kanching",
+   "a": [
+    "Kanching Rawang"
+   ],
+   "t": 30,
+   "f": "Taman rekreasi antara Selayang dan Rawang, Selangor."
+  },
+  {
+   "n": "Lata Bayu",
+   "a": [],
+   "t": 30,
+   "f": "Taman rekreasi di Baling, Kedah."
+  },
+  {
+   "n": "Jeram Toi",
+   "a": [],
+   "t": 30,
+   "f": "Antara Seremban dan Kuala Klawang, Negeri Sembilan."
+  },
+  {
+   "n": "Berkelah",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Lata Berembun",
+   "a": [],
+   "t": 30,
+   "f": "Air terjun di Negeri Sembilan."
+  },
+  {
+   "n": "Chiling",
+   "a": [],
+   "t": 30,
+   "f": "Air terjun di Selangor."
+  },
+  {
+   "n": "Gunung Stong",
+   "a": [
+    "Jelawang",
+    "Stong",
+    "Stong Fall",
+    "Jelawang Waterfall"
+   ],
+   "t": 30,
+   "f": "Dikenali juga sebagai Air Terjun Jelawang, di Dabong, Kelantan."
+  },
+  {
+   "n": "Rainbow",
+   "a": [
+    "Sungai Lembing Rainbow",
+    "Sungai Lembing",
+    "Pelangi"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Chemerong",
+   "a": [
+    "Cemerung",
+    "Chemerung",
+    "Lata Chemerung"
+   ],
+   "t": 30,
+   "f": "Air terjun di Terengganu."
+  },
+  {
+   "n": "Lasir",
+   "a": [
+    "Kenyir Lasir"
+   ],
+   "t": 30,
+   "f": "Air terjun popular di Tasik Kenyir, sampai dengan bot."
+  },
+  {
+   "n": "Lata Tembakah",
+   "a": [],
+   "t": 30,
+   "f": "Rangkaian air terjun di Terengganu, kira-kira 25 km selatan Jertih."
+  },
+  {
+   "n": "Kionsom",
+   "a": [
+    "Kiansom"
+   ],
+   "t": 30,
+   "f": "Air terjun terdekat dari Kota Kinabalu, di Inanam."
+  },
+  {
+   "n": "Sungai Pandan",
+   "a": [
+    "Pandan",
+    "Pandan Fall"
+   ],
+   "t": 30,
+   "f": "Kira-kira 25 km dari Kuantan, Pahang."
+  },
+  {
+   "n": "Gabai",
+   "a": [],
+   "t": 30,
+   "f": "Air terjun popular di Hulu Langat, Selangor."
+  },
+  {
+   "n": "Templer",
+   "a": [],
+   "t": 30,
+   "f": "Air terjun di Selangor."
+  },
+  {
+   "n": "Sungai Tua",
+   "a": [],
+   "t": 30,
+   "f": "Air terjun di Selangor."
+  },
+  {
+   "n": "Jerangkang",
+   "a": [],
+   "t": 30,
+   "f": "Air terjun di Pahang."
+  },
+  {
+   "n": "Tanglir",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Putri Mandi",
+   "a": [
+    "Puteri Mandi",
+    "Air Terjun Puteri Mandi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Batu Hampar",
+   "a": [
+    "Batu Hampar Yan"
+   ],
+   "t": 60,
+   "f": "Taman rekreasi di Gunung Jerai, Kedah."
+  },
+  {
+   "n": "Bukit Hijau",
+   "a": [
+    "Bukit Hijau Baling"
+   ],
+   "t": 60,
+   "f": "Taman rekreasi dekat Malau, Kedah."
+  },
+  {
+   "n": "Junjong",
+   "a": [],
+   "t": 60,
+   "f": "Kira-kira 15 km selatan Kulim, Kedah."
+  },
+  {
+   "n": "Alur Naga",
+   "a": [],
+   "t": 60,
+   "f": "Air terjun tegak di Gunung Jerai, Kedah."
+  },
+  {
+   "n": "Durian Perangin",
+   "a": [
+    "Durian Perangin Langkawi"
+   ],
+   "t": 60,
+   "f": "Taman rekreasi di Gunung Raya, Langkawi."
+  },
+  {
+   "n": "Seri Perigi",
+   "a": [
+    "Perigi",
+    "Seri Perigi Yan"
+   ],
+   "t": 60,
+   "f": "Air terjun dua tingkat di Yan, Kedah."
+  },
+  {
+   "n": "Lata Mengkuang",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Lata Hujan Lebat",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jeram Pasu",
+   "a": [],
+   "t": 60,
+   "f": "Berdekatan Pasir Puteh, Kelantan."
+  },
+  {
+   "n": "Jeram Linang",
+   "a": [],
+   "t": 60,
+   "f": "Antara Jertih dan Machang, Kelantan."
+  },
+  {
+   "n": "Lata Berangin",
+   "a": [],
+   "t": 60,
+   "f": "Berhampiran Kuala Krai, Kelantan."
+  },
+  {
+   "n": "Lata Janggut",
+   "a": [],
+   "t": 60,
+   "f": "Berhampiran Jeli, Kelantan."
+  },
+  {
+   "n": "Lata Puteh",
+   "a": [],
+   "t": 60,
+   "f": "Air terjun di Perak."
+  },
+  {
+   "n": "Puteri",
+   "a": [
+    "Puteri Gunung Ledang",
+    "Gunung Ledang"
+   ],
+   "t": 60,
+   "f": "Di cerun selatan Gunung Ledang, Johor."
+  },
+  {
+   "n": "Buaya Sangkut",
+   "a": [],
+   "t": 60,
+   "f": "Air terjun di Johor."
+  },
+  {
+   "n": "Ulu Bendul",
+   "a": [
+    "Ulu Bendol",
+    "Bendul",
+    "Bendol",
+    "Bendul Falls"
+   ],
+   "t": 60,
+   "f": "Air terjun di Negeri Sembilan."
+  },
+  {
+   "n": "Jeriau",
+   "a": [],
+   "t": 60,
+   "f": "Di Bukit Fraser, Pahang."
+  },
+  {
+   "n": "Batu Berangkai",
+   "a": [],
+   "t": 60,
+   "f": "Berhampiran Kampar, Perak."
+  },
+  {
+   "n": "Buntong",
+   "a": [],
+   "t": 60,
+   "f": "Berhampiran Ipoh."
+  },
+  {
+   "n": "Penang Botanic Gardens Waterfall",
+   "a": [
+    "Air Terjun Botani",
+    "Penang Waterfall",
+    "Waterfall Gardens",
+    "Air Terjun Taman Botani",
+    "Waterfall Penang"
+   ],
+   "t": 60,
+   "f": "Dikatakan air terjun paling terkenal di Malaysia dari segi sejarah. Kini perlu permit untuk masuk."
+  },
+  {
+   "n": "Batu Ferringi",
+   "a": [
+    "Batu Feringgi"
+   ],
+   "t": 60,
+   "f": "Berhampiran Batu Ferringi, Pulau Pinang."
+  },
+  {
+   "n": "Titi Kerawang",
+   "a": [],
+   "t": 60,
+   "f": "Tepi jalan di barat Pulau Pinang."
+  },
+  {
+   "n": "Maliau",
+   "a": [
+    "Maliau Basin"
+   ],
+   "t": 60,
+   "f": "Terletak di Lembangan Maliau, Sabah."
+  },
+  {
+   "n": "Langanan",
+   "a": [],
+   "t": 60,
+   "f": "Di Poring, Ranau, Sabah."
+  },
+  {
+   "n": "Kubah",
+   "a": [
+    "Kubah National Park"
+   ],
+   "t": 60,
+   "f": "Dalam Taman Negara Kubah, 20 km dari Kuching."
+  },
+  {
+   "n": "Ranchan",
+   "a": [
+    "Ranchan Recreational Park"
+   ],
+   "t": 60,
+   "f": "Hutan rekreasi berhampiran Serian."
+  },
+  {
+   "n": "Santubong",
+   "a": [],
+   "t": 60,
+   "f": "Air terjun kecil di Semenanjung Santubong."
+  },
+  {
+   "n": "Jangkar",
+   "a": [],
+   "t": 60,
+   "f": "Dikatakan air terjun terbesar di barat daya Sarawak, dekat Lundu."
+  },
+  {
+   "n": "Jeram Tinggi",
+   "a": [
+    "Jeram Tinggi Semungkis",
+    "Semungkis"
+   ],
+   "t": 60,
+   "f": "Di Hulu Langat, Selangor."
+  },
+  {
+   "n": "Tekala",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sungai Pisang",
+   "a": [
+    "Pisang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Saok",
+   "a": [],
+   "t": 60,
+   "f": "Air terjun di Terengganu."
+  },
+  {
+   "n": "Titi Hayun",
+   "a": [
+    "Air Terjun Titi Hayun"
+   ],
+   "t": 60,
+   "f": "Air terjun di kaki Gunung Jerai, Yan, Kedah."
+  },
+  {
+   "n": "Ulu Paip",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Serdang",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Badak",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kunyit",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tama",
+   "a": [],
+   "t": 85,
+   "f": "Air terjun di Langkawi."
+  },
+  {
+   "n": "Lubuk Sembilang",
+   "a": [
+    "Lubuk Semilang"
+   ],
+   "t": 85,
+   "f": "Air terjun di Langkawi."
+  },
+  {
+   "n": "Lata Kertas",
+   "a": [],
+   "t": 85,
+   "f": "Selatan Dabong, Kelantan."
+  },
+  {
+   "n": "Lata Rek",
+   "a": [],
+   "t": 85,
+   "f": "Antara Gua Musang dan Kuala Krai."
+  },
+  {
+   "n": "Sungai Pulai",
+   "a": [
+    "Sg Pulai",
+    "Pulai"
+   ],
+   "t": 85,
+   "f": "Di cerun Gunung Pulai, Johor."
+  },
+  {
+   "n": "Taka Melor",
+   "a": [
+    "Melor"
+   ],
+   "t": 85,
+   "f": "Berhampiran Labis, Johor."
+  },
+  {
+   "n": "Asahan",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Belemang",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Gemas",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jerai",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lata Tengkorak",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lemako",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Panchor",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pelepah",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Selai",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sungai Yong",
+   "a": [
+    "Sg Yong",
+    "Yong"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Twin Fall",
+   "a": [
+    "Twin Falls Gunung Ledang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Upeh Guling",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tengkil",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bukit Pioh",
+   "a": [],
+   "t": 85,
+   "f": "Air terjun tepi jalan berhampiran Mantin."
+  },
+  {
+   "n": "Jeram Belihoi",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jeram Dagang",
+   "a": [
+    "Jeram Gajah",
+    "Dagang Gajah"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jeram Kedah",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jeram Lenggeng",
+   "a": [],
+   "t": 85,
+   "f": "Di Taman Eko Hutan Lenggeng, Mantin."
+  },
+  {
+   "n": "Jeram Rusa",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jeram Tebrau",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jeram Tengkek",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasong",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Serting Ulu",
+   "a": [
+    "Serting"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tambak",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jelebu",
+   "a": [
+    "Jeram Tiga Lapis",
+    "Jeram Enggang",
+    "Tiga Lapis",
+    "Enggang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jeransang",
+   "a": [],
+   "t": 85,
+   "f": "Taman eko hutan kecil di Benta, Pahang."
+  },
+  {
+   "n": "Lentang",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Robinson",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bukit Jana",
+   "a": [],
+   "t": 85,
+   "f": "Berhampiran Kamunting, Perak."
+  },
+  {
+   "n": "Gepai",
+   "a": [],
+   "t": 85,
+   "f": "Berhampiran Bidor, Perak."
+  },
+  {
+   "n": "Geruntum",
+   "a": [],
+   "t": 85,
+   "f": "Berhampiran Gopeng, Perak."
+  },
+  {
+   "n": "Lata Batu Pecah",
+   "a": [],
+   "t": 85,
+   "f": "Berhampiran Manong, Perak."
+  },
+  {
+   "n": "Lata Kekabu",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lata Perahu",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Madai",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Imbak",
+   "a": [
+    "Imbak Canyon"
+   ],
+   "t": 85,
+   "f": "Di Tongod, Sabah."
+  },
+  {
+   "n": "Tawai",
+   "a": [
+    "Tawai Rainforest Camp"
+   ],
+   "t": 85,
+   "f": "Di Telupid, Sabah."
+  },
+  {
+   "n": "Monggiland",
+   "a": [
+    "Monggilang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Murug Turug",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bongkud",
+   "a": [],
+   "t": 85,
+   "f": "Di Menggatal, Sabah."
+  },
+  {
+   "n": "Kunatong",
+   "a": [
+    "Nurabayan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kallang",
+   "a": [],
+   "t": 85,
+   "f": "Di Kampung Kallang, kira-kira 7 km dari pekan Tenom."
+  },
+  {
+   "n": "Gelas",
+   "a": [],
+   "t": 85,
+   "f": "Di Taman Bukit Tawau, Tawau."
+  },
+  {
+   "n": "Kadamaian",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bobak",
+   "a": [],
+   "t": 85,
+   "f": "Berhampiran Kampung Bobak, barat Kuching."
+  },
+  {
+   "n": "Latak",
+   "a": [],
+   "t": 85,
+   "f": "Di jalan Bintulu-Miri, 30 km dari Miri."
+  },
+  {
+   "n": "Gunung Gading",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pantu",
+   "a": [
+    "Lambir"
+   ],
+   "t": 85,
+   "f": "Di Taman Negara Lambir Hills."
+  },
+  {
+   "n": "Usun Apau",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Julan",
+   "a": [],
+   "t": 85,
+   "f": "Air terjun tertinggi di Sarawak, di Dataran Tinggi Usun Apau."
+  },
+  {
+   "n": "Penawan",
+   "a": [],
+   "t": 85,
+   "f": "Di Taman Eko Penawan, selatan Lawas."
+  },
+  {
+   "n": "Gajah Mati",
+   "a": [],
+   "t": 85,
+   "f": "Tepi jalan Ulu Yam Bahru-Batu Caves."
+  },
+  {
+   "n": "Serendah",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ulu Semangkuk",
+   "a": [
+    "Semangkuk"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pangsun",
+   "a": [],
+   "t": 85,
+   "f": "Air terjun di Selangor."
+  },
+  {
+   "n": "Lata Belatan",
+   "a": [],
+   "t": 85,
+   "f": "Antara Setiu dan Jertih, Terengganu."
+  },
+  {
+   "n": "Anak Semong",
+   "a": [
+    "Semong"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Buaya Lepas",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bukit Tampin",
+   "a": [
+    "Tampin"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Dara",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gemenseh",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jeram Belau",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jeram Chuping",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jeram Glami",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jeram Kongkoi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jeram Lambar",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jeram Nerai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jeram Panther",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kering",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Kijang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Dinding",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Luat",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Parit",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Punsai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Segalek",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Surut",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Talan",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Temaning",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Terentang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ali",
+   "a": [
+    "Ali Fall Tioman",
+    "Tioman Waterfall"
+   ],
+   "t": 100,
+   "f": "Air terjun di Pulau Tioman, dengan trek hutan pendek."
+  },
+  {
+   "n": "Bertangga",
+   "a": [],
+   "t": 100,
+   "f": "Di utara Tasik Bera, Pahang."
+  },
+  {
+   "n": "Kong",
+   "a": [
+    "Chenderong"
+   ],
+   "t": 100,
+   "f": "Dikenali penduduk sebagai Lata Chenderong, Kampung Tanjung Besar."
+  },
+  {
+   "n": "Lata Jarum",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Lembik",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Meraung",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Rock Forest",
+   "a": [
+    "Rock Forest Chalet"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sungai Dua",
+   "a": [
+    "Lata Bunta",
+    "Bunta"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sri Mahkota",
+   "a": [
+    "Seri Mahkota"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Teladas",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Anak Chemperoh",
+   "a": [
+    "Chemperoh"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Asah",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ayer Besar",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bergut",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Berta",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Chegar",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Chelir",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gapoi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gehol",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Genuai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kelit",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kemonchak",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Hammer",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Manau",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Tampit",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Woh",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kesyar",
+   "a": [
+    "Lower Kesyar"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lubuk Delam",
+   "a": [
+    "Delam"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lubuk Teja",
+   "a": [
+    "Teja"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Luroh",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pelaga",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Rengai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Repas",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sabut",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Seminyang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tarang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Temeriak",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Terapai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Terisai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Harimau Berjemur",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Cempi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gerjau",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kenip",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Nyangung",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pencait",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sagoh",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Satak Liang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sungai Salan",
+   "a": [
+    "Sg Salan",
+    "Salan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Tebing Tinggi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Tengkoh Penyel",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Ulu Chepor",
+   "a": [
+    "Chepor"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lower Choh",
+   "a": [
+    "Choh"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lubuk Timah",
+   "a": [
+    "Timah"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Papan",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Salu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sungai Lalang",
+   "a": [
+    "Sg Lalang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tupai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ulu Licin",
+   "a": [
+    "Licin"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Air Hitam",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bedrock",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bekut",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Belum",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bersih",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Brumin",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bubok",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Chelik",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Damak",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jeram Kenua",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jeram Lon",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Juang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kait",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kamunting",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kopor",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kundor",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lanai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Harimau",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Payong",
+   "a": [
+    "Bayas"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Tanjung Kala",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Yuk",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Liat",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pecah Tujuh",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Petai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Salak",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Seminai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Serpik",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sinju",
+   "a": [
+    "Camar Pulai"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Strata",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Talam",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Teho",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tenggelam",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Teril",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tesong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tibang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tigor",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Trong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ulu Raia",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tigok",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bertiga",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Fefukan",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Giam Klimau",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kampung Sadir",
+   "a": [
+    "Kg Sadir",
+    "Sadir"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sebarau",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tajor",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Wong Klangsau",
+   "a": [],
+   "t": 100,
+   "f": "Berhampiran Sarikei."
+  },
+  {
+   "n": "Pala Munsoh",
+   "a": [
+    "Wong Pala Munsoh"
+   ],
+   "t": 100,
+   "f": "Siri air terjun di Sarikei."
+  },
+  {
+   "n": "Sepatung",
+   "a": [
+    "Sepatung Peninden"
+   ],
+   "t": 100,
+   "f": "Di Kampung Sebako, Lundu."
+  },
+  {
+   "n": "Peninden",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tekiwit",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Cheh",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jeram Anjang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Komanwel",
+   "a": [
+    "Commonwealth"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Merabu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Perigi Tujuh",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Rephen",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Semenyih Dam",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sendat",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Teratak Kasih",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Batangsi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Batu Asah",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Batu Berayun",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Batu Bertengkek",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Batu Cherandong",
+   "a": [
+    "Cherandong"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Batu Kapal",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bukit Apeh",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gapi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gapok",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gerachi Jaya",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gersay",
+   "a": [
+    "Kampung Lalang",
+    "Kg Lalang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gumut",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jeram Kingfisher",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jeram Perlus",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kedondong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Keliang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kuang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Beringin",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Gading",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Medang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Tebing Dua",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lawing",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lepok",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lolo",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lubuk Kawah",
+   "a": [
+    "Kawah"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lubuk Tupai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Masai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Meranti",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Parit Kumbang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Paumbang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Perah",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Perdik",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Setinggi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sungai Ampang",
+   "a": [
+    "Kemensah",
+    "Sg Ampang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sungai Luit",
+   "a": [
+    "Makau",
+    "Sg Luit"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Siong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tarun",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ulu Tamu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jeram Penitih",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lata Seru",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Belawan",
+   "a": [],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

@@ -1,0 +1,1204 @@
+{
+ "id": "kota",
+ "q": "Namakan satu kota, kubu atau tapak bersejarah di Malaysia",
+ "strip": [
+  "kota",
+  "kubu",
+  "fort",
+  "istana",
+  "masjid",
+  "gua",
+  "bukit",
+  "makam",
+  "lembah",
+  "tapak",
+  "candi",
+  "gereja",
+  "menara",
+  "the",
+  "of"
+ ],
+ "answers": [
+  {
+   "n": "A Famosa",
+   "a": [
+    "Porta de Santiago",
+    "Famosa",
+    "Kota Portugis Melaka",
+    "Portuguese Fort Melaka",
+    "Porta Santiago"
+   ],
+   "t": 10,
+   "f": "Kota Portugis di Melaka; hanya Porta de Santiago yang masih tinggal."
+  },
+  {
+   "n": "Stadthuys",
+   "a": [
+    "Stadhuys",
+    "Bangunan Merah Melaka",
+    "Dataran Belanda",
+    "Red Square Melaka",
+    "Bangunan Stadthuys"
+   ],
+   "t": 10,
+   "f": "Bangunan merah Belanda yang ikonik di Melaka."
+  },
+  {
+   "n": "Fort Cornwallis",
+   "a": [],
+   "t": 10,
+   "f": "Kubu di George Town, Pulau Pinang, dikaitkan dengan Francis Light."
+  },
+  {
+   "n": "Bangunan Sultan Abdul Samad",
+   "a": [
+    "Sultan Abdul Samad Building",
+    "Bangunan Sultan Abdul Samad KL",
+    "Sultan Abdul Samad",
+    "Abdul Samad"
+   ],
+   "t": 10,
+   "f": "Bangunan seni bina Moorish di Dataran Merdeka, Kuala Lumpur."
+  },
+  {
+   "n": "Dataran Merdeka",
+   "a": [
+    "Merdeka Square",
+    "Padang Kelab Selangor",
+    "Selangor Club Padang",
+    "Dataran Merdeka KL",
+    "Medan Merdeka",
+    "Padang Merdeka KL"
+   ],
+   "t": 10,
+   "f": "Tapak Jata Union dijatuhkan dan Bendera Persekutuan Tanah Melayu dinaikkan pada 31 Ogos 1957."
+  },
+  {
+   "n": "Stadium Merdeka",
+   "a": [
+    "Merdeka Stadium",
+    "Stadium Merdeka KL",
+    "Stadium Merdeka Kuala Lumpur"
+   ],
+   "t": 10,
+   "f": "Tempat Tunku melaungkan Merdeka pada 31 Ogos 1957."
+  },
+  {
+   "n": "Kota Kuala Kedah",
+   "a": [
+    "Kota Kuala Kedah Alor Setar"
+   ],
+   "t": 10,
+   "f": "Kota lama Kedah di muara Sungai Kedah."
+  },
+  {
+   "n": "Kellie's Castle",
+   "a": [
+    "Istana Kellie",
+    "Kellie Castle",
+    "Kellys Castle",
+    "Kellie",
+    "Istana Kellie's"
+   ],
+   "t": 10,
+   "f": "Mahligai di Batu Gajah, Perak, dibina oleh William Kellie Smith dan tidak sempat disiapkan."
+  },
+  {
+   "n": "Lembah Bujang",
+   "a": [
+    "Bujang Valley",
+    "Lembah Bujang Kedah"
+   ],
+   "t": 10,
+   "f": "Tapak arkeologi tamadun Hindu-Buddha di Kedah."
+  },
+  {
+   "n": "Makam Mahsuri",
+   "a": [
+    "Makam Mahsuri Langkawi",
+    "Mahsuri Langkawi",
+    "Kubur Mahsuri",
+    "Maqam Mahsuri"
+   ],
+   "t": 10,
+   "f": "Makam di Langkawi yang dikaitkan dengan legenda sumpah tujuh keturunan."
+  },
+  {
+   "n": "Fort Margherita",
+   "a": [
+    "Fort Margarita"
+   ],
+   "t": 10,
+   "f": "Kubu di Kuching dibina Charles Brooke dan dinamakan sempena isterinya."
+  },
+  {
+   "n": "Gua Niah",
+   "a": [
+    "Niah Cave",
+    "Niah Caves",
+    "Gua Niah Sarawak",
+    "Taman Negara Niah"
+   ],
+   "t": 10,
+   "f": "Gua prasejarah di Sarawak tempat tengkorak manusia purba ditemui."
+  },
+  {
+   "n": "Lembah Lenggong",
+   "a": [
+    "Lenggong Valley",
+    "Tapak Warisan Lenggong",
+    "Lembah Lenggong Perak"
+   ],
+   "t": 10,
+   "f": "Tapak Warisan Dunia UNESCO di Perak yang menyimpan kesan manusia prasejarah."
+  },
+  {
+   "n": "Kota Belanda Pangkor",
+   "a": [
+    "Dutch Fort Pangkor",
+    "Fort Dutch Pangkor",
+    "Kota Belanda",
+    "Kota Belanda Pulau Pangkor",
+    "Dutch Fort",
+    "Pangkor Fort",
+    "Kota Dutch Pangkor"
+   ],
+   "t": 10,
+   "f": "Kubu Belanda di Pulau Pangkor, Perak, dibina untuk mengawal perdagangan bijih timah."
+  },
+  {
+   "n": "Christ Church Melaka",
+   "a": [
+    "Christ Church",
+    "Gereja Christ",
+    "Gereja Kristus Melaka",
+    "Gereja Merah Melaka",
+    "Gereja Christ Melaka",
+    "Christ Church Malacca"
+   ],
+   "t": 10,
+   "f": "Gereja Belanda berwarna merah di Dataran Belanda, Melaka."
+  },
+  {
+   "n": "Masjid Jamek",
+   "a": [
+    "Masjid Jamek Kuala Lumpur",
+    "Masjid Jamek KL",
+    "Jamek Mosque",
+    "Masjid Jamek Sultan Abdul Samad"
+   ],
+   "t": 10,
+   "f": "Masjid tertua di Kuala Lumpur, terletak di pertemuan Sungai Gombak dan Sungai Klang."
+  },
+  {
+   "n": "Tugu Negara",
+   "a": [
+    "National Monument",
+    "Tugu Peringatan Negara",
+    "Tugu Negara KL",
+    "Monumen Negara",
+    "Tugu Negara Kuala Lumpur"
+   ],
+   "t": 10,
+   "f": "Tugu peringatan pejuang yang gugur dalam perjuangan negara, di Kuala Lumpur."
+  },
+  {
+   "n": "Pasir Salak",
+   "a": [
+    "Kompleks Sejarah Pasir Salak",
+    "Pasir Salak Historical Complex",
+    "Pasir Salak Perak",
+    "Kampung Pasir Salak"
+   ],
+   "t": 10,
+   "f": "Tempat J.W.W. Birch dibunuh pada 1875."
+  },
+  {
+   "n": "Bukit Cina",
+   "a": [
+    "Bukit China",
+    "Bukit Cina Melaka",
+    "Chinese Hill Melaka",
+    "Kubur Bukit Cina",
+    "Perkuburan Bukit Cina"
+   ],
+   "t": 30,
+   "f": "Perkuburan Cina di Melaka antara yang tertua di luar China."
+  },
+  {
+   "n": "Istana Lama Seri Menanti",
+   "a": [
+    "Seri Menanti",
+    "Istana Seri Menanti",
+    "Istana Lama",
+    "Istana Lama Seri Menanti Negeri Sembilan",
+    "Muzium Diraja Seri Menanti",
+    "Muzium Istana Lama Seri Menanti"
+   ],
+   "t": 30,
+   "f": "Istana kayu Minangkabau di Negeri Sembilan yang dibina tanpa paku."
+  },
+  {
+   "n": "Bukit Melawati",
+   "a": [
+    "Fort Altingsburg",
+    "Kota Altingsburg",
+    "Altingsburg",
+    "Kuala Selangor Fort",
+    "Bukit Melawati Kuala Selangor",
+    "Kota Kuala Selangor"
+   ],
+   "t": 30,
+   "f": "Bukit bersejarah di Kuala Selangor dengan kota lama, Fort Altingsburg dan kesan sejarah Selangor."
+  },
+  {
+   "n": "Gereja St Paul",
+   "a": [
+    "St Paul's Church",
+    "St Pauls Church",
+    "St Paul's Hill",
+    "Saint Paul Church",
+    "Gereja Saint Paul",
+    "St Pauls Hill",
+    "Gereja Santo Paul",
+    "Bukit Saint Paul"
+   ],
+   "t": 30,
+   "f": "Gereja lama di atas bukit di Melaka, berkait dengan St Francis Xavier."
+  },
+  {
+   "n": "Istana Kesultanan Melaka",
+   "a": [
+    "Replika Istana Melaka",
+    "Muzium Budaya Melaka",
+    "Istana Melaka",
+    "Melaka Sultanate Palace",
+    "Muzium Istana Kesultanan Melaka",
+    "Istana Sultan Mansur Shah",
+    "Cultural Museum Melaka"
+   ],
+   "t": 30,
+   "f": "Replika istana Sultan Mansur Shah berdasarkan Sejarah Melayu, kini Muzium Budaya."
+  },
+  {
+   "n": "Bukit Kepong",
+   "a": [
+    "Balai Polis Bukit Kepong",
+    "Tugu Bukit Kepong",
+    "Bukit Kepong Johor",
+    "Muzium Bukit Kepong",
+    "Balai Polis Bukit Kepong Muar"
+   ],
+   "t": 30,
+   "f": "Balai polis yang diserang pengganas komunis pada 23 Februari 1950."
+  },
+  {
+   "n": "Masjid Ubudiah",
+   "a": [
+    "Ubudiah Mosque",
+    "Masjid Ubudiyah",
+    "Masjid Ubudiah Kuala Kangsar",
+    "Masjid Ubudiah Perak",
+    "Masjid Ubudiyyah"
+   ],
+   "t": 30,
+   "f": "Masjid di Kuala Kangsar yang terkenal dengan kubah emasnya."
+  },
+  {
+   "n": "Masjid Zahir",
+   "a": [
+    "Zahir Mosque",
+    "Masjid Zahir Alor Setar",
+    "Masjid Zahir Kedah"
+   ],
+   "t": 30,
+   "f": "Masjid negeri Kedah di Alor Setar."
+  },
+  {
+   "n": "Cheong Fatt Tze Mansion",
+   "a": [
+    "Blue Mansion",
+    "Rumah Biru",
+    "Rumah Cheong Fatt Tze",
+    "Blue Mansion Penang",
+    "Cheong Fatt Tze",
+    "Cheong Fatt Tze Blue Mansion",
+    "Mahligai Biru",
+    "Rumah Cheong Fatt Tze Penang"
+   ],
+   "t": 30,
+   "f": "Rumah agam biru di George Town yang dibina oleh hartawan Cheong Fatt Tze."
+  },
+  {
+   "n": "Stesen Keretapi Kuala Lumpur",
+   "a": [
+    "Stesen Kereta Api Kuala Lumpur",
+    "Kuala Lumpur Railway Station",
+    "KL Railway Station",
+    "Stesen Lama Kuala Lumpur",
+    "Stesen KL",
+    "Stesen Keretapi KL",
+    "Stesen Kuala Lumpur",
+    "Old KL Railway Station",
+    "KTM Kuala Lumpur"
+   ],
+   "t": 30,
+   "f": "Stesen bergaya Moorish di Kuala Lumpur."
+  },
+  {
+   "n": "Menara Condong Teluk Intan",
+   "a": [
+    "Leaning Tower Teluk Intan",
+    "Menara Condong",
+    "Menara Pisa Malaysia",
+    "Teluk Intan Leaning Tower",
+    "Menara Condong Perak",
+    "Leaning Tower of Teluk Intan",
+    "Menara Teluk Intan"
+   ],
+   "t": 30,
+   "f": "Menara air condong di Teluk Intan, Perak."
+  },
+  {
+   "n": "Astana",
+   "a": [
+    "Astana Kuching",
+    "Istana Astana Kuching",
+    "The Astana Kuching",
+    "Astana Sarawak"
+   ],
+   "t": 30,
+   "f": "Istana yang dibina oleh Charles Brooke di Kuching."
+  },
+  {
+   "n": "Istana Jahar",
+   "a": [
+    "Istana Jahar Kota Bharu",
+    "Muzium Istana Jahar",
+    "Muzium Adat Istiadat Diraja Kelantan"
+   ],
+   "t": 30,
+   "f": "Istana lama di Kota Bharu, kini muzium adat istiadat diraja Kelantan."
+  },
+  {
+   "n": "Fort Alice",
+   "a": [
+    "Fort Alice Sri Aman",
+    "Fort Alice Simanggang"
+   ],
+   "t": 30,
+   "f": "Kubu Brooke di Sarawak."
+  },
+  {
+   "n": "Kota Lukut",
+   "a": [
+    "Kota Lukut Port Dickson"
+   ],
+   "t": 30,
+   "f": "Kota di Lukut, Port Dickson, Negeri Sembilan."
+  },
+  {
+   "n": "Makam Hang Tuah",
+   "a": [
+    "Hang Tuah Mausoleum",
+    "Kubur Hang Tuah",
+    "Makam Hang Tuah Tanjung Kling",
+    "Makam Laksamana Hang Tuah",
+    "Maqam Hang Tuah",
+    "Hang Tuah Tomb"
+   ],
+   "t": 30,
+   "f": "Makam yang dikaitkan dengan Laksamana Hang Tuah di Tanjung Kling, Melaka."
+  },
+  {
+   "n": "Memorial Pengisytiharan Kemerdekaan",
+   "a": [
+    "Bangunan Memorial Kemerdekaan Melaka",
+    "Memorial Kemerdekaan",
+    "Memorial Pengisytiharan Kemerdekaan Melaka",
+    "Independence Declaration Memorial",
+    "Proclamation of Independence Memorial",
+    "Bangunan Memorial Pengisytiharan Kemerdekaan",
+    "Memorial Proklamasi Kemerdekaan"
+   ],
+   "t": 30,
+   "f": "Bangunan di Melaka tempat Tunku mengumumkan tarikh kemerdekaan pada 20 Februari 1956."
+  },
+  {
+   "n": "Istana Kenangan",
+   "a": [
+    "Muzium Diraja Perak",
+    "Istana Kenangan Kuala Kangsar",
+    "Muzium Diraja Kuala Kangsar",
+    "Istana Kenangan Perak",
+    "Royal Museum Perak"
+   ],
+   "t": 30,
+   "f": "Istana kayu tanpa paku di Kuala Kangsar, kini Muzium Diraja Perak."
+  },
+  {
+   "n": "Muzium Perak",
+   "a": [
+    "Perak Museum",
+    "Muzium Taiping",
+    "Muzium Perak Taiping",
+    "Perak Museum Taiping",
+    "Muzium Taiping Perak"
+   ],
+   "t": 30,
+   "f": "Muzium tertua di Malaysia, terletak di Taiping."
+  },
+  {
+   "n": "Istana Maziah",
+   "a": [
+    "Istana Maziah Terengganu",
+    "Istana Maziah Kuala Terengganu",
+    "Maziah Palace",
+    "Istana Maziah KT"
+   ],
+   "t": 30,
+   "f": "Istana rasmi Sultan Terengganu di Kuala Terengganu."
+  },
+  {
+   "n": "Istana Besar Johor",
+   "a": [
+    "Istana Besar Johor Bahru",
+    "Muzium Diraja Abu Bakar",
+    "Istana Besar",
+    "Royal Abu Bakar Museum",
+    "Muzium Istana Besar Johor",
+    "Muzium Diraja Johor"
+   ],
+   "t": 30,
+   "f": "Istana lama di Johor Bahru dibina era Sultan Abu Bakar, kini muzium diraja."
+  },
+  {
+   "n": "Taman Peringatan Sandakan",
+   "a": [
+    "Sandakan Memorial Park",
+    "Sandakan Memorial",
+    "Taman Peringatan Sandakan Sabah",
+    "Taman Peringatan Perang Sandakan",
+    "Sandakan Death March",
+    "Sandakan Prisoner of War Camp",
+    "Tapak Sandakan Death March"
+   ],
+   "t": 30,
+   "f": "Tapak tahanan perang (POW) dan permulaan Perarakan Maut Sandakan dalam Perang Dunia Kedua."
+  },
+  {
+   "n": "Kota Johor Lama",
+   "a": [
+    "Kota Johor Lama Kota Tinggi",
+    "Kota Lama Johor",
+    "Old Johor Fort",
+    "Johor Lama Kota Tinggi"
+   ],
+   "t": 30,
+   "f": "Bekas pusat kerajaan Johor di tebing Sungai Johor, Kota Tinggi."
+  },
+  {
+   "n": "Muzium Samudera",
+   "a": [
+    "Maritime Museum Melaka",
+    "Kapal Flor de la Mar",
+    "Flor de la Mar",
+    "Muzium Maritim Melaka",
+    "Muzium Samudera Melaka",
+    "Maritim Melaka",
+    "Muzium Samudera Flor de la Mar",
+    "Kapal Portugis Melaka"
+   ],
+   "t": 30,
+   "f": "Muzium dalam replika kapal Portugis Flor de la Mar di Melaka."
+  },
+  {
+   "n": "Cheng Hoon Teng",
+   "a": [
+    "Tokong Cheng Hoon Teng",
+    "Cheng Hoon Teng Temple",
+    "Kuil Cheng Hoon Teng",
+    "Qing Yun Ting",
+    "Tokong Cheng Hoon Teng Melaka",
+    "Cheng Hoon Teng Melaka"
+   ],
+   "t": 30,
+   "f": "Tokong Cina tertua yang masih berfungsi di Malaysia."
+  },
+  {
+   "n": "Bukit Puteri",
+   "a": [
+    "Bukit Puteri Terengganu",
+    "Bukit Puteri Kuala Terengganu"
+   ],
+   "t": 30,
+   "f": "Bukit bersejarah di Kuala Terengganu dengan kota lama dan meriam."
+  },
+  {
+   "n": "Pantai Sabak",
+   "a": [
+    "Sabak Beach",
+    "Pantai Sabak Kelantan",
+    "Pantai Sabak Kota Bharu",
+    "Pantai Sabak Pendaratan Jepun",
+    "Pantai Cahaya Bulan",
+    "Tapak Pendaratan Jepun Kota Bharu",
+    "Pantai Jepun Kota Bharu"
+   ],
+   "t": 30,
+   "f": "Tapak pendaratan tentera Jepun di Kelantan pada 8 Disember 1941."
+  },
+  {
+   "n": "Masjid Sultan Abu Bakar",
+   "a": [
+    "Sultan Abu Bakar Mosque",
+    "Masjid Sultan Abu Bakar Johor Bahru",
+    "Masjid Abu Bakar Johor",
+    "Masjid Sultan Abu Bakar JB",
+    "Masjid Besar Sultan Abu Bakar"
+   ],
+   "t": 30,
+   "f": "Masjid negeri Johor di Johor Bahru, dibina oleh Sultan Ibrahim."
+  },
+  {
+   "n": "Sungai Batu",
+   "a": [
+    "Tapak Arkeologi Sungai Batu",
+    "Kompleks Arkeologi Sungai Batu",
+    "Sungai Batu Kedah",
+    "Sungai Batu Bujang",
+    "Tapak Besi Sungai Batu"
+   ],
+   "t": 30,
+   "f": "Tapak arkeologi di Lembah Bujang yang terkenal dengan kesan peleburan besi."
+  },
+  {
+   "n": "Gua Gunung Runtuh",
+   "a": [
+    "Perak Man",
+    "Manusia Perak",
+    "Gua Gunung Runtuh Lenggong",
+    "Gunung Runtuh Lenggong",
+    "Perak Man Lenggong"
+   ],
+   "t": 30,
+   "f": "Gua di Lenggong tempat kerangka Perak Man ditemui."
+  },
+  {
+   "n": "Menara Jam Atkinson",
+   "a": [
+    "Atkinson Clock Tower",
+    "Atkinson Clock Tower Kota Kinabalu",
+    "Menara Jam Atkinson Kota Kinabalu",
+    "Atkinson Tower",
+    "Menara Jam Kota Kinabalu"
+   ],
+   "t": 30,
+   "f": "Menara jam kayu di Kota Kinabalu, antara binaan terawal yang masih tinggal."
+  },
+  {
+   "n": "Menara Jam Victoria Pulau Pinang",
+   "a": [
+    "Queen Victoria Memorial Clock Tower",
+    "Queen Victoria Clock Tower",
+    "Menara Jam Victoria",
+    "Menara Jam Pulau Pinang",
+    "Penang Clock Tower",
+    "Victoria Clock Tower",
+    "Menara Jam Peringatan Victoria",
+    "Menara Jam Pulau Pinang Queen Victoria"
+   ],
+   "t": 30,
+   "f": "Menara jam di George Town, Pulau Pinang, untuk mengingati Ratu Victoria."
+  },
+  {
+   "n": "Khoo Kongsi",
+   "a": [
+    "Khoo Kongsi Penang",
+    "Khoo Kongsi George Town",
+    "Kongsi Khoo",
+    "Khoo Kongsi Temple",
+    "Kongsi Khoo Pulau Pinang"
+   ],
+   "t": 30,
+   "f": "Rumah kebajikan klan Khoo yang tersohor di George Town."
+  },
+  {
+   "n": "Masjid Kapitan Keling",
+   "a": [
+    "Kapitan Keling Mosque",
+    "Masjid Kapitan Kling",
+    "Masjid Kapitan Keling Penang",
+    "Kapitan Kling Mosque",
+    "Masjid Kapitan Keling George Town"
+   ],
+   "t": 30,
+   "f": "Masjid bersejarah di George Town, Pulau Pinang."
+  },
+  {
+   "n": "Fort Sylvia",
+   "a": [
+    "Fort Sylvia Kapit",
+    "Fort Kapit",
+    "Kota Kapit"
+   ],
+   "t": 30,
+   "f": "Kubu Brooke di Kapit, Sarawak."
+  },
+  {
+   "n": "Perigi Hang Li Po",
+   "a": [
+    "Hang Li Poh Well",
+    "Perigi Hang Li Poh",
+    "Hang Li Po Well",
+    "Perigi Raja",
+    "Perigi Hang Li Poh Melaka",
+    "Hang Li Po's Well"
+   ],
+   "t": 30,
+   "f": "Perigi di kaki Bukit Cina yang dikaitkan dengan Puteri Hang Li Po."
+  },
+  {
+   "n": "Penjara Pudu",
+   "a": [
+    "Pudu Jail",
+    "Penjara Pudu KL",
+    "Pudu Prison",
+    "Pudu Gaol",
+    "Penjara Pudu Kuala Lumpur"
+   ],
+   "t": 30,
+   "f": "Bekas penjara terkenal di Kuala Lumpur."
+  },
+  {
+   "n": "Istana Batu",
+   "a": [
+    "Muzium Diraja Kelantan",
+    "Istana Batu Kota Bharu",
+    "Istana Batu Kelantan",
+    "Royal Museum Kelantan",
+    "Muzium Diraja Istana Batu"
+   ],
+   "t": 30,
+   "f": "Istana batu di Kota Bharu, Kelantan, kini muzium diraja."
+  },
+  {
+   "n": "Candi Bukit Batu Pahat",
+   "a": [
+    "Candi 1",
+    "Candi Bukit Batu Pahat Bujang",
+    "Candi Bukit Batu Pahat Kedah"
+   ],
+   "t": 30,
+   "f": "Candi Hindu-Buddha di Lembah Bujang, Kedah."
+  },
+  {
+   "n": "Bukit Tengkorak",
+   "a": [
+    "Bukit Tengkorak Semporna",
+    "Tengkorak Hill",
+    "Bukit Tengkorak Sabah"
+   ],
+   "t": 30,
+   "f": "Tapak prasejarah di Semporna, Sabah, dengan tembikar dan alat batu."
+  },
+  {
+   "n": "Muzium Sarawak",
+   "a": [
+    "Sarawak Museum",
+    "Muzium Sarawak Kuching",
+    "Sarawak State Museum",
+    "Muzium Negeri Sarawak"
+   ],
+   "t": 30,
+   "f": "Muzium tertua di Borneo, terletak di Kuching."
+  },
+  {
+   "n": "Tugu Peringatan Kundasang",
+   "a": [
+    "Kundasang War Memorial",
+    "Taman Peringatan Perang Kundasang",
+    "Kundasang Memorial",
+    "Tugu Perang Kundasang",
+    "Kundasang War Memorial Ranau"
+   ],
+   "t": 30,
+   "f": "Taman peringatan tahanan perang yang terkorban dalam Perarakan Maut Sandakan-Ranau."
+  },
+  {
+   "n": "Penang War Museum",
+   "a": [
+    "Muzium Perang Pulau Pinang",
+    "Muzium Perang Penang",
+    "Kubu Bukit Hammer",
+    "Bukit Hammer",
+    "Fort Batu Maung",
+    "Kota Batu Maung",
+    "Muzium Perang Batu Maung",
+    "Batu Maung War Museum",
+    "Kubu Batu Maung"
+   ],
+   "t": 30,
+   "f": "Bekas kubu Inggeris di Batu Maung, Pulau Pinang, kini muzium perang."
+  },
+  {
+   "n": "Balai Besar",
+   "a": [
+    "Balai Besar Alor Setar",
+    "Balai Besar Kedah",
+    "Balai Besar Alor Star"
+   ],
+   "t": 60,
+   "f": "Balai diraja di Alor Setar, Kedah."
+  },
+  {
+   "n": "Kota Tampan",
+   "a": [
+    "Kota Tampan Lenggong",
+    "Kota Tampan Perak",
+    "Tapak Paleolitik Kota Tampan"
+   ],
+   "t": 60,
+   "f": "Tapak paleolitik di Lenggong, Perak."
+  },
+  {
+   "n": "Gua Tambun",
+   "a": [
+    "Tambun Cave",
+    "Gua Tambun Ipoh",
+    "Lukisan Gua Tambun",
+    "Gua Tambun Perak",
+    "Tambun Rock Paintings",
+    "Lukisan Batu Gua Tambun"
+   ],
+   "t": 60,
+   "f": "Gua di Ipoh yang terkenal dengan lukisan batu prasejarah."
+  },
+  {
+   "n": "Kota Kayang",
+   "a": [
+    "Kota Kayang Perlis",
+    "Kota Kayang Kangar",
+    "Muzium Kota Kayang",
+    "Kota Kayang Muzium"
+   ],
+   "t": 60,
+   "f": "Kota lama di Perlis, kini dikaitkan dengan muzium negeri."
+  },
+  {
+   "n": "Kota Ngah Ibrahim",
+   "a": [
+    "Kota Ngah Ibrahim Matang",
+    "Kota Matang",
+    "Matang Ngah Ibrahim",
+    "Rumah Ngah Ibrahim",
+    "Kompleks Sejarah Ngah Ibrahim"
+   ],
+   "t": 60,
+   "f": "Kota dan kediaman Ngah Ibrahim, Menteri Larut, di Matang, Perak."
+  },
+  {
+   "n": "Fort Emma",
+   "a": [
+    "Fort Emma Kanowit",
+    "Fort Kanowit",
+    "Kota Kanowit"
+   ],
+   "t": 60,
+   "f": "Kubu Brooke di Kanowit, Sarawak."
+  },
+  {
+   "n": "Fort Hose",
+   "a": [
+    "Fort Hose Marudi",
+    "Fort Marudi",
+    "Muzium Baram",
+    "Kota Marudi"
+   ],
+   "t": 60,
+   "f": "Kubu di Marudi, Sarawak."
+  },
+  {
+   "n": "Masjid Kampung Kling",
+   "a": [
+    "Kampung Kling Mosque",
+    "Masjid Kampung Keling",
+    "Masjid Kampung Kling Melaka",
+    "Masjid Kling"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Masjid Kampung Laut",
+   "a": [
+    "Kampung Laut Mosque",
+    "Masjid Kampung Laut Kelantan",
+    "Masjid Kg Laut",
+    "Masjid Tertua Kelantan",
+    "Masjid Kampung Laut Nilam Puri"
+   ],
+   "t": 60,
+   "f": "Antara masjid tertua di Malaysia, kini di Nilam Puri, Kelantan."
+  },
+  {
+   "n": "Balai Nobat",
+   "a": [
+    "Balai Nobat Alor Setar",
+    "Balai Nobat Kedah",
+    "Nobat Alor Setar"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bangunan Sultan Ibrahim",
+   "a": [
+    "Sultan Ibrahim Building",
+    "Bangunan Sultan Ibrahim Johor Bahru",
+    "Bangunan Sultan Ibrahim JB",
+    "Bangunan Setiausaha Kerajaan Johor",
+    "Bangunan Sultan Ibrahim Johor"
+   ],
+   "t": 60,
+   "f": "Bangunan pentadbiran negeri Johor di Johor Bahru."
+  },
+  {
+   "n": "Megalit Pengkalan Kempas",
+   "a": [
+    "Pengkalan Kempas",
+    "Batu Megalit Pengkalan Kempas",
+    "Pengkalan Kempas Megalith",
+    "Makam Sheikh Ahmad Majnun",
+    "Sheikh Ahmad Majnun",
+    "Batu Hidup Pengkalan Kempas",
+    "Megalit Linggi"
+   ],
+   "t": 60,
+   "f": "Tapak batu megalit di Linggi, Negeri Sembilan, bersebelahan makam Sheikh Ahmad Majnun."
+  },
+  {
+   "n": "Kuil Sri Mahamariamman",
+   "a": [
+    "Sri Mahamariamman Temple",
+    "Sri Mahamariamman",
+    "Kuil Mariamman Kuala Lumpur",
+    "Sri Maha Mariamman Temple KL",
+    "Kuil Sri Maha Mariamman Kuala Lumpur"
+   ],
+   "t": 60,
+   "f": "Kuil Hindu tertua di Kuala Lumpur."
+  },
+  {
+   "n": "Kampung Morten",
+   "a": [
+    "Kampung Morten Melaka",
+    "Kg Morten",
+    "Morten Village",
+    "Kampung Morten Village"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Labuan War Cemetery",
+   "a": [
+    "Tanah Perkuburan Perang Labuan",
+    "Perkuburan Perang Labuan",
+    "Labuan War Memorial",
+    "Tanah Perkuburan Tentera Labuan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pasar Seni",
+   "a": [
+    "Central Market",
+    "Pasar Seni Kuala Lumpur",
+    "Central Market KL",
+    "Pasar Seni KL"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Fort Lily",
+   "a": [
+    "Fort Lily Betong",
+    "Kota Betong",
+    "Fort Betong"
+   ],
+   "t": 60,
+   "f": "Kubu Brooke di Betong, Sarawak."
+  },
+  {
+   "n": "Masjid Tengkera",
+   "a": [
+    "Tranquerah Mosque",
+    "Masjid Tranquerah",
+    "Masjid Tengkera Melaka",
+    "Tengkera Mosque",
+    "Masjid Tengkera Tranquerah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gua Cha",
+   "a": [
+    "Cha Cave",
+    "Gua Cha Kelantan",
+    "Gua Cha Gua Musang",
+    "Gua Cha Hulu Kelantan"
+   ],
+   "t": 60,
+   "f": "Tapak prasejarah di Kelantan."
+  },
+  {
+   "n": "Kuala Selinsing",
+   "a": [
+    "Kuala Selinsing Perak",
+    "Pulau Kuala Selinsing",
+    "Kuala Selinsing Archaeological Site",
+    "Kuala Selinsing Kuala Sepetang"
+   ],
+   "t": 60,
+   "f": "Tapak arkeologi pelabuhan awal di Perak."
+  },
+  {
+   "n": "Kompleks Mahkamah Lama Kuching",
+   "a": [
+    "Old Courthouse Kuching",
+    "Old Court House Kuching",
+    "Mahkamah Lama Kuching",
+    "Old Courthouse Complex",
+    "Kompleks Mahkamah Lama",
+    "Bangunan Mahkamah Lama Kuching"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Surrender Point Labuan",
+   "a": [
+    "Titik Penyerahan Labuan",
+    "Labuan Surrender Point",
+    "Tugu Penyerahan Labuan",
+    "Surrender Point"
+   ],
+   "t": 60,
+   "f": "Tapak penyerahan tentera Jepun di Labuan pada 1945."
+  },
+  {
+   "n": "Muzium Pulau Pinang",
+   "a": [
+    "Penang Museum",
+    "Penang State Museum",
+    "Muzium Negeri Pulau Pinang",
+    "Muzium Pulau Pinang George Town"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pinang Peranakan Mansion",
+   "a": [
+    "Rumah Agam Peranakan Pinang",
+    "Penang Peranakan Mansion",
+    "Peranakan Mansion",
+    "Pinang Peranakan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kota Raja Mahadi",
+   "a": [
+    "Kota Raja Mahadi Klang",
+    "Kota Raja Mahadi Bukit Raja"
+   ],
+   "t": 60,
+   "f": "Kota yang dikaitkan dengan Raja Mahadi dalam Perang Saudara Selangor."
+  },
+  {
+   "n": "Kota Kuala Linggi",
+   "a": [
+    "Fort Linggi",
+    "Kota Belanda Kuala Linggi",
+    "Dutch Fort Linggi",
+    "Kota Linggi",
+    "Kota Belanda Linggi"
+   ],
+   "t": 60,
+   "f": "Kubu Belanda di Kuala Linggi, Melaka."
+  },
+  {
+   "n": "Kubur Belanda",
+   "a": [
+    "Dutch Graveyard",
+    "Dutch Graveyard Melaka",
+    "Perkuburan Belanda Melaka",
+    "Kubur Belanda Melaka",
+    "Dutch Cemetery Melaka",
+    "Dutch Cemetery"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rumah Api Tanjung Tuan",
+   "a": [
+    "Cape Rachado Lighthouse",
+    "Rumah Api Cape Rachado",
+    "Tanjung Tuan Lighthouse",
+    "Rumah Api Tanjung Tuan Port Dickson",
+    "Cape Rachado",
+    "Tanjung Tuan",
+    "Rumah Api Port Dickson",
+    "Mercu Suar Tanjung Tuan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Makam Sultan Mahmud Mangkat Dijulang",
+   "a": [
+    "Makam Mahmud Mangkat Dijulang",
+    "Makam Sultan Mahmud Kota Tinggi",
+    "Mahmud Mangkat Dijulang",
+    "Makam Mahmud Kota Tinggi",
+    "Makam Sultan Mahmud Johor"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Istana Ampang Tinggi",
+   "a": [
+    "Ampang Tinggi Palace",
+    "Istana Ampang Tinggi Kuala Pilah",
+    "Rumah Ampang Tinggi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gua Harimau",
+   "a": [
+    "Harimau Cave",
+    "Gua Harimau Lenggong",
+    "Gua Harimau Perak"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gua Kain Hitam",
+   "a": [
+    "Gua Kain Hitam Niah",
+    "Painted Cave Niah",
+    "Gua Lukisan Niah",
+    "Gua Kain Hitam Sarawak"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Cerobong Asap Labuan",
+   "a": [
+    "Labuan Chimney",
+    "The Chimney Labuan",
+    "Chimney Labuan",
+    "Cerobong Labuan",
+    "Cerobong Asap",
+    "Cerobong Asap Bersejarah Labuan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Suffolk House",
+   "a": [
+    "Suffolk House Penang",
+    "Rumah Suffolk",
+    "Suffolk House George Town"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sin Sze Si Ya",
+   "a": [
+    "Kuil Sin Sze Si Ya",
+    "Sin Sze Si Ya Temple",
+    "Tokong Sin Sze Si Ya",
+    "Sin Sze Si Ya KL"
+   ],
+   "t": 60,
+   "f": "Kuil Cina tertua di Kuala Lumpur."
+  },
+  {
+   "n": "Kota Kuala Muda",
+   "a": [
+    "Kota Kuala Muda Kedah"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Gua Bewah",
+   "a": [
+    "Bewah Cave",
+    "Gua Bewah Terengganu",
+    "Gua Bewah Kenyir"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kota Tanjung Keling",
+   "a": [
+    "Kota Tanjong Keling",
+    "Fort Tanjung Kling",
+    "Tanjung Kling Fort",
+    "Kota Tanjung Kling"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Gua Peraling",
+   "a": [
+    "Peraling Cave",
+    "Gua Peraling Kelantan",
+    "Gua Peraling Gua Musang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Parit Sulong",
+   "a": [
+    "Tugu Parit Sulong",
+    "Pertempuran Parit Sulong",
+    "Battle of Parit Sulong",
+    "Parit Sulong Johor",
+    "Tugu Peringatan Parit Sulong"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Gaol Batu Gajah",
+   "a": [
+    "Penjara Batu Gajah",
+    "Batu Gajah Gaol",
+    "Batu Gajah Jail",
+    "Batu Gajah Prison"
+   ],
+   "t": 85,
+   "f": ""
+  }
+ ]
+}

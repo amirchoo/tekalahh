@@ -126,6 +126,7 @@ export const ACTIVE_MODES = TURUN_ENABLED ? ['naik', 'turun'] : ['naik']
 // "manual-" is only where a question was made (scripts/manual), not a topic: each is its own family
 const familyOf = (id) => (id.startsWith('manual-') ? id : id.split('-')[0])
 const scheduleCache = new Map()
+const SPARE_SINCE_FROM = 5 // see promptsForDay
 
 // What the daily schedule needs from index.json. pool = every prompt the walk below runs over,
 // including ones too small to play or deleted, so adding or removing one only touches the days
@@ -150,7 +151,12 @@ export function promptsForDay(plan, day, mode) {
     out[i] = id
   })
   const ok = new Set(plan.playable)
-  const spare = shuffled([...plan.playable].sort(), 4409 + day)
+  // A prompt joining later (since > day) can't be a sub before it joins, so adding one never
+  // reshuffles past days' subs. Prompts with since < SPARE_SINCE_FROM were already subs before
+  // this rule existed (2026-12-10) and stay in, so days 1-4 keep exactly what players saw.
+  const since = (id) => (plan.sinceOf || {})[id] || 1
+  const live = plan.playable.filter((id) => since(id) < SPARE_SINCE_FROM || since(id) <= day)
+  const spare = shuffled(live.sort(), 4409 + day)
   for (let i = 0; i < out.length; i++) {
     if (ok.has(out[i])) continue
     const free = (id) => !out.includes(id)

@@ -1,0 +1,3419 @@
+{
+ "id": "olimpik",
+ "q": "Namakan seorang atlet yang pernah mewakili Malaysia di Sukan Olimpik",
+ "strip": [
+  "bin",
+  "binti",
+  "dr",
+  "datuk",
+  "dato",
+  "the"
+ ],
+ "answers": [
+  {
+   "n": "Azizulhasni Awang",
+   "a": [
+    "azizul",
+    "azizul awang",
+    "azizul hasni awang",
+    "pocket rocketman",
+    "azizulhasni"
+   ],
+   "t": 10,
+   "f": "Pelumba trek acara keirin. Gangsa di Rio 2016 dan perak di Tokyo 2020; bertanding lima Olimpik (2008-2024)."
+  },
+  {
+   "n": "Lee Chong Wei",
+   "a": [
+    "chong wei",
+    "datuk lee chong wei",
+    "lcw",
+    "lee chong"
+   ],
+   "t": 10,
+   "f": "Pemain badminton perseorangan lelaki. Pingat perak di Beijing 2008, London 2012 dan Rio 2016; tidak pernah menang emas."
+  },
+  {
+   "n": "Pandelela Rinong",
+   "a": [
+    "pandelela",
+    "rinong"
+   ],
+   "t": 10,
+   "f": "Penerjun platform 10m. Gangsa di London 2012 dan perak (seirama bersama Cheong Jun Hoong) di Rio 2016; bertanding empat Olimpik (2008-2020)."
+  },
+  {
+   "n": "Mani Jegathesan",
+   "a": [
+    "dr mani jegathesan",
+    "flying doctor",
+    "jegathesan"
+   ],
+   "t": 30,
+   "f": "Pelari pecut. Bertanding di Olimpik 1960 (Malaya), 1964 dan 1968 (Malaysia)."
+  },
+  {
+   "n": "Cheah Soon Kit",
+   "a": [
+    "soon kit",
+    "cheah soon"
+   ],
+   "t": 30,
+   "f": "Pemain badminton beregu lelaki. Perak bersama Yap Kim Hock di Atlanta 1996; bertanding juga di 1992 dan 2000."
+  },
+  {
+   "n": "Chan Peng Soon",
+   "a": [
+    "peng soon",
+    "chan peng"
+   ],
+   "t": 30,
+   "f": "Pemain badminton beregu campuran bersama Goh Liu Ying. Perak di Rio 2016; bertanding di 2012, 2016 dan 2020."
+  },
+  {
+   "n": "Goh Liu Ying",
+   "a": [
+    "liu ying",
+    "goh liu"
+   ],
+   "t": 30,
+   "f": "Pemain badminton beregu campuran bersama Chan Peng Soon. Perak di Rio 2016; bertanding di 2012, 2016 dan 2020."
+  },
+  {
+   "n": "Cheong Jun Hoong",
+   "a": [
+    "jun hoong",
+    "cheong",
+    "cheong jun"
+   ],
+   "t": 30,
+   "f": "Penerjun platform 10m. Perak (seirama bersama Pandelela Rinong) di Rio 2016; bertanding di Olimpik 2012, 2016 dan 2020."
+  },
+  {
+   "n": "Nur Dhabitah Sabri",
+   "a": [
+    "dhabitah",
+    "dhabitah sabri",
+    "nur dhabitah"
+   ],
+   "t": 30,
+   "f": "Penerjun papan anjal. Bertanding di Olimpik 2016, 2020 dan 2024."
+  },
+  {
+   "n": "Rashid Sidek",
+   "a": [
+    "rashid"
+   ],
+   "t": 30,
+   "f": "Pemain badminton perseorangan lelaki. Gangsa di Atlanta 1996; bertanding juga di Barcelona 1992."
+  },
+  {
+   "n": "Yap Kim Hock",
+   "a": [
+    "kim hock",
+    "yap kim"
+   ],
+   "t": 30,
+   "f": "Pemain badminton beregu lelaki. Perak bersama Cheah Soon Kit di Atlanta 1996; bertanding juga di 2000."
+  },
+  {
+   "n": "Lee Zii Jia",
+   "a": [
+    "zii jia",
+    "lee zii"
+   ],
+   "t": 30,
+   "f": "Pemain badminton perseorangan lelaki. Bertanding di Tokyo 2020 dan memenangi gangsa di Paris 2024."
+  },
+  {
+   "n": "Aaron Chia",
+   "a": [
+    "aaron chia teng fong"
+   ],
+   "t": 30,
+   "f": "Beregu lelaki badminton bersama Soh Wooi Yik. Gangsa di Tokyo 2020 dan Paris 2024."
+  },
+  {
+   "n": "Soh Wooi Yik",
+   "a": [
+    "wooi yik",
+    "soh wooi"
+   ],
+   "t": 30,
+   "f": "Beregu lelaki badminton bersama Aaron Chia. Gangsa di Tokyo 2020 dan Paris 2024."
+  },
+  {
+   "n": "Jalani Sidek",
+   "a": [
+    "jalani"
+   ],
+   "t": 30,
+   "f": "Pemain badminton beregu lelaki bersama adiknya Razif Sidek. Gangsa di Barcelona 1992."
+  },
+  {
+   "n": "Razif Sidek",
+   "a": [
+    "razif"
+   ],
+   "t": 30,
+   "f": "Pemain badminton beregu lelaki bersama abangnya Jalani Sidek. Gangsa di Barcelona 1992."
+  },
+  {
+   "n": "Goh V Shem",
+   "a": [
+    "goh wei shem",
+    "wei shem"
+   ],
+   "t": 30,
+   "f": "Pemain badminton beregu lelaki bersama Tan Wee Kiong. Perak di Rio 2016."
+  },
+  {
+   "n": "Tan Wee Kiong",
+   "a": [
+    "wee kiong",
+    "tan wee"
+   ],
+   "t": 30,
+   "f": "Pemain badminton beregu lelaki bersama Goh V Shem. Perak di Rio 2016."
+  },
+  {
+   "n": "Wong Choong Hann",
+   "a": [
+    "choong hann",
+    "wong choong"
+   ],
+   "t": 30,
+   "f": "Pemain badminton perseorangan lelaki. Bertanding di Olimpik 2000, 2004 dan 2008."
+  },
+  {
+   "n": "Bryan Nickson Lomas",
+   "a": [
+    "bryan lomas",
+    "bryan nickson",
+    "nickson lomas",
+    "nickson"
+   ],
+   "t": 30,
+   "f": "Penerjun. Bertanding di Olimpik 2004, 2008 dan 2012; pembawa bendera Malaysia di Athens 2004."
+  },
+  {
+   "n": "Josiah Ng",
+   "a": [
+    "josiah ng onn lam",
+    "ng onn lam",
+    "josiah"
+   ],
+   "t": 30,
+   "f": "Pelumba trek. Bertanding di Olimpik 2004 dan 2008."
+  },
+  {
+   "n": "Koo Kien Keat",
+   "a": [
+    "kien keat",
+    "koo kien"
+   ],
+   "t": 30,
+   "f": "Pemain badminton beregu lelaki bersama Tan Boon Heong. Bertanding di Olimpik 2008 dan 2012."
+  },
+  {
+   "n": "Tan Boon Heong",
+   "a": [
+    "boon heong",
+    "tan boon"
+   ],
+   "t": 30,
+   "f": "Pemain badminton beregu lelaki bersama Koo Kien Keat. Bertanding di Olimpik 2008 dan 2012."
+  },
+  {
+   "n": "Nur Suryani Mohamed Taibi",
+   "a": [
+    "nur suryani",
+    "suryani taibi",
+    "nur suryani taibi",
+    "suryani",
+    "mohamed taibi"
+   ],
+   "t": 30,
+   "f": "Penembak. Bertanding di Olimpik 2012 dan 2020."
+  },
+  {
+   "n": "Welson Sim",
+   "a": [
+    "welson"
+   ],
+   "t": 30,
+   "f": "Perenang. Bertanding di Olimpik 2016 dan 2020."
+  },
+  {
+   "n": "Soh Chin Ann",
+   "a": [
+    "soh chin aun",
+    "chin ann",
+    "soh chin"
+   ],
+   "t": 30,
+   "f": "Pemain pasukan bola sepak Malaysia di Olimpik Munich 1972."
+  },
+  {
+   "n": "Pearly Tan",
+   "a": [
+    "pearly tan koong le",
+    "pearly"
+   ],
+   "t": 30,
+   "f": "Pemain badminton beregu wanita bersama Thinaah Muralitharan. Bertanding di Olimpik 2024."
+  },
+  {
+   "n": "Thinaah Muralitharan",
+   "a": [
+    "thinaah",
+    "muralitharan"
+   ],
+   "t": 30,
+   "f": "Pemain badminton beregu wanita bersama Pearly Tan. Bertanding di Olimpik 2024."
+  },
+  {
+   "n": "Leong Mun Yee",
+   "a": [
+    "mun yee",
+    "leong mun"
+   ],
+   "t": 60,
+   "f": "Penerjun. Bertanding di lima Olimpik: 2000, 2004, 2008, 2012 dan 2020."
+  },
+  {
+   "n": "Siow Yi Ting",
+   "a": [
+    "yi ting",
+    "siow yi"
+   ],
+   "t": 60,
+   "f": "Perenang. Bertanding di Olimpik 2000, 2004 dan 2008."
+  },
+  {
+   "n": "Ng Yan Yee",
+   "a": [
+    "yan yee",
+    "ng yan"
+   ],
+   "t": 60,
+   "f": "Penerjun. Bertanding di Olimpik 2012, 2016 dan 2020."
+  },
+  {
+   "n": "Gavin Green",
+   "a": [
+    "gavin"
+   ],
+   "t": 60,
+   "f": "Pemain golf. Bertanding di Olimpik 2016, 2020 dan 2024."
+  },
+  {
+   "n": "Shazrin Latif",
+   "a": [
+    "shazrin"
+   ],
+   "t": 60,
+   "f": "Pelayar. Bertanding di Olimpik 2016, 2020 dan 2024."
+  },
+  {
+   "n": "Phee Jinq En",
+   "a": [
+    "jinq en",
+    "phee jinq"
+   ],
+   "t": 60,
+   "f": "Perenang. Bertanding di Olimpik 2016 dan 2020."
+  },
+  {
+   "n": "Punch Gunalan",
+   "a": [
+    "gunalan"
+   ],
+   "t": 60,
+   "f": "Pemain badminton. Beregu lelaki bersama Ng Boon Bee di Olimpik 1972, yang ketika itu acara demonstrasi."
+  },
+  {
+   "n": "Julian Yee",
+   "a": [
+    "julian yee jie",
+    "julian"
+   ],
+   "t": 60,
+   "f": "Peluncur ais. Bertanding di Olimpik Musim Sejuk PyeongChang 2018."
+  },
+  {
+   "n": "Farah Ann Abdul Hadi",
+   "a": [
+    "farah ann",
+    "abdul hadi"
+   ],
+   "t": 60,
+   "f": "Atlet gimnastik artistik. Bertanding di Olimpik Tokyo 2020."
+  },
+  {
+   "n": "Khairulnizam Mohd Afendy",
+   "a": [
+    "khairulnizam afendy",
+    "khairulnizam",
+    "khairul nizam afendy",
+    "afendy",
+    "khairulnizam mohd",
+    "mohd afendy"
+   ],
+   "t": 60,
+   "f": "Pelayar. Bertanding di Olimpik 2012, 2016, 2020 dan 2024."
+  },
+  {
+   "n": "Ishtiaq Mubarak",
+   "a": [
+    "ishtiaq",
+    "mubarak"
+   ],
+   "t": 60,
+   "f": "Pelari pecut. Bertanding di Olimpik 1968, 1972 dan 1976; pembawa bendera Malaysia di Montreal 1976."
+  },
+  {
+   "n": "Choong Tan Fook",
+   "a": [
+    "tan fook",
+    "choong tan"
+   ],
+   "t": 60,
+   "f": "Pemain badminton beregu lelaki bersama Lee Wan Wah. Bertanding di Olimpik 2000, 2004 dan 2008."
+  },
+  {
+   "n": "Lee Wan Wah",
+   "a": [
+    "wan wah"
+   ],
+   "t": 60,
+   "f": "Pemain badminton beregu lelaki bersama Choong Tan Fook. Bertanding di Olimpik 2000, 2004 dan 2008."
+  },
+  {
+   "n": "Watson Nyambek",
+   "a": [
+    "watson",
+    "nyambek"
+   ],
+   "t": 60,
+   "f": "Pelari pecut. Bertanding di Olimpik 1996 dan 2000."
+  },
+  {
+   "n": "Chin Eei Hui",
+   "a": [
+    "eei hui",
+    "chin eei"
+   ],
+   "t": 60,
+   "f": "Pemain badminton beregu wanita bersama Wong Pei Tty. Bertanding di Olimpik 2004 dan 2008."
+  },
+  {
+   "n": "Wong Pei Tty",
+   "a": [
+    "pei tty",
+    "wong pei"
+   ],
+   "t": 60,
+   "f": "Pemain badminton beregu wanita bersama Chin Eei Hui. Bertanding di Olimpik 2004 dan 2008."
+  },
+  {
+   "n": "Tee Jing Yi",
+   "a": [
+    "jing yi",
+    "tee jing"
+   ],
+   "t": 60,
+   "f": "Pemain badminton perseorangan wanita. Bertanding di Olimpik 2012 dan 2016."
+  },
+  {
+   "n": "Jeffrey Webb",
+   "a": [
+    "jeffrey"
+   ],
+   "t": 60,
+   "f": "Pemain ski alpine. Bertanding di Olimpik Musim Sejuk 2018 dan 2022."
+  },
+  {
+   "n": "Shah Firdaus Sahrom",
+   "a": [
+    "shah firdaus",
+    "firdaus sahrom",
+    "firdaus",
+    "sahrom"
+   ],
+   "t": 60,
+   "f": "Pelumba trek. Bertanding di Olimpik 2020 dan 2024."
+  },
+  {
+   "n": "Aruwin Salehhuddin",
+   "a": [
+    "aruwin",
+    "salehhuddin"
+   ],
+   "t": 60,
+   "f": "Pemain ski alpine. Bertanding di Olimpik Musim Sejuk 2022 dan 2026."
+  },
+  {
+   "n": "Ng Boon Bee",
+   "a": [
+    "boon bee",
+    "ng boon"
+   ],
+   "t": 60,
+   "f": "Pemain badminton. Beregu lelaki bersama Punch Gunalan di Olimpik 1972, yang ketika itu acara demonstrasi."
+  },
+  {
+   "n": "Wong Mew Choo",
+   "a": [
+    "mew choo",
+    "wong mew"
+   ],
+   "t": 60,
+   "f": "Pemain badminton perseorangan wanita. Bertanding di Olimpik 2008."
+  },
+  {
+   "n": "Goh Jin Wei",
+   "a": [
+    "jin wei",
+    "goh jin"
+   ],
+   "t": 60,
+   "f": "Pemain badminton perseorangan wanita. Bertanding di Olimpik 2024."
+  },
+  {
+   "n": "Kevin Lim",
+   "a": [
+    "kevin lim kah wei"
+   ],
+   "t": 60,
+   "f": "Pelayar. Bertanding di empat Olimpik: 1996, 2000, 2004 dan 2008."
+  },
+  {
+   "n": "Mirnawan Nawawi",
+   "a": [
+    "mirnawan",
+    "nawawi"
+   ],
+   "t": 60,
+   "f": "Pemain hoki. Bertanding di Olimpik 1992, 1996 dan 2000."
+  },
+  {
+   "n": "Nor Saiful Zaini",
+   "a": [
+    "nor saiful zaini nasir ud din",
+    "saiful zaini",
+    "nor saiful zaini nasiruddin",
+    "nor saiful"
+   ],
+   "t": 60,
+   "f": "Pemain hoki. Bertanding di Olimpik 1992, 1996 dan 2000."
+  },
+  {
+   "n": "Alex Lim",
+   "a": [
+    "alex lim keng liat"
+   ],
+   "t": 60,
+   "f": "Perenang. Bertanding di Olimpik 1996, 2000 dan 2004."
+  },
+  {
+   "n": "Khairul Anuar Mohamad",
+   "a": [
+    "khairul anuar",
+    "khairul anuar bin mohamad",
+    "khairul",
+    "anuar mohamad"
+   ],
+   "t": 60,
+   "f": "Pemanah. Bertanding di Olimpik 2012, 2016 dan 2020."
+  },
+  {
+   "n": "Chairil Anwar Abdul Aziz",
+   "a": [
+    "chairil anwar",
+    "chairil anwar aziz",
+    "chairil",
+    "abdul aziz"
+   ],
+   "t": 60,
+   "f": "Pemain hoki. Bertanding di Olimpik 1996 dan 2000."
+  },
+  {
+   "n": "Kuhan Shanmuganathan",
+   "a": [
+    "kuhan"
+   ],
+   "t": 60,
+   "f": "Pemain hoki. Bertanding di Olimpik 1996 dan 2000."
+  },
+  {
+   "n": "Heidi Gan",
+   "a": [
+    "heidi gan ching ing"
+   ],
+   "t": 60,
+   "f": "Perenang maraton 10 km. Bertanding di Olimpik 2012 dan 2016."
+  },
+  {
+   "n": "Tan Aik Mong",
+   "a": [
+    "aik mong",
+    "tan aik"
+   ],
+   "t": 60,
+   "f": "Pemain badminton. Bertanding di Olimpik 1972 (acara demonstrasi)."
+  },
+  {
+   "n": "Nur Herman Majid",
+   "a": [
+    "nur herman",
+    "herman majid",
+    "herman"
+   ],
+   "t": 60,
+   "f": "Pelari. Bertanding di Olimpik 1992 dan 1996."
+  },
+  {
+   "n": "Sapok Biki",
+   "a": [
+    "sapok"
+   ],
+   "t": 60,
+   "f": "Peninju. Bertanding di Olimpik 1996."
+  },
+  {
+   "n": "Mohd Rizal Tisin",
+   "a": [
+    "rizal tisin",
+    "mohd rizal"
+   ],
+   "t": 60,
+   "f": "Pelumba trek. Bertanding di Olimpik 2008."
+  },
+  {
+   "n": "Vivian Hoo",
+   "a": [
+    "vivian hoo kah mun",
+    "vivian"
+   ],
+   "t": 60,
+   "f": "Pemain badminton beregu wanita. Bertanding di Olimpik 2016."
+  },
+  {
+   "n": "Woon Khe Wei",
+   "a": [
+    "khe wei",
+    "woon khe"
+   ],
+   "t": 60,
+   "f": "Pemain badminton beregu wanita. Bertanding di Olimpik 2016."
+  },
+  {
+   "n": "Ooi Tze Liang",
+   "a": [
+    "tze liang",
+    "ooi tze"
+   ],
+   "t": 60,
+   "f": "Penerjun. Bertanding di Olimpik 2016."
+  },
+  {
+   "n": "Jeremiah Loo",
+   "a": [
+    "jeremiah loo phay xing",
+    "jeremiah"
+   ],
+   "t": 60,
+   "f": "Atlet gimnastik artistik. Bertanding di Olimpik Tokyo 2020."
+  },
+  {
+   "n": "Chen Tang Jie",
+   "a": [
+    "tang jie",
+    "chen tang"
+   ],
+   "t": 60,
+   "f": "Pemain badminton beregu campuran bersama Toh Ee Wei. Bertanding di Olimpik 2024."
+  },
+  {
+   "n": "Toh Ee Wei",
+   "a": [
+    "ee wei",
+    "toh ee"
+   ],
+   "t": 60,
+   "f": "Pemain badminton beregu campuran bersama Chen Tang Jie. Bertanding di Olimpik 2024."
+  },
+  {
+   "n": "Maninderjit Singh",
+   "a": [
+    "maninderjit singh magmar",
+    "maninderjit"
+   ],
+   "t": 60,
+   "f": "Pemain hoki. Bertanding di Olimpik 1996 dan 2000."
+  },
+  {
+   "n": "Calvin Fernandez",
+   "a": [
+    "calvin",
+    "fernandez"
+   ],
+   "t": 60,
+   "f": "Pemain hoki. Bertanding di Olimpik 1996 dan 2000."
+  },
+  {
+   "n": "Elaine Teo",
+   "a": [
+    "elaine"
+   ],
+   "t": 60,
+   "f": "Atlet taekwondo. Bertanding di Olimpik 2004 dan 2008."
+  },
+  {
+   "n": "Khoo Cai Lin",
+   "a": [
+    "cai lin",
+    "khoo cai"
+   ],
+   "t": 60,
+   "f": "Perenang. Bertanding di Olimpik 2008 dan 2012."
+  },
+  {
+   "n": "Johnathan Wong",
+   "a": [
+    "jonathan wong",
+    "johnathan"
+   ],
+   "t": 60,
+   "f": "Penembak. Bertanding di Olimpik 2016 dan 2024."
+  },
+  {
+   "n": "Syaqiera Mashayikh",
+   "a": [
+    "syaqiera",
+    "mashayikh"
+   ],
+   "t": 60,
+   "f": "Pemanah. Bertanding di Olimpik 2020 dan 2024."
+  },
+  {
+   "n": "Elizabeth Jimie",
+   "a": [
+    "elizabeth"
+   ],
+   "t": 60,
+   "f": "Penerjun. Bertanding di Olimpik 2008; pembawa bendera Malaysia pada majlis penutup Beijing 2008."
+  },
+  {
+   "n": "Traisy Vivien Tukiet",
+   "a": [
+    "traisy vivien",
+    "traisy",
+    "vivien",
+    "tukiet",
+    "vivien tukiet"
+   ],
+   "t": 60,
+   "f": "Penerjun. Bertanding di Olimpik 2012."
+  },
+  {
+   "n": "Ashley Lau",
+   "a": [
+    "ashley"
+   ],
+   "t": 60,
+   "f": "Pemain golf. Bertanding di Olimpik 2024."
+  },
+  {
+   "n": "Khiew Hoe Yean",
+   "a": [
+    "hoe yean",
+    "khiew hoe"
+   ],
+   "t": 60,
+   "f": "Perenang. Bertanding di Olimpik 2024."
+  },
+  {
+   "n": "Lee Hup Wei",
+   "a": [
+    "hup wei",
+    "lee hup"
+   ],
+   "t": 60,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 2008, 2012 dan 2020."
+  },
+  {
+   "n": "Daniel Bego",
+   "a": [
+    "bego",
+    "daniel"
+   ],
+   "t": 60,
+   "f": "Perenang. Bertanding di Olimpik 2008."
+  },
+  {
+   "n": "Tan Rouxin",
+   "a": [
+    "rouxin"
+   ],
+   "t": 60,
+   "f": "Perenang. Bertanding di Olimpik 2024."
+  },
+  {
+   "n": "Yuan Yu Fang",
+   "a": [
+    "yuan yu",
+    "yu fang"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 2000, 2004 dan 2008."
+  },
+  {
+   "n": "Wong Choon Hin",
+   "a": [
+    "choon hin"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972 dan 1976."
+  },
+  {
+   "n": "Kaw Fun Ying",
+   "a": [
+    "kaw fun",
+    "fun ying"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 1992 dan 1996."
+  },
+  {
+   "n": "Alexina Au",
+   "a": [
+    "alexina"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam gimnastik artistik di Olimpik 2000."
+  },
+  {
+   "n": "Yeoh Ken Nee",
+   "a": [
+    "yeoh ken",
+    "ken nee"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam terjun di Olimpik 2000 dan 2012."
+  },
+  {
+   "n": "Allen Ong",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 2000 dan 2004."
+  },
+  {
+   "n": "Cheng Chu Sian",
+   "a": [
+    "cheng chu",
+    "chu sian"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam memanah di Olimpik 2008 dan 2012."
+  },
+  {
+   "n": "Haziq Bin Kamaruddin",
+   "a": [
+    "kamaruddin",
+    "haziq bin",
+    "bin kamaruddin"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam memanah di Olimpik 2012 dan 2016."
+  },
+  {
+   "n": "Fatehah Binti Mustapa",
+   "a": [
+    "fatehah",
+    "mustapa",
+    "fatehah binti",
+    "binti mustapa"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam berbasikal trek di Olimpik 2012 dan 2016."
+  },
+  {
+   "n": "Kelly Tan",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam golf di Olimpik 2016 dan 2020."
+  },
+  {
+   "n": "Lee Kah Fook",
+   "a": [
+    "lee kah",
+    "kah fook"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaya dalam olahraga di Olimpik 1956."
+  },
+  {
+   "n": "Mohamed Azreen Bahari",
+   "a": [
+    "bahari",
+    "mohamed azreen",
+    "azreen bahari"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam terjun di Olimpik 2000."
+  },
+  {
+   "n": "Chua Boon Huat",
+   "a": [
+    "chua boon",
+    "boon huat"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 2000."
+  },
+  {
+   "n": "Krishnamurthy Gobinathan",
+   "a": [
+    "krishnamurthy",
+    "gobinathan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 2000."
+  },
+  {
+   "n": "Mohan Jiwa",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 2000."
+  },
+  {
+   "n": "Keevan Raj Kali Kavandan",
+   "a": [
+    "keevan",
+    "kavandan",
+    "keevan raj",
+    "kali kavandan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 2000."
+  },
+  {
+   "n": "Mohamed Madzli Ikmar",
+   "a": [
+    "madzli",
+    "mohamed madzli",
+    "madzli ikmar"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 2000."
+  },
+  {
+   "n": "Nor Azlan Bakar",
+   "a": [
+    "nor azlan",
+    "azlan bakar"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 2000."
+  },
+  {
+   "n": "Jamaluddin Roslan",
+   "a": [
+    "jamaluddin",
+    "roslan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 2000."
+  },
+  {
+   "n": "Saiful Azli bin Abdul Rahman",
+   "a": [
+    "saiful azli"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 2000."
+  },
+  {
+   "n": "Ibrahim Suhaimi",
+   "a": [
+    "suhaimi"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 2000."
+  },
+  {
+   "n": "Irina Maharani",
+   "a": [
+    "maharani"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 2000."
+  },
+  {
+   "n": "Dieung Manggang",
+   "a": [
+    "dieung",
+    "manggang"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 2000."
+  },
+  {
+   "n": "Marilyn Chua",
+   "a": [
+    "marilyn"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 2000."
+  },
+  {
+   "n": "Sia Wai Yen",
+   "a": [
+    "sia wai",
+    "wai yen"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 2000."
+  },
+  {
+   "n": "Lee Wan Yuen",
+   "a": [
+    "wan yuen"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam taekwondo di Olimpik 2000."
+  },
+  {
+   "n": "Mon Redee Sut Txi",
+   "a": [
+    "mon redee",
+    "sut txi"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam memanah di Olimpik 2004."
+  },
+  {
+   "n": "Ng Shu Wai",
+   "a": [
+    "ng shu",
+    "shu wai"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam gimnastik artistik di Olimpik 2004."
+  },
+  {
+   "n": "Nazmizan Mohamad",
+   "a": [
+    "nazmizan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 2004."
+  },
+  {
+   "n": "Mohamed Roslin Hashim",
+   "a": [
+    "roslin",
+    "mohamed roslin",
+    "roslin hashim"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam badminton di Olimpik 2004."
+  },
+  {
+   "n": "Chan Chong Ming",
+   "a": [
+    "chan chong",
+    "chong ming"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam badminton di Olimpik 2004."
+  },
+  {
+   "n": "Chew Choon Eng",
+   "a": [
+    "chew choon",
+    "choon eng"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam badminton di Olimpik 2004."
+  },
+  {
+   "n": "Gracie Junita",
+   "a": [
+    "gracie",
+    "junita"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam terjun di Olimpik 2004."
+  },
+  {
+   "n": "Bernard Yeoh",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 2004."
+  },
+  {
+   "n": "Ricky Teh",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 2004."
+  },
+  {
+   "n": "Saw Yi Khy",
+   "a": [
+    "saw yi",
+    "yi khy"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 2004."
+  },
+  {
+   "n": "Mohamed Faizal Baharom",
+   "a": [
+    "faizal",
+    "baharom",
+    "mohamed faizal",
+    "faizal baharom"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam angkat berat di Olimpik 2004."
+  },
+  {
+   "n": "Muhammad Marbawi",
+   "a": [
+    "marbawi"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam memanah di Olimpik 2008."
+  },
+  {
+   "n": "Wan Khalmizam",
+   "a": [
+    "khalmizam"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam memanah di Olimpik 2008."
+  },
+  {
+   "n": "Roslinda Samsu",
+   "a": [
+    "roslinda"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 2008."
+  },
+  {
+   "n": "Hasli Amir Hasan",
+   "a": [
+    "hasli amir",
+    "amir hasan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 2008."
+  },
+  {
+   "n": "Leung Chii Lin",
+   "a": [
+    "leung chii",
+    "chii lin"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 2008."
+  },
+  {
+   "n": "Lew Yih Wey",
+   "a": [
+    "lew yih",
+    "yih wey"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 2008."
+  },
+  {
+   "n": "Che Chew Chan",
+   "a": [
+    "che chew",
+    "chew chan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam taekwondo di Olimpik 2008."
+  },
+  {
+   "n": "Amirul Ibrahim",
+   "a": [
+    "amirul"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam angkat berat di Olimpik 2008."
+  },
+  {
+   "n": "Ang Eng Chong",
+   "a": [
+    "ang eng",
+    "eng chong"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam wushu di Olimpik 2008 (acara demonstrasi/khas, bukan acara pingat rasmi)."
+  },
+  {
+   "n": "Pui Fook Chien",
+   "a": [
+    "pui fook",
+    "fook chien"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam wushu di Olimpik 2008 (acara demonstrasi/khas, bukan acara pingat rasmi)."
+  },
+  {
+   "n": "Lim Yew Fai",
+   "a": [
+    "lim yew",
+    "yew fai"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam wushu di Olimpik 2008 (acara demonstrasi/khas, bukan acara pingat rasmi)."
+  },
+  {
+   "n": "Lee Yang",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam wushu di Olimpik 2008 (acara demonstrasi/khas, bukan acara pingat rasmi)."
+  },
+  {
+   "n": "Chai Fong Wei",
+   "a": [
+    "fong wei"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam wushu di Olimpik 2008 (acara demonstrasi/khas, bukan acara pingat rasmi)."
+  },
+  {
+   "n": "Diana Bong",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam wushu di Olimpik 2008 (acara demonstrasi/khas, bukan acara pingat rasmi)."
+  },
+  {
+   "n": "Chai Fong Ying",
+   "a": [
+    "fong ying"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam wushu di Olimpik 2008 (acara demonstrasi/khas, bukan acara pingat rasmi)."
+  },
+  {
+   "n": "Nurul Syafiqah Hashim",
+   "a": [
+    "syafiqah",
+    "nurul syafiqah",
+    "syafiqah hashim"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam memanah di Olimpik 2012."
+  },
+  {
+   "n": "Noraseela Mohd Khalid",
+   "a": [
+    "noraseela",
+    "khalid",
+    "noraseela mohd",
+    "mohd khalid"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 2012."
+  },
+  {
+   "n": "Muhamad Adiq Husainie Othman",
+   "a": [
+    "muhamad",
+    "husainie",
+    "othman",
+    "muhamad adiq",
+    "husainie othman"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya di Olimpik 2012."
+  },
+  {
+   "n": "Amir Rusli",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya di Olimpik 2012."
+  },
+  {
+   "n": "Huang Qiang",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam terjun di Olimpik 2012."
+  },
+  {
+   "n": "Yu Peng Kean",
+   "a": [
+    "yu peng",
+    "peng kean"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam pagar di Olimpik 2012."
+  },
+  {
+   "n": "Muhammad Akmal Nor Hasrin",
+   "a": [
+    "hasrin",
+    "muhammad akmal",
+    "nor hasrin"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam memanah di Olimpik 2016."
+  },
+  {
+   "n": "Nauraj Singh Randhawa",
+   "a": [
+    "nauraj",
+    "randhawa",
+    "nauraj singh",
+    "singh randhawa"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 2016."
+  },
+  {
+   "n": "Zaidatul Husniah Zulkifli",
+   "a": [
+    "zaidatul",
+    "husniah",
+    "zaidatul husniah",
+    "husniah zulkifli"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 2016."
+  },
+  {
+   "n": "Ahmad Amsyar Bin Azman",
+   "a": [
+    "amsyar",
+    "ahmad amsyar",
+    "bin azman"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam terjun di Olimpik 2016."
+  },
+  {
+   "n": "Danny Chia",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam golf di Olimpik 2016."
+  },
+  {
+   "n": "Michelle Koh",
+   "a": [
+    "michelle"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam golf di Olimpik 2016."
+  },
+  {
+   "n": "Mohammad Hafifi bin Mansor",
+   "a": [
+    "mohammad",
+    "hafifi",
+    "mansor",
+    "mohammad hafifi",
+    "bin mansor"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam angkat berat di Olimpik 2016."
+  },
+  {
+   "n": "Azreen Nabila Alias",
+   "a": [
+    "nabila",
+    "azreen nabila",
+    "nabila alias"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 2020."
+  },
+  {
+   "n": "Soniia Cheah",
+   "a": [
+    "soniia"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam badminton di Olimpik 2020."
+  },
+  {
+   "n": "Chow Mei Kuan",
+   "a": [
+    "chow mei",
+    "mei kuan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam badminton di Olimpik 2020."
+  },
+  {
+   "n": "Lee Meng Yean",
+   "a": [
+    "lee meng",
+    "meng yean"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam badminton di Olimpik 2020."
+  },
+  {
+   "n": "Nur Aisyah Jamil",
+   "a": [
+    "aisyah jamil"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam layar di Olimpik 2020."
+  },
+  {
+   "n": "Juni Karimah Noor Jamali",
+   "a": [
+    "karimah",
+    "jamali",
+    "juni karimah",
+    "noor jamali"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam layar di Olimpik 2020."
+  },
+  {
+   "n": "Nurul Azreena Mohamad Fazil",
+   "a": [
+    "azreena",
+    "nurul azreena",
+    "mohamad fazil"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam memanah di Olimpik 2024."
+  },
+  {
+   "n": "Ariana Nur Diana Mohamad Zairi",
+   "a": [
+    "ariana",
+    "ariana nur",
+    "mohamad zairi"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam memanah di Olimpik 2024."
+  },
+  {
+   "n": "Muhammad Azeem Fahmi",
+   "a": [
+    "muhammad azeem",
+    "azeem fahmi"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 2024."
+  },
+  {
+   "n": "Nur Aisyah Mohamad Zubir",
+   "a": [
+    "mohamad zubir"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya di Olimpik 2024."
+  },
+  {
+   "n": "Nurul Izzah Asri",
+   "a": [
+    "nurul izzah",
+    "izzah asri"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam berbasikal trek di Olimpik 2024."
+  },
+  {
+   "n": "Bertrand Lises",
+   "a": [
+    "bertrand"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam terjun di Olimpik 2024."
+  },
+  {
+   "n": "Aniq Kasdan",
+   "a": [
+    "kasdan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam angkat berat di Olimpik 2024."
+  },
+  {
+   "n": "Nordin Mohamed Jadi",
+   "a": [
+    "nordin",
+    "nordin mohamed",
+    "mohamed jadi"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1984 dan 1988."
+  },
+  {
+   "n": "Rosman Alwi",
+   "a": [
+    "rosman"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam berbasikal trek di Olimpik 1984 dan 1988."
+  },
+  {
+   "n": "Ahmed Fadzil",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984 dan 1992."
+  },
+  {
+   "n": "Sarjit Singh Kyndan",
+   "a": [
+    "sarjit",
+    "kyndan",
+    "sarjit singh",
+    "singh kyndan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984 dan 1992."
+  },
+  {
+   "n": "Soon Mustafa bin Karim",
+   "a": [
+    "mustafa",
+    "soon mustafa",
+    "bin karim"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984 dan 1992."
+  },
+  {
+   "n": "Murugayan Kumaresan",
+   "a": [
+    "murugayan",
+    "kumaresan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya dan berbasikal trek di Olimpik 1988 dan 1992."
+  },
+  {
+   "n": "Jeffrey Ong",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1988 dan 1992."
+  },
+  {
+   "n": "Soo Beng Kiang",
+   "a": [
+    "soo beng",
+    "beng kiang"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam badminton di Olimpik 1992 dan 1996."
+  },
+  {
+   "n": "Brian Jaya Siva",
+   "a": [
+    "brian jaya",
+    "jaya siva"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1992 dan 1996."
+  },
+  {
+   "n": "Lim Chiow Chuan",
+   "a": [
+    "lim chiow",
+    "chiow chuan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1992 dan 1996."
+  },
+  {
+   "n": "Lailin Abu Hassan",
+   "a": [
+    "lailin",
+    "lailin abu",
+    "abu hassan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1992 dan 1996."
+  },
+  {
+   "n": "Shankar Ramu",
+   "a": [
+    "shankar"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1992 dan 1996."
+  },
+  {
+   "n": "Ong Ewe Hock",
+   "a": [
+    "ong ewe",
+    "ewe hock"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam badminton di Olimpik 1996 dan 2000."
+  },
+  {
+   "n": "Mohamed Nasihin Nubli Ibrahim",
+   "a": [
+    "nasihin",
+    "mohamed nasihin",
+    "nubli ibrahim"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1996 dan 2000."
+  },
+  {
+   "n": "Elvin Chia",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1996 dan 2000."
+  },
+  {
+   "n": "Anthony Ang",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1996 dan 2000."
+  },
+  {
+   "n": "Wan Azlan Abdullah",
+   "a": [
+    "wan azlan",
+    "azlan abdullah"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1996 dan 2000."
+  },
+  {
+   "n": "Batumalai Rajakumar",
+   "a": [
+    "batumalai",
+    "rajakumar"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1984."
+  },
+  {
+   "n": "Yahya Atan",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984."
+  },
+  {
+   "n": "Foo Keat Seong",
+   "a": [
+    "foo keat",
+    "keat seong"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984."
+  },
+  {
+   "n": "Sukhvinderjeet Singh Kulwant",
+   "a": [
+    "sukhvinderjeet",
+    "kulwant",
+    "sukhvinderjeet singh",
+    "singh kulwant"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984."
+  },
+  {
+   "n": "Michael Chew",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984."
+  },
+  {
+   "n": "Stephen Van Huizen",
+   "a": [
+    "stephen van"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984."
+  },
+  {
+   "n": "Jagjit Singh Chet",
+   "a": [
+    "jagjit",
+    "jagjit singh",
+    "singh chet"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984."
+  },
+  {
+   "n": "Kevin Nunis",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984."
+  },
+  {
+   "n": "Tam Chiew Seng",
+   "a": [
+    "tam chiew",
+    "chiew seng"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984."
+  },
+  {
+   "n": "Shurentheran Murugesan",
+   "a": [
+    "shurentheran"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984."
+  },
+  {
+   "n": "Colin Santa Maria",
+   "a": [
+    "colin santa"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984."
+  },
+  {
+   "n": "Zulkifli Abbas",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1984."
+  },
+  {
+   "n": "Sabiahmad Abdullah Ahad",
+   "a": [
+    "sabiahmad",
+    "sabiahmad abdullah",
+    "abdullah ahad"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 1984."
+  },
+  {
+   "n": "Helen Chow",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1984."
+  },
+  {
+   "n": "Josephine Mary Singarayar",
+   "a": [
+    "josephine",
+    "singarayar",
+    "josephine mary",
+    "mary singarayar"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1988."
+  },
+  {
+   "n": "Jimmy Chin",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 1988."
+  },
+  {
+   "n": "Nurul Huda Abdullah",
+   "a": [
+    "nurul huda",
+    "huda abdullah"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1988."
+  },
+  {
+   "n": "Lau Wai Cheng",
+   "a": [
+    "lau wai",
+    "wai cheng"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam tenis meja di Olimpik 1988."
+  },
+  {
+   "n": "Leong Mee Wan",
+   "a": [
+    "leong mee",
+    "mee wan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam tenis meja di Olimpik 1988."
+  },
+  {
+   "n": "Vasugi Maruthamuthu",
+   "a": [
+    "vasugi",
+    "maruthamuthu"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam taekwondo di Olimpik 1988 (acara demonstrasi/khas, bukan acara pingat rasmi)."
+  },
+  {
+   "n": "Lisa Yong",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam taekwondo di Olimpik 1988 (acara demonstrasi/khas, bukan acara pingat rasmi)."
+  },
+  {
+   "n": "Chai Saew Yuen",
+   "a": [
+    "chai saew",
+    "saew yuen"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam taekwondo di Olimpik 1988 (acara demonstrasi/khas, bukan acara pingat rasmi)."
+  },
+  {
+   "n": "Joyce Ong",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam taekwondo di Olimpik 1988 (acara demonstrasi/khas, bukan acara pingat rasmi)."
+  },
+  {
+   "n": "Foo Kok Keong",
+   "a": [
+    "foo kok",
+    "kok keong"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam badminton di Olimpik 1992."
+  },
+  {
+   "n": "Tai Beng Hai",
+   "a": [
+    "tai beng",
+    "beng hai"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1992."
+  },
+  {
+   "n": "Dharma Raj Kanniah",
+   "a": [
+    "dharma",
+    "kanniah",
+    "dharma raj",
+    "raj kanniah"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1992."
+  },
+  {
+   "n": "Gary Fidelis",
+   "a": [
+    "fidelis"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1992."
+  },
+  {
+   "n": "Mohamed Abdul Hadj",
+   "a": [
+    "mohamed abdul",
+    "abdul hadj"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1992."
+  },
+  {
+   "n": "Paul Lopez",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1992."
+  },
+  {
+   "n": "Suppiah Suria Ghandi",
+   "a": [
+    "suppiah",
+    "ghandi",
+    "suppiah suria",
+    "suria ghandi"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1992."
+  },
+  {
+   "n": "Aanantha Sambu Mayavo",
+   "a": [
+    "aanantha",
+    "mayavo",
+    "aanantha sambu",
+    "sambu mayavo"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1992."
+  },
+  {
+   "n": "Hii King Hung",
+   "a": [
+    "hii king",
+    "king hung"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam taekwondo di Olimpik 1992 (acara demonstrasi/khas, bukan acara pingat rasmi)."
+  },
+  {
+   "n": "Sarah Chung",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam taekwondo di Olimpik 1992 (acara demonstrasi/khas, bukan acara pingat rasmi)."
+  },
+  {
+   "n": "Loo Kum Zee",
+   "a": [
+    "loo kum",
+    "kum zee"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1996."
+  },
+  {
+   "n": "Annastasia Raj",
+   "a": [
+    "annastasia"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1996."
+  },
+  {
+   "n": "Tan Kim Her",
+   "a": [
+    "kim her"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam badminton di Olimpik 1996."
+  },
+  {
+   "n": "Chan Chia Fong",
+   "a": [
+    "chan chia",
+    "chia fong"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam badminton di Olimpik 1996."
+  },
+  {
+   "n": "Sal Ayob",
+   "a": [],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam kanu slalom di Olimpik 1996."
+  },
+  {
+   "n": "Charles David",
+   "a": [
+    "charles"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1996."
+  },
+  {
+   "n": "Lam Mun Fatt",
+   "a": [
+    "lam mun",
+    "mun fatt"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1996."
+  },
+  {
+   "n": "Kaliswaran Muniandy",
+   "a": [
+    "kaliswaran",
+    "muniandy"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1996."
+  },
+  {
+   "n": "Aphthar Singh Piara",
+   "a": [
+    "aphthar",
+    "aphthar singh",
+    "singh piara"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1996."
+  },
+  {
+   "n": "Hamdan Hamzah",
+   "a": [
+    "hamdan"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1996."
+  },
+  {
+   "n": "Tay Li Leng",
+   "a": [
+    "tay li",
+    "li leng"
+   ],
+   "t": 85,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1996."
+  },
+  {
+   "n": "Francis Belavantheran",
+   "a": [
+    "francis",
+    "belavantheran"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1968, 1972 dan 1976."
+  },
+  {
+   "n": "Sri Shanmuganathan",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1968, 1972 dan 1976."
+  },
+  {
+   "n": "Manikam Shanmuganathan",
+   "a": [
+    "manikam"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dan Malaysia dalam hoki di Olimpik 1956 dan 1964."
+  },
+  {
+   "n": "Fong Seow Hor",
+   "a": [
+    "seow hor"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam renang di Olimpik 1956 dan 1960."
+  },
+  {
+   "n": "Chung Kum Weng",
+   "a": [
+    "chung kum",
+    "kum weng"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dan Malaysia dalam angkat berat di Olimpik 1960 dan 1964."
+  },
+  {
+   "n": "Ramasamy Subramaniam",
+   "a": [
+    "ramasamy",
+    "subramaniam"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1964 dan 1968."
+  },
+  {
+   "n": "Victor Asirvatham",
+   "a": [
+    "victor",
+    "asirvatham"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1964 dan 1968."
+  },
+  {
+   "n": "Nashatar Singh Sidhu",
+   "a": [
+    "nashatar",
+    "nashatar singh",
+    "singh sidhu"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1964 dan 1968."
+  },
+  {
+   "n": "Ng Joo Pong",
+   "a": [
+    "ng joo",
+    "joo pong"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya dan berbasikal trek di Olimpik 1964 dan 1968."
+  },
+  {
+   "n": "Michael Arulraj",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964 dan 1968."
+  },
+  {
+   "n": "Arumugam Sabapathy",
+   "a": [
+    "arumugam"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964 dan 1968."
+  },
+  {
+   "n": "Ho Koh Chye",
+   "a": [
+    "ho koh",
+    "koh chye"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964 dan 1968."
+  },
+  {
+   "n": "Koh Hock Seng",
+   "a": [
+    "koh hock",
+    "hock seng"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964 dan 1968."
+  },
+  {
+   "n": "Kunaratnam Alagaratnam",
+   "a": [
+    "kunaratnam",
+    "alagaratnam"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964 dan 1968."
+  },
+  {
+   "n": "Rajaratnam Yogeswaran",
+   "a": [
+    "yogeswaran"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964 dan 1968."
+  },
+  {
+   "n": "Ranjit Singh Gurdit",
+   "a": [
+    "ranjit",
+    "gurdit",
+    "ranjit singh",
+    "singh gurdit"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964 dan 1968."
+  },
+  {
+   "n": "Wong Foo Wah",
+   "a": [
+    "wong foo",
+    "foo wah"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 1964 dan 1972."
+  },
+  {
+   "n": "Leong Chim Seong",
+   "a": [
+    "leong chim",
+    "chim seong"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam angkat berat di Olimpik 1964 dan 1968."
+  },
+  {
+   "n": "Tambusamy Krishnan",
+   "a": [
+    "tambusamy",
+    "krishnan"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1968 dan 1972."
+  },
+  {
+   "n": "Harnahal Singh Sewa",
+   "a": [
+    "harnahal",
+    "harnahal singh",
+    "singh sewa"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1968 dan 1972."
+  },
+  {
+   "n": "Yang Siow Ming",
+   "a": [
+    "yang siow",
+    "siow ming"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1968 dan 1972."
+  },
+  {
+   "n": "Murugesan Mahendran",
+   "a": [
+    "mahendran"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972 dan 1976."
+  },
+  {
+   "n": "Khair-ud-Din bin Zainal",
+   "a": [
+    "zainal",
+    "khair ud",
+    "bin zainal"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972 dan 1976."
+  },
+  {
+   "n": "Ramalingam Pathmarajah",
+   "a": [
+    "ramalingam",
+    "pathmarajah"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972 dan 1976."
+  },
+  {
+   "n": "Singaram Balasingam",
+   "a": [
+    "singaram",
+    "balasingam"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972 dan 1976."
+  },
+  {
+   "n": "Rengasamy Ramakrishnan",
+   "a": [
+    "rengasamy"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972 dan 1976."
+  },
+  {
+   "n": "Chiang Jin Choon",
+   "a": [
+    "chiang",
+    "chiang jin",
+    "jin choon"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1972 dan 1976."
+  },
+  {
+   "n": "Poon Fook Loke",
+   "a": [
+    "poon fook",
+    "fook loke"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1976 dan 1984."
+  },
+  {
+   "n": "Ow Soon Kooi",
+   "a": [
+    "ow soon",
+    "soon kooi"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1976 dan 1984."
+  },
+  {
+   "n": "Sinnayah Karuppiah Jarabalan",
+   "a": [
+    "karuppiah",
+    "jarabalan",
+    "sinnayah karuppiah",
+    "karuppiah jarabalan"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam olahraga di Olimpik 1956."
+  },
+  {
+   "n": "Raja bin Ngah Ali",
+   "a": [
+    "raja bin",
+    "ngah ali"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam olahraga di Olimpik 1956."
+  },
+  {
+   "n": "Abdul Rahim bin Ahmed",
+   "a": [
+    "abdul rahim",
+    "bin ahmed"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam olahraga di Olimpik 1956."
+  },
+  {
+   "n": "Kenneth Perera",
+   "a": [
+    "kenneth",
+    "perera"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam olahraga di Olimpik 1956."
+  },
+  {
+   "n": "M. Hari Chandra",
+   "a": [
+    "chandra",
+    "hari chandra"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam olahraga di Olimpik 1956."
+  },
+  {
+   "n": "Annie Choong",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaya dalam olahraga di Olimpik 1956."
+  },
+  {
+   "n": "Aman Ullah Karim",
+   "a": [
+    "aman ullah",
+    "ullah karim"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Chuah Eng Cheng",
+   "a": [
+    "eng cheng"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Chuah Eng Kim",
+   "a": [
+    "eng kim"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Gerry Toft",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Gian Singh",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Mike Shepherdson",
+   "a": [
+    "shepherdson"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Noel Arul",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Peter Van Huizen",
+   "a": [
+    "peter van"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Philip Sankey",
+   "a": [
+    "philip",
+    "sankey"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Rajaratnam Selvanayagam",
+   "a": [
+    "selvanayagam"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Sheikh Ali",
+   "a": [
+    "sheikh"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Hamzah Shamsuddin",
+   "a": [
+    "shamsuddin"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Salam Devendran",
+   "a": [
+    "devendran"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Supaat Nadarajah",
+   "a": [
+    "nadarajah"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Thomas Lawrence",
+   "a": [
+    "thomas"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Freddy Vias",
+   "a": [
+    "freddy"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "P. Alagendra",
+   "a": [
+    "alagendra"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam hoki di Olimpik 1956."
+  },
+  {
+   "n": "Joseph Chong",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaya dalam menembak di Olimpik 1956."
+  },
+  {
+   "n": "Moe Fu Kiat",
+   "a": [
+    "moe fu",
+    "fu kiat"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam menembak di Olimpik 1956."
+  },
+  {
+   "n": "Liew Foh Sin",
+   "a": [
+    "liew foh",
+    "foh sin"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam menembak di Olimpik 1956."
+  },
+  {
+   "n": "Lim Heng Chek",
+   "a": [
+    "lim heng",
+    "heng chek"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam renang di Olimpik 1956."
+  },
+  {
+   "n": "Koh Eng Tong",
+   "a": [
+    "koh eng",
+    "eng tong"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam angkat berat di Olimpik 1956."
+  },
+  {
+   "n": "Chan Pak Lum",
+   "a": [
+    "chan pak",
+    "pak lum"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam angkat berat di Olimpik 1956."
+  },
+  {
+   "n": "Tan Kim Bee",
+   "a": [
+    "kim bee"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam angkat berat di Olimpik 1956."
+  },
+  {
+   "n": "Shahrudin Mohamed Ali",
+   "a": [
+    "shahrudin",
+    "shahrudin mohamed",
+    "mohamed ali"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam olahraga di Olimpik 1960."
+  },
+  {
+   "n": "Kaimar-ud-Din bin Maidin",
+   "a": [
+    "kaimar",
+    "kaimar ud"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam olahraga di Olimpik 1960."
+  },
+  {
+   "n": "Ong Hock Eng",
+   "a": [
+    "ong hock",
+    "hock eng"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam menembak di Olimpik 1960."
+  },
+  {
+   "n": "Chan Kooi Chye",
+   "a": [
+    "chan kooi",
+    "kooi chye"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam menembak di Olimpik 1960."
+  },
+  {
+   "n": "Fong Seow Jit",
+   "a": [
+    "seow jit"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam renang di Olimpik 1960."
+  },
+  {
+   "n": "Kuan King Lam",
+   "a": [
+    "kuan king",
+    "king lam"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaya dalam angkat berat di Olimpik 1960."
+  },
+  {
+   "n": "Kuda Ditta",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1964."
+  },
+  {
+   "n": "Karu Selvaratnam",
+   "a": [
+    "selvaratnam"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1964."
+  },
+  {
+   "n": "Dilbagh Singh Kler",
+   "a": [
+    "dilbagh",
+    "dilbagh singh",
+    "singh kler"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1964."
+  },
+  {
+   "n": "Mazlan Hamzah",
+   "a": [
+    "mazlan"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1964."
+  },
+  {
+   "n": "John Daukom",
+   "a": [
+    "daukom"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1964."
+  },
+  {
+   "n": "Canagasabai Kunalan",
+   "a": [
+    "canagasabai",
+    "kunalan"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1964."
+  },
+  {
+   "n": "Mohamed bin Abdul Rahman",
+   "a": [
+    "mohamed bin"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1964."
+  },
+  {
+   "n": "Mary Rajamani",
+   "a": [
+    "rajamani"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1964."
+  },
+  {
+   "n": "Jumaat Ibrahim",
+   "a": [
+    "jumaat"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam tinju di Olimpik 1964."
+  },
+  {
+   "n": "Gopalan Ramakrishnan",
+   "a": [
+    "gopalan"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam tinju di Olimpik 1964."
+  },
+  {
+   "n": "Stephen Lim",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya di Olimpik 1964."
+  },
+  {
+   "n": "Michael Andrew",
+   "a": [
+    "andrew"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya di Olimpik 1964."
+  },
+  {
+   "n": "Hamid Supaat",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya di Olimpik 1964."
+  },
+  {
+   "n": "Safarrudin Zain",
+   "a": [
+    "safarrudin"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya di Olimpik 1964."
+  },
+  {
+   "n": "Tjow Choon Boon",
+   "a": [
+    "tjow choon",
+    "choon boon"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya dan berbasikal trek di Olimpik 1964."
+  },
+  {
+   "n": "Choy Mow Thim",
+   "a": [
+    "choy mow",
+    "mow thim"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya dan berbasikal trek di Olimpik 1964."
+  },
+  {
+   "n": "Arulraj Rosli",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya dan berbasikal trek di Olimpik 1964."
+  },
+  {
+   "n": "Kamsari Salam",
+   "a": [
+    "kamsari"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal trek di Olimpik 1964."
+  },
+  {
+   "n": "Ronnie Theseira",
+   "a": [
+    "ronnie",
+    "theseira"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam pagar di Olimpik 1964."
+  },
+  {
+   "n": "Kandiah Anandarajah",
+   "a": [
+    "kandiah",
+    "anandarajah"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964."
+  },
+  {
+   "n": "Michael Doraisamy",
+   "a": [
+    "doraisamy"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964."
+  },
+  {
+   "n": "Douglas Nonis",
+   "a": [
+    "douglas"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964."
+  },
+  {
+   "n": "Lawrence Van Huizen",
+   "a": [
+    "lawrence van"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964."
+  },
+  {
+   "n": "Chelliah Paramalingam",
+   "a": [
+    "chelliah",
+    "paramalingam"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964."
+  },
+  {
+   "n": "Tara Singh Sindhu",
+   "a": [
+    "sindhu",
+    "tara singh",
+    "singh sindhu"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964."
+  },
+  {
+   "n": "Anwarul Manir-ud-Din",
+   "a": [
+    "anwarul",
+    "anwarul manir",
+    "ud din"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964."
+  },
+  {
+   "n": "Lim Fung Chong",
+   "a": [
+    "fung chong"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964."
+  },
+  {
+   "n": "Kartar Singh Chanda",
+   "a": [
+    "kartar",
+    "chanda",
+    "kartar singh",
+    "singh chanda"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964."
+  },
+  {
+   "n": "Kana Sinnathamby",
+   "a": [
+    "sinnathamby"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1964."
+  },
+  {
+   "n": "Kanapathy Moorthy",
+   "a": [
+    "kanapathy",
+    "moorthy"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam judo di Olimpik 1964."
+  },
+  {
+   "n": "Loh Ah Chee",
+   "a": [
+    "loh ah",
+    "ah chee"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 1964."
+  },
+  {
+   "n": "Kok Kum Woh",
+   "a": [
+    "kok kum",
+    "kum woh"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 1964."
+  },
+  {
+   "n": "Goh Tai Yong",
+   "a": [
+    "goh tai",
+    "tai yong"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 1964."
+  },
+  {
+   "n": "Yap Pow Thong",
+   "a": [
+    "yap pow",
+    "pow thong"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 1964."
+  },
+  {
+   "n": "Tang Peng Choi",
+   "a": [
+    "tang peng",
+    "peng choi"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 1964."
+  },
+  {
+   "n": "Dennis Filmer",
+   "a": [
+    "dennis",
+    "filmer"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 1964."
+  },
+  {
+   "n": "Tan Thuan Heng",
+   "a": [
+    "tan thuan",
+    "thuan heng"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1964."
+  },
+  {
+   "n": "Michael Eu",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1964."
+  },
+  {
+   "n": "Cheah Tong Kim",
+   "a": [
+    "cheah tong",
+    "tong kim"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1964."
+  },
+  {
+   "n": "Bernard Chan",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1964."
+  },
+  {
+   "n": "Jovina Tseng",
+   "a": [
+    "jovina"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1964."
+  },
+  {
+   "n": "Marny Jolly",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1964."
+  },
+  {
+   "n": "Molly Tay",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1964."
+  },
+  {
+   "n": "Chua Phung Kim",
+   "a": [
+    "chua phung",
+    "phung kim"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam angkat berat di Olimpik 1964."
+  },
+  {
+   "n": "Boo Kim Siang",
+   "a": [
+    "boo kim",
+    "kim siang"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam angkat berat di Olimpik 1964."
+  },
+  {
+   "n": "Tiger Tan",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam angkat berat di Olimpik 1964."
+  },
+  {
+   "n": "Lim Hiang Kok",
+   "a": [
+    "lim hiang",
+    "hiang kok"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam angkat berat di Olimpik 1964."
+  },
+  {
+   "n": "Liang Soon Hin",
+   "a": [
+    "liang soon",
+    "soon hin"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam gusti di Olimpik 1964."
+  },
+  {
+   "n": "Tham Kook Chin",
+   "a": [
+    "tham kook",
+    "kook chin"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam gusti di Olimpik 1964."
+  },
+  {
+   "n": "Rajalingam Gunaratnam",
+   "a": [
+    "rajalingam",
+    "gunaratnam"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1968."
+  },
+  {
+   "n": "Zambrose Abdul Rahman",
+   "a": [
+    "zambrose",
+    "zambrose abdul"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1968."
+  },
+  {
+   "n": "Ooi Hock Lim",
+   "a": [
+    "ooi hock",
+    "hock lim"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1968."
+  },
+  {
+   "n": "Anthony Chong",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1968."
+  },
+  {
+   "n": "Johari Ramli",
+   "a": [
+    "johari"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya di Olimpik 1968."
+  },
+  {
+   "n": "Koh Chong Jin",
+   "a": [
+    "koh chong",
+    "chong jin"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1968."
+  },
+  {
+   "n": "Ameen-ud-Din bin Mohamed Ibrahim",
+   "a": [
+    "ameen ud",
+    "mohamed ibrahim"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1968."
+  },
+  {
+   "n": "Joseph Johnson",
+   "a": [
+    "johnson"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1968."
+  },
+  {
+   "n": "Loong Whey Pyu",
+   "a": [
+    "loong whey",
+    "whey pyu"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1968."
+  },
+  {
+   "n": "Shamuganathan Jeevajothy",
+   "a": [
+    "shamuganathan",
+    "jeevajothy"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1968."
+  },
+  {
+   "n": "Savinder Singh",
+   "a": [
+    "savinder"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1968."
+  },
+  {
+   "n": "Kuldip Singh Uijeer",
+   "a": [
+    "kuldip",
+    "uijeer",
+    "kuldip singh",
+    "singh uijeer"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1968."
+  },
+  {
+   "n": "Eun Tin Loy",
+   "a": [
+    "eun tin",
+    "tin loy"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam angkat berat di Olimpik 1968."
+  },
+  {
+   "n": "Zain-ud-Din bin Abdul Wahab",
+   "a": [
+    "zain ud",
+    "abdul wahab"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1972."
+  },
+  {
+   "n": "Sinnayah Sabapathy",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1972."
+  },
+  {
+   "n": "Mohamed Hassan bin Osman",
+   "a": [
+    "mohamed hassan",
+    "bin osman"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1972."
+  },
+  {
+   "n": "Baba Singhe Peyadesa",
+   "a": [
+    "singhe",
+    "peyadesa",
+    "baba singhe",
+    "singhe peyadesa"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1972."
+  },
+  {
+   "n": "Sinanair Sivaraman",
+   "a": [
+    "sinanair",
+    "sivaraman"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1972."
+  },
+  {
+   "n": "Junaidah Aman",
+   "a": [
+    "junaidah"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1972."
+  },
+  {
+   "n": "Gladys Chai",
+   "a": [
+    "gladys"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1972."
+  },
+  {
+   "n": "Abdul Bahar-ud-Din Rahum",
+   "a": [
+    "abdul bahar",
+    "din rahum"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya di Olimpik 1972."
+  },
+  {
+   "n": "Daud Ibrahim",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya dan berbasikal trek di Olimpik 1972."
+  },
+  {
+   "n": "Saad Fadzil",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya di Olimpik 1972."
+  },
+  {
+   "n": "Omar Saad",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya di Olimpik 1972."
+  },
+  {
+   "n": "Namat Abdullah",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Osman Abdullah",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Rahim Abdullah",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Shahar-ud-Din Abdullah",
+   "a": [
+    "shahar",
+    "shahar ud",
+    "din abdullah"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "V. Krishnasamy",
+   "a": [
+    "krishnasamy"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Mohamad Bakar",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Wong Choon Wah",
+   "a": [
+    "choon wah"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Bahwandi Hiralal",
+   "a": [
+    "bahwandi",
+    "hiralal"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Hamzah Hussein",
+   "a": [
+    "hussein"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Ibrahim Salleh",
+   "a": [
+    "salleh"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Wong Kam Fook",
+   "a": [
+    "wong kam",
+    "kam fook"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Looi Loon Teik",
+   "a": [
+    "looi loon",
+    "loon teik"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "M. Chandran",
+   "a": [
+    "chandran"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Youssef Zawawi",
+   "a": [
+    "youssef",
+    "zawawi"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Lim Fung Kee",
+   "a": [
+    "fung kee"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Jusoh Harun",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Khoo Luan Khen",
+   "a": [
+    "khoo luan",
+    "luan khen"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Ali Bakar",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam bola sepak di Olimpik 1972."
+  },
+  {
+   "n": "Brian Santa Maria",
+   "a": [
+    "brian santa"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972."
+  },
+  {
+   "n": "Franco De Cruz",
+   "a": [
+    "franco",
+    "franco de",
+    "de cruz"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972."
+  },
+  {
+   "n": "Omar Mohamed Razali Yeop",
+   "a": [
+    "razali",
+    "omar mohamed",
+    "razali yeop"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972."
+  },
+  {
+   "n": "Phang Poh Meng",
+   "a": [
+    "phang poh",
+    "poh meng"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972."
+  },
+  {
+   "n": "Sayed Samat",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972."
+  },
+  {
+   "n": "Sulaiman Saibot",
+   "a": [
+    "sulaiman",
+    "saibot"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972."
+  },
+  {
+   "n": "Takbir Ahmad",
+   "a": [
+    "takbir"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972."
+  },
+  {
+   "n": "Ausop bin Maidin",
+   "a": [
+    "ausop bin"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1972."
+  },
+  {
+   "n": "Ong Mei Lin",
+   "a": [
+    "ong mei",
+    "mei lin"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam renang di Olimpik 1972."
+  },
+  {
+   "n": "Ramli Ahmad",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1976."
+  },
+  {
+   "n": "Khoo Chong Beng",
+   "a": [
+    "khoo chong",
+    "chong beng"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam olahraga di Olimpik 1976."
+  },
+  {
+   "n": "Yahya Ahmad",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam berbasikal jalan raya di Olimpik 1976."
+  },
+  {
+   "n": "Azaari Mohamed Zain",
+   "a": [
+    "azaari",
+    "azaari mohamed",
+    "mohamed zain"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1976."
+  },
+  {
+   "n": "Lam Kok Meng",
+   "a": [
+    "lam kok",
+    "kok meng"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1976."
+  },
+  {
+   "n": "Mohinder Singh Amar",
+   "a": [
+    "mohinder",
+    "mohinder singh",
+    "singh amar"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1976."
+  },
+  {
+   "n": "Nallasamy Padanisamy",
+   "a": [
+    "nallasamy",
+    "padanisamy"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1976."
+  },
+  {
+   "n": "Avtar Singh Gill",
+   "a": [
+    "avtar singh",
+    "singh gill"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1976."
+  },
+  {
+   "n": "Anthony D'Cruz",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam hoki di Olimpik 1976."
+  },
+  {
+   "n": "Ally Ong",
+   "a": [],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 1976."
+  },
+  {
+   "n": "Edmund Yong",
+   "a": [
+    "edmund"
+   ],
+   "t": 100,
+   "f": "Mewakili Malaysia dalam menembak di Olimpik 1976."
+  }
+ ]
+}

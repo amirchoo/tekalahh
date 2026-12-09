@@ -39570,5 +39570,62 @@
       }
     },
     "q": "Namakan satu parti atau gabungan politik Malaysia, termasuk yang telah dibubarkan"
+  },
+  "tokoh": {
+    "cat": "sejarah"
+  },
+  "kota": {
+    "cat": "sejarah"
+  },
+  "olimpik": {
+    "cat": "sukan"
+  },
+  "skuasy": {
+    "cat": "sukan"
+  },
+  "kawasan-kl": {
+    "cat": "tempat"
+  },
+  "pramlee": {
+    "cat": "hiburan"
+  },
+  "lagu-raya": {
+    "cat": "hiburan"
+  },
+  "radio": {
+    "cat": "hiburan"
+  },
+  "akhbar": {
+    "cat": "syarikat"
+  },
+  "pasaraya": {
+    "cat": "syarikat"
+  },
+  "permainan": {
+    "cat": "budaya"
+  },
+  "buah": {
+    "cat": "makanan"
+  },
+  "airterjun": {
+    "cat": "geografi"
+  },
+  "muzium": {
+    "cat": "sejarah"
+  },
+  "tarian": {
+    "cat": "budaya"
+  },
+  "alatmuzik": {
+    "cat": "budaya"
+  },
+  "glc": {
+    "cat": "kerajaan"
+  },
+  "pasukan": {
+    "cat": "kerajaan"
+  },
+  "biasiswa": {
+    "cat": "kerajaan"
   }
 }

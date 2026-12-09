@@ -1,0 +1,935 @@
+{
+ "id": "lagu-raya",
+ "q": "Namakan satu lagu Hari Raya Aidilfitri Malaysia",
+ "strip": [
+  "lagu",
+  "di",
+  "yang"
+ ],
+ "answers": [
+  {
+   "n": "Dendang Perantau",
+   "a": [],
+   "t": 10,
+   "f": "Dinyanyikan P. Ramlee; antara lagu raya paling awal dan paling nostalgik."
+  },
+  {
+   "n": "Suasana Hari Raya",
+   "a": [
+    "Suasana Di Hari Raya"
+   ],
+   "t": 10,
+   "f": "Versi popular Anuar Zain & Ellina (1985); ada juga versi Sharifah Aini."
+  },
+  {
+   "n": "Selamat Hari Raya",
+   "a": [
+    "Selamat Hari Raya Aidilfitri"
+   ],
+   "t": 10,
+   "f": "Dinyanyikan Saloma, Ahmad Jais, Fazidah Joned dan Sudirman dalam versi berbeza."
+  },
+  {
+   "n": "Balik Kampung",
+   "a": [],
+   "t": 10,
+   "f": "Dinyanyikan Sudirman."
+  },
+  {
+   "n": "Satu Hari Di Hari Raya",
+   "a": [
+    "Suatu Hari Di Hari Raya",
+    "Satu Hari Di Hari Raya M Nasir"
+   ],
+   "t": 10,
+   "f": "Dinyanyikan dan dicipta M. Nasir."
+  },
+  {
+   "n": "Cahaya Aidilfitri",
+   "a": [
+    "Cahaya Di Aidilfitri",
+    "Cahaya Raya"
+   ],
+   "t": 10,
+   "f": "Versi popular Black Dog Bone; ada juga versi Ramlah Ram."
+  },
+  {
+   "n": "Sesuci Lebaran",
+   "a": [],
+   "t": 10,
+   "f": "Dinyanyikan Siti Nurhaliza."
+  },
+  {
+   "n": "Ketipak Ketipung Raya",
+   "a": [
+    "Ketipak Ketipung"
+   ],
+   "t": 10,
+   "f": "Dinyanyikan Aisha Retno dan Aziz Harun; viral sejak 2024."
+  },
+  {
+   "n": "Meriah Lain Macam",
+   "a": [],
+   "t": 10,
+   "f": "Dinyanyikan Hael Husaini & Nadeera (2025)."
+  },
+  {
+   "n": "Menjelang Hari Raya",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan D.J. Dave."
+  },
+  {
+   "n": "Dari Jauh Ku Pohon Maaf",
+   "a": [
+    "Dari Jauh Kupohon Maaf"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan Sudirman."
+  },
+  {
+   "n": "Bila Takbir Bergema",
+   "a": [
+    "Takbir Bergema"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan Rafeah Buang."
+  },
+  {
+   "n": "Alamak Raya Lagi",
+   "a": [
+    "Alamak Raya Lagi!"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan De Fam."
+  },
+  {
+   "n": "Serumpun",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Mimifly (2025)."
+  },
+  {
+   "n": "Raya Nak Ke Mana",
+   "a": [
+    "Raya Nak Ke Mana?"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan Siti Nurhaliza (2025)."
+  },
+  {
+   "n": "Pulanglah",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Aishah."
+  },
+  {
+   "n": "Aidilfitri",
+   "a": [
+    "Adilfitri"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan Sanisah Huri."
+  },
+  {
+   "n": "Seloka Hari Raya",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Uji Rashid & Hail Amir."
+  },
+  {
+   "n": "Kepulangan Yang Dinanti",
+   "a": [
+    "Kepulangan Yang Di Nanti"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan Aman Shah."
+  },
+  {
+   "n": "Pulang Di Hari Raya",
+   "a": [
+    "Pulang Dihari Raya"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan Noorkumalasari."
+  },
+  {
+   "n": "Kupohon Restu Ayah Bonda",
+   "a": [
+    "Ku Pohon Restu Ayah Bonda",
+    "Ku Pohon Restu Ayah Dan Bonda",
+    "Kupohon Restu",
+    "Ku Pohon Restu"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan Mamat Exist; asalnya dinyanyikan Al Jawaheer."
+  },
+  {
+   "n": "Hari Mulia",
+   "a": [
+    "Hari Yang Mulia"
+   ],
+   "t": 30,
+   "f": "Versi Sheila Majid; Sharifah Aini menyanyikan Hari Yang Mulia; versi baharu 2025 oleh Amir Jahari & Beto Kusyairi."
+  },
+  {
+   "n": "Indahnya Beraya Di Desa",
+   "a": [
+    "Indahnya Beraya Didesa"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan Azlina Aziz."
+  },
+  {
+   "n": "Selamat Berhari Raya",
+   "a": [],
+   "t": 30,
+   "f": "Versi Rahimah Rahim; ada juga versi Al Mizan."
+  },
+  {
+   "n": "Anugerah Aidilfitri",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Siti Nurhaliza."
+  },
+  {
+   "n": "Sepasang Kurung Biru",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Khairil Johari Johar."
+  },
+  {
+   "n": "Raya Raya Raya",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan kumpulan Dolla (2024)."
+  },
+  {
+   "n": "Tak Balik Raya",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Umairah (2025)."
+  },
+  {
+   "n": "Bersama Di Hari Raya",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Cenderawasih."
+  },
+  {
+   "n": "Senandung Hari Raya",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Dayangku Intan; ada versi Gaya Zakri, D.J. Dave & Rosemaria."
+  },
+  {
+   "n": "Senandung Hari Raya Untukmu",
+   "a": [
+    "Senandung Raya Untukmu"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan Dayangku Intan."
+  },
+  {
+   "n": "Suasana Riang Di Hari Raya",
+   "a": [
+    "Suasana Riang",
+    "Suasana Riang Hari Raya"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan Junainah M. Amin."
+  },
+  {
+   "n": "Nazam Lebaran",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Siti Nurhaliza."
+  },
+  {
+   "n": "Air Mata Syawal",
+   "a": [
+    "Airmata Syawal"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan Siti Nurhaliza."
+  },
+  {
+   "n": "Bersabarlah Sayang",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Sanisah Huri."
+  },
+  {
+   "n": "Suara Takbir",
+   "a": [],
+   "t": 30,
+   "f": "Dikaitkan dengan P. Ramlee; versi A. Ramlie juga disenaraikan."
+  },
+  {
+   "n": "Raya Pum Pang",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Fazura & Syasya Rizal (2025)."
+  },
+  {
+   "n": "Tum Tum Raya",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Shiha Zikir & Ieda Zikir (2025)."
+  },
+  {
+   "n": "Musafir Di Aidilfitri",
+   "a": [
+    "Musafir Aidilfitri"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan S. Jibeng."
+  },
+  {
+   "n": "Bila Hari Raya Menjelma",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Siti Nurhaliza."
+  },
+  {
+   "n": "Setahun Sekali",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Amy Mastura."
+  },
+  {
+   "n": "Halaman Asmara",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Awie & Ziana Zain."
+  },
+  {
+   "n": "Anugerah Syawal",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Bunkface."
+  },
+  {
+   "n": "Di Pagi Aidilfitri",
+   "a": [
+    "Dipagi Aidilfitri"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan Rosemaria Abdul Hamid."
+  },
+  {
+   "n": "Salam Aidilfitri",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Jamal Abdillah."
+  },
+  {
+   "n": "Puasa Dan Raya",
+   "a": [
+    "Puasa & Raya"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan Senario."
+  },
+  {
+   "n": "Jodoh Hari Raya",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Dayang Nurfaizah (2025)."
+  },
+  {
+   "n": "Raya Ya Ya",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Iman Troye & Aliff Syukri (2025)."
+  },
+  {
+   "n": "Lagi Lagi Tak Dapat Raya",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Floor 88 & Baby Shima (2025)."
+  },
+  {
+   "n": "Raya Telah Tiba",
+   "a": [],
+   "t": 30,
+   "f": "Dinyanyikan Wany Hasrita (2025)."
+  },
+  {
+   "n": "Nostalgia Aidilfitri",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Sharifah Aini."
+  },
+  {
+   "n": "Doa Di Hari Mulia",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Uji Rashid."
+  },
+  {
+   "n": "Jom Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Daiyan Trisha ft. Alfie Zumi (2025)."
+  },
+  {
+   "n": "Joget Aidilfitri",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Sanisah Huri."
+  },
+  {
+   "n": "Setitis Cahaya Di Aidilfitri",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Aishah."
+  },
+  {
+   "n": "Hari Raya Bahagia",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Jay Jay."
+  },
+  {
+   "n": "Indah Di Hari Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Ziana Zain."
+  },
+  {
+   "n": "Hari Raya Hari Bahagia",
+   "a": [],
+   "t": 60,
+   "f": "Versi Ramlah Ram; Ideal Sisters juga menyanyikannya."
+  },
+  {
+   "n": "Hari Raya Tetap Tiba",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Sweet September (1985)."
+  },
+  {
+   "n": "Satu Syawal",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Ahmad Jais."
+  },
+  {
+   "n": "Selamat Hari Lebaran",
+   "a": [
+    "Minal Aidil Wal Faizin"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Sharifah Aini."
+  },
+  {
+   "n": "Cerita Raya Agy",
+   "a": [
+    "Cerita Agy Raya"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Agy & Family (2025)."
+  },
+  {
+   "n": "Raya GenZ",
+   "a": [
+    "Raya Gen Z"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Alyssa Dezek, Ara Aziz, Qadejah Aliff Syukri & Cik B (2025)."
+  },
+  {
+   "n": "Hari Lebaran",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Siti Nordiana (2025)."
+  },
+  {
+   "n": "Dam Dim Dum Raya",
+   "a": [
+    "Dam Dim Sum Raya"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Nadeera (2025)."
+  },
+  {
+   "n": "Raya Sehati Sedondon",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Amar Amran dan Jamal Abdillah (2025)."
+  },
+  {
+   "n": "Aidilfitri Di Malaysia",
+   "a": [
+    "Adilfitri Di Malaysia"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Douglas Lim (2025)."
+  },
+  {
+   "n": "Meriah Suasana Aidilfitri",
+   "a": [
+    "Meriah Suasana Lebaran"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Siti Nurhaliza."
+  },
+  {
+   "n": "Satu Pagi Di Hari Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Raihan dan NowSeeHeart."
+  },
+  {
+   "n": "Salam Dunia",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan M. Nasir."
+  },
+  {
+   "n": "Hari Raya",
+   "a": [],
+   "t": 60,
+   "f": "Versi Hael Husaini; Raihan juga ada lagu Hari Raya."
+  },
+  {
+   "n": "Pok Pek Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan De Fam."
+  },
+  {
+   "n": "Inikan Hari Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Andi Bernadee (2025)."
+  },
+  {
+   "n": "Nyam Nyam Ketupat",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Zizan Razak, Wani Kayrie, Dinda Dania & Miss Alvy (2025)."
+  },
+  {
+   "n": "Balik Kampung Gosip Raya",
+   "a": [
+    "Gosip Raya"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Ain Edruce & Sherry Alhadad (2025)."
+  },
+  {
+   "n": "Kueh Raya",
+   "a": [
+    "Kuih Raya"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Achey (2025)."
+  },
+  {
+   "n": "Raya Kan",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Iman Troye & Angga Dermawan (2025)."
+  },
+  {
+   "n": "Lipat-Lipat Sampul Duit Raya",
+   "a": [
+    "Lipat Lipat Sampul Duit Raya"
+   ],
+   "t": 60,
+   "f": "Dikaitkan dengan Siti Nurhaliza."
+  },
+  {
+   "n": "Airmata Aidilfitri",
+   "a": [
+    "Air Mata Aidilfitri"
+   ],
+   "t": 60,
+   "f": "Disenaraikan dalam koleksi lagu raya Siti Nurhaliza."
+  },
+  {
+   "n": "Bisikan Hati Di Pagi Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Sharifah Aini dan Hail Amir."
+  },
+  {
+   "n": "Pengertian Hari Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Uji Rashid & Hail Amir."
+  },
+  {
+   "n": "Sensasi Hari Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Awie & Ziana Zain."
+  },
+  {
+   "n": "Lambaian Aidilfitri",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Saleem dan Jamal Abdillah."
+  },
+  {
+   "n": "Seminggu Berhari Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Senario."
+  },
+  {
+   "n": "Harapan Ramadhan",
+   "a": [
+    "Harapan Ramadan"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Raihan dan Man Bai."
+  },
+  {
+   "n": "Raya Yang Sempurna",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Awie."
+  },
+  {
+   "n": "Bergema Takbir Di Pagi Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan 4U2C."
+  },
+  {
+   "n": "Warna-Warni Aidilfitri",
+   "a": [
+    "Warna Warni Aidilfitri"
+   ],
+   "t": 60,
+   "f": "Nyanyian beramai-ramai (Sony Music)."
+  },
+  {
+   "n": "HaHaHari Raya",
+   "a": [
+    "Ha Ha Hari Raya"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Ernie Zakri."
+  },
+  {
+   "n": "Janji Happy Hari Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Iman Troye, Dalia Farhana dan lain-lain (2025)."
+  },
+  {
+   "n": "Syawal Berseri",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan 3P (2025)."
+  },
+  {
+   "n": "Meriahnya Hari Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Iera Milpan (2025)."
+  },
+  {
+   "n": "Ragam Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Achey, Tantari & Baby Feaaa (2025)."
+  },
+  {
+   "n": "Aiwahhh Raya",
+   "a": [
+    "Aiwah Raya"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Ojenn Aiwahhh (2025)."
+  },
+  {
+   "n": "Jom Balik Kampung",
+   "a": [],
+   "t": 60,
+   "f": "Lagu raya 2025 oleh Usop, Aiman, Fieya dan lain-lain."
+  },
+  {
+   "n": "Teman Raya",
+   "a": [
+    "Teaman Raya"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Alieff Irfan ft. Bellestrelle (2025)."
+  },
+  {
+   "n": "Hari Kemenangan",
+   "a": [],
+   "t": 60,
+   "f": "Disenaraikan dalam koleksi lagu raya Siti Nurhaliza."
+  },
+  {
+   "n": "Rindu Syahdu Di Hari Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Nurul."
+  },
+  {
+   "n": "Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Jalil Hamid."
+  },
+  {
+   "n": "Lenggang Mak Limah",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Halil Chik bersama Trio Manja."
+  },
+  {
+   "n": "Pejam Celik Hari Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Iman Troye."
+  },
+  {
+   "n": "Jalan Jalan Hari Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Aina Abdul."
+  },
+  {
+   "n": "Raya Kita Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Hael Husaini (2024)."
+  },
+  {
+   "n": "Raya Mana",
+   "a": [
+    "Raya Mana?"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Nabila Razali (2024)."
+  },
+  {
+   "n": "Raya Sempoi",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Naqiu (2025)."
+  },
+  {
+   "n": "Salam Salam Lebaran",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Iman Troye (2025)."
+  },
+  {
+   "n": "Zapin Malam Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Ara Johari ft. Trio Latah (2025)."
+  },
+  {
+   "n": "Darbuka Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Nuha Bahrin & Ezra Kairo (2025)."
+  },
+  {
+   "n": "Cerita Malam Raya",
+   "a": [],
+   "t": 60,
+   "f": "Dinyanyikan Luqman Podolski (2025)."
+  },
+  {
+   "n": "Senyum-Senyum Raya",
+   "a": [
+    "Senyum Senyum Raya"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Aliff Satar & The Locos (2025)."
+  },
+  {
+   "n": "Kelip Kelip Raya",
+   "a": [
+    "Kelip Kelip"
+   ],
+   "t": 60,
+   "f": "Dinyanyikan Andyoso, Zulhadi dan lain-lain (2025)."
+  },
+  {
+   "n": "Ucap Selamat Hari Raya",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan Gaya Zakri."
+  },
+  {
+   "n": "Sepuluh Jari",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan iamNEETA."
+  },
+  {
+   "n": "Satu Suara Raya",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan Jessie Chung (2025)."
+  },
+  {
+   "n": "Sebulan Raya",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan Bunga (2025)."
+  },
+  {
+   "n": "Jodoh Lebaran",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan Aisha Retno (2026 antara lagu baharu)."
+  },
+  {
+   "n": "Bergema Suara Takbir",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan Dikir Temasek."
+  },
+  {
+   "n": "Rasa Nikmat Syawal",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan Acam Asad."
+  },
+  {
+   "n": "Raya Cun",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan Elizabeth Tan (2023)."
+  },
+  {
+   "n": "Zapi Raya",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan Haziq Rosebi & Ezad Lazim (2025)."
+  },
+  {
+   "n": "Gelagat Raya",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan Khai Bahar (2025)."
+  },
+  {
+   "n": "Raya Bergaya",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan Kmy Kmo, Luca Sickta & Liza Haim (2025)."
+  },
+  {
+   "n": "Pulanglah Berhari Rayo",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan W.A.R.I.S (2025)."
+  },
+  {
+   "n": "Gembira Raya",
+   "a": [],
+   "t": 85,
+   "f": "Lagu raya 2023 oleh Iskandar PB, Iss Arffan, Dzivy, Syaz Wani, NaKie & Ekmal."
+  },
+  {
+   "n": "Salam Hari Raya",
+   "a": [],
+   "t": 85,
+   "f": "Lagu raya 2023 oleh P.Radhi."
+  },
+  {
+   "n": "Wira Raya",
+   "a": [],
+   "t": 85,
+   "f": "Lagu raya 2023 oleh Wany Hasrita, Muna Shahirah & Wani Syaz."
+  },
+  {
+   "n": "Berkunjung Di Hari Raya",
+   "a": [],
+   "t": 85,
+   "f": "Lagu raya 2023 oleh Aina Abdul."
+  },
+  {
+   "n": "Ria Raya",
+   "a": [],
+   "t": 85,
+   "f": "Lagu raya 2023 oleh Iman Troye, Dalia Farhana, Fimie Don & Layka."
+  },
+  {
+   "n": "Senandung Raya",
+   "a": [],
+   "t": 85,
+   "f": "Lagu raya 2023 oleh Diana Danielle."
+  },
+  {
+   "n": "Rindu Di Hari Lebaran",
+   "a": [],
+   "t": 85,
+   "f": "Lagu raya 2023 oleh Jamal Abdillah."
+  },
+  {
+   "n": "Raya Menjelma",
+   "a": [],
+   "t": 85,
+   "f": "Lagu raya 2023 oleh Usop, Apek Tajudin, Iqmal Romi & Luqman Faiz."
+  },
+  {
+   "n": "Santai Raya",
+   "a": [],
+   "t": 85,
+   "f": "Lagu raya 2023 oleh Faizal Tahir."
+  },
+  {
+   "n": "Raya Last Minit",
+   "a": [
+    "Raya Last Minute"
+   ],
+   "t": 85,
+   "f": "Lagu raya 2023 oleh Andi Bernadee & Ryan Bakery."
+  },
+  {
+   "n": "Terpaling Di Hari Raya",
+   "a": [
+    "Terpaling Hari Raya"
+   ],
+   "t": 85,
+   "f": "Lagu raya 2023 oleh Tajul, Wany Hasrita dan lain-lain."
+  },
+  {
+   "n": "Chu Ku Chuk Raya",
+   "a": [
+    "Chuku Chuk Raya"
+   ],
+   "t": 85,
+   "f": "Lagu raya 2023 oleh Aliff Syukri."
+  },
+  {
+   "n": "Kelik Kelik Raya Kelate",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan Adik Waniey & Rose Merah (2025)."
+  },
+  {
+   "n": "Raya Terunggul",
+   "a": [],
+   "t": 85,
+   "f": "Dinyanyikan Ayda Jebat (2025)."
+  },
+  {
+   "n": "Aku Tetap Raya",
+   "a": [],
+   "t": 85,
+   "f": "Lagu raya oleh Soma."
+  },
+  {
+   "n": "Nyanyian Ramai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

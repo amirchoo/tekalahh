@@ -1,0 +1,1067 @@
+{
+ "id": "kawasan-kl",
+ "q": "Namakan satu kawasan atau kejiranan di Kuala Lumpur",
+ "strip": [
+  "taman",
+  "kampung",
+  "kg",
+  "tmn"
+ ],
+ "answers": [
+  {
+   "n": "Bangsar",
+   "a": [
+    "Bangsar Baru",
+    "Bangsar Utama",
+    "Bangsar South"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Bukit Bintang",
+   "a": [
+    "BB"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Chow Kit",
+   "a": [
+    "Chowkit"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Kampung Baru",
+   "a": [
+    "Kampung Bharu",
+    "Kg Bharu"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Brickfields",
+   "a": [
+    "Little India KL"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Sentul",
+   "a": [
+    "Sentul Raya"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Setapak",
+   "a": [
+    "Setapak Jaya"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Wangsa Maju",
+   "a": [
+    "Wangsa"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kepong",
+   "a": [
+    "Kepong Jaya"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Segambut",
+   "a": [
+    "Segambut Dalam"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Mont Kiara",
+   "a": [
+    "Mont'Kiara"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Sri Hartamas",
+   "a": [
+    "Hartamas",
+    "Seri Hartamas"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Taman Tun Dr Ismail",
+   "a": [
+    "TTDI"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Bukit Jalil",
+   "a": [
+    "Bkt Jalil"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Sri Petaling",
+   "a": [
+    "Seri Petaling"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Pudu",
+   "a": [
+    "Pudu Ulu"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Titiwangsa",
+   "a": [
+    "Taman Tasik Titiwangsa"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Damansara Heights",
+   "a": [
+    "Bukit Damansara",
+    "Bkt Damansara"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Desa ParkCity",
+   "a": [
+    "ParkCity",
+    "Park City",
+    "Desa Park City"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Jinjang",
+   "a": [
+    "Jinjang Utara",
+    "Jinjang Selatan",
+    "Jinjang Baru"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Batu",
+   "a": [
+    "Batu Kuala Lumpur"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Salak Selatan",
+   "a": [
+    "Salak South"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kampung Pandan",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Maluri",
+   "a": [
+    "Bukit Maluri",
+    "Taman Bukit Maluri"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Taman Melawati",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "KLCC",
+   "a": [
+    "Kuala Lumpur City Centre",
+    "Kuala Lumpur City Center"
+   ],
+   "t": 60,
+   "f": "Menara Berkembar Petronas terletak di kawasan KLCC."
+  },
+  {
+   "n": "Bandar Tun Razak",
+   "a": [
+    "Bandar Tun Abdul Razak",
+    "BTR"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Connaught",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Desa",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Old Klang Road",
+   "a": [
+    "Jalan Klang Lama",
+    "Klang Lama"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kuchai Lama",
+   "a": [
+    "Kuchai"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Cheras",
+   "a": [
+    "Cheras Jaya"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kampung Cheras Baru",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Cochrane",
+   "a": [
+    "Cochrane"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bangsar Park",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bukit Kerinchi",
+   "a": [
+    "Bukit Kerinchi Bangsar"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Alor",
+   "a": [
+    "Alor"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Sultan Ismail",
+   "a": [
+    "Sultan Ismail"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Pahang",
+   "a": [
+    "Pahang Road"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Raja Laut",
+   "a": [
+    "Raja Laut"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Medan Pasar",
+   "a": [
+    "Old Market Square"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Desa Pandan",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Pudu",
+   "a": [
+    "Pudu Road"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Cheras",
+   "a": [
+    "Cheras Road"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bukit Bintang City Centre",
+   "a": [
+    "BBCC"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Midah",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Len Seng",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Shamelin Perkasa",
+   "a": [
+    "Shamelin"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Bukit Anggerik",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bukit Persekutuan",
+   "a": [
+    "Federal Hill"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bukit Tunku",
+   "a": [
+    "Kenny Hills"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Duta",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman U-Thant",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ampang Hilir",
+   "a": [
+    "Ampang Hilir KL"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Ampang",
+   "a": [
+    "Ampang KL"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bukit Nanas",
+   "a": [
+    "Nanas"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kampung Attap",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kampung Kerinchi",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pantai Dalam",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pantai Hillpark",
+   "a": [
+    "Hillpark"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bukit Pantai",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Seputeh",
+   "a": [
+    "Bukit Seputeh"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sungai Besi",
+   "a": [
+    "Sg Besi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Sri Sinar",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Taynton View",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Mutiara",
+   "a": [
+    "Mutiara Cheras"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Setiawangsa",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Keramat",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kampung Datuk Keramat",
+   "a": [
+    "Dato Keramat"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Sri Rampai",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Bunga Raya",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Wahyu",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Danau Kota",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Ibukota",
+   "a": [
+    "Ibu Kota",
+    "Taman Ibu Kota"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Melati",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman P. Ramlee",
+   "a": [
+    "P Ramlee Setapak"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bandar Menjalara",
+   "a": [
+    "Menjalara"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Metro Prima",
+   "a": [
+    "Metro Prima Kepong"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kepong Baru",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Mid Valley City",
+   "a": [
+    "Mid Valley",
+    "Midvalley"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bukit Kiara",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sri Kiara",
+   "a": [
+    "Seri Kiara"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Solaris Dutamas",
+   "a": [
+    "Dutamas",
+    "Solaris"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Desa Hartamas",
+   "a": [
+    "Hartamas Desa"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pusat Bandar Damansara",
+   "a": [
+    "Damansara Town Centre"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Medan Damansara",
+   "a": [
+    "Medan Damansara KL"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bukit Bandaraya",
+   "a": [
+    "Bandaraya"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Telawi",
+   "a": [
+    "Jalan Telawi"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Imbi",
+   "a": [
+    "Bukit Imbi"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Tuanku Abdul Rahman",
+   "a": [
+    "Jalan TAR",
+    "TAR"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Masjid India",
+   "a": [
+    "Jalan Masjid India"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Chinatown",
+   "a": [
+    "Petaling Street",
+    "Jalan Petaling"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasar Seni",
+   "a": [
+    "Central Market"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Medan Tuanku",
+   "a": [
+    "Tuanku"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kampung Kasipillay",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kampung Sungai Penchala",
+   "a": [
+    "Penchala"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kampung Sungai Baru",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kampung Chubadak",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kampung Padang Balang",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kampung Bandar Dalam",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kampung Haji Abdullah Hukum",
+   "a": [
+    "Abdullah Hukum"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kampung Malaysia Tambahan",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kampung Batu Muda",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pandan Jaya",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pandan Perdana",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pandan Indah",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman OUG",
+   "a": [
+    "Overseas Union Garden"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Naga Emas",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Yarl",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Sri Sentosa",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Happy Garden",
+   "a": [
+    "Taman Happy"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Bukit Desa",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Desa Petaling",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Danau Desa",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bandar Sri Permaisuri",
+   "a": [
+    "Sri Permaisuri"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bandar Tasik Selatan",
+   "a": [
+    "Tasik Selatan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Alam Damai",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Cheras Hartamas",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Segar",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Pertama",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Bukit Segar",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Wangsa Melawati",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Genting Klang",
+   "a": [
+    "Genting Kelang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Semarak",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Dang Wangi",
+   "a": [
+    "Jalan Dang Wangi"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "KL Sentral",
+   "a": [
+    "Kuala Lumpur Sentral",
+    "Sentral"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "KL Eco City",
+   "a": [
+    "Eco City"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bukit Ceylon",
+   "a": [
+    "Ceylon"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tun Razak Exchange",
+   "a": [
+    "TRX"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Ipoh",
+   "a": [
+    "Ipoh Road"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Kuching",
+   "a": [
+    "Kuching Road"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Kok Lian",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bukit Aman",
+   "a": [
+    "Aman"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Tasik Perdana",
+   "a": [
+    "Lake Gardens",
+    "Taman Botani"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pantai Permai",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pantai Ria",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pantai Sentral Park",
+   "a": [
+    "Sentral Park"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Desa Jaya",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Metropolitan Kepong",
+   "a": [
+    "Taman Metropolitan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Fadason",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Technology Park Malaysia",
+   "a": [
+    "TPM",
+    "Taman Teknologi Malaysia"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bukit Petaling",
+   "a": [
+    "Petaling Hill"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Batu 11 Cheras",
+   "a": [
+    "Batu 11"
+   ],
+   "t": 85,
+   "f": ""
+  }
+ ]
+}

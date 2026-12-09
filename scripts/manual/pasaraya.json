@@ -1,0 +1,962 @@
+{
+ "id": "pasaraya",
+ "q": "Namakan satu rangkaian pasar raya, hypermarket atau kedai serbaneka di Malaysia, termasuk yang sudah ditutup",
+ "strip": [
+  "pasaraya",
+  "pasar raya",
+  "supermarket",
+  "hypermarket",
+  "the",
+  "kedai"
+ ],
+ "answers": [
+  {
+   "n": "Mydin",
+   "a": [
+    "mydin mohamed holdings",
+    "mydin mart",
+    "mydin hypermarket",
+    "mydin emporium"
+   ],
+   "t": 10,
+   "f": "Rangkaian pasar raya milik Malaysia yang berasal dari Kelantan."
+  },
+  {
+   "n": "99 Speedmart",
+   "a": [
+    "99",
+    "speedmart",
+    "99 speed mart",
+    "99sm",
+    "sembilan sembilan"
+   ],
+   "t": 10,
+   "f": "Rangkaian pasar mini yang terdapat di seluruh Malaysia."
+  },
+  {
+   "n": "Lotus's",
+   "a": [
+    "lotus",
+    "lotuss",
+    "lotus's malaysia",
+    "tesco lotus"
+   ],
+   "t": 10,
+   "f": "Tesco Malaysia dijenamakan semula sebagai Lotus's pada 2021."
+  },
+  {
+   "n": "7-Eleven",
+   "a": [
+    "7 eleven",
+    "seven eleven",
+    "7eleven",
+    "7e",
+    "sevel"
+   ],
+   "t": 10,
+   "f": "Kedai serbaneka yang terdapat di seluruh negara."
+  },
+  {
+   "n": "AEON",
+   "a": [
+    "aeon big",
+    "aeon mall",
+    "jusco",
+    "jaya jusco",
+    "aeon jusco",
+    "aeon supermarket",
+    "aeon store"
+   ],
+   "t": 10,
+   "f": "Dahulu dikenali sebagai Jusco di Malaysia."
+  },
+  {
+   "n": "Giant",
+   "a": [
+    "giant hypermarket",
+    "giant supermarket",
+    "giant malaysia",
+    "giant express"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "KK Mart",
+   "a": [
+    "kk super mart",
+    "kk supermart",
+    "kk",
+    "kk mart"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Econsave",
+   "a": [
+    "econsave cash and carry",
+    "econsave cash & carry",
+    "eco save"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Tesco",
+   "a": [
+    "tesco extra",
+    "tesco malaysia"
+   ],
+   "t": 10,
+   "f": "Kini dikenali sebagai Lotus's."
+  },
+  {
+   "n": "myNEWS",
+   "a": [
+    "mynews",
+    "my news",
+    "mynews.com",
+    "mynews retail"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Carrefour",
+   "a": [
+    "carrefour malaysia"
+   ],
+   "t": 30,
+   "f": "Carrefour Malaysia dijual kepada AEON dan menjadi AEON Big."
+  },
+  {
+   "n": "Jaya Grocer",
+   "a": [
+    "jaya grocers"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Village Grocer",
+   "a": [
+    "village grocers"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Cold Storage",
+   "a": [
+    "coldstorage",
+    "cold storage supermarket"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "FamilyMart",
+   "a": [
+    "family mart",
+    "famima"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "NSK",
+   "a": [
+    "nsk grocer",
+    "nsk trade city",
+    "nsk supermarket"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Don Don Donki",
+   "a": [
+    "donki",
+    "don don donki malaysia",
+    "dondon donki",
+    "don donki"
+   ],
+   "t": 30,
+   "f": "Rangkaian kedai diskaun Jepun yang menjual banyak barangan makanan."
+  },
+  {
+   "n": "Mesra",
+   "a": [
+    "kedai mesra",
+    "petronas mesra",
+    "mesra store"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Shell Select",
+   "a": [
+    "select",
+    "shell select deli2go"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Makro",
+   "a": [
+    "makro cash and carry",
+    "makro cash & carry"
+   ],
+   "t": 30,
+   "f": "Peruncit borong (cash and carry) yang pernah ada di Malaysia."
+  },
+  {
+   "n": "AEON MaxValu",
+   "a": [
+    "maxvalu",
+    "aeon maxvalu prime",
+    "max valu",
+    "maxvalu prime",
+    "aeon max valu"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Mercato",
+   "a": [
+    "mercató"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "HeroMarket",
+   "a": [
+    "hero market",
+    "hero",
+    "hero supermarket"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "The Store",
+   "a": [
+    "the store supermarket",
+    "the store hypermarket"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Billion",
+   "a": [
+    "billion supermarket",
+    "pasaraya billion",
+    "billion shopping centre",
+    "billion shopping"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "CU",
+   "a": [
+    "cu convenience store",
+    "cu malaysia",
+    "cu korea"
+   ],
+   "t": 60,
+   "f": "Rangkaian kedai serbaneka dari Korea Selatan yang ada di Malaysia."
+  },
+  {
+   "n": "Pacific",
+   "a": [
+    "pacific hypermarket",
+    "pacific grocer",
+    "pacific supermarket"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sunshine",
+   "a": [
+    "sunshine supermarket",
+    "sunshine hypermarket",
+    "sunshine penang",
+    "sunshine farlim"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ben's Independent Grocer",
+   "a": [
+    "bens independent grocer",
+    "bens",
+    "ben's",
+    "bens grocer"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "TF Value-Mart",
+   "a": [
+    "tf value mart",
+    "tf valuemart",
+    "tf supermarket",
+    "tf value-mart",
+    "tf"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kedai Rakyat 1Malaysia",
+   "a": [
+    "kr1m",
+    "kedai rakyat 1 malaysia",
+    "kedai rakyat"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Servay",
+   "a": [
+    "servay hypermarket",
+    "servay sabah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "GAMA",
+   "a": [
+    "gama supermarket",
+    "gama penang",
+    "pasaraya gama",
+    "gama supermarket and departmental store"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Emart24",
+   "a": [
+    "e-mart24",
+    "emart 24",
+    "e mart 24",
+    "emart",
+    "e-mart"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Milimewa",
+   "a": [
+    "milimewa superstore",
+    "milimewa sabah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Everrise",
+   "a": [
+    "ever rise",
+    "everrise supermarket",
+    "everrise sarawak"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Boulevard",
+   "a": [
+    "boulevard hypermarket",
+    "boulevard kuching"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Star Grocer",
+   "a": [
+    "star grocers"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sam's Groceria",
+   "a": [
+    "sams groceria",
+    "sam groceria",
+    "sams"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Segi Fresh",
+   "a": [
+    "segi fresh hypermarket",
+    "segi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Lulu",
+   "a": [
+    "lulu hypermarket",
+    "lulu malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sabasun",
+   "a": [
+    "sabasun hyperruncit",
+    "sabasun hypermarket"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Supersave",
+   "a": [
+    "super save",
+    "supersave supermarket",
+    "supersave hypermarket"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yaohan",
+   "a": [
+    "yaohan supermarket",
+    "yaohan malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Star Mart",
+   "a": [
+    "caltex star mart",
+    "starmart",
+    "star mart caltex"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "K Grocer",
+   "a": [
+    "k-grocer",
+    "kgrocer"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Isetan Foodmarket",
+   "a": [
+    "isetan food hall",
+    "isetan supermarket",
+    "isetan food market"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Redtick",
+   "a": [
+    "red tick"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tops",
+   "a": [
+    "tops supermarket",
+    "tops malaysia"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Homes Fresh Grocer",
+   "a": [
+    "homes fresh",
+    "home fresh grocer",
+    "homes grocer"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasaraya Grand Union",
+   "a": [
+    "grand union",
+    "grand union supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Fajar Supermarket",
+   "a": [
+    "fajar",
+    "pasaraya fajar"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasaraya Megamart",
+   "a": [
+    "megamart",
+    "mega mart"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasaraya CS",
+   "a": [
+    "cs supermarket",
+    "cs mart"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Checkers Hypermarket",
+   "a": [
+    "checkers"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "ST Rosyam Mart",
+   "a": [
+    "rosyam mart",
+    "st rosyam",
+    "rosyam"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasaraya Aneka",
+   "a": [
+    "aneka"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasaraya Rakan",
+   "a": [
+    "rakan supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasaraya Gold Star Best Mart",
+   "a": [
+    "gold star best mart",
+    "best mart",
+    "gold star"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasaraya K Ceria",
+   "a": [
+    "k ceria",
+    "ceria 99"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Salamku Supermarket",
+   "a": [
+    "salamku"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "The Food Merchant",
+   "a": [
+    "food merchant"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pantai Selamat Supermarket",
+   "a": [
+    "pantai selamat"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Nirwana Hypermarket",
+   "a": [
+    "nirwana"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "GT Mart",
+   "a": [
+    "gt mart supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Urban Marketplace",
+   "a": [
+    "urban market place"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Selections Groceries",
+   "a": [
+    "selections"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pak Grocer",
+   "a": [
+    "pak grocers"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Fresh Choice Supermarket",
+   "a": [
+    "fresh choice"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Family Store",
+   "a": [
+    "familystore"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Family Foods Market",
+   "a": [
+    "family foods"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Super Cowboy",
+   "a": [
+    "supercowboy"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Super Seven",
+   "a": [
+    "superseven",
+    "super 7"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "TMC Supermarket",
+   "a": [
+    "tmc",
+    "tmc mart"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bataras",
+   "a": [
+    "bataras supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "BS Fresh Mart",
+   "a": [
+    "bs fresh",
+    "bsfresh"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "CCK Fresh Mart",
+   "a": [
+    "cck",
+    "cck fresh"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "CCFresh",
+   "a": [
+    "cc fresh"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Doremart",
+   "a": [
+    "dorémart",
+    "dore mart"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Everwin",
+   "a": [
+    "everwin supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Farley",
+   "a": [
+    "farley supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ta Kiong",
+   "a": [
+    "ta kiong supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sing Kwong",
+   "a": [
+    "sing kwong supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ngiu Kee",
+   "a": [
+    "ngiu kee supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Upwell Supermarket",
+   "a": [
+    "upwell"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lepapa",
+   "a": [
+    "lepapa supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "MDS Mart",
+   "a": [
+    "mds"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "H&L Supermarket",
+   "a": [
+    "h and l supermarket",
+    "h&l",
+    "hl supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Big 10 Grocer",
+   "a": [
+    "big 10"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Hiong Kong Supermarket",
+   "a": [
+    "hiong kong"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Senyum Supermarket",
+   "a": [
+    "senyum"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sri Kota Supermarket",
+   "a": [
+    "sri kota"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sthamin Supermarket",
+   "a": [
+    "sthamin"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kimisawa Supermarket",
+   "a": [
+    "kimisawa"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yuyi Supermarket",
+   "a": [
+    "yuyi"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Rich Supermarket",
+   "a": [
+    "rich"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jaya Supermarket",
+   "a": [
+    "jaya supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Emporium Supermarket",
+   "a": [
+    "emporium"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasaraya Greatwall",
+   "a": [
+    "greatwall",
+    "great wall supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasaraya Ocean",
+   "a": [
+    "ocean supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kedai Runcit Usaha Kami",
+   "a": [
+    "usaha kami"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasaraya Borong Big",
+   "a": [
+    "borong big"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pasaraya Borong Matahari",
+   "a": [
+    "borong matahari",
+    "matahari supermarket"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "OMG Wholesale Mart",
+   "a": [
+    "omg wholesale",
+    "omg mart"
+   ],
+   "t": 85,
+   "f": ""
+  }
+ ]
+}

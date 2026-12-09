@@ -1,0 +1,1843 @@
+{
+ "id": "muzium",
+ "q": "Namakan satu muzium di Malaysia",
+ "strip": [
+  "muzium",
+  "museum",
+  "the",
+  "galeri",
+  "gallery",
+  "of"
+ ],
+ "answers": [
+  {
+   "n": "Muzium Negara",
+   "a": [
+    "national museum",
+    "muzium negara malaysia"
+   ],
+   "t": 10,
+   "f": "Muzium Negara dibuka pada 31 Ogos 1963 di Jalan Damansara, Kuala Lumpur."
+  },
+  {
+   "n": "Muzium Kesenian Islam",
+   "a": [
+    "islamic arts museum",
+    "muzium seni islam",
+    "ikim muzium",
+    "islamic arts"
+   ],
+   "t": 10,
+   "f": "Dibuka pada 12 Disember 1998 di Kuala Lumpur, dikatakan muzium seni Islam terbesar di Asia Tenggara."
+  },
+  {
+   "n": "Muzium Negeri Perak",
+   "a": [
+    "muzium perak",
+    "perak state museum",
+    "muzium taiping",
+    "taiping museum",
+    "muzium negeri perak taiping"
+   ],
+   "t": 10,
+   "f": "Muzium Perak di Taiping diasaskan pada 1883 oleh Sir Hugh Low, dikatakan muzium pertama di Tanah Melayu."
+  },
+  {
+   "n": "Muzium Negeri Pulau Pinang",
+   "a": [
+    "muzium pulau pinang",
+    "penang museum",
+    "penang state museum",
+    "muzium dan galeri seni pulau pinang",
+    "penang museum and art gallery",
+    "muzium penang",
+    "penang museum art gallery"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Muzium Perang Pulau Pinang",
+   "a": [
+    "penang war museum",
+    "muzium perang",
+    "muzium perang penang",
+    "war museum",
+    "muzium perang bukit hantu",
+    "muzium perang batu maung"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Muzium Negeri Terengganu",
+   "a": [
+    "terengganu state museum",
+    "muzium terengganu",
+    "muzium negeri terengganu kuala terengganu"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Muzium Negeri Melaka",
+   "a": [
+    "muzium melaka",
+    "melaka state museum",
+    "muzium sejarah dan etnografi",
+    "muzium sejarah dan ethnografi",
+    "history and ethnography museum",
+    "stadthuys",
+    "muzium stadthuys",
+    "muzium sejarah etnografi",
+    "muzium sejarah etnografi melaka",
+    "muzium sejarah dan etnografi melaka"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Muzium Samudera",
+   "a": [
+    "maritime museum",
+    "muzium samudera melaka",
+    "flor de la mar",
+    "muzium maritim",
+    "muzium maritim melaka",
+    "replika flor de la mar",
+    "muzium samudera flor de la mar"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kesultanan Melaka",
+   "a": [
+    "istana kesultanan melaka",
+    "melaka sultanate palace museum",
+    "muzium istana kesultanan melaka",
+    "istana melaka",
+    "replika istana melaka",
+    "muzium istana melaka",
+    "sultanate palace"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Muzium Negeri Sabah",
+   "a": [
+    "sabah museum",
+    "muzium sabah",
+    "sabah state museum",
+    "muzium sabah kota kinabalu"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Muzium Sarawak",
+   "a": [
+    "muzium negeri sarawak",
+    "sarawak state museum",
+    "muzium kuching",
+    "old sarawak museum",
+    "muzium sarawak lama",
+    "negeri sarawak"
+   ],
+   "t": 10,
+   "f": "Muzium Sarawak di Kuching dibuka pada 1888 semasa Sir Charles Brooke II."
+  },
+  {
+   "n": "Muzium Budaya Borneo",
+   "a": [
+    "borneo cultures museum",
+    "muzium budaya borneo kuching",
+    "muzium sarawak baru",
+    "new sarawak museum",
+    "muzium kebudayaan borneo"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kucing Kuching",
+   "a": [
+    "kuching cat museum",
+    "cat museum",
+    "muzium kucing",
+    "cat museum kuching",
+    "kuching cat museum dbku",
+    "muzium kucing dbku"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Muzium Telekom",
+   "a": [
+    "muzium telekom kl"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Polis Diraja Malaysia",
+   "a": [
+    "muzium polis",
+    "muzium polis diraja",
+    "police museum",
+    "royal malaysian police museum"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Diraja",
+   "a": [
+    "royal museum",
+    "muzium diraja kl",
+    "istana negara lama",
+    "istana negara lama muzium"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Bank Negara",
+   "a": [
+    "muzium dan galeri seni bank negara",
+    "muzium wang bank negara",
+    "bnm"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Tekstil Negara",
+   "a": [
+    "muzium tekstil",
+    "national textile museum",
+    "textile museum"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Galeri Seni Negara",
+   "a": [
+    "national art gallery",
+    "balai seni visual negara",
+    "balai seni negara",
+    "balai seni lukis negara",
+    "national visual arts gallery"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Petrosains",
+   "a": [
+    "petrosains discovery centre",
+    "pusat penemuan petrosains"
+   ],
+   "t": 30,
+   "f": "Petrosains ialah pusat sains di Menara Berkembar Petronas (KLCC)."
+  },
+  {
+   "n": "Muzium Negeri Selangor",
+   "a": [
+    "muzium sultan alam shah",
+    "sultan alam shah museum",
+    "muzium selangor",
+    "selangor state museum",
+    "sultan alam shah"
+   ],
+   "t": 30,
+   "f": "Muzium Selangor siap bangunannya pada 1907 dan sayap kanannya rosak dibom Bersekutu pada 10 Mac 1945."
+  },
+  {
+   "n": "Muzium Orang Asli",
+   "a": [
+    "muzium orang asli gombak",
+    "muzium orang asli jakoa",
+    "muzium jakoa"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Darul Ridzuan",
+   "a": [
+    "muzium ipoh",
+    "muzium darul ridzuan ipoh"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Diraja Perak",
+   "a": [
+    "perak royal museum",
+    "muzium diraja kuala kangsar",
+    "muzium diraja kk",
+    "kuala kangsar royal museum",
+    "istana kenangan"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Peranakan Pulau Pinang",
+   "a": [
+    "penang peranakan mansion",
+    "muzium peranakan penang",
+    "pinang peranakan mansion",
+    "muzium penang peranakan",
+    "peranakan mansion",
+    "pinang peranakan"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Rumah Agam Cheong Fatt Tze",
+   "a": [
+    "cheong fatt tze mansion",
+    "blue mansion",
+    "rumah agam biru",
+    "cheong fatt tze"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Negeri Kedah",
+   "a": [
+    "muzium kedah",
+    "kedah state museum",
+    "muzium negeri kedah alor setar"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Padi Kedah",
+   "a": [
+    "paddy museum",
+    "muzium padi",
+    "kedah paddy museum",
+    "paddy museum alor setar"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Arkeologi Lembah Bujang",
+   "a": [
+    "bujang valley archaeological museum",
+    "muzium lembah bujang",
+    "lembah bujang",
+    "bujang valley museum",
+    "muzium arkeologi lembah bujang merbok"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Galeria Perdana",
+   "a": [
+    "galeria perdana langkawi",
+    "perdana gallery",
+    "galeri perdana"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Negeri Kelantan",
+   "a": [
+    "muzium kelantan",
+    "kelantan state museum",
+    "muzium negeri kelantan kota bharu"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Diraja Istana Batu",
+   "a": [
+    "istana batu",
+    "istana batu royal museum",
+    "muzium istana batu",
+    "muzium diraja kelantan"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Negeri Pahang",
+   "a": [
+    "muzium pahang",
+    "pahang state museum",
+    "muzium negeri pahang pekan"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Sultan Abu Bakar",
+   "a": [
+    "muzium sultan abu bakar pekan",
+    "muzium abu bakar pekan",
+    "royal abu bakar museum",
+    "muzium pekan",
+    "muzium diraja abu bakar"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Sungai Lembing",
+   "a": [
+    "muzium lombong sungai lembing",
+    "muzium timah sungai lembing"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Negeri Sembilan",
+   "a": [
+    "negeri sembilan state museum",
+    "muzium negeri sembilan seremban",
+    "muzium ns",
+    "muzium seremban"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Diraja Seri Menanti",
+   "a": [
+    "seri menanti royal museum",
+    "istana lama seri menanti",
+    "istana seri menanti",
+    "muzium seri menanti",
+    "seri menanti",
+    "istana lama",
+    "muzium istana lama seri menanti"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Tentera Darat",
+   "a": [
+    "army museum",
+    "muzium tentera darat port dickson",
+    "muzium tentera",
+    "muzium angkatan tentera darat",
+    "muzium tentera darat pd"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Rakyat",
+   "a": [
+    "people's museum",
+    "peoples museum",
+    "muzium rakyat melaka"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Islam Melaka",
+   "a": [
+    "melaka islamic museum",
+    "islamic museum melaka"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Tentera Laut Diraja Malaysia",
+   "a": [
+    "muzium tldm",
+    "royal malaysian navy museum",
+    "navy museum",
+    "muzium tentera laut",
+    "muzium navy"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Warisan Baba Nyonya",
+   "a": [
+    "baba nyonya heritage museum",
+    "baba nyonya museum",
+    "muzium baba nyonya",
+    "baba and nyonya heritage museum",
+    "muzium peranakan melaka",
+    "muzium baba dan nyonya"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Memorial Pengisytiharan Kemerdekaan",
+   "a": [
+    "proclamation of independence memorial",
+    "bangunan memorial pengisytiharan kemerdekaan",
+    "memorial kemerdekaan",
+    "muzium kemerdekaan",
+    "dataran pahlawan memorial",
+    "memorial pengisytiharan kemerdekaan melaka"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Johor Diraja Abu Bakar",
+   "a": [
+    "royal abu bakar museum johor",
+    "istana besar johor muzium",
+    "muzium diraja abu bakar johor",
+    "muzium diraja johor",
+    "muzium istana besar johor",
+    "istana besar johor"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kota Johor Lama",
+   "a": [
+    "johor lama museum",
+    "muzium johor lama"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Warisan Cina Johor Bahru",
+   "a": [
+    "johor bahru chinese heritage museum",
+    "muzium warisan cina",
+    "chinese heritage museum johor",
+    "muzium cina johor bahru",
+    "muzium warisan cina jb"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Warisan Sandakan",
+   "a": [
+    "sandakan heritage museum",
+    "muzium sandakan",
+    "sandakan museum"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Rumah Agnes Keith",
+   "a": [
+    "agnes keith house",
+    "agnes keith",
+    "rumah agnes keith sandakan",
+    "muzium agnes keith",
+    "galeri agnes keith"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Tamadun Islam Sabah",
+   "a": [
+    "sabah islamic civilisation museum",
+    "muzium tamadun islam",
+    "sabah islamic civilization museum",
+    "muzium islam sabah",
+    "muzium tamadun islam sabah kota kinabalu"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Sejarah Cina Sarawak",
+   "a": [
+    "chinese history museum",
+    "muzium sejarah cina",
+    "sarawak chinese history museum",
+    "chinese history museum kuching",
+    "muzium sejarah cina kuching"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Tekstil Sarawak",
+   "a": [
+    "textile museum sarawak",
+    "muzium tekstil dan busana sarawak",
+    "muzium tekstil kuching",
+    "sarawak textile museum",
+    "muzium tekstil dan busana"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Warisan Islam Sarawak",
+   "a": [
+    "islamic heritage museum",
+    "muzium islam sarawak",
+    "sarawak islamic museum",
+    "islamic heritage museum kuching",
+    "muzium warisan islam"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Petroleum Sarawak",
+   "a": [
+    "petroleum museum",
+    "muzium petroleum miri",
+    "petroleum museum miri",
+    "muzium petroleum",
+    "muzium minyak miri",
+    "muzium minyak"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Arkeologi Niah",
+   "a": [
+    "niah archaeology museum",
+    "muzium niah",
+    "niah museum",
+    "niah archeology museum",
+    "muzium gua niah"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kota Kayang",
+   "a": [
+    "muzium kota kayang perlis",
+    "kota kayang perlis"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Labuan",
+   "a": [
+    "muzium wilayah persekutuan labuan",
+    "muzium labuan victoria",
+    "muzium labuan federal territory"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Cerobong Labuan",
+   "a": [
+    "chimney museum",
+    "muzium chimney",
+    "muzium cerobong",
+    "chimney labuan",
+    "muzium cerobong asap",
+    "labuan chimney museum"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Pustaka Peringatan P. Ramlee",
+   "a": [
+    "pustaka p ramlee",
+    "muzium p ramlee",
+    "rumah p ramlee",
+    "p ramlee memorial",
+    "memorial p ramlee",
+    "p ramlee museum",
+    "galeri p ramlee",
+    "muzium tun p ramlee"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Memorial Tun Abdul Razak",
+   "a": [
+    "tun abdul razak memorial",
+    "memorial tun razak",
+    "muzium tun razak",
+    "muzium tun abdul razak",
+    "tun razak memorial",
+    "tun razak"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Muzium Etnologi Dunia Melayu",
+   "a": [
+    "malay world ethnology museum",
+    "muzium etnologi",
+    "muzium dunia melayu"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Tentera Udara Diraja Malaysia",
+   "a": [
+    "muzium tudm",
+    "muzium tentera udara",
+    "air force museum",
+    "muzium udara"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Angkatan Bersenjata",
+   "a": [
+    "muzium angkatan tentera",
+    "armed forces museum",
+    "muzium angkatan bersenjata malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Sejarah Nasional",
+   "a": [
+    "national history museum",
+    "muzium sejarah negara",
+    "muzium sejarah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Numismatik Maybank",
+   "a": [
+    "maybank numismatic museum",
+    "maybank museum",
+    "muzium maybank",
+    "muzium numismatik"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kesenian Asia",
+   "a": [
+    "museum of asian art",
+    "asian art museum",
+    "muzium seni asia",
+    "universiti malaya muzium"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Automobil Nasional",
+   "a": [
+    "national automobile museum",
+    "muzium kereta",
+    "muzium automobil",
+    "muzium kereta kuala selangor"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Warisan Melayu",
+   "a": [
+    "malay heritage museum",
+    "upm muzium",
+    "muzium upm",
+    "muzium warisan melayu upm"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Galeri Diraja Sultan Abdul Aziz",
+   "a": [
+    "sultan abdul aziz royal gallery",
+    "galeri diraja klang",
+    "galeri sultan abdul aziz",
+    "muzium diraja klang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Sejarah Kuala Selangor",
+   "a": [
+    "kuala selangor district historical museum",
+    "muzium daerah kuala selangor",
+    "muzium kuala selangor",
+    "bukit malawati muzium"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Geologi Ipoh",
+   "a": [
+    "geological museum",
+    "muzium geologi",
+    "geology museum"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Beruas",
+   "a": [
+    "muzium beruas perak"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kota Ngah Ibrahim",
+   "a": [
+    "ngah ibrahim",
+    "kota ngah ibrahim taiping",
+    "muzium ngah ibrahim"
+   ],
+   "t": 60,
+   "f": "Kota Ngah Ibrahim ialah antara muzium yang diperkenalkan Jabatan Muzium Malaysia."
+  },
+  {
+   "n": "Kompleks Sejarah Pasir Salak",
+   "a": [
+    "pasir salak",
+    "muzium pasir salak",
+    "pasir salak historical complex"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Islam Pulau Pinang",
+   "a": [
+    "penang islamic museum",
+    "muzium islam penang",
+    "rumah agam syed alatas"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kamera Pulau Pinang",
+   "a": [
+    "camera museum",
+    "muzium kamera",
+    "penang camera museum",
+    "camera museum penang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Lukisan Batik Pulau Pinang",
+   "a": [
+    "batik painting museum",
+    "muzium lukisan batik",
+    "penang batik painting museum"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Sun Yat-sen Pulau Pinang",
+   "a": [
+    "sun yat-sen museum",
+    "sun yat sen museum penang",
+    "muzium sun yat sen",
+    "sun yat sen"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Diraja Kedah",
+   "a": [
+    "kedah royal museum",
+    "muzium diraja alor setar",
+    "balai besar muzium"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kota Kuala Kedah",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Galeri Sultan Abdul Halim Muadzam Shah",
+   "a": [
+    "galeri sultan abdul halim"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Galeri Perundingan Baling",
+   "a": [
+    "galeri rundingan baling",
+    "baling talks gallery",
+    "rundingan baling",
+    "baling"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rumah Kelahiran Tun Dr Mahathir",
+   "a": [
+    "rumah kelahiran mahathir",
+    "tun mahathir birthplace",
+    "mahathir birthplace museum",
+    "rumah mahathir",
+    "muzium mahathir"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Memorial Tunku Abdul Rahman Putra",
+   "a": [
+    "memorial tunku abdul rahman",
+    "tunku abdul rahman memorial",
+    "muzium tunku abdul rahman",
+    "memorial tunku",
+    "rumah kelahiran tunku abdul rahman",
+    "muzium tunku"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Adat Istiadat Diraja Kelantan",
+   "a": [
+    "museum of royal traditions and customs",
+    "muzium adat istiadat diraja",
+    "muzium istana jahar",
+    "istana jahar",
+    "muzium adat istiadat kelantan",
+    "royal customs museum kelantan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Islam Kelantan",
+   "a": [
+    "kelantan islamic museum",
+    "muzium islam kota bharu",
+    "muzium islam"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Wau",
+   "a": [
+    "muzium wau kelantan",
+    "kite museum kelantan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Perang Kota Bharu",
+   "a": [
+    "bank kerapu",
+    "bank kerapu war memorial",
+    "bank kerapu second world war memorial",
+    "muzium perang kelantan",
+    "tugu peringatan bank kerapu",
+    "muzium bank kerapu",
+    "kelantan war museum"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Terowong Masa",
+   "a": [
+    "time tunnel museum",
+    "time tunnel",
+    "muzium time tunnel",
+    "muzium terowong masa cameron highlands"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Rembau",
+   "a": [
+    "muzium rembau negeri sembilan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Lukut",
+   "a": [
+    "kota lukut",
+    "lukut fort and museum",
+    "muzium kota lukut",
+    "muzium lukut port dickson"
+   ],
+   "t": 60,
+   "f": "Muzium Lukut dibuka pada 1999."
+  },
+  {
+   "n": "Muzium Kastam",
+   "a": [
+    "custom museum",
+    "muzium kastam port dickson",
+    "muzium kastam diraja malaysia",
+    "royal malaysian customs museum",
+    "muzium kastam melaka",
+    "muzium kastam malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Adat",
+   "a": [
+    "muzium adat negeri sembilan",
+    "muzium adat perpatih"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Teratak Za'ba",
+   "a": [
+    "rumah zaba",
+    "muzium zaba",
+    "za'ba memorial",
+    "zaaba"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Pemerintahan Demokrasi",
+   "a": [
+    "democratic government museum",
+    "muzium demokrasi",
+    "muzium kerajaan demokrasi",
+    "muzium pemerintahan demokrasi melaka"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Belia Malaysia",
+   "a": [
+    "malaysia youth museum",
+    "muzium belia",
+    "youth museum",
+    "muzium belia melaka"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Sastera",
+   "a": [
+    "melaka literature museum",
+    "muzium sastera melaka",
+    "literature museum",
+    "muzium persuratan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kecantikan",
+   "a": [
+    "beauty museum",
+    "muzium kecantikan melaka"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Tuan Yang Terutama",
+   "a": [
+    "governor's museum",
+    "governors museum",
+    "muzium tyt",
+    "muzium gabenor",
+    "muzium tuan yang terutama melaka"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Layang-layang",
+   "a": [
+    "kite museum",
+    "muzium layang-layang melaka"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Cheng Ho",
+   "a": [
+    "galeri laksamana cheng ho",
+    "cheng ho cultural museum",
+    "laksamana cheng ho",
+    "muzium laksamana cheng ho"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kapal Selam",
+   "a": [
+    "submarine museum",
+    "muzium kapal selam scorpene",
+    "muzium kapal selam melaka"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Seni Bina Malaysia",
+   "a": [
+    "malaysia architecture museum",
+    "muzium senibina malaysia",
+    "architecture museum",
+    "muzium arkitektur",
+    "muzium senibina"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Penjara Malaysia",
+   "a": [
+    "malaysia prison museum",
+    "muzium penjara",
+    "prison museum",
+    "muzium penjara melaka"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Setem Melaka",
+   "a": [
+    "melaka stamp museum",
+    "muzium setem",
+    "stamp museum"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Al-Quran Melaka",
+   "a": [
+    "melaka al-quran museum",
+    "muzium alquran",
+    "muzium al quran",
+    "quran museum",
+    "muzium al-quran"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Chitty",
+   "a": [
+    "muzium chitty melaka",
+    "chitty melaka museum"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium UMNO Melaka",
+   "a": [
+    "melaka umno museum",
+    "muzium umno",
+    "umno museum"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Barang Kemas Cina Selat",
+   "a": [
+    "straits chinese jewellery museum",
+    "muzium barang kemas",
+    "straits chinese jewelry museum",
+    "muzium barang kemas melaka"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Mainan",
+   "a": [
+    "toy museum",
+    "muzium mainan melaka",
+    "muzium permainan melaka"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Bugis Johor",
+   "a": [
+    "bugis museum",
+    "muzium bugis",
+    "muzium bugis kota tinggi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kota Tinggi",
+   "a": [
+    "muzium kota tinggi johor",
+    "muzium daerah kota tinggi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Nelayan Tanjung Balau",
+   "a": [
+    "tanjung balau fishermen museum",
+    "muzium nelayan",
+    "tanjung balau",
+    "muzium tanjung balau",
+    "fishermen museum"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Nanas",
+   "a": [
+    "pineapple museum",
+    "muzium nanas johor",
+    "muzium nanas pontian"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Galeri Kecemasan Bukit Kepong",
+   "a": [
+    "bukit kepong emergency gallery",
+    "bukit kepong",
+    "muzium bukit kepong",
+    "galeri bukit kepong",
+    "tugu bukit kepong",
+    "galeri darurat bukit kepong",
+    "muzium bukit kepong muar"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Wilayah Limbang",
+   "a": [
+    "limbang museum",
+    "muzium limbang",
+    "limbang regional museum",
+    "muzium limbang sarawak"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Wilayah Baram",
+   "a": [
+    "baram regional museum",
+    "muzium baram",
+    "baram museum",
+    "muzium wilayah baram miri",
+    "muzium baram miri"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Galeri Brooke",
+   "a": [
+    "galeri brooke kuching",
+    "brooke gallery kuching",
+    "fort margherita",
+    "muzium fort margherita",
+    "galeri brooke fort margherita"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Memorial Hospital Lau King Howe",
+   "a": [
+    "lau king howe hospital memorial museum",
+    "muzium hospital lau king howe",
+    "lau king howe",
+    "muzium lau king howe",
+    "muzium memorial lau king howe",
+    "lau king howe museum",
+    "muzium sibu lau king howe",
+    "lau king howe hospital"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pusat Warisan Sibu",
+   "a": [
+    "sibu heritage centre",
+    "muzium sibu",
+    "sibu heritage museum",
+    "sibu heritage center",
+    "muzium warisan sibu"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Galeri Diraja Arau",
+   "a": [
+    "arau royal gallery",
+    "galeri diraja arau perlis",
+    "galeri diraja perlis",
+    "muzium diraja perlis",
+    "galeri arau"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Maritim Labuan",
+   "a": [
+    "labuan maritime museum",
+    "muzium marin labuan",
+    "muzium marin",
+    "muzium laut labuan",
+    "muzium marin labuan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Pusat Sains Negara",
+   "a": [
+    "national science centre",
+    "muzium sains negara",
+    "muzium sains"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Bioperubatan",
+   "a": [
+    "biomedical museum",
+    "muzium biomedikal",
+    "muzium bioperubatan kl"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kraftangan Orang Asli",
+   "a": [
+    "orang asli craft museum",
+    "muzium kraf orang asli"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Maritim MISC",
+   "a": [
+    "misc maritime museum",
+    "muzium misc",
+    "misc"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Petronas",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Sabak Bernam",
+   "a": [
+    "sabak bernam district museum",
+    "muzium daerah sabak bernam"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Petaling Jaya",
+   "a": [
+    "muzium pj",
+    "muzium sejarah petaling jaya"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Cina Malaysia",
+   "a": [
+    "malaysian chinese museum",
+    "muzium cina",
+    "muzium mca",
+    "muzium cina malaysia kl"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Han Chin Pet Soo",
+   "a": [
+    "muzium perlombongan timah hakka",
+    "hakka tin mining museum",
+    "han chin pet soo hakka tin mining museum",
+    "muzium timah hakka"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Penempatan Sitiawan",
+   "a": [
+    "sitiawan settlement museum",
+    "muzium sitiawan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Perhutanan Negeri Kedah",
+   "a": [
+    "kedah state forestry museum",
+    "muzium perhutanan kedah",
+    "muzium perhutanan",
+    "forestry museum"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Galeri Seni Kedah",
+   "a": [
+    "kedah art gallery"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Tsunami",
+   "a": [
+    "galeri tsunami kedah"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Warisan Lipis",
+   "a": [
+    "muzium lipis",
+    "lipis museum"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Orang Asli Melaka",
+   "a": [
+    "aborigines museum"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Pertanian Melaka",
+   "a": [
+    "agricultural museum",
+    "muzium pertanian"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Pendidikan Melaka",
+   "a": [
+    "education museum",
+    "muzium pendidikan",
+    "melaka education museum"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Hutan Melaka",
+   "a": [
+    "melaka forestry museum",
+    "muzium perhutanan melaka",
+    "muzium hutan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Galeri Lebah Melaka",
+   "a": [
+    "malacca bee gallery",
+    "muzium lebah",
+    "bee gallery",
+    "galeri lebah"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Dunia Melayu dan Islam",
+   "a": [
+    "malay and islamic world museum",
+    "muzium dunia melayu islam",
+    "muzium dmdi",
+    "muzium dunia melayu islam melaka"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Tokoh Johor",
+   "a": [
+    "johor figure museum",
+    "muzium tokoh",
+    "figure museum"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Mersing",
+   "a": [
+    "muzium daerah mersing"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Komuniti Pogunon",
+   "a": [
+    "pogunon community museum",
+    "muzium pogunon",
+    "pogunon",
+    "muzium komuniti pogunon penampang",
+    "muzium komuniti penampang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Warisan Keningau",
+   "a": [
+    "keningau heritage museum",
+    "muzium keningau"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Tun Sakaran",
+   "a": [
+    "muzium tun sakaran semporna",
+    "muzium semporna"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Agop Batu Tulug",
+   "a": [
+    "batu tulug",
+    "muzium batu tulug",
+    "gua batu tulug",
+    "muzium agop batu tulug kinabatangan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kapit",
+   "a": [
+    "muzium kapit sarawak",
+    "kapit regional museum",
+    "muzium daerah kapit"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Warisan Sri Aman",
+   "a": [
+    "sri aman heritage museum",
+    "muzium sri aman",
+    "sri aman museum"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Negeri Perlis",
+   "a": [
+    "perlis state museum",
+    "muzium perlis",
+    "muzium negeri perlis kangar"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Peringatan Kuala Lumpur",
+   "a": [
+    "kuala lumpur memorial",
+    "memorial kuala lumpur",
+    "muzium memorial kuala lumpur",
+    "tugu peringatan kuala lumpur"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muzium Pucuk Rebung",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kraftangan Antarabangsa",
+   "a": [
+    "international craft museum"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Sze Si Ya",
+   "a": [
+    "sze si ya temple museum",
+    "pioneers of kuala lumpur museum",
+    "muzium perintis kuala lumpur",
+    "kuil sze ya"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Coklat",
+   "a": [
+    "chocolate museum",
+    "muzium coklat selangor"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Jugra",
+   "a": [
+    "jugra insitu museum",
+    "muzium insitu jugra",
+    "muzium jugra insitu",
+    "muzium kuala langat"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Permainan Tradisional",
+   "a": [
+    "museum of traditional games",
+    "muzium permainan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Perlombongan Timah Palong",
+   "a": [
+    "palong tin museum",
+    "muzium timah palong",
+    "muzium palong",
+    "muzium bijih timah palong"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Warisan India Pulau Pinang",
+   "a": [
+    "penang indian heritage museum",
+    "muzium warisan india"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kolonial Pulau Pinang",
+   "a": [
+    "penang colonial museum",
+    "muzium kolonial",
+    "colonial museum penang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Straits dan Oriental",
+   "a": [
+    "straits and oriental museum",
+    "straits oriental museum",
+    "straits & oriental museum"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Feri Pulau Pinang",
+   "a": [
+    "penang ferry museum",
+    "muzium feri",
+    "ferry museum"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Galeri Arkeologi Guar Kepah",
+   "a": [
+    "guar kepah archaeological gallery",
+    "guar kepah",
+    "galeri guar kepah"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Pengurusan UUM",
+   "a": [
+    "muzium uum",
+    "uum museum",
+    "muzium pengurusan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Orang Asli Jeli",
+   "a": [
+    "muzium orang asli kelantan",
+    "muzium jeli"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Dungun",
+   "a": [
+    "muzium daerah dungun"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kemaman",
+   "a": [
+    "muzium daerah kemaman"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Pusat Sains dan Kreativiti Terengganu",
+   "a": [
+    "terengganu science centre",
+    "pusat sains terengganu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Seni Kontemporari Pekan",
+   "a": [
+    "muzium seni kontemporari",
+    "contemporary art museum pekan",
+    "muzium seni kontemporari pahang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Mat Sator",
+   "a": [
+    "muzium mat sator sandakan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Batu Tengkorak",
+   "a": [
+    "muzium batu tengkorak tawau"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muzium Perkhidmatan Awam",
+   "a": [
+    "peringatan perkhidmatan awam",
+    "muzium jpa",
+    "muzium perkhidmatan awam malaysia",
+    "peringatan perkhidmatan awam putrajaya"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "id": "skuasy",
+ "q": "Namakan seorang pemain skuasy yang pernah mewakili Malaysia",
+ "strip": [],
+ "answers": [
+  {
+   "n": "Nicol David",
+   "a": [
+    "Nicole David",
+    "Nicol"
+   ],
+   "t": 10,
+   "f": "Lapan kali juara Dunia Terbuka skuasy dan pernah jadi pemain nombor satu dunia selama sembilan tahun."
+  },
+  {
+   "n": "Low Wee Wern",
+   "a": [
+    "Wee Wern"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Ong Beng Hee",
+   "a": [
+    "Beng Hee"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Mohd Azlan Iskandar",
+   "a": [
+    "Azlan Iskandar",
+    "Azlan"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Sivasangari Subramaniam",
+   "a": [
+    "Siva",
+    "Sivasangari",
+    "Sivasangari Subramanian"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Ng Eain Yow",
+   "a": [
+    "Eain Yow",
+    "Ng Ain Yow"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Delia Arnold",
+   "a": [
+    "Delia"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Rachel Arnold",
+   "a": [
+    "Rachel"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Mohd Nafiizwan Adnan",
+   "a": [
+    "Nafiizwan Adnan",
+    "Nafiizwan",
+    "Nafizwan Adnan"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Aira Azman",
+   "a": [
+    "Aira"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Aifa Azman",
+   "a": [
+    "Aifa"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Mohd Syafiq Kamal",
+   "a": [
+    "Syafiq Kamal",
+    "Syafiq"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sanjay Jeeva",
+   "a": [
+    "Sanjay"
+   ],
+   "t": 60,
+   "f": "Menang emas individu lelaki di Sukan SEA 2025."
+  },
+  {
+   "n": "Ameeshenraj Chandaran",
+   "a": [
+    "Ameeshenraj",
+    "Ameesh"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ivan Yuen",
+   "a": [
+    "Ivan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Low Wee Nee",
+   "a": [
+    "Wee Nee"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tricia Chuah",
+   "a": [
+    "Tricia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Noor Ainaa Amani Ampandi",
+   "a": [
+    "Ainaa Amani",
+    "Ainaa Amani Ampandi",
+    "Ainaa"
+   ],
+   "t": 60,
+   "f": "Menang emas individu wanita di Sukan SEA 2025."
+  },
+  {
+   "n": "Addeen Idrakie",
+   "a": [
+    "Addeen",
+    "Addeen Idrakie Mohd Zulkifli"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ooi Kah Yan",
+   "a": [
+    "Kah Yan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Andrea Lee",
+   "a": [
+    "Andrea Lee Jia Qi",
+    "Andrea Lee Jia Qi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Lai Wen Li",
+   "a": [
+    "Wen Li Lai",
+    "Wen Li"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Chan Yiwen",
+   "a": [
+    "Yiwen Chan",
+    "Chan Yi Wen"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Nazihah Hanis",
+   "a": [
+    "Nazihah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muhd Asyraf Azan",
+   "a": [
+    "Asyraf Azan",
+    "Asyraf"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ong Sai Hung",
+   "a": [
+    "Sai Hung"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Darren Rahul Pragasam",
+   "a": [
+    "Darren Pragasam",
+    "Darren Rahul"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Aika Azman",
+   "a": [
+    "Aika"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sharon Wee",
+   "a": [
+    "Sharon Wee Wern"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Zoe Foo",
+   "a": [
+    "Zoe Foo Yuk Han",
+    "Foo Yuk Han"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Vanessa Raj",
+   "a": [
+    "Vanessa"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Duncan Lee",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Low Wa Sern",
+   "a": [
+    "Wa Sern"
+   ],
+   "t": 60,
+   "f": "Menang emas jumbo doubles lelaki di Sukan SEA 2025 bersama Harith Danial Jefri."
+  },
+  {
+   "n": "Harith Danial Jefri",
+   "a": [
+    "Harith Danial",
+    "Harith"
+   ],
+   "t": 60,
+   "f": "Menang dua emas jumbo doubles di Sukan SEA 2025."
+  },
+  {
+   "n": "Sanjay Singh Chal",
+   "a": [
+    "Sanjay Singh"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Valentino Bong",
+   "a": [
+    "Valentino"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tan Yan Xin",
+   "a": [
+    "Yan Xin"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Teh Min Jie",
+   "a": [
+    "Min Jie"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yee Xin Ying",
+   "a": [
+    "Xin Ying"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Siti Munirah Jusoh",
+   "a": [
+    "Munirah Jusoh",
+    "Siti Munirah"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Zulhijjah Azan",
+   "a": [
+    "Zulhijjah Binti Azan",
+    "Zulhijjah"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "K. Sehveetrraa",
+   "a": [
+    "Sehveetrraa",
+    "Sehveettrraa Kumar",
+    "Sehveetrraa Kumar"
+   ],
+   "t": 85,
+   "f": "Menang emas jumbo doubles campuran di Sukan SEA 2025 bersama Harith Danial Jefri."
+  },
+  {
+   "n": "Elvinn Keo",
+   "a": [
+    "Elvin Keo"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kamran Khan",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Hafiz Zhafri",
+   "a": [
+    "Zhafri"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Mohd Farez Izwan Mukhtar",
+   "a": [
+    "Farez Izwan",
+    "Farez"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lim Yoke Wah",
+   "a": [
+    "Yoke Wah"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lynn Leong",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sandra Wu",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yasshmita Jadishkumar",
+   "a": [
+    "Yasshmita"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Darren Chan",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Muhammad Hannan",
+   "a": [
+    "Hannan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bryan Lim Tze Kang",
+   "a": [
+    "Bryan Lim"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ryan Neville Pasqual",
+   "a": [
+    "Ryan Pasqual",
+    "Ryan Neville"
+   ],
+   "t": 85,
+   "f": ""
+  }
+ ]
+}

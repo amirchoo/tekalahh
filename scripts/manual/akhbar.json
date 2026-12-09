@@ -1,0 +1,1148 @@
+{
+ "id": "akhbar",
+ "q": "Namakan satu akhbar atau majalah Malaysia, termasuk yang sudah ditutup",
+ "strip": [],
+ "answers": [
+  {
+   "n": "Utusan Malaysia",
+   "a": [
+    "utusan",
+    "utusan melayu malaysia"
+   ],
+   "t": 10,
+   "f": "Utusan Malaysia diterbitkan Kumpulan Utusan."
+  },
+  {
+   "n": "Berita Harian",
+   "a": [
+    "bh"
+   ],
+   "t": 10,
+   "f": "Berita Harian diasaskan pada 1957."
+  },
+  {
+   "n": "Harian Metro",
+   "a": [
+    "metro",
+    "hm"
+   ],
+   "t": 10,
+   "f": "Harian Metro bermula pada 1991."
+  },
+  {
+   "n": "Kosmo!",
+   "a": [
+    "kosmo",
+    "kosmo ahad"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "The Star",
+   "a": [
+    "star",
+    "the star malaysia"
+   ],
+   "t": 10,
+   "f": "The Star diasaskan pada 1971."
+  },
+  {
+   "n": "New Straits Times",
+   "a": [
+    "nst",
+    "straits times",
+    "new straits time"
+   ],
+   "t": 10,
+   "f": "NST bermula pada 1845 sebagai The Straits Times and Singapore Journal of Commerce."
+  },
+  {
+   "n": "Sinar Harian",
+   "a": [
+    "sinar"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Sin Chew Daily",
+   "a": [
+    "sin chew",
+    "sin chew jit poh",
+    "sinchew"
+   ],
+   "t": 10,
+   "f": "Sin Chew Daily dahulu dinamakan Sin Chew Jit Poh, bermula 1929."
+  },
+  {
+   "n": "Mastika",
+   "a": [],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Ujang",
+   "a": [],
+   "t": 10,
+   "f": "Ujang ditamatkan selepas kira-kira 22 tahun, dengan kos seperti GST dan harga kertas disebut sebagai faktor (2015)."
+  },
+  {
+   "n": "Gila-Gila",
+   "a": [
+    "gilagila"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Malay Mail",
+   "a": [
+    "malay mail online",
+    "mm"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "The Sun",
+   "a": [
+    "sun",
+    "the sun daily",
+    "thesun"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "China Press",
+   "a": [
+    "china press daily"
+   ],
+   "t": 10,
+   "f": "China Press bermula pada 1946."
+  },
+  {
+   "n": "Mingguan Malaysia",
+   "a": [
+    "mingguan"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Nanyang Siang Pau",
+   "a": [
+    "nanyang",
+    "nanyang press"
+   ],
+   "t": 30,
+   "f": "Nanyang Siang Pau bermula pada 1923."
+  },
+  {
+   "n": "Tamil Nesan",
+   "a": [
+    "nesan"
+   ],
+   "t": 30,
+   "f": "Tamil Nesan terhenti terbit pada 1 Februari 2019."
+  },
+  {
+   "n": "Makkal Osai",
+   "a": [
+    "osai",
+    "makkal osai tamil"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Dewan Masyarakat",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Wanita",
+   "a": [
+    "majalah wanita"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Gempak",
+   "a": [
+    "gempak starz"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Daily Express",
+   "a": [
+    "express"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "The Borneo Post",
+   "a": [
+    "borneo post"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Utusan Melayu",
+   "a": [
+    "utusan melayu mingguan"
+   ],
+   "t": 30,
+   "f": "Utusan Melayu berhenti terbit pada 10 Oktober 2019."
+  },
+  {
+   "n": "Harakah",
+   "a": [
+    "harakahdaily"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Dewan Pelajar",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "URTV",
+   "a": [
+    "ur tv"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Mingguan Wanita",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Keluarga",
+   "a": [
+    "majalah keluarga"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Nona",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Remaja",
+   "a": [
+    "majalah remaja"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Al-Islam",
+   "a": [
+    "al islam"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Hai",
+   "a": [
+    "majalah hai"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kwong Wah Yit Poh",
+   "a": [
+    "kwong wah",
+    "guang hua"
+   ],
+   "t": 30,
+   "f": "Kwong Wah Yit Poh bermula pada 1910."
+  },
+  {
+   "n": "Guang Ming Daily",
+   "a": [
+    "guang ming",
+    "sin pin jit poh",
+    "sin pin"
+   ],
+   "t": 30,
+   "f": "Guang Ming Daily dahulu dinamakan Sin Pin Jit Poh, bermula 1939."
+  },
+  {
+   "n": "Oriental Daily News",
+   "a": [
+    "oriental daily",
+    "oriental"
+   ],
+   "t": 30,
+   "f": "Oriental Daily News bermula pada 2002."
+  },
+  {
+   "n": "Malaysia Nanban",
+   "a": [
+    "nanban"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Berita Minggu",
+   "a": [
+    "bm"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Metro Ahad",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "The Edge",
+   "a": [
+    "edge",
+    "the edge weekly",
+    "edge weekly"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Business Times",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Dewan Siswa",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Media Hiburan",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "See Hua Daily News",
+   "a": [
+    "see hua",
+    "seehua"
+   ],
+   "t": 30,
+   "f": "See Hua Daily News bermula pada 1952."
+  },
+  {
+   "n": "Utusan Borneo",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Apo?",
+   "a": [
+    "apo"
+   ],
+   "t": 30,
+   "f": "Apo? ditamatkan bersama Ujang selepas kira-kira 22 tahun (2015)."
+  },
+  {
+   "n": "Dewan Sastera",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Jelita",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Cleo",
+   "a": [
+    "cleo malaysia"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Cosmopolitan",
+   "a": [
+    "cosmopolitan malaysia",
+    "cosmo"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Utusan Sarawak",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "New Sabah Times",
+   "a": [
+    "sabah times"
+   ],
+   "t": 30,
+   "f": "New Sabah Times berhenti terbit pada 31 Disember 2020."
+  },
+  {
+   "n": "Sarawak Tribune",
+   "a": [
+    "new sarawak tribune",
+    "tribune"
+   ],
+   "t": 30,
+   "f": "Sarawak Tribune digantung pada 2006 dan kembali sebagai New Sarawak Tribune pada 2010."
+  },
+  {
+   "n": "Harian Ekspres",
+   "a": [
+    "ekspres"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Mangga",
+   "a": [
+    "majalah mangga"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Glam",
+   "a": [
+    "glam lelaki",
+    "glam deko"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Anjung Seri",
+   "a": [
+    "anjung"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "female",
+   "a": [
+    "female magazine"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Saji",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Elle",
+   "a": [
+    "elle malaysia"
+   ],
+   "t": 30,
+   "f": "Elle Malaysia terbit pertama kali pada Mac 2014."
+  },
+  {
+   "n": "FHM",
+   "a": [
+    "fhm malaysia"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Men's Health",
+   "a": [
+    "mens health",
+    "men's health malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Women's Health",
+   "a": [
+    "womens health",
+    "women's health malaysia"
+   ],
+   "t": 60,
+   "f": "Women's Health Malaysia mula terbit pada April 2015."
+  },
+  {
+   "n": "Warta Negara",
+   "a": [],
+   "t": 60,
+   "f": "Warta Negara berhenti terbit pada 1969."
+  },
+  {
+   "n": "Watan",
+   "a": [
+    "watan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sunday Mail",
+   "a": [
+    "weekend mail"
+   ],
+   "t": 60,
+   "f": "Sunday Mail digantikan oleh Weekend Mail."
+  },
+  {
+   "n": "The Malaysian Reserve",
+   "a": [
+    "malaysian reserve"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pancaindera",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Aliran Monthly",
+   "a": [
+    "aliran"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Asuh",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Hijabista",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ibubapa",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Impiana",
+   "a": [
+    "laman impiana"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Massa",
+   "a": [],
+   "t": 60,
+   "f": "Majalah Massa diterbitkan 1995-2004."
+  },
+  {
+   "n": "Pa&Ma",
+   "a": [
+    "pa dan ma",
+    "pama"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Harper's Bazaar",
+   "a": [
+    "harpers bazaar",
+    "harper's bazaar malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Marie Claire",
+   "a": [
+    "marie claire malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "EH!",
+   "a": [
+    "eh"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gado Gado",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Maskulin",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Perajurit",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Santai",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Her World",
+   "a": [
+    "her world malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tatler",
+   "a": [
+    "tatler malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "The Peak",
+   "a": [
+    "peak"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Seventeen",
+   "a": [
+    "seventeen malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Shin Min Daily News",
+   "a": [
+    "shin min"
+   ],
+   "t": 60,
+   "f": "Shin Min Daily News berhenti terbit pada 1994."
+  },
+  {
+   "n": "Malaysia Gazette",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Warta Malaya",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Harmoni",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Hype",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Intisari",
+   "a": [
+    "intisari magazine"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jutawan",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "KLUE",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kuntum",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Misteri",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Mingguan Sukan",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rasa",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Suri",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tunas Cipta",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Umpan",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Utusan Konsumer",
+   "a": [
+    "konsumer"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Men's Folio",
+   "a": [
+    "mens folio"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "L'Officiel",
+   "a": [
+    "lofficiel",
+    "l'officiel malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Shape",
+   "a": [
+    "shape malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sedap",
+   "a": [
+    "sedap malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Home & Decor",
+   "a": [
+    "home and decor"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Aswaq",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Aulad",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bicara",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Dapur Impiana",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "F1RST",
+   "a": [
+    "first magazine"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Galaxie",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gusti",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Nur",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pancing",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pesona Pengantin",
+   "a": [
+    "pesona"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pesta",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rapi",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Roda-Roda",
+   "a": [
+    "roda roda"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sukses",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tempur",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ummi",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Variapop",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Variasari",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Men's Uno",
+   "a": [
+    "mens uno"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "TimeOut KL",
+   "a": [
+    "time out kl",
+    "timeout kl"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "The Rocket",
+   "a": [
+    "rocket"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Overseas Chinese Daily News",
+   "a": [
+    "overseas chinese daily"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "The Malaysian Times",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Icon",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Infiniti",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "InTrend",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kino",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Klik",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Milenia",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Solusi",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Suasana Bintang Filem",
+   "a": [
+    "bintang filem"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Teleskop",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lime",
+   "a": [
+    "lime malaysia"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Majlis",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Metropolitan Home",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Wisel!",
+   "a": [
+    "wisel"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lembaga Malaya",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Dara.com",
+   "a": [
+    "dara"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Madam Chair",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Cittá Bella",
+   "a": [
+    "citta bella"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Utopia",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Motor Trader",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Chong Shin Yit Pau",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lat Pau",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Penang Shimbun",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Perak Pioneer",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Third World Resurgence",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kreko",
+   "a": [
+    "kreko magazine"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Nanyang Tsung Hui Pao",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Prince of Wales Island Gazette",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Musotrees",
+   "a": [],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

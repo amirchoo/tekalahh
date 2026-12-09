@@ -1,0 +1,878 @@
+{
+ "id": "glc",
+ "q": "Namakan satu syarikat milik kerajaan (GLC) atau badan pelaburan kerajaan Malaysia",
+ "strip": [
+  "berhad",
+  "bhd",
+  "sdn",
+  "holdings",
+  "group",
+  "the"
+ ],
+ "answers": [
+  {
+   "n": "Petronas",
+   "a": [
+    "Petroliam Nasional",
+    "Petroliam Nasional Berhad"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Tenaga Nasional",
+   "a": [
+    "TNB",
+    "Tenaga"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Maybank",
+   "a": [
+    "Malayan Banking",
+    "Malayan Banking Berhad",
+    "Mayban"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Telekom Malaysia",
+   "a": [
+    "TM",
+    "Telekom"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Khazanah Nasional",
+   "a": [
+    "Khazanah",
+    "Khazanah Nasional Berhad"
+   ],
+   "t": 30,
+   "f": "Khazanah ialah dana kekayaan negara Malaysia, dan memegang Telekom Malaysia, TNB, Malaysia Airports dan Malaysia Airlines."
+  },
+  {
+   "n": "PNB",
+   "a": [
+    "Permodalan Nasional Berhad",
+    "Permodalan Nasional",
+    "ASNB",
+    "Amanah Saham Nasional"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "KWSP",
+   "a": [
+    "EPF",
+    "Employees Provident Fund",
+    "Kumpulan Wang Simpanan Pekerja"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "CIMB",
+   "a": [
+    "CIMB Group",
+    "Commerce International Merchant Bankers",
+    "CIMB Bank"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Malaysia Airlines",
+   "a": [
+    "MAS",
+    "MAG",
+    "Sistem Penerbangan Malaysia",
+    "Malaysian Airline System",
+    "Malaysia Airlines Berhad",
+    "Malaysia Aviation Group"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Sime Darby",
+   "a": [
+    "Sime Darby Berhad"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Axiata",
+   "a": [
+    "Axiata Group"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Malaysia Airports",
+   "a": [
+    "MAHB",
+    "Malaysia Airports Holdings",
+    "Malaysia Airports Holdings Berhad",
+    "Lapangan Terbang Malaysia"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Prasarana",
+   "a": [
+    "Prasarana Malaysia",
+    "Prasarana Malaysia Berhad",
+    "RapidKL",
+    "Rapid KL"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "KTMB",
+   "a": [
+    "Keretapi Tanah Melayu",
+    "KTM",
+    "Keretapi Tanah Melayu Berhad",
+    "KTM Berhad"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Pos Malaysia",
+   "a": [
+    "Pos Laju",
+    "Poslaju",
+    "Pos Malaysia Berhad"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Tabung Haji",
+   "a": [
+    "Lembaga Tabung Haji",
+    "LTH",
+    "TH"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Felda",
+   "a": [
+    "FELDA",
+    "Lembaga Kemajuan Tanah Persekutuan",
+    "Federal Land Development Authority"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "FGV",
+   "a": [
+    "FGV Holdings",
+    "Felda Global Ventures",
+    "FGV Holdings Berhad"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Bank Simpanan Nasional",
+   "a": [
+    "BSN"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Bank Islam",
+   "a": [
+    "Bank Islam Malaysia",
+    "BIMB",
+    "BIMB Holdings"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Petronas Dagangan",
+   "a": [
+    "PDB",
+    "Petronas Dagangan Berhad",
+    "Petronas Dagangan Bhd"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "MISC",
+   "a": [
+    "MISC Berhad",
+    "Malaysia International Shipping Corporation"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "RHB Bank",
+   "a": [
+    "RHB",
+    "RHB Capital"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "PLUS",
+   "a": [
+    "PLUS Malaysia",
+    "Projek Lebuhraya Usahasama",
+    "PLUS Expressways",
+    "Lebuhraya PLUS"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Boustead",
+   "a": [
+    "Boustead Holdings",
+    "Boustead Holdings Berhad"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "UMW",
+   "a": [
+    "UMW Holdings",
+    "UMW Holdings Berhad"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Petronas Chemicals",
+   "a": [
+    "Petronas Chemicals Group",
+    "PCG"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Petronas Gas",
+   "a": [
+    "PGB",
+    "Petronas Gas Berhad"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "UEM Group",
+   "a": [
+    "UEM",
+    "UEM Group Berhad"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pharmaniaga",
+   "a": [
+    "Pharmaniaga Berhad"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Affin",
+   "a": [
+    "Affin Bank",
+    "Affin Holdings",
+    "Affin Hwang",
+    "Affin Bank Berhad"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "LTAT",
+   "a": [
+    "Lembaga Tabung Angkatan Tentera",
+    "Armed Forces Fund Board",
+    "Tabung Angkatan Tentera"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "KWAP",
+   "a": [
+    "Kumpulan Wang Persaraan",
+    "Retirement Fund Incorporated",
+    "Retirement Fund (Incorporated)"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "MOF Inc",
+   "a": [
+    "Menteri Kewangan Diperbadankan",
+    "Minister of Finance Incorporated",
+    "MKD",
+    "MOF Incorporated",
+    "Menteri Kewangan Diperbadankan (MKD)"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "IHH Healthcare",
+   "a": [
+    "IHH",
+    "Pantai",
+    "Pantai Hospital",
+    "Gleneagles"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Felcra",
+   "a": [
+    "FELCRA",
+    "Felcra Berhad",
+    "Lembaga Penyatuan dan Pemulihan Tanah Persekutuan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Proton",
+   "a": [
+    "Proton Holdings",
+    "Perusahaan Otomobil Nasional",
+    "Proton Holdings Berhad"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "SP Setia",
+   "a": [
+    "S P Setia",
+    "SP Setia Berhad",
+    "Setia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "SD Guthrie",
+   "a": [
+    "Sime Darby Plantation",
+    "Sime Darby Plantation Berhad",
+    "SD Guthrie Berhad"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Johor Corporation",
+   "a": [
+    "JCorp",
+    "Perbadanan Johor",
+    "JCorp Berhad"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "KPJ Healthcare",
+   "a": [
+    "KPJ",
+    "KPJ Healthcare Berhad",
+    "Kumpulan Perubatan Johor"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "PKNS",
+   "a": [
+    "Perbadanan Kemajuan Negeri Selangor",
+    "Selangor State Development Corporation"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sarawak Energy",
+   "a": [
+    "SEB",
+    "Sarawak Energy Berhad"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Agrobank",
+   "a": [
+    "Bank Pertanian Malaysia",
+    "Bank Pertanian",
+    "Bank Pertanian Malaysia Berhad"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "MRCB",
+   "a": [
+    "Malaysian Resources Corporation",
+    "Malaysian Resources Corporation Berhad"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "KLCC Property Holdings",
+   "a": [
+    "KLCCP",
+    "KLCC Property",
+    "KLCC Holdings"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Digital Nasional",
+   "a": [
+    "DNB",
+    "Digital Nasional Berhad"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "MRT Corp",
+   "a": [
+    "MRT",
+    "Malaysia Rapid Transit Corporation",
+    "Malaysia Rapid Transit Corp"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Indah Water",
+   "a": [
+    "Indah Water Konsortium",
+    "IWK",
+    "Indah Water Konsortium Sdn Bhd"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "SIRIM",
+   "a": [
+    "SIRIM Berhad",
+    "SIRIM Bhd"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sepang International Circuit",
+   "a": [
+    "SIC",
+    "Litar Antarabangsa Sepang",
+    "Sepang Circuit"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Firefly",
+   "a": [
+    "Firefly Airlines",
+    "Firefly Sdn Bhd"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "1MDB",
+   "a": [
+    "1Malaysia Development Berhad",
+    "1 Malaysia Development Berhad",
+    "Satu MDB"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Celcom",
+   "a": [
+    "Celcom Axiata",
+    "Celcom Axiata Berhad"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gas Malaysia",
+   "a": [
+    "Gas Malaysia Berhad"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "UEM Sunrise",
+   "a": [
+    "UEM Sunrise Berhad"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Prolintas",
+   "a": [
+    "Projek Lintasan Kota",
+    "Projek Lintasan Kota Holdings"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Boustead Plantations",
+   "a": [
+    "Boustead Plantations Berhad"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ekuinas",
+   "a": [
+    "Ekuiti Nasional",
+    "Ekuiti Nasional Berhad"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Perodua",
+   "a": [
+    "Perusahaan Otomobil Kedua",
+    "Perusahaan Otomobil Kedua Sdn Bhd"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sime Darby Property",
+   "a": [
+    "Sime Darby Property Berhad"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "PKNP",
+   "a": [
+    "Perbadanan Kemajuan Negeri Perak",
+    "Perak State Development Corporation"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Petros",
+   "a": [
+    "Petroleum Sarawak",
+    "Petroleum Sarawak Berhad",
+    "Petroleum Sarawak Bhd"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sabah Electricity",
+   "a": [
+    "SESB",
+    "Sabah Electricity Sdn Bhd"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bank Pembangunan Malaysia",
+   "a": [
+    "BPMB",
+    "Bank Pembangunan",
+    "Development Bank of Malaysia",
+    "Bank Pembangunan Malaysia Berhad"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "SME Bank",
+   "a": [
+    "Bank Perusahaan Kecil dan Sederhana Malaysia",
+    "Bank Pembangunan Perusahaan Kecil Sederhana"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "EXIM Bank",
+   "a": [
+    "Bank Export-Import Malaysia",
+    "Export-Import Bank of Malaysia",
+    "Bank Exim"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Amanah Raya",
+   "a": [
+    "Amanah Raya Berhad",
+    "ARB"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "MBSB",
+   "a": [
+    "Malaysia Building Society",
+    "MBSB Bank",
+    "Malaysia Building Society Berhad"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Malaysian Re",
+   "a": [
+    "Malaysian Reinsurance",
+    "Malaysian Reinsurance Berhad",
+    "MNRB"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "MIDF",
+   "a": [
+    "Malaysian Industrial Development Finance",
+    "Malaysian Industrial Development Finance Berhad"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "UDA Holdings",
+   "a": [
+    "UDA",
+    "Urban Development Authority",
+    "UDA Holdings Berhad",
+    "Lembaga Kemajuan Bandar"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "TH Plantations",
+   "a": [
+    "TH Plantations Berhad",
+    "TH Plantation",
+    "TH Plantations Bhd"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "MASkargo",
+   "a": [
+    "MAS Kargo",
+    "MAS Cargo"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "AirBorneo",
+   "a": [
+    "Air Borneo"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Cagamas",
+   "a": [
+    "Cagamas Berhad",
+    "Cagamas Bhd"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Time dotCom",
+   "a": [
+    "TIME",
+    "TIME dotCom Berhad",
+    "Time Dotcom"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Etiqa",
+   "a": [
+    "Etiqa Insurance",
+    "Etiqa Takaful",
+    "Maybank Etiqa"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Syarikat Perumahan Negara",
+   "a": [
+    "SPNB",
+    "Syarikat Perumahan Negara Berhad"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "MIMOS",
+   "a": [
+    "MIMOS Berhad",
+    "Malaysian Institute of Microelectronic Systems"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kulim",
+   "a": [
+    "Kulim Malaysia",
+    "Kulim (Malaysia) Berhad"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "MyHSR",
+   "a": [
+    "MyHSR Corporation",
+    "MyHSR Corp"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Cenviro",
+   "a": [
+    "Cenviro Sdn Bhd",
+    "Kualiti Alam"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "TH Heavy Engineering",
+   "a": [
+    "THHE",
+    "TH Heavy Engineering Berhad"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Theta Edge",
+   "a": [
+    "Theta Edge Berhad"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Malaysia Debt Ventures",
+   "a": [
+    "MDV",
+    "Malaysia Debt Ventures Berhad"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Perbadanan Nasional",
+   "a": [
+    "Pernas",
+    "Pernas Berhad"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Danajamin",
+   "a": [
+    "Danajamin Nasional",
+    "Danajamin Nasional Berhad"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Astronautic Technology",
+   "a": [
+    "ATSB",
+    "Astronautic Technology (M) Sdn Bhd"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Syarikat Air Melaka",
+   "a": [
+    "SAMB",
+    "Syarikat Air Melaka Berhad"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Penang Development Corporation",
+   "a": [
+    "PDC",
+    "Perbadanan Pembangunan Pulau Pinang"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

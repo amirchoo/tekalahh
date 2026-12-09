@@ -1,0 +1,1228 @@
+{
+ "id": "biasiswa",
+ "q": "Namakan satu biasiswa atau tajaan pendidikan yang ditawarkan di Malaysia",
+ "strip": [
+  "biasiswa",
+  "scholarship",
+  "scholarships",
+  "program",
+  "programme",
+  "tajaan",
+  "penajaan",
+  "sponsorship",
+  "the"
+ ],
+ "answers": [
+  {
+   "n": "JPA",
+   "a": [
+    "jabatan perkhidmatan awam",
+    "public service department",
+    "psd",
+    "biasiswa jpa",
+    "jpa scholarship"
+   ],
+   "t": 10,
+   "f": "JPA ialah penaja biasiswa kerajaan terbesar, antaranya melalui Program Penajaan Nasional dan program khas luar negara."
+  },
+  {
+   "n": "MARA",
+   "a": [
+    "majlis amanah rakyat",
+    "biasiswa mara",
+    "mara scholarship",
+    "pinjaman mara"
+   ],
+   "t": 10,
+   "f": "MARA menawarkan biasiswa dan pinjaman pelajaran kepada pelajar bumiputera."
+  },
+  {
+   "n": "PTPTN",
+   "a": [
+    "perbadanan tabung pendidikan tinggi nasional",
+    "pinjaman ptptn",
+    "ptptn loan"
+   ],
+   "t": 10,
+   "f": "PTPTN ialah pinjaman pendidikan tinggi, bukan biasiswa, tetapi dikenali ramai sebagai tajaan."
+  },
+  {
+   "n": "Petronas Education Sponsorship Programme",
+   "a": [
+    "petronas",
+    "pesp",
+    "petronas education sponsorship",
+    "biasiswa petronas",
+    "petronas scholarship",
+    "petronas powering knowledge",
+    "powering knowledge"
+   ],
+   "t": 10,
+   "f": "Petronas Education Sponsorship Programme (PESP) menaja pelajar dari peringkat SPM hingga pascasiswazah."
+  },
+  {
+   "n": "Yayasan Khazanah",
+   "a": [
+    "khazanah",
+    "khazanah nasional",
+    "biasiswa khazanah",
+    "khazanah scholarship"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Bank Negara Kijang Scholarship",
+   "a": [
+    "kijang",
+    "biasiswa kijang",
+    "bank negara",
+    "bnm",
+    "bank negara malaysia",
+    "biasiswa bank negara",
+    "bnm scholarship",
+    "kijang scholarship"
+   ],
+   "t": 30,
+   "f": "Biasiswa Kijang Bank Negara Malaysia ada ikatan perkhidmatan dengan BNM selepas tamat pengajian."
+  },
+  {
+   "n": "Program Penajaan Nasional",
+   "a": [
+    "ppn",
+    "penajaan nasional",
+    "jpa ppn",
+    "national sponsorship programme"
+   ],
+   "t": 30,
+   "f": "PPN ialah penajaan JPA untuk pengajian di universiti terbaik mengikut ranking QS."
+  },
+  {
+   "n": "Khazanah Global Scholarship",
+   "a": [
+    "khazanah global",
+    "yayasan khazanah global",
+    "global scholarship khazanah"
+   ],
+   "t": 30,
+   "f": "Khazanah Global Scholarship untuk pengajian di luar negara."
+  },
+  {
+   "n": "Khazanah Watan Scholarship",
+   "a": [
+    "khazanah watan",
+    "watan",
+    "yayasan khazanah watan"
+   ],
+   "t": 30,
+   "f": "Khazanah Watan untuk pengajian di universiti tempatan yang diluluskan Khazanah."
+  },
+  {
+   "n": "Maybank Scholarship",
+   "a": [
+    "maybank",
+    "biasiswa maybank",
+    "maybank scholarship programme",
+    "may bank"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Shell Malaysia Scholarship",
+   "a": [
+    "shell",
+    "biasiswa shell",
+    "shell malaysia"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Sime Darby",
+   "a": [
+    "sime darby",
+    "ysd",
+    "yayasan sime darby scholarship",
+    "biasiswa sime darby",
+    "ysd undergraduate excellence scholarship"
+   ],
+   "t": 30,
+   "f": "Penerima YSD Undergraduate Excellence Scholarship berkhidmat dengan Kumpulan Sime Darby selepas tamat pengajian."
+  },
+  {
+   "n": "Yayasan Tenaga Nasional",
+   "a": [
+    "ytn",
+    "yayasan tnb",
+    "tnb",
+    "tenaga nasional",
+    "tnb prime",
+    "biasiswa tnb",
+    "tnb prime scholarship",
+    "yayasan tenaga nasional"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "CIMB ASEAN Scholarship",
+   "a": [
+    "cimb",
+    "cimb asean",
+    "biasiswa cimb",
+    "cimb group",
+    "cimb foundation"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Sarawak",
+   "a": [
+    "yayasan sarawak loan",
+    "pinjaman yayasan sarawak",
+    "sarawak foundation"
+   ],
+   "t": 30,
+   "f": "Yayasan Sarawak menawarkan pinjaman dan biasiswa untuk anak Sarawak."
+  },
+  {
+   "n": "Yayasan Sabah",
+   "a": [
+    "kumpulan yayasan sabah",
+    "sabah foundation",
+    "biasiswa yayasan sabah",
+    "ys sabah"
+   ],
+   "t": 30,
+   "f": "Yayasan Sabah ialah antara skim biasiswa dan pinjaman tertua di Malaysia Timur."
+  },
+  {
+   "n": "Yayasan Selangor",
+   "a": [
+    "pinjaman yayasan selangor",
+    "yayasan selangor loan",
+    "selangor foundation"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Pelajaran Johor",
+   "a": [
+    "ypj",
+    "yayasan johor",
+    "pelajaran johor",
+    "johor education foundation"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Terengganu",
+   "a": [
+    "yayasan terengganu",
+    "biasiswa yayasan terengganu",
+    "terengganu foundation",
+    "pinjaman pelajaran yayasan terengganu"
+   ],
+   "t": 30,
+   "f": "Yayasan Terengganu menawarkan biasiswa dan pinjaman pelajaran kepada rakyat Terengganu."
+  },
+  {
+   "n": "Biasiswa Kementerian Pendidikan Malaysia",
+   "a": [
+    "kpm",
+    "biasiswa kpm",
+    "kementerian pendidikan",
+    "moe scholarship",
+    "kementerian pendidikan malaysia"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Chevening",
+   "a": [
+    "chevening scholarship",
+    "chevening award"
+   ],
+   "t": 30,
+   "f": "Chevening ditaja kerajaan UK, setahun ijazah sarjana di UK."
+  },
+  {
+   "n": "Fulbright",
+   "a": [
+    "fulbright scholarship",
+    "fulbright program"
+   ],
+   "t": 30,
+   "f": "Fulbright ialah program pertukaran dibiayai kerajaan Amerika Syarikat."
+  },
+  {
+   "n": "Commonwealth Scholarship",
+   "a": [
+    "commonwealth",
+    "csfp",
+    "commonwealth scholarship and fellowship plan",
+    "malaysian commonwealth scholarship"
+   ],
+   "t": 30,
+   "f": "Commonwealth Scholarship untuk sarjana dan PhD."
+  },
+  {
+   "n": "Monbukagakusho",
+   "a": [
+    "mext",
+    "mext scholarship",
+    "monbusho",
+    "japanese government scholarship",
+    "biasiswa kerajaan jepun",
+    "monbukagakusho scholarship",
+    "jepun mext"
+   ],
+   "t": 30,
+   "f": "Kedutaan Jepun di Malaysia menawarkan biasiswa ini kepada rakyat Malaysia setiap tahun."
+  },
+  {
+   "n": "Global Korea Scholarship",
+   "a": [
+    "gks",
+    "kgsp",
+    "korean government scholarship",
+    "biasiswa kerajaan korea",
+    "korea government scholarship"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Australia Awards",
+   "a": [
+    "australia awards scholarship",
+    "australia awards malaysia",
+    "australia awards malaysia semester program",
+    "aas",
+    "australian leadership awards"
+   ],
+   "t": 30,
+   "f": "Australia Awards - Malaysia Semester Program dilancarkan pada Ogos 2026."
+  },
+  {
+   "n": "Yayasan Telekom Malaysia",
+   "a": [
+    "ytm",
+    "yayasan tm",
+    "telekom",
+    "telekom malaysia",
+    "tm",
+    "ytm future leader",
+    "yayasan tm future leaders"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Axiata Foundation",
+   "a": [
+    "axiata",
+    "yayasan axiata",
+    "axiata foundation all-star bestari",
+    "axiata all star bestari",
+    "axiata young talent"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yayasan UEM",
+   "a": [
+    "uem",
+    "uem group",
+    "yayasan uem global",
+    "biasiswa uem",
+    "yayasan uem wira",
+    "uem global scholarship"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Peneraju",
+   "a": [
+    "peneraju",
+    "yayasan peneraju ppam",
+    "ppam",
+    "peneraju tunas"
+   ],
+   "t": 60,
+   "f": "Yayasan Peneraju mempunyai program seperti PPAM."
+  },
+  {
+   "n": "Biasiswa Yang di-Pertuan Agong",
+   "a": [
+    "bydpa",
+    "yang di-pertuan agong",
+    "yang dipertuan agong",
+    "biasiswa agong",
+    "ydpa"
+   ],
+   "t": 60,
+   "f": "BYDPA disenaraikan antara biasiswa pascasiswazah untuk warganegara Malaysia."
+  },
+  {
+   "n": "MyBrainSc",
+   "a": [
+    "mybrain",
+    "mybrain sc",
+    "mybrain15",
+    "mybrainsc scholarship",
+    "mybrain 15"
+   ],
+   "t": 60,
+   "f": "MyBrainSc ditawarkan oleh Kementerian Pengajian Tinggi untuk pelajar cemerlang."
+  },
+  {
+   "n": "JPA Program Khas Jepun Korea Perancis Jerman",
+   "a": [
+    "jkpj",
+    "program khas jepun",
+    "program khas jepun korea perancis jerman",
+    "jepun korea perancis jerman"
+   ],
+   "t": 60,
+   "f": "JKPJ ialah program JPA untuk lepasan SPM belajar di Jepun, Korea, Perancis dan Jerman."
+  },
+  {
+   "n": "Program Khas JPA-MARA",
+   "a": [
+    "pkjm",
+    "jpa mara",
+    "program khas jpa mara",
+    "program khas jpa-mara"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "MARA Young Talent Programme",
+   "a": [
+    "ytp",
+    "mara ytp",
+    "mara young talent",
+    "young talent development programme",
+    "mara young talent development programme"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pinjaman Pelajaran MARA",
+   "a": [
+    "mara loan",
+    "pinjaman pelajaran mara",
+    "mara education loan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "PNB Overseas Scholarship",
+   "a": [
+    "pnb",
+    "permodalan nasional",
+    "permodalan nasional berhad",
+    "pnb overseas scholarship award",
+    "pnb overseas"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Sarawak Tun Taib",
+   "a": [
+    "bystt",
+    "tun taib",
+    "yayasan sarawak tun taib",
+    "biasiswa tun taib"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Tunku Abdul Rahman",
+   "a": [
+    "ybstar",
+    "tunku abdul rahman",
+    "yayasan biasiswa sarawak tunku abdul rahman",
+    "yayasan sarawak tunku abdul rahman",
+    "ytar"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Pahang",
+   "a": [
+    "biasiswa pendidikan yayasan pahang",
+    "yayasan pahang education loan",
+    "pahang foundation"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Negeri Sembilan",
+   "a": [
+    "yns",
+    "negeri sembilan foundation",
+    "pinjaman yayasan negeri sembilan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Kelantan Darul Naim",
+   "a": [
+    "yakin",
+    "yayasan kelantan",
+    "pinjaman pelajaran yayasan kelantan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Islam Negeri Kedah",
+   "a": [
+    "yink",
+    "yayasan kedah",
+    "yayasan islam kedah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Perak",
+   "a": [
+    "insisyp",
+    "insentif siswa yayasan perak",
+    "yayasan perak",
+    "insentif siswa"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yayasan DayaDiri",
+   "a": [
+    "dayadiri",
+    "daya diri",
+    "yayasan daya diri"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Gamuda",
+   "a": [
+    "gamuda",
+    "gamuda scholarship"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "OCBC Public Scholarship",
+   "a": [
+    "ocbc",
+    "biasiswa ocbc",
+    "ocbc bank"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sarawak Energy Scholarship",
+   "a": [
+    "sarawak energy",
+    "biasiswa sarawak energy"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Top Glove Scholarship",
+   "a": [
+    "top glove",
+    "biasiswa top glove"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "RHB Bank Scholarship",
+   "a": [
+    "rhb",
+    "biasiswa rhb",
+    "rhb bank"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Hong Leong Foundation",
+   "a": [
+    "hong leong",
+    "hong leong bank",
+    "hong leong foundation scholarship",
+    "biasiswa hong leong"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bank Rakyat",
+   "a": [
+    "biasiswa bank rakyat",
+    "al-falak",
+    "bank rakyat al falak"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Albukhary Foundation",
+   "a": [
+    "albukhary",
+    "yayasan albukhary",
+    "biasiswa albukhary"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "The Star Education Fund",
+   "a": [
+    "star education fund",
+    "the star",
+    "star",
+    "the star scholarship"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sin Chew Daily Education Fund",
+   "a": [
+    "sin chew",
+    "sin chew daily",
+    "sin chew education fund",
+    "sin chew daily scholarship"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Astro Scholarship",
+   "a": [
+    "astro",
+    "astro scholarship award",
+    "biasiswa astro"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Biasiswa Perguruan Persekutuan",
+   "a": [
+    "perguruan persekutuan",
+    "biasiswa perguruan",
+    "bpp",
+    "biasiswa perguruan persekutuan lepasan stpm"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Biasiswa Kementerian Pengajian Tinggi",
+   "a": [
+    "kpt",
+    "kementerian pengajian tinggi",
+    "mohe",
+    "mohe scholarship",
+    "biasiswa kpt"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Erasmus+",
+   "a": [
+    "erasmus",
+    "erasmus plus",
+    "erasmus mundus"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "DAAD",
+   "a": [
+    "daad scholarship",
+    "deutscher akademischer austauschdienst",
+    "german academic exchange service",
+    "daad helmut-schmidt"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "ASEAN Scholarships",
+   "a": [
+    "asean scholarship",
+    "biasiswa asean",
+    "asean undergraduate scholarship"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Hadiah Latihan Persekutuan",
+   "a": [
+    "hlp",
+    "hadiah latihan",
+    "hlp jpa",
+    "federal training award"
+   ],
+   "t": 85,
+   "f": "HLP ditawarkan JPA kepada pegawai perkhidmatan untuk pengajian lanjutan."
+  },
+  {
+   "n": "Program Khas Lepasan SPM Dalam Negara",
+   "a": [
+    "lspm",
+    "jpa lspm",
+    "program khas lepasan spm"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "MARA World's Top Universities",
+   "a": [
+    "mara wtu",
+    "wtu",
+    "world top universities",
+    "program ijazah luar negara",
+    "pilu",
+    "mara program ijazah luar negara"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "TAPEM Melaka",
+   "a": [
+    "tapem",
+    "yayasan melaka",
+    "tabung pendidikan negeri melaka",
+    "melaka state education trust fund",
+    "tabung amanah pelajaran melaka"
+   ],
+   "t": 85,
+   "f": "TAPEM menawarkan pinjaman pendidikan tinggi di Melaka."
+  },
+  {
+   "n": "Yayasan Pulau Pinang",
+   "a": [
+    "eppn",
+    "penang student loan",
+    "skim pinjaman pelajar pulau pinang",
+    "yayasan penang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sumbangan Dana Pendidikan Negeri Perlis",
+   "a": [
+    "dana pendidikan perlis",
+    "dana pendidikan negeri perlis",
+    "perlis"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Wilayah Persekutuan",
+   "a": [
+    "yayasan wp",
+    "skim bantuan awal kemasukan ke ipt",
+    "yayasan wilayah",
+    "federal territory foundation"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Baitulmal Wilayah Persekutuan",
+   "a": [
+    "baitulmal wp",
+    "baitulmal"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yayasan JCORP",
+   "a": [
+    "jcorp",
+    "bantuan pendidikan yayasan jcorp"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yayasan DiRaja Sultan Mizan",
+   "a": [
+    "sultan mizan",
+    "yayasan diraja sultan mizan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "KPMG Young Star",
+   "a": [
+    "kpmg",
+    "kpmg education trust fund"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Tan Sri Lee Shin Cheng",
+   "a": [
+    "lee shin cheng",
+    "yayasan lee shin cheng",
+    "yayasan tan sri lee shin cheng scholarship award",
+    "ioi scholarship"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kuok Foundation",
+   "a": [
+    "kuok",
+    "yayasan kuok",
+    "kuok foundation berhad scholarship"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "PIDM Scholarship",
+   "a": [
+    "pidm",
+    "perbadanan insurans deposit malaysia"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "FGV Scholarship",
+   "a": [
+    "fgv",
+    "fgv holdings",
+    "biasiswa fgv"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Wakalah PayNet-Yayasan Khazanah",
+   "a": [
+    "paynet",
+    "paynet scholarship",
+    "wakalah paynet",
+    "wakalah paynet yayasan khazanah"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Khazanah Asia Scholarship",
+   "a": [
+    "khazanah asia"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ministry of Higher Education Sports Scholarship",
+   "a": [
+    "biasiswa sukan",
+    "kpt sports scholarship",
+    "sports scholarship",
+    "biasiswa sukan kpt"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Zakat Selangor",
+   "a": [
+    "lembaga zakat selangor",
+    "dermasiswa zakat selangor",
+    "bantuan dermasiswa zakat selangor",
+    "lzs",
+    "dermasiswa zakat"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taylor's World Class Scholarship",
+   "a": [
+    "taylors",
+    "taylor's",
+    "taylors world class",
+    "taylor's university scholarship",
+    "taylors scholarship"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "GREAT Scholarships",
+   "a": [
+    "great scholarship",
+    "great scholarships uk"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Endeavour Awards",
+   "a": [
+    "endeavour",
+    "endeavour malaysia awards",
+    "endeavour scholarship",
+    "endeavour australia"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Khazanah Watan-ACCA",
+   "a": [
+    "watan acca",
+    "khazanah acca",
+    "khazanah watan acca"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Program Biasiswa Potensi Anak Perak",
+   "a": [
+    "potensi anak perak",
+    "biasiswa potensi anak perak",
+    "jpn perak"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Persatuan Melayu Pulau Pinang",
+   "a": [
+    "pemenang",
+    "biasiswa pemenang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Zakat Pulau Pinang",
+   "a": [
+    "zakat penang",
+    "zakat pulau pinang bantuan pendidikan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tabung Baitulmal Sarawak",
+   "a": [
+    "baitulmal sarawak"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "UNIMAS Special Medical Programme",
+   "a": [
+    "unimas special medical",
+    "unimas medical scholarship",
+    "unimas"
+   ],
+   "t": 100,
+   "f": "Program ini memilih 40 pelajar setahun untuk Sarjana Muda Perubatan UNIMAS."
+  },
+  {
+   "n": "Free Tertiary Education Scheme",
+   "a": [
+    "ftes",
+    "i-cats free tertiary education",
+    "icats"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sarawak Technical Training Loan",
+   "a": [
+    "pinjaman latihan teknikal yayasan sarawak"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Skim Pinjaman Latihan Kemahiran",
+   "a": [
+    "pinjaman latihan kemahiran",
+    "skim latihan kemahiran",
+    "ptptn latihan kemahiran"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "SOCSO Scholarship",
+   "a": [
+    "socso",
+    "perkeso",
+    "biasiswa perkeso"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kojadi",
+   "a": [
+    "kojadi scholarship",
+    "koperasi kojadi"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Hap Seng Canpotex",
+   "a": [
+    "hap seng",
+    "canpotex"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "The Sun-MAPCU Higher Education Scholarship Fund",
+   "a": [
+    "mapcu",
+    "sun mapcu",
+    "the sun mapcu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Yayasan Tun Hussein Onn",
+   "a": [
+    "tun hussein onn",
+    "yayasan hussein onn"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "IMU Scholarship",
+   "a": [
+    "imu",
+    "imu scholarship"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Subang Jaya Medical Centre Nursing Scholarship",
+   "a": [
+    "sjmc",
+    "sjmc nursing",
+    "sjmc nursing scholarship"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Monash High Achiever Award",
+   "a": [
+    "monash",
+    "monash scholarship",
+    "monash high achiever awards"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "MCKL Scholarship",
+   "a": [
+    "mckl",
+    "mckl merit scholarship"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "UCSI University Trust",
+   "a": [
+    "ucsi",
+    "ucsi trust",
+    "ucsi university trust sports bursary",
+    "ucsi bursary"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "HELP-MIC Scholarship",
+   "a": [
+    "help scholarship",
+    "help-mic",
+    "help mic"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Steadfast Scholarship",
+   "a": [
+    "steadfast",
+    "steadfast association scholarship"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Yamaha Music Scholarship",
+   "a": [
+    "yamaha"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "ABRSM International Scholarship",
+   "a": [
+    "abrsm"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Curtin Sarawak Scholarship",
+   "a": [
+    "curtin",
+    "curtin sarawak",
+    "curtin scholarship"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Malaysia International Scholarship",
+   "a": [],
+   "t": 100,
+   "f": "MIS untuk pelajar antarabangsa."
+  },
+  {
+   "n": "Canada-ASEAN SEED",
+   "a": [
+    "canada asean",
+    "canada-asean seed programme"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ajinomoto Master Scholarship",
+   "a": [
+    "ajinomoto"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Taiwan Scholarship",
+   "a": [
+    "taiwan scholarship program",
+    "icdf",
+    "taiwan icdf"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "KAUST Discovery Scholarship",
+   "a": [
+    "kaust"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Opportunity Initiative Award",
+   "a": [
+    "opportunity initiative"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "University of Twente Scholarship",
+   "a": [
+    "twente"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "University of Newcastle MACC Scholarship",
+   "a": [
+    "macc scholarship",
+    "newcastle macc"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Reach Oxford Scholarship",
+   "a": [
+    "reach scholarship",
+    "oxford reach",
+    "reach oxford"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Asian Scholarship Foundation",
+   "a": [
+    "asf"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

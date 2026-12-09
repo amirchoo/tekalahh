@@ -1,0 +1,964 @@
+{
+ "id": "buah",
+ "q": "Namakan satu buah-buahan tempatan atau ulam di Malaysia",
+ "strip": [
+  "buah",
+  "daun",
+  "ulam"
+ ],
+ "answers": [
+  {
+   "n": "Durian",
+   "a": [
+    "durian kampung",
+    "king of fruits"
+   ],
+   "t": 10,
+   "f": "Digelar raja buah; ada banyak klon seperti Musang King dan D24."
+  },
+  {
+   "n": "Pisang",
+   "a": [
+    "banana",
+    "pisang emas",
+    "pisang berangan",
+    "pisang raja"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Timun",
+   "a": [
+    "cucumber"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Rambutan",
+   "a": [
+    "rambutan kampung"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Jambu batu",
+   "a": [
+    "jambu",
+    "guava",
+    "jambu biji"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Nanas",
+   "a": [
+    "pineapple",
+    "nenas"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Betik",
+   "a": [
+    "papaya",
+    "paw paw",
+    "pepaya"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Tembikai",
+   "a": [
+    "watermelon",
+    "semangka",
+    "tembikai merah"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Kelapa",
+   "a": [
+    "coconut"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Naga",
+   "a": [
+    "buah naga",
+    "dragon fruit"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Pegaga",
+   "a": [
+    "centella",
+    "pennywort"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Kacang panjang",
+   "a": [
+    "long bean",
+    "yardlong bean"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Terung",
+   "a": [
+    "brinjal",
+    "eggplant"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Manggis",
+   "a": [
+    "mangosteen"
+   ],
+   "t": 10,
+   "f": "Digelar ratu buah."
+  },
+  {
+   "n": "Jambu air",
+   "a": [
+    "water apple",
+    "jambu air madu",
+    "jambu air merah"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Mempelam",
+   "a": [
+    "mangga",
+    "mango"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Petai",
+   "a": [
+    "pete",
+    "stinky bean"
+   ],
+   "t": 10,
+   "f": "Biji berbau kuat, biasa dimasak sambal petai."
+  },
+  {
+   "n": "Ulam raja",
+   "a": [
+    "cosmos"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Bendi",
+   "a": [
+    "okra",
+    "lady's finger",
+    "kacang bendi"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Cempedak",
+   "a": [
+    "chempedak"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Nangka",
+   "a": [
+    "jackfruit",
+    "langka",
+    "nangka madu"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Ciku",
+   "a": [
+    "sapodilla",
+    "chiku",
+    "sawo"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Belimbing",
+   "a": [
+    "star fruit",
+    "belimbing manis",
+    "carambola"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Kacang botor",
+   "a": [
+    "kacang botol",
+    "winged bean"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Kesum",
+   "a": [
+    "daun kesum",
+    "kesom",
+    "laksa leaf",
+    "vietnamese coriander"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Peria",
+   "a": [
+    "bitter gourd",
+    "peria katak"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Langsat",
+   "a": [
+    "lansat",
+    "lanzones"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Salak",
+   "a": [
+    "snake fruit"
+   ],
+   "t": 10,
+   "f": "Kulitnya bersisik seperti kulit ular."
+  },
+  {
+   "n": "Mata kucing",
+   "a": [
+    "buah mata kucing",
+    "longan"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Durian belanda",
+   "a": [
+    "soursop"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Melon",
+   "a": [
+    "rock melon",
+    "cantaloupe",
+    "rockmelon"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Limau nipis",
+   "a": [
+    "lime"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Limau bali",
+   "a": [
+    "pomelo",
+    "limau besar",
+    "limau gedang"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Asam jawa",
+   "a": [
+    "tamarind"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Mengkudu",
+   "a": [
+    "noni"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Jering",
+   "a": [
+    "jengkol"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Pucuk paku",
+   "a": [
+    "paku pakis",
+    "paku",
+    "pakis",
+    "midin"
+   ],
+   "t": 10,
+   "f": "Sayur pucuk pakis; midin ialah paku Sarawak."
+  },
+  {
+   "n": "Pucuk gajus",
+   "a": [
+    "pucuk jambu monyet"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Bunga kantan",
+   "a": [
+    "kantan",
+    "torch ginger",
+    "bunga siantan"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Pucuk ubi",
+   "a": [
+    "daun ubi",
+    "daun ubi kayu"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Rebung",
+   "a": [
+    "bamboo shoot"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Kacang buncis",
+   "a": [
+    "buncis",
+    "french bean"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Duku",
+   "a": [
+    "duku langsat"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kuini",
+   "a": [
+    "kuini"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kedondong",
+   "a": [
+    "kedondong"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Limau kasturi",
+   "a": [
+    "calamansi",
+    "limau kesturi",
+    "kasturi"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Markisa",
+   "a": [
+    "passion fruit",
+    "passionfruit"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Cekur",
+   "a": [
+    "kencur"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Daun kaduk",
+   "a": [
+    "kaduk",
+    "wild betel"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Terung pipit",
+   "a": [
+    "pea eggplant"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Daun kari",
+   "a": [
+    "curry leaf"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Jantung pisang",
+   "a": [
+    "banana blossom"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Jambu monyet",
+   "a": [
+    "gajus",
+    "cashew apple",
+    "buah gajus"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Dokong",
+   "a": [
+    "dukong"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Belimbing buluh",
+   "a": [
+    "belimbing asam",
+    "belimbing besi",
+    "belimbing buloh"
+   ],
+   "t": 30,
+   "f": "Rasanya sangat masam; biasa dibuat jeruk atau masak asam."
+  },
+  {
+   "n": "Limau purut",
+   "a": [
+    "kaffir lime"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kemangi",
+   "a": [
+    "selasih",
+    "basil"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Daun pudina",
+   "a": [
+    "pudina",
+    "mint"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kelor",
+   "a": [
+    "moringa",
+    "daun kelor",
+    "murungai"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Pulasan",
+   "a": [
+    "pulasan"
+   ],
+   "t": 30,
+   "f": "Seperti rambutan tetapi kulitnya bertonjol."
+  },
+  {
+   "n": "Sukun",
+   "a": [
+    "breadfruit"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Tembikai susu",
+   "a": [
+    "honeydew",
+    "tembikai kuning"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Asam gelugur",
+   "a": [
+    "asam keping"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Daun selom",
+   "a": [
+    "selom",
+    "selum"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Mulberi",
+   "a": [
+    "mulberry",
+    "buah mulberi"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Bacang",
+   "a": [
+    "bacang"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Binjai",
+   "a": [
+    "binjai"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Rambai",
+   "a": [
+    "rambai"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Jambu mawar",
+   "a": [
+    "rose apple"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Jambu bol",
+   "a": [
+    "malay apple",
+    "jambu merah"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Tenggek burung",
+   "a": [
+    "tenggek burung"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Sambung nyawa",
+   "a": [
+    "sambung nyawa"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Daun kunyit",
+   "a": [
+    "daun kunyit"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Pucuk betik",
+   "a": [
+    "pucuk betik"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Tampoi",
+   "a": [
+    "tampui"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kundang",
+   "a": [
+    "buah kundang"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Cermai",
+   "a": [
+    "chermai",
+    "ceremai"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kerdas",
+   "a": [
+    "kerdas"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Pucuk mangga",
+   "a": [
+    "pucuk mempelam"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Beluntas",
+   "a": [
+    "pluchea"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Pucuk asam jawa",
+   "a": [
+    "pucuk asam"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Ceri kampung",
+   "a": [
+    "kersen",
+    "talok",
+    "buah ceri",
+    "muntingia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kecapi",
+   "a": [
+    "sentul",
+    "santol"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tarap",
+   "a": [
+    "terap",
+    "marang"
+   ],
+   "t": 60,
+   "f": "Buah Sabah dan Sarawak, rasa seakan nangka."
+  },
+  {
+   "n": "Daun turi",
+   "a": [
+    "turi",
+    "bunga turi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Putat",
+   "a": [
+    "pucuk putat"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Terung asam",
+   "a": [
+    "terung asam sarawak",
+    "terung dayak"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Maman",
+   "a": [
+    "maman pasir"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Lai",
+   "a": [
+    "durian lai",
+    "lai sarawak"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Keledang",
+   "a": [
+    "buah keledang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ketumpang air",
+   "a": [
+    "ketumpang air"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pucuk ara",
+   "a": [
+    "ara"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Dabai",
+   "a": [
+    "buah dabai",
+    "olive sarawak"
+   ],
+   "t": 60,
+   "f": "Buah Sarawak yang dimakan selepas direndam air suam; digelar zaitun Sarawak."
+  },
+  {
+   "n": "Bambangan",
+   "a": [
+    "mangga bambangan",
+    "embang"
+   ],
+   "t": 60,
+   "f": "Mangga hutan Sabah yang selalu dijeruk."
+  },
+  {
+   "n": "Pucuk cermai",
+   "a": [
+    "pucuk cermai"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pucuk kedondong",
+   "a": [
+    "pucuk kedondong"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Senduduk",
+   "a": [
+    "senduduk"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kelubi",
+   "a": [
+    "salak kelubi",
+    "zalacca"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rukam",
+   "a": [
+    "rukam"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Asam kandis",
+   "a": [
+    "kandis"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gelang pasir",
+   "a": [
+    "gelang pasir"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Asam paya",
+   "a": [
+    "asam paya"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kemahang",
+   "a": [
+    "kemahang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bangun-bangun",
+   "a": [
+    "bangun bangun"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lemak ketam",
+   "a": [
+    "lemak ketam"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Genuak",
+   "a": [
+    "genuak"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kacang kelisa",
+   "a": [
+    "kacang kelisa"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sekentut",
+   "a": [
+    "sekentut"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Paku rawan",
+   "a": [
+    "paku rawan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Akar som",
+   "a": [
+    "akar som"
+   ],
+   "t": 85,
+   "f": ""
+  }
+ ]
+}

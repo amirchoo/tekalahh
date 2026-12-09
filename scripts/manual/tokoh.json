@@ -1,0 +1,1189 @@
+{
+ "id": "tokoh",
+ "q": "Namakan seorang tokoh atau pahlawan dalam sejarah Malaysia",
+ "strip": [
+  "tun",
+  "datuk",
+  "dato",
+  "dato'",
+  "sir",
+  "dr",
+  "haji",
+  "hj",
+  "sultan",
+  "laksamana",
+  "bendahara"
+ ],
+ "answers": [
+  {
+   "n": "Hang Tuah",
+   "a": [],
+   "t": 10,
+   "f": "Laksamana Melaka dalam Sejarah Melayu dan Hikayat Hang Tuah, terkenal dengan sumpah 'takkan Melayu hilang di dunia'."
+  },
+  {
+   "n": "Tunku Abdul Rahman",
+   "a": [
+    "Tunku",
+    "Tunku Abdul Rahman Putra",
+    "Bapa Kemerdekaan",
+    "Abdul Rahman Putra Al-Haj"
+   ],
+   "t": 10,
+   "f": "Perdana Menteri pertama Tanah Melayu dan Malaysia; mengetuai rundingan kemerdekaan dan melafazkan 'Merdeka' pada 31 Ogos 1957."
+  },
+  {
+   "n": "Mat Kilau",
+   "a": [
+    "Mat Kilow",
+    "Mat Kilau Pahang"
+   ],
+   "t": 10,
+   "f": "Pahlawan Pahang yang bangkit menentang British bersama Tok Gajah dan Dato' Bahaman."
+  },
+  {
+   "n": "Parameswara",
+   "a": [
+    "Parameswara Iskandar Shah",
+    "Paramesywara",
+    "Paramisora"
+   ],
+   "t": 10,
+   "f": "Pengasas Kesultanan Melaka."
+  },
+  {
+   "n": "Hang Jebat",
+   "a": [
+    "Jebat"
+   ],
+   "t": 10,
+   "f": "Sahabat Hang Tuah yang menderhaka kepada Sultan Melaka."
+  },
+  {
+   "n": "Tun Abdul Razak",
+   "a": [
+    "Tun Razak",
+    "Razak",
+    "Abdul Razak Hussein",
+    "Razak Hussein"
+   ],
+   "t": 10,
+   "f": "Perdana Menteri kedua Malaysia, digelar Bapa Pembangunan."
+  },
+  {
+   "n": "Dato Maharaja Lela",
+   "a": [],
+   "t": 10,
+   "f": "Pembesar Perak yang membunuh J.W.W. Birch di Pasir Salak."
+  },
+  {
+   "n": "Mat Salleh",
+   "a": [
+    "Mat Saleh",
+    "Datu Paduka Mat Salleh",
+    "Matsaleh"
+   ],
+   "t": 10,
+   "f": "Pahlawan Sabah yang menentang pentadbiran Syarikat Borneo Utara British."
+  },
+  {
+   "n": "Dato Onn Jaafar",
+   "a": [
+    "Onn",
+    "Dato Onn",
+    "Onn bin Jaafar",
+    "Dato Onn bin Jaafar"
+   ],
+   "t": 10,
+   "f": "Pengasas UMNO dan pemimpin Johor yang menentang Malayan Union."
+  },
+  {
+   "n": "Stamford Raffles",
+   "a": [
+    "Raffles",
+    "Thomas Stamford Raffles"
+   ],
+   "t": 10,
+   "f": "Pengasas Singapura moden pada 1819."
+  },
+  {
+   "n": "Tok Janggut",
+   "a": [
+    "Haji Mohd Hassan",
+    "Mohd Hassan Munas",
+    "Hassan Munas",
+    "Tok Janggut Kelantan"
+   ],
+   "t": 30,
+   "f": "Pahlawan Kelantan yang menentang cukai British dalam Pemberontakan Pasir Puteh."
+  },
+  {
+   "n": "Dato Bahaman",
+   "a": [
+    "Tok Bahaman",
+    "Orang Kaya Semantan",
+    "Dato Bahaman Pahang"
+   ],
+   "t": 30,
+   "f": "Pembesar Pahang yang menentang British bersama Mat Kilau dan Tok Gajah."
+  },
+  {
+   "n": "Tok Gajah",
+   "a": [
+    "Imam Perang Rasu",
+    "Imam Rasu",
+    "Rasu",
+    "Tok Gajah Pahang"
+   ],
+   "t": 30,
+   "f": "Pahlawan Pahang yang terkenal sebagai Imam Perang Rasu."
+  },
+  {
+   "n": "Francis Light",
+   "a": [
+    "Kapten Francis Light",
+    "Captain Francis Light",
+    "Light"
+   ],
+   "t": 30,
+   "f": "Pengasas Pulau Pinang (George Town) bagi Syarikat Hindia Timur Inggeris pada 1786."
+  },
+  {
+   "n": "J.W.W. Birch",
+   "a": [
+    "Birch",
+    "James Birch",
+    "James Wheeler Woodford Birch",
+    "JW Birch"
+   ],
+   "t": 30,
+   "f": "Residen British pertama di Perak, dibunuh di Pasir Salak pada 1875."
+  },
+  {
+   "n": "Tun Perak",
+   "a": [
+    "Tun Perak Melaka"
+   ],
+   "t": 30,
+   "f": "Bendahara Melaka yang mengukuhkan kuasa dan kegemilangan Kesultanan Melaka."
+  },
+  {
+   "n": "Tun Fatimah",
+   "a": [
+    "Tun Fatimah Melaka",
+    "Tun Fatimah binti Tun Mutahir"
+   ],
+   "t": 30,
+   "f": "Puteri Bendahara Tun Mutahir yang berkahwin dengan Sultan Mahmud Shah."
+  },
+  {
+   "n": "Rentap",
+   "a": [
+    "Libau Rentap",
+    "Libau",
+    "Rentap Sarawak"
+   ],
+   "t": 30,
+   "f": "Pahlawan Iban Sarawak yang menentang Brooke dari kubunya di Bukit Sadok."
+  },
+  {
+   "n": "James Brooke",
+   "a": [
+    "Rajah Putih",
+    "Raja Putih",
+    "White Rajah",
+    "Brooke",
+    "Rajah Brooke",
+    "Raja Brooke"
+   ],
+   "t": 30,
+   "f": "Rajah Putih pertama Sarawak."
+  },
+  {
+   "n": "Za'ba",
+   "a": [
+    "Zaaba",
+    "Pendeta Za'ba",
+    "Zainal Abidin Ahmad",
+    "Zainal Abidin bin Ahmad",
+    "Pendeta Zaba"
+   ],
+   "t": 30,
+   "f": "Pendeta Melayu yang menyusun tatabahasa dan ejaan Melayu; nama sebenar Zainal Abidin Ahmad."
+  },
+  {
+   "n": "Sultan Mahmud Shah",
+   "a": [
+    "Mahmud Syah",
+    "Sultan Mahmud Melaka",
+    "Sultan Mahmud Syah"
+   ],
+   "t": 30,
+   "f": "Sultan Melaka terakhir ketika Melaka jatuh kepada Portugis pada 1511."
+  },
+  {
+   "n": "Lt Adnan Saidi",
+   "a": [
+    "Adnan Saidi",
+    "Leftenan Adnan",
+    "Lt Adnan",
+    "Leftenan Adnan Saidi",
+    "Leftenan Adnan bin Saidi",
+    "Adnan bin Saidi"
+   ],
+   "t": 30,
+   "f": "Pahlawan Rejimen Askar Melayu dalam Pertempuran Bukit Chandu 1942."
+  },
+  {
+   "n": "Dol Said",
+   "a": [
+    "Tok Naning",
+    "Naning",
+    "Datuk Naning",
+    "Penghulu Naning",
+    "Dol Said Naning"
+   ],
+   "t": 30,
+   "f": "Penghulu Naning, Melaka, yang menentang British sehingga tercetus Perang Naning."
+  },
+  {
+   "n": "Tan Cheng Lock",
+   "a": [
+    "Cheng Lock Tan",
+    "Tan Cheng Lok"
+   ],
+   "t": 30,
+   "f": "Pengasas dan presiden pertama MCA."
+  },
+  {
+   "n": "Abdullah Munsyi",
+   "a": [
+    "Munsyi Abdullah",
+    "Munshi Abdullah",
+    "Abdullah Munshi",
+    "Abdullah bin Abdul Kadir Munsyi",
+    "Abdullah Abdul Kadir",
+    "Abdullah Munsyi Melaka"
+   ],
+   "t": 30,
+   "f": "Munsyi kelahiran Melaka, digelar Bapa Kesusasteraan Melayu Moden; pengarang Hikayat Abdullah."
+  },
+  {
+   "n": "Sultan Mansur Shah",
+   "a": [
+    "Mansur Syah",
+    "Sultan Mansur Syah"
+   ],
+   "t": 30,
+   "f": "Sultan Melaka yang berkahwin dengan Hang Li Po menurut Sejarah Melayu."
+  },
+  {
+   "n": "Cheng Ho",
+   "a": [
+    "Zheng He",
+    "Admiral Cheng Ho",
+    "Laksamana Zheng He",
+    "Cheng Hoo"
+   ],
+   "t": 30,
+   "f": "Laksamana China yang melawat Melaka dalam pelayarannya."
+  },
+  {
+   "n": "Yap Ah Loy",
+   "a": [
+    "Yap Ah Loi",
+    "Kapitan Yap Ah Loy",
+    "Kapitan Cina Yap Ah Loy",
+    "Yap Loy",
+    "Yap Ah Loy KL"
+   ],
+   "t": 30,
+   "f": "Kapitan Cina yang berjasa membangunkan Kuala Lumpur."
+  },
+  {
+   "n": "Chin Peng",
+   "a": [
+    "Ong Boon Hua",
+    "Chin Pheng"
+   ],
+   "t": 30,
+   "f": "Setiausaha Agung Parti Komunis Malaya semasa Darurat."
+  },
+  {
+   "n": "Burhanuddin al-Helmy",
+   "a": [
+    "Burhanuddin Helmy",
+    "Burhanuddin Al Helmi",
+    "Dr Burhanuddin",
+    "Burhanuddin",
+    "Burhanudin",
+    "Burhanuddin Helmi"
+   ],
+   "t": 30,
+   "f": "Presiden PAS dan tokoh nasionalis kiri Melayu."
+  },
+  {
+   "n": "Ahmad Boestamam",
+   "a": [
+    "Boestamam",
+    "Bostamam",
+    "Ahmad Bostamam",
+    "Boestaman",
+    "Abdullah Thani"
+   ],
+   "t": 30,
+   "f": "Pengasas Angkatan Pemuda Insaf dan Parti Rakyat Malaya."
+  },
+  {
+   "n": "V.T. Sambanthan",
+   "a": [
+    "Sambanthan",
+    "Tun Sambanthan"
+   ],
+   "t": 30,
+   "f": "Presiden MIC dan sebahagian daripada pasukan Perikatan yang menuntut kemerdekaan."
+  },
+  {
+   "n": "Donald Stephens",
+   "a": [
+    "Fuad Stephens",
+    "Tun Fuad Stephens",
+    "Donald Aloysius Stephens",
+    "Tun Fuad",
+    "Mohd Fuad Stephens",
+    "Donald Fuad Stephens"
+   ],
+   "t": 30,
+   "f": "Ketua Menteri pertama Sabah."
+  },
+  {
+   "n": "Hang Li Po",
+   "a": [
+    "Hang Li Poh",
+    "Puteri Hang Li Po",
+    "Hang Liu Po",
+    "Puteri Hang Li Poh"
+   ],
+   "t": 30,
+   "f": "Puteri dari China yang berkahwin dengan Sultan Mansur Shah menurut Sejarah Melayu."
+  },
+  {
+   "n": "Alfonso de Albuquerque",
+   "a": [
+    "Albuquerque",
+    "Afonso de Albuquerque",
+    "Alfonso Albuquerque",
+    "Alfonso d'Albuquerque"
+   ],
+   "t": 30,
+   "f": "Panglima Portugis yang menakluki Melaka pada 1511."
+  },
+  {
+   "n": "Abdul Rahman Limbong",
+   "a": [
+    "Tok Limbong",
+    "Abdul Rahman Limbong Terengganu"
+   ],
+   "t": 30,
+   "f": "Pemimpin Terengganu yang menentang British dalam isu cukai tanah pada 1920-an."
+  },
+  {
+   "n": "Yamashita Tomoyuki",
+   "a": [
+    "Yamashita",
+    "Jeneral Yamashita",
+    "Tomoyuki Yamashita",
+    "Harimau Malaya",
+    "Tiger of Malaya"
+   ],
+   "t": 30,
+   "f": "Jeneral Jepun yang mengetuai Kempen Tanah Melayu 1941-42; digelar Harimau Malaya."
+  },
+  {
+   "n": "Gerald Templer",
+   "a": [
+    "Templer",
+    "Jeneral Templer",
+    "Gerald Templer Darurat"
+   ],
+   "t": 30,
+   "f": "Pesuruhjaya Tinggi British semasa Darurat, terkenal dengan strategi 'hati dan minda'."
+  },
+  {
+   "n": "Tun Dr Ismail",
+   "a": [
+    "Ismail Abdul Rahman"
+   ],
+   "t": 30,
+   "f": "Timbalan Perdana Menteri dan Menteri Dalam Negeri selepas Tun Razak; rakan kemerdekaan Tunku."
+  },
+  {
+   "n": "Temenggong Jugah",
+   "a": [
+    "Jugah",
+    "Tun Jugah",
+    "Temenggung Jugah",
+    "Jugah Barieng",
+    "Jugah anak Barieng"
+   ],
+   "t": 30,
+   "f": "Pemimpin Iban Sarawak dan Menteri Hal Ehwal Sarawak yang pertama."
+  },
+  {
+   "n": "Syed Sheikh al-Hadi",
+   "a": [
+    "Syed Syeikh al-Hadi",
+    "Syed Syeikh Al Hadi",
+    "Sayid Syeikh al-Hadi",
+    "Syed Sheikh Ahmad al-Hadi",
+    "Sheikh al-Hadi",
+    "Syeikh al-Hadi",
+    "Al-Hadi"
+   ],
+   "t": 30,
+   "f": "Tokoh pembaharuan Islam dan penulis novel Melayu awal; penerbit majalah Al-Ikhwan."
+  },
+  {
+   "n": "Hang Kasturi",
+   "a": [
+    "Kasturi"
+   ],
+   "t": 30,
+   "f": "Salah seorang daripada lima sahabat Hang Tuah."
+  },
+  {
+   "n": "Tun Teja",
+   "a": [
+    "Tun Teja Ratna Benggala",
+    "Puteri Tun Teja"
+   ],
+   "t": 30,
+   "f": "Puteri dari Pahang dalam Hikayat Hang Tuah yang dibawa ke Melaka untuk Sultan Mahmud."
+  },
+  {
+   "n": "Sultan Abdullah Perak",
+   "a": [
+    "Abdullah Muhammad Shah II",
+    "Sultan Abdullah Muhammad Shah",
+    "Sultan Abdullah Muhammad Shah II",
+    "Sultan Abdullah Dibuang Seychelles"
+   ],
+   "t": 30,
+   "f": "Sultan Perak yang dibuang ke Pulau Seychelles oleh British."
+  },
+  {
+   "n": "Lee Kuan Yew",
+   "a": [
+    "Harry Lee",
+    "LKY",
+    "Lee Kuan Yew Singapura"
+   ],
+   "t": 30,
+   "f": "Perdana Menteri Singapura ketika Singapura menyertai Malaysia pada 1963 sebelum berpisah pada 1965."
+  },
+  {
+   "n": "Sultan Abu Bakar Johor",
+   "a": [
+    "Maharaja Abu Bakar",
+    "Sultan Abu Bakar",
+    "Sultan Abu Bakar Johor Bahru",
+    "Abu Bakar"
+   ],
+   "t": 30,
+   "f": "Sultan Johor yang dikenali sebagai Bapa Pemodenan Johor."
+  },
+  {
+   "n": "Frank Swettenham",
+   "a": [
+    "Swettenham",
+    "Frank Athelstane Swettenham"
+   ],
+   "t": 30,
+   "f": "Pegawai British yang menjadi Residen-Jeneral pertama Negeri-Negeri Melayu Bersekutu."
+  },
+  {
+   "n": "Henry Gurney",
+   "a": [
+    "Gurney",
+    "Henry Gurney Fraser Hill"
+   ],
+   "t": 30,
+   "f": "Pesuruhjaya Tinggi British yang dibunuh komunis pada 1951."
+  },
+  {
+   "n": "Tuanku Abdul Rahman",
+   "a": [
+    "Yang di-Pertuan Agong pertama",
+    "Agong pertama",
+    "Yamtuan Besar Negeri Sembilan Abdul Rahman",
+    "Tuanku Abdul Rahman Ibni Almarhum Tuanku Muhammad"
+   ],
+   "t": 60,
+   "f": "Yang di-Pertuan Agong pertama Malaysia, dari Negeri Sembilan."
+  },
+  {
+   "n": "Sultan Alauddin Riayat Shah",
+   "a": [
+    "Alauddin Riayat Syah",
+    "Sultan Alauddin"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sultan Muhammad Shah",
+   "a": [
+    "Muhammad Syah",
+    "Sultan Muhammad Syah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Megat Iskandar Shah",
+   "a": [
+    "Iskandar Shah",
+    "Iskandar Syah",
+    "Megat Iskandar Syah"
+   ],
+   "t": 60,
+   "f": "Putera Parameswara yang memerintah Melaka selepas baginda."
+  },
+  {
+   "n": "Hang Lekir",
+   "a": [
+    "Lekir"
+   ],
+   "t": 60,
+   "f": "Salah seorang daripada lima sahabat Hang Tuah."
+  },
+  {
+   "n": "Hang Lekiu",
+   "a": [
+    "Lekiu"
+   ],
+   "t": 60,
+   "f": "Salah seorang daripada lima sahabat Hang Tuah."
+  },
+  {
+   "n": "Tun Sri Lanang",
+   "a": [
+    "Tun Seri Lanang",
+    "Tun Sri Lanang Bendahara Johor",
+    "Seri Lanang"
+   ],
+   "t": 60,
+   "f": "Bendahara Johor yang menyusun semula Sejarah Melayu (Sulalatus Salatin)."
+  },
+  {
+   "n": "Antanom",
+   "a": [
+    "Ontoros Antanom",
+    "Ontoros Antonom",
+    "Antonom",
+    "Orang Kaya Kaya Ontoros Antanom",
+    "Datu Antanom"
+   ],
+   "t": 60,
+   "f": "Pemimpin Murut Sabah yang menentang pentadbiran British bersama Mat Salleh."
+  },
+  {
+   "n": "Dato Sagor",
+   "a": [
+    "Dato Sagor Perak"
+   ],
+   "t": 60,
+   "f": "Pembesar Perak yang terlibat dalam pembunuhan J.W.W. Birch."
+  },
+  {
+   "n": "Lim Bo Seng",
+   "a": [
+    "Lim Bo Sheng",
+    "Lin Bo Seng",
+    "Lim Boh Seng"
+   ],
+   "t": 60,
+   "f": "Pemimpin pasukan Force 136 menentang Jepun, meninggal dalam tahanan di Batu Gajah."
+  },
+  {
+   "n": "Sybil Kathigasu",
+   "a": [
+    "Sybil Medan Daly",
+    "Puan Sybil Kathigasu",
+    "Sybil Kathigasu Ipoh"
+   ],
+   "t": 60,
+   "f": "Jururawat Ipoh yang membantu penentang Jepun dan diseksa Kempeitai."
+  },
+  {
+   "n": "Ibrahim Yaakob",
+   "a": [
+    "Ibrahim Yaacob",
+    "Ibrahim Yaakub",
+    "Ibrahim Yacob"
+   ],
+   "t": 60,
+   "f": "Pengasas Kesatuan Melayu Muda (KMM)."
+  },
+  {
+   "n": "Ishak Haji Muhammad",
+   "a": [
+    "Pak Sako",
+    "Pak Sako Ishak"
+   ],
+   "t": 60,
+   "f": "Sasterawan dan pemimpin kiri Melayu, dikenali sebagai Pak Sako."
+  },
+  {
+   "n": "Tun Tan Siew Sin",
+   "a": [
+    "Siew Sin",
+    "Tan Siew Sin MCA"
+   ],
+   "t": 60,
+   "f": "Presiden MCA dan Menteri Kewangan Malaysia yang lama berkhidmat."
+  },
+  {
+   "n": "Stephen Kalong Ningkan",
+   "a": [
+    "Kalong Ningkan",
+    "Ningkan",
+    "Stephen Ningkan",
+    "Stephen Kalong Ningkan Sarawak"
+   ],
+   "t": 60,
+   "f": "Ketua Menteri pertama Sarawak."
+  },
+  {
+   "n": "Charles Brooke",
+   "a": [
+    "Rajah Charles",
+    "Rajah Charles Brooke",
+    "Charles Anthoni Johnson Brooke",
+    "Rajah Putih Kedua"
+   ],
+   "t": 60,
+   "f": "Rajah Putih kedua Sarawak, pembina Fort Margherita."
+  },
+  {
+   "n": "Harold Briggs",
+   "a": [
+    "Jeneral Briggs",
+    "Briggs",
+    "Harold Rawdon Briggs"
+   ],
+   "t": 60,
+   "f": "Pengarah Operasi yang merangka Pelan Briggs semasa Darurat."
+  },
+  {
+   "n": "Harold MacMichael",
+   "a": [
+    "MacMichael"
+   ],
+   "t": 60,
+   "f": "Wakil British yang mendapatkan perjanjian Malayan Union daripada raja-raja Melayu pada 1946."
+  },
+  {
+   "n": "Tun Mutahir",
+   "a": [
+    "Bendahara Seri Maharaja Tun Mutahir"
+   ],
+   "t": 60,
+   "f": "Bendahara Melaka yang dibunuh atas perintah Sultan Mahmud."
+  },
+  {
+   "n": "Tok Ku Paloh",
+   "a": [
+    "Tuan Ku Paloh",
+    "Tengku Sayyid Paloh",
+    "Tok Ku Paloh Terengganu",
+    "Syed Abdul Rahman Paloh",
+    "Sayyid Abdul Rahman Paloh"
+   ],
+   "t": 60,
+   "f": "Ulama dan tokoh agama Terengganu."
+  },
+  {
+   "n": "Ngah Ibrahim",
+   "a": [
+    "Orang Kaya Menteri Ngah Ibrahim",
+    "Ngah Ibrahim Matang",
+    "Menteri Larut"
+   ],
+   "t": 60,
+   "f": "Menteri Larut yang berkuasa di Matang, Perak."
+  },
+  {
+   "n": "Tun Mustapha",
+   "a": [
+    "Tun Datu Mustapha",
+    "Mustapha Harun",
+    "Datu Mustapha",
+    "Tun Datu Mustapha Datu Harun",
+    "Tun Mustapha Harun",
+    "Tun Datu Haji Mustapha"
+   ],
+   "t": 60,
+   "f": "Yang di-Pertua Negeri Sabah yang pertama dan pengasas USNO."
+  },
+  {
+   "n": "Vyner Brooke",
+   "a": [
+    "Charles Vyner Brooke",
+    "Rajah Vyner",
+    "Rajah Vyner Brooke",
+    "Rajah Putih Ketiga"
+   ],
+   "t": 60,
+   "f": "Rajah Putih ketiga dan terakhir Sarawak."
+  },
+  {
+   "n": "Syed Sharif Masahor",
+   "a": [
+    "Sharif Masahor",
+    "Syarif Masahor",
+    "Syed Masahor",
+    "Sherip Masahor",
+    "Sherif Masahor"
+   ],
+   "t": 60,
+   "f": "Pembesar Sarawak yang menentang pemerintahan Brooke di Sungai Sadong."
+  },
+  {
+   "n": "Raja Mahadi",
+   "a": [
+    "Raja Mahdi",
+    "Mahadi",
+    "Raja Mahadi Klang"
+   ],
+   "t": 60,
+   "f": "Tokoh Perang Saudara Selangor."
+  },
+  {
+   "n": "Tunku Kudin",
+   "a": [
+    "Tengku Kudin",
+    "Tengku Kudin Tengku Dziauddin",
+    "Tunku Dziauddin",
+    "Kudin",
+    "Tunku Dhiauddin",
+    "Tengku Dhiauddin"
+   ],
+   "t": 60,
+   "f": "Putera Kedah yang dilantik Sultan Selangor sebagai wakil dalam Perang Saudara Selangor."
+  },
+  {
+   "n": "Wu Lien-teh",
+   "a": [
+    "Wu Lian De",
+    "Wu Liande"
+   ],
+   "t": 60,
+   "f": "Doktor kelahiran Pulau Pinang yang memerangi wabak di Manchuria."
+  },
+  {
+   "n": "Shamsiah Fakeh",
+   "a": [
+    "Shamsiah",
+    "Shamsiah Fakih"
+   ],
+   "t": 60,
+   "f": "Tokoh wanita kiri Melayu, bekas ketua Angkatan Wanita Sedar dan anggota PKM."
+  },
+  {
+   "n": "H.S. Lee",
+   "a": [
+    "Henry Lee Hau Shik",
+    "Lee Hau Shik"
+   ],
+   "t": 60,
+   "f": "Menteri Kewangan pertama Persekutuan Tanah Melayu dan tokoh MCA."
+  },
+  {
+   "n": "Sultan Abdul Samad",
+   "a": [
+    "Sultan Abdul Samad Selangor"
+   ],
+   "t": 60,
+   "f": "Sultan Selangor yang namanya diabadikan pada Bangunan Sultan Abdul Samad."
+  },
+  {
+   "n": "Andrew Clarke",
+   "a": [
+    "Andrew Clarke Pangkor"
+   ],
+   "t": 60,
+   "f": "Gabenor Negeri-Negeri Selat semasa Perjanjian Pangkor 1874."
+  },
+  {
+   "n": "Lord Reid",
+   "a": [
+    "William Reid",
+    "Lord William Reid",
+    "Suruhanjaya Reid",
+    "Reid"
+   ],
+   "t": 60,
+   "f": "Pengerusi Suruhanjaya Reid yang menggubal draf Perlembagaan Persekutuan Tanah Melayu."
+  },
+  {
+   "n": "Sultan Ahmad Shah",
+   "a": [
+    "Ahmad Shah Melaka",
+    "Sultan Ahmad Syah",
+    "Sultan Ahmad Melaka"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Long Jaafar",
+   "a": [
+    "Long Jaafar Larut",
+    "Che Long Jaafar",
+    "Long Jaafar Perak"
+   ],
+   "t": 60,
+   "f": "Perintis perlombongan bijih timah di Larut, Perak."
+  },
+  {
+   "n": "Loke Yew",
+   "a": [
+    "Loke Yew KL",
+    "Lok Yew",
+    "Towkay Loke Yew"
+   ],
+   "t": 60,
+   "f": "Hartawan perlombongan bijih timah di Tanah Melayu."
+  },
+  {
+   "n": "Cik Siti Wan Kembang",
+   "a": [
+    "Siti Wan Kembang",
+    "Che Siti Wan Kembang",
+    "Cik Siti Wan Kembang Kelantan"
+   ],
+   "t": 60,
+   "f": "Tokoh perempuan legenda pemerintah Kelantan."
+  },
+  {
+   "n": "Puteri Saadong",
+   "a": [
+    "Puteri Saadong Kelantan",
+    "Puteri Sa'dong"
+   ],
+   "t": 60,
+   "f": "Puteri legenda Kelantan, pemerintah Kota Jelasin."
+  },
+  {
+   "n": "Sheikh Tahir Jalaluddin",
+   "a": [
+    "Syeikh Tahir Jalaluddin",
+    "Tahir Jalaluddin",
+    "Syeikh Tahir Jalalluddin"
+   ],
+   "t": 60,
+   "f": "Tokoh pembaharuan Islam dan salah seorang pengasas majalah Al-Imam."
+  },
+  {
+   "n": "Hugh Low",
+   "a": [
+    "Hugh Low Perak"
+   ],
+   "t": 60,
+   "f": "Residen British di Perak pada 1877 hingga 1889."
+  },
+  {
+   "n": "William Farquhar",
+   "a": [
+    "Farquhar",
+    "Colonel Farquhar",
+    "Kolonel William Farquhar"
+   ],
+   "t": 60,
+   "f": "Residen British pertama Singapura dan bekas Residen Melaka."
+  },
+  {
+   "n": "Cheong Fatt Tze",
+   "a": [
+    "Chong Fatt Tze",
+    "Cheong Fatt Tse",
+    "Thio Thiaw Siat",
+    "Zhang Bishi"
+   ],
+   "t": 85,
+   "f": "Hartawan yang membina Blue Mansion di George Town, Pulau Pinang."
+  },
+  {
+   "n": "Arthur Percival",
+   "a": [
+    "Percival",
+    "Jeneral Percival",
+    "Lt Jen Percival",
+    "Arthur Ernest Percival"
+   ],
+   "t": 85,
+   "f": "Jeneral British yang menyerah Singapura kepada Jepun pada 1942."
+  },
+  {
+   "n": "Lord Mountbatten",
+   "a": [
+    "Mountbatten",
+    "Louis Mountbatten",
+    "Earl Mountbatten"
+   ],
+   "t": 85,
+   "f": "Panglima Perikatan Asia Tenggara yang menerima penyerahan Jepun."
+  },
+  {
+   "n": "Fatimah Hashim",
+   "a": [
+    "Fatimah Hashim Menteri",
+    "Tan Sri Fatimah Hashim"
+   ],
+   "t": 85,
+   "f": "Menteri wanita pertama Malaysia."
+  },
+  {
+   "n": "Aishah Ghani",
+   "a": [
+    "Tan Sri Aishah Ghani",
+    "Aisyah Ghani",
+    "Aishah Ghani Kaum Ibu"
+   ],
+   "t": 85,
+   "f": "Tokoh Kaum Ibu UMNO dan menteri wanita awal."
+  },
+  {
+   "n": "Zainon Sulaiman",
+   "a": [
+    "Ibu Zain",
+    "Zainon Munsyi Sulaiman",
+    "Zainon Sulaiman Ibu Zain",
+    "Hajah Zainon Sulaiman"
+   ],
+   "t": 85,
+   "f": "Ibu Zain, pejuang wanita UMNO dan tokoh nasionalis."
+  },
+  {
+   "n": "Sultan Hussein Shah",
+   "a": [
+    "Sultan Hussein",
+    "Tengku Long",
+    "Tengku Hussein Muhammad Shah",
+    "Sultan Husain"
+   ],
+   "t": 85,
+   "f": "Sultan Johor yang diiktiraf Raffles pada 1819 untuk membuka Singapura kepada British."
+  },
+  {
+   "n": "Edward Gent",
+   "a": [
+    "Gent",
+    "Edward Gent Malayan Union"
+   ],
+   "t": 85,
+   "f": "Gabenor Malayan Union dan Pesuruhjaya Tinggi pertama Persekutuan Tanah Melayu."
+  },
+  {
+   "n": "Rashid Maidin",
+   "a": [
+    "Rashid Maidin PKM",
+    "Rashid Maidin Perak"
+   ],
+   "t": 85,
+   "f": "Tokoh PKM yang mewakili komunis dalam rundingan Baling 1955."
+  },
+  {
+   "n": "Raja Melewar",
+   "a": [
+    "Raja Mahmud Melewar",
+    "Yamtuan Raja Melewar",
+    "Raja Melewar Negeri Sembilan"
+   ],
+   "t": 85,
+   "f": "Yamtuan Besar pertama Negeri Sembilan."
+  },
+  {
+   "n": "Raja Lumu",
+   "a": [
+    "Sultan Salehuddin",
+    "Sultan Sallehuddin",
+    "Raja Lumu Selangor",
+    "Sultan Salahuddin Shah"
+   ],
+   "t": 85,
+   "f": "Sultan Selangor yang pertama."
+  },
+  {
+   "n": "Sultan Idris",
+   "a": [
+    "Sultan Idris Mursyidul Azam Shah",
+    "Sultan Idris Shah",
+    "Sultan Idris Perak",
+    "Idris Mursyidul Azam Shah"
+   ],
+   "t": 85,
+   "f": "Sultan Perak yang namanya diabadikan pada Universiti Pendidikan Sultan Idris."
+  },
+  {
+   "n": "Tok Kenali",
+   "a": [
+    "Tok Kenali Kelantan",
+    "Haji Muhammad Yusof Ahmad",
+    "Muhammad Yusof Ahmad Tok Kenali"
+   ],
+   "t": 85,
+   "f": "Ulama dan guru pondok Kelantan."
+  },
+  {
+   "n": "Abdul Rahim Kajai",
+   "a": [
+    "Rahim Kajai",
+    "Abdul Rahim Kajai Wartawan"
+   ],
+   "t": 85,
+   "f": "Wartawan Melayu yang dikenali sebagai Bapa Kewartawanan Melayu."
+  },
+  {
+   "n": "Donald MacGillivray",
+   "a": [
+    "MacGillivray"
+   ],
+   "t": 85,
+   "f": "Pesuruhjaya Tinggi British terakhir di Tanah Melayu."
+  },
+  {
+   "n": "Malcolm MacDonald",
+   "a": [
+    "MacDonald",
+    "Pesuruhjaya Agung Malcolm MacDonald"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yap Kwan Seng",
+   "a": [
+    "Yap Kwan Sing",
+    "Kapitan Yap Kwan Seng",
+    "Yap Kwan Seng KL"
+   ],
+   "t": 85,
+   "f": "Kapitan Cina Kuala Lumpur selepas Yap Ah Loy."
+  },
+  {
+   "n": "Mustapha Hussain",
+   "a": [
+    "Mustapha Hussain KMM",
+    "Mustapha Husain"
+   ],
+   "t": 85,
+   "f": "Tokoh Kesatuan Melayu Muda."
+  },
+  {
+   "n": "Syed Jaafar Albar",
+   "a": [
+    "Jaafar Albar",
+    "Syed Jaafar Albar UMNO"
+   ],
+   "t": 85,
+   "f": "Setiausaha Agung UMNO yang lantang pada tahun 1960-an."
+  },
+  {
+   "n": "Ong Kee Hui",
+   "a": [
+    "Ong Kee Hui SUPP",
+    "Tan Sri Ong Kee Hui"
+   ],
+   "t": 85,
+   "f": "Pengasas dan presiden SUPP di Sarawak."
+  },
+  {
+   "n": "Abang Openg",
+   "a": [
+    "Abang Openg Abang Sapiee",
+    "Tun Openg"
+   ],
+   "t": 85,
+   "f": "Yang di-Pertua Negeri Sarawak yang pertama."
+  },
+  {
+   "n": "Temenggong Abdul Rahman",
+   "a": [
+    "Temenggung Abdul Rahman",
+    "Temenggong Abdul Rahman Johor",
+    "Abdul Rahman Temenggong"
+   ],
+   "t": 85,
+   "f": "Menandatangani perjanjian dengan Raffles di Singapura pada 1819 bersama Sultan Hussein."
+  },
+  {
+   "n": "Temenggong Ibrahim",
+   "a": [
+    "Temenggung Ibrahim",
+    "Daeng Ibrahim",
+    "Temenggong Daeng Ibrahim"
+   ],
+   "t": 85,
+   "f": "Temenggong Johor, ayah kepada Sultan Abu Bakar."
+  },
+  {
+   "n": "Lim Lian Geok",
+   "a": [
+    "Lim Lian Gek",
+    "Lin Lianjue"
+   ],
+   "t": 85,
+   "f": "Tokoh pejuang pendidikan Cina di Malaysia."
+  },
+  {
+   "n": "Baron von Overbeck",
+   "a": [
+    "Von Overbeck",
+    "Gustavus von Overbeck",
+    "Baron Overbeck",
+    "Overbeck"
+   ],
+   "t": 85,
+   "f": "Pegawai Austria yang memperoleh konsesi di Sabah dari Sultan Brunei dan Sulu sebelum diserahkan kepada Alfred Dent."
+  },
+  {
+   "n": "Alfred Dent",
+   "a": [
+    "Dent",
+    "Alfred Dent Borneo"
+   ],
+   "t": 85,
+   "f": "Pengasas Syarikat Borneo Utara British."
+  },
+  {
+   "n": "Chung Keng Quee",
+   "a": [
+    "Chung Keng Kwee",
+    "Zheng Jingui",
+    "Chung Keng Quee Taiping"
+   ],
+   "t": 85,
+   "f": "Kapitan Cina Larut, tokoh perlombongan bijih timah di Taiping."
+  },
+  {
+   "n": "Jaafar Muhammad",
+   "a": [
+    "Dato Jaafar Johor"
+   ],
+   "t": 85,
+   "f": "Menteri Besar Johor yang pertama."
+  },
+  {
+   "n": "Datu Patinggi Ali",
+   "a": [
+    "Datu Patinggi Ali Sarawak",
+    "Patinggi Ali",
+    "Datu Pattinggi Ali"
+   ],
+   "t": 85,
+   "f": "Pemimpin Melayu Sarawak yang menentang James Brooke pada 1830-an."
+  }
+ ]
+}

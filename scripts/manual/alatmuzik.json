@@ -1,0 +1,529 @@
+{
+ "id": "alatmuzik",
+ "q": "Namakan satu alat muzik tradisional di Malaysia",
+ "strip": [
+  "alat",
+  "muzik",
+  "the"
+ ],
+ "answers": [
+  {
+   "n": "Gendang",
+   "a": [
+    "gendang melayu",
+    "gendang ibu",
+    "gendang anak",
+    "drum"
+   ],
+   "t": 10,
+   "f": "Gendang ialah alat perkusi Melayu yang paling penting."
+  },
+  {
+   "n": "Kompang",
+   "a": [
+    "kompang melayu"
+   ],
+   "t": 10,
+   "f": "Kompang ialah gendang bingkai Melayu yang paling popular, lazim di majlis perkahwinan."
+  },
+  {
+   "n": "Rebana",
+   "a": [
+    "rabana",
+    "rebana ubi",
+    "rabana ubi",
+    "rabana perak",
+    "rebana perak"
+   ],
+   "t": 10,
+   "f": "Rebana ialah gendang bingkai Melayu, dengan jenis seperti Rebana Ubi dari Kelantan dan Rabana Perak."
+  },
+  {
+   "n": "Gong",
+   "a": [
+    "gong agung",
+    "gong ibu",
+    "gong anak"
+   ],
+   "t": 10,
+   "f": "Gong digunakan dalam Nobat, wayang kulit, mak yong dan juga ensembel di Sabah dan Sarawak."
+  },
+  {
+   "n": "Sape",
+   "a": [
+    "sapeh",
+    "sampe",
+    "sapek"
+   ],
+   "t": 30,
+   "f": "Sape ialah kecapi bertali empat dari Sarawak yang diukir daripada sebatang kayu."
+  },
+  {
+   "n": "Serunai",
+   "a": [
+    "sorna",
+    "shehnai",
+    "serunai melayu"
+   ],
+   "t": 30,
+   "f": "Serunai ialah alat tiup berlidah dua yang digunakan dalam Nobat, wayang kulit, menora dan silat."
+  },
+  {
+   "n": "Rebab",
+   "a": [
+    "rebab melayu"
+   ],
+   "t": 30,
+   "f": "Rebab digunakan dalam wayang kulit Melayu, mak yong dan main puteri."
+  },
+  {
+   "n": "Gambus",
+   "a": [
+    "gambus melayu",
+    "gambus arab"
+   ],
+   "t": 30,
+   "f": "Gambus digunakan dalam zapin, ghazal dan hamdolok."
+  },
+  {
+   "n": "Gamelan",
+   "a": [
+    "gamelan melayu",
+    "malay gamelan"
+   ],
+   "t": 30,
+   "f": "Gamelan Melayu ialah ensembel klasik istana Melayu."
+  },
+  {
+   "n": "Angklung",
+   "a": [
+    "anklung"
+   ],
+   "t": 30,
+   "f": "Angklung berakar di Johor sekitar tahun 1930-an, dibawa oleh masyarakat Jawa."
+  },
+  {
+   "n": "Seruling",
+   "a": [
+    "suling",
+    "flute",
+    "bangsi"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kulintangan",
+   "a": [
+    "kulintang",
+    "kulintangan sabah"
+   ],
+   "t": 30,
+   "f": "Kulintangan ialah barisan gong kecil di atas bingkai kayu, dimainkan oleh Bajau dan etnik lain di Sabah."
+  },
+  {
+   "n": "Sompoton",
+   "a": [
+    "sumpotan",
+    "sumpoton"
+   ],
+   "t": 30,
+   "f": "Sompoton ialah alat tiup buluh kaum Kadazan Dusun Sabah dengan lapan batang paip buluh."
+  },
+  {
+   "n": "Caklempong",
+   "a": [
+    "talempong",
+    "caklempong negeri sembilan"
+   ],
+   "t": 30,
+   "f": "Caklempong dibawa dari Minangkabau ke Negeri Sembilan dan ada dalam Nobat."
+  },
+  {
+   "n": "Tabla",
+   "a": [
+    "tabla india"
+   ],
+   "t": 30,
+   "f": "Tabla digunakan dalam ghazal klasik Melayu."
+  },
+  {
+   "n": "Sitar",
+   "a": [
+    "sitar india"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Erhu",
+   "a": [
+    "er hu",
+    "erhu cina"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Guzheng",
+   "a": [
+    "gu zheng",
+    "zheng"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Nafiri",
+   "a": [
+    "nafir"
+   ],
+   "t": 60,
+   "f": "Nafiri ialah trompet dalam muzik Nobat diraja."
+  },
+  {
+   "n": "Kertok",
+   "a": [
+    "kertuk",
+    "kertok kelapa",
+    "kertok ulu"
+   ],
+   "t": 60,
+   "f": "Kertok ialah alat perkusi kayu, dimainkan juga di Terengganu."
+  },
+  {
+   "n": "Geduk",
+   "a": [
+    "gedug"
+   ],
+   "t": 60,
+   "f": "Geduk digunakan dalam persembahan wayang kulit."
+  },
+  {
+   "n": "Gedombak",
+   "a": [
+    "gedumbak",
+    "gendombak"
+   ],
+   "t": 60,
+   "f": "Gedombak digunakan dalam persembahan wayang kulit."
+  },
+  {
+   "n": "Bonang",
+   "a": [
+    "bonang barung",
+    "bonang baron"
+   ],
+   "t": 60,
+   "f": "Bonang digunakan dalam muzik klasik gamelan Melayu."
+  },
+  {
+   "n": "Tetawak",
+   "a": [
+    "tawak",
+    "tawak tawak"
+   ],
+   "t": 60,
+   "f": "Tetawak ialah sejenis gong."
+  },
+  {
+   "n": "Kecapi",
+   "a": [
+    "kachapi",
+    "gendang kecapi",
+    "kacapi"
+   ],
+   "t": 60,
+   "f": "Gendang kecapi ialah alat berasaskan buluh dari Kelantan."
+  },
+  {
+   "n": "Jidor",
+   "a": [
+    "jedor",
+    "gendang jidor",
+    "kompang jidor"
+   ],
+   "t": 60,
+   "f": "Jidor ialah gendang besar dua muka yang dimainkan dalam kumpulan kompang jidor di Johor."
+  },
+  {
+   "n": "Mridangam",
+   "a": [
+    "mridanggam",
+    "mrudangam"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pipa",
+   "a": [
+    "pi pa"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Dhol",
+   "a": [
+    "dhol punjabi",
+    "dhol india"
+   ],
+   "t": 60,
+   "f": "Dhol ialah gendang Punjabi yang digunakan dalam muzik di Malaysia."
+  },
+  {
+   "n": "Agung",
+   "a": [
+    "agung sabah"
+   ],
+   "t": 60,
+   "f": "Agung dan kulintangan ialah ensembel gong etnik Sabah dan Sarawak."
+  },
+  {
+   "n": "Biola",
+   "a": [
+    "violin"
+   ],
+   "t": 60,
+   "f": "Biola digunakan dalam ghazal klasik dan dondang sayang."
+  },
+  {
+   "n": "Hadrah",
+   "a": [
+    "hadrah melayu"
+   ],
+   "t": 60,
+   "f": "Hadrah ialah sejenis gendang Melayu seperti kompang."
+  },
+  {
+   "n": "Togunggak",
+   "a": [
+    "tongunggak",
+    "togunggak"
+   ],
+   "t": 60,
+   "f": "Togunggak ialah alat buluh kaum Murut dan Kadazandusun, dimainkan bersama gong ketika Kaamatan."
+  },
+  {
+   "n": "Canang",
+   "a": [
+    "canang melayu"
+   ],
+   "t": 85,
+   "f": "Canang digunakan dalam wayang kulit, mak yong dan main puteri."
+  },
+  {
+   "n": "Kesi",
+   "a": [
+    "kesing"
+   ],
+   "t": 85,
+   "f": "Kesi digunakan dalam wayang kulit, mak yong dan main puteri."
+  },
+  {
+   "n": "Kenong",
+   "a": [
+    "kenong gamelan"
+   ],
+   "t": 85,
+   "f": "Kenong digunakan dalam gamelan Melayu."
+  },
+  {
+   "n": "Saron",
+   "a": [
+    "saron baron",
+    "saron demung"
+   ],
+   "t": 85,
+   "f": "Saron digunakan dalam gamelan Melayu."
+  },
+  {
+   "n": "Gambang",
+   "a": [
+    "gambang kayu"
+   ],
+   "t": 85,
+   "f": "Gambang kayu digunakan dalam gamelan Melayu."
+  },
+  {
+   "n": "Marwas",
+   "a": [
+    "mirwas"
+   ],
+   "t": 85,
+   "f": "Marwas digunakan dalam zapin dan hamdolok."
+  },
+  {
+   "n": "Marakas",
+   "a": [
+    "maracas"
+   ],
+   "t": 85,
+   "f": "Marakas digunakan dalam ghazal klasik dan hamdolok."
+  },
+  {
+   "n": "Tamborin",
+   "a": [
+    "tambourine"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Harmonium",
+   "a": [
+    "harmoni"
+   ],
+   "t": 85,
+   "f": "Harmonium digunakan dalam ghazal klasik Melayu."
+  },
+  {
+   "n": "Gabbang",
+   "a": [
+    "gambang sabah",
+    "gabang"
+   ],
+   "t": 85,
+   "f": "Gabbang ialah xilofon buluh orang Suluk, dimainkan terutamanya pada majlis perkahwinan."
+  },
+  {
+   "n": "Sundatang",
+   "a": [
+    "sundatang sabah"
+   ],
+   "t": 85,
+   "f": "Sundatang ialah alat bertali dari Sabah."
+  },
+  {
+   "n": "Tongkungon",
+   "a": [
+    "tongkungon sabah"
+   ],
+   "t": 85,
+   "f": "Tongkungon ialah alat bertali dari Sabah."
+  },
+  {
+   "n": "Turali",
+   "a": [
+    "turalai"
+   ],
+   "t": 85,
+   "f": "Turali ialah seruling hidung Kadazan Dusun Sabah, dahulu dimainkan di pengebumian."
+  },
+  {
+   "n": "Kreb",
+   "a": [
+    "kerab",
+    "kereb",
+    "keleb"
+   ],
+   "t": 85,
+   "f": "Kreb ialah alat bertali dua milik masyarakat Orang Asli."
+  },
+  {
+   "n": "Jatung Utang",
+   "a": [
+    "jatong utang",
+    "jantung utang"
+   ],
+   "t": 85,
+   "f": "Jatung utang ialah xilofon kayu dari Sarawak."
+  },
+  {
+   "n": "Engkerumong",
+   "a": [
+    "engkremong",
+    "kerumong"
+   ],
+   "t": 85,
+   "f": "Engkerumong ialah set gong kecil gangsa yang dimainkan wanita Iban semasa Gawai."
+  },
+  {
+   "n": "Seruling Hidung",
+   "a": [
+    "nose flute",
+    "salet",
+    "nabad",
+    "suling hidung"
+   ],
+   "t": 85,
+   "f": "Seruling hidung dimainkan oleh masyarakat Semang dan Senoi."
+  },
+  {
+   "n": "Kerincing",
+   "a": [
+    "krincing"
+   ],
+   "t": 100,
+   "f": "Kerincing (triangle) digunakan dalam wayang kulit gedek."
+  },
+  {
+   "n": "Mong",
+   "a": [
+    "mong wayang"
+   ],
+   "t": 100,
+   "f": "Mong digunakan dalam wayang kulit."
+  },
+  {
+   "n": "Bebendil",
+   "a": [
+    "babendil"
+   ],
+   "t": 100,
+   "f": "Bebendil digunakan dalam persembahan rakyat Sabah."
+  },
+  {
+   "n": "Bungkau",
+   "a": [
+    "bungkau sabah"
+   ],
+   "t": 100,
+   "f": "Bungkau digunakan dalam persembahan rakyat Sabah."
+  },
+  {
+   "n": "Kongkong",
+   "a": [
+    "kong kong"
+   ],
+   "t": 100,
+   "f": "Kongkong ialah xilofon paha masyarakat Orang Melayu Asli."
+  },
+  {
+   "n": "Engkerurai",
+   "a": [
+    "engkerurai sarawak"
+   ],
+   "t": 100,
+   "f": "Engkerurai ialah organ mulut Sarawak daripada labu kering dan buluh nipis."
+  },
+  {
+   "n": "Genggong",
+   "a": [
+    "jew's harp",
+    "jews harp",
+    "mouth harp",
+    "kunkurap"
+   ],
+   "t": 100,
+   "f": "Jew's harp dimainkan oleh Semang, Senoi serta etnik Sabah dan Sarawak."
+  },
+  {
+   "n": "Pupuik",
+   "a": [
+    "puput"
+   ],
+   "t": 100,
+   "f": "Pupuik ialah alat tiup yang digunakan bersama caklempong di Negeri Sembilan."
+  },
+  {
+   "n": "Umbang",
+   "a": [
+    "umbang sabah"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}
