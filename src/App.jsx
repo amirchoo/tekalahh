@@ -630,7 +630,7 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
           <button className="btn with-icon" onClick={share}><Share size={18} />{copied ? 'Telah disalin' : 'Kongsi atau salin'}</button>
         </>
       )}
-      <button className="btn" onClick={() => { sfx.tap(); onPractice() }}>Main latihan {M.name}</button>
+      <button className="btn" onClick={() => { sfx.tap(); onPractice() }}>Main latihan{ACTIVE_MODES.length > 1 ? ` ${M.name}` : ''}</button>
       <button className="btn ghost" onClick={onHome}>Kembali</button>
       </div>
     </section>

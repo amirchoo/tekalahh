@@ -10624,7 +10624,9 @@
       {
         "n": "Big Stage",
         "t": 30,
-        "a": [],
+        "a": [
+          "big stage rocketfuel"
+        ],
         "f": "Pertandingan nyanyian Astro yang menampilkan penyanyi baharu dan penyanyi yang mahu bangkit semula."
       },
       {
@@ -10632,7 +10634,10 @@
         "t": 30,
         "a": [
           "Mentor Legend",
-          "Mentor Milenia"
+          "Mentor Milenia",
+          "mentor milenia",
+          "mentor otai",
+          "mentor legend"
         ],
         "f": "Rancangan TV3 di mana penyanyi terkenal membimbing peserta baharu."
       },
@@ -10704,7 +10709,8 @@
         "n": "Vokal Bukan Sekadar Rupa",
         "t": 60,
         "a": [
-          "VBSR"
+          "VBSR",
+          "vokal"
         ],
         "f": "Pertandingan nyanyian yang menilai suara, bukan rupa."
       },
@@ -10775,17 +10781,1040 @@
         "t": 85,
         "a": [],
         "f": "Realiti fizikal Astro dengan Kementerian Belia dan Sukan, dilancarkan November 2025."
+      },
+      {
+        "n": "3 Juara",
+        "t": 85,
+        "a": [
+          "3juara",
+          "tiga juara"
+        ],
+        "f": "Siri televisyen realiti di TV3 bertemakan Kesinambungan Legasi Muzik."
+      },
+      {
+        "n": "Adik-Adikku",
+        "t": 100,
+        "a": [
+          "adik adikku",
+          "adikadikku"
+        ],
+        "f": "Program realiti kanak-kanak terbitan Jakim dan RTM untuk memupuk bakat berpidato, bertarannum dan bernasyid."
+      },
+      {
+        "n": "Akademi Nasyid",
+        "t": 85,
+        "a": [
+          "akademi nasyid"
+        ],
+        "f": "Rancangan realiti muzikal nasyid pertama di Malaysia terbitan TV9."
+      },
+      {
+        "n": "Anak Wayang",
+        "t": 85,
+        "a": [
+          "anak wayang"
+        ],
+        "f": "Rancangan realiti yang mencari bakat lakonan terbaik melalui cabaran drama TV."
+      },
+      {
+        "n": "Bersamamu",
+        "t": 60,
+        "a": [
+          "bersama mu"
+        ],
+        "f": "Rancangan realiti berbentuk amal di TV3 yang ke udara sejak 8 Januari 2004."
+      },
+      {
+        "n": "Bintang Bersama Bintang",
+        "t": 85,
+        "a": [
+          "bbb"
+        ],
+        "f": "Rancangan realiti terbitan TV3 pada 2018 yang bersiaran langsung setiap Ahad."
+      },
+      {
+        "n": "Bintang Mencari Bintang",
+        "t": 85,
+        "a": [
+          "bmb"
+        ],
+        "f": "Rancangan realiti TV3 bermula 2013 yang mengetengahkan bakat sketsa dan nyanyian."
+      },
+      {
+        "n": "Cari Menantu",
+        "t": 85,
+        "a": [
+          "carimenantu"
+        ],
+        "f": "Rancangan realiti pencarian menantu di TV9 yang bermula pada 28 Disember 2006."
+      },
+      {
+        "n": "Clever Boy Malaysia",
+        "t": 85,
+        "a": [
+          "clever boy"
+        ],
+        "f": "Rancangan realiti TV3 yang menguji kecerdikan di kalangan lelaki."
+      },
+      {
+        "n": "Clever Girl Malaysia",
+        "t": 85,
+        "a": [
+          "clever girl"
+        ],
+        "f": "Rancangan realiti TV3 yang menguji kecerdikan wanita, bermula 13 Mac 2016."
+      },
+      {
+        "n": "Cornetto Love? Perhaps",
+        "t": 100,
+        "a": [
+          "cornetto love perhaps",
+          "cornetto love"
+        ],
+        "f": "Rancangan realiti bertemakan asmara di ntv7 yang ditaja oleh Wall's selama dua musim."
+      },
+      {
+        "n": "Dansa Dan Sing",
+        "t": 85,
+        "a": [
+          "dansa and sing",
+          "dansa n sing"
+        ],
+        "f": "Rancangan realiti Astro yang menggabungkan tarian dan nyanyian, dihoskan Sherry Al Hadad dan Hady Mirza."
+      },
+      {
+        "n": "Dua Dunia",
+        "t": 85,
+        "a": [
+          "2 dunia"
+        ],
+        "f": "Selebriti turun ke kampung dan luar bandar untuk mengalami sendiri pekerjaan di sana."
+      },
+      {
+        "n": "Duo Star",
+        "t": 85,
+        "a": [
+          "duostar"
+        ],
+        "f": "Pertandingan nyanyian terbitan Astro yang dihoskan Datuk AC Mizal."
+      },
+      {
+        "n": "Famili Duo",
+        "t": 60,
+        "a": [
+          "family duo",
+          "familiduo"
+        ],
+        "f": "Selebriti bersama ahli keluarga menonjolkan bakat nyanyian di TV3."
+      },
+      {
+        "n": "Field Trip USA",
+        "t": 100,
+        "a": [
+          "field trip"
+        ],
+        "f": "Rancangan 8TV yang mengikuti 40 pelajar institusi pengajian tinggi Malaysia ke Amerika Syarikat."
+      },
+      {
+        "n": "Fit for Action",
+        "t": 100,
+        "a": [
+          "fit 4 action"
+        ],
+        "f": "Pencarian bakat pelakon versatil melalui cabaran lakon layar dan fizikal di TV3."
+      },
+      {
+        "n": "Gema Gegar Vaganza",
+        "t": 60,
+        "a": [
+          "ggv",
+          "gema gv"
+        ],
+        "f": "Pertandingan nyanyian berunsur kerohanian yang bersiaran dua musim dari 2017 hingga 2018."
+      },
+      {
+        "n": "Gugu Gaga Erra",
+        "t": 85,
+        "a": [
+          "gugugaga erra"
+        ],
+        "f": "Siri realiti tentang kehidupan Erra Fazira sebagai ibu kepada bayinya."
+      },
+      {
+        "n": "The Hoppers & Ahli Muzik",
+        "t": 100,
+        "a": [
+          "the hoppers",
+          "hoppers and ahli muzik",
+          "hoppers & ahli muzik"
+        ],
+        "f": "Rancangan realiti ilham Rewan Ishak tentang geng The Hoppers menjelajah Malaysia dengan van."
+      },
+      {
+        "n": "Idola Kecil",
+        "t": 60,
+        "a": [
+          "idola kecil di rumah"
+        ],
+        "f": "Pertandingan nyanyian kanak-kanak berusia 8 hingga 12 tahun, diilhamkan daripada Idola Cilik."
+      },
+      {
+        "n": "Immortal Songs: Lagu Lama Menyengat Semula",
+        "t": 85,
+        "a": [
+          "immortal songs",
+          "lagu lama menyengat semula"
+        ],
+        "f": "Pertandingan nyanyian adaptasi rancangan Korea Selatan Immortal Songs."
+      },
+      {
+        "n": "Jangan Lupa Lirik!",
+        "t": 30,
+        "a": [
+          "jangan lupa lirik",
+          "jll"
+        ],
+        "f": "Rancangan permainan muzik adaptasi Don't Forget the Lyrics dari Amerika Syarikat."
+      },
+      {
+        "n": "Juara Antara Juara",
+        "t": 100,
+        "a": [
+          "jaj"
+        ],
+        "f": "Pertandingan kerjasama TV3 dan Trans TV antara juara Mentor 2 dan juara Bintang Cari Bintang."
+      },
+      {
+        "n": "Keynote",
+        "t": 100,
+        "a": [
+          "key note"
+        ],
+        "f": "Rancangan realiti Astro untuk mencari penerbit dan komposer muzik muda berbakat."
+      },
+      {
+        "n": "Lari",
+        "t": 85,
+        "a": [
+          "lari game show",
+          "running man malaysia"
+        ],
+        "f": "Program realiti adaptasi Running Man yang dihentikan selepas dikecam peminat."
+      },
+      {
+        "n": "Malaysia's Most Beautiful",
+        "t": 100,
+        "a": [
+          "malaysias most beautiful",
+          "mmb"
+        ],
+        "f": "Rancangan realiti di 8TV yang mencungkil kecantikan dalaman peserta wanita."
+      },
+      {
+        "n": "Mania!",
+        "t": 85,
+        "a": [
+          "mania"
+        ],
+        "f": "Pertandingan nyanyian dan karya lagu terbitan Astro di Astro Ria."
+      },
+      {
+        "n": "My Starz LG",
+        "t": 85,
+        "a": [
+          "mystarz lg",
+          "my starz",
+          "mystarz"
+        ],
+        "f": "Pencarian bakat nyanyian yang ditayangkan di TV3 dan ntv7 dari 2007 hingga 2010."
+      },
+      {
+        "n": "Nescafé Kick-Start",
+        "t": 100,
+        "a": [
+          "nescafe kick-start",
+          "nescafe kick start",
+          "kick-start",
+          "kickstart"
+        ],
+        "f": "Rancangan realiti yang mencari bakat muda untuk melancarkan kerjaya impian mereka."
+      },
+      {
+        "n": "Perang Bibir",
+        "t": 85,
+        "a": [
+          "perang bibir"
+        ],
+        "f": "Program gerak bibir (lip sync) terbitan Primeworks Studios di TV9."
+      },
+      {
+        "n": "Pilih Kasih",
+        "t": 100,
+        "a": [
+          "pilihkasih"
+        ],
+        "f": "Pertandingan lakonan drama pentas teater anjuran pelakon Rosyam Nor."
+      },
+      {
+        "n": "Project NS",
+        "t": 100,
+        "a": [
+          "projek ns"
+        ],
+        "f": "Siri realiti 8TV tentang kehidupan seniman muda termasuk Suki Low dan Alif Satar."
+      },
+      {
+        "n": "Radhi Study Go!",
+        "t": 100,
+        "a": [
+          "radhi study go"
+        ],
+        "f": "Siri realiti vokalis OAG, Radhi, yang menuntut ilmu di Kolej SEGi."
+      },
+      {
+        "n": "RM1,000,000 Money Drop",
+        "t": 85,
+        "a": [
+          "money drop",
+          "rm1000000 money drop"
+        ],
+        "f": "Rancangan permainan Astro Ria berdasarkan format Million Pound Money Drop dari UK."
+      },
+      {
+        "n": "Rockanova",
+        "t": 85,
+        "a": [
+          "rockanova 2017"
+        ],
+        "f": "Program realiti Astro selama lapan minggu untuk mencungkil bakat penyanyi rock solo."
+      },
+      {
+        "n": "Sehati Berdansa",
+        "t": 60,
+        "a": [
+          "sehati berdansa"
+        ],
+        "f": "Personaliti popular menari secara berpasangan di hadapan penonton dan juri."
+      },
+      {
+        "n": "Sejuta Impian",
+        "t": 85,
+        "a": [
+          "1 juta impian"
+        ],
+        "f": "Peserta bersaing meyakinkan juri untuk mendapat modal daripada dana RM1,000,000."
+      },
+      {
+        "n": "Showdown",
+        "t": 85,
+        "a": [
+          "showdown 2010",
+          "8tv showdown"
+        ],
+        "f": "Pencarian kumpulan penari hip hop terhandal di Malaysia terbitan Primeworks untuk 8TV."
+      },
+      {
+        "n": "Soccastar Malaysia",
+        "t": 100,
+        "a": [
+          "soccastar"
+        ],
+        "f": "Rancangan realiti bola sepak di Astro Ria; pemenang dapat latihan di Akademi Fulham."
+      },
+      {
+        "n": "Teksi Tunai",
+        "t": 85,
+        "a": [
+          "cash cab malaysia"
+        ],
+        "f": "Format Cash Cab; penumpang teksi menjawab soalan untuk mendapat wang tunai."
+      },
+      {
+        "n": "The Difficult Singing Show",
+        "t": 85,
+        "a": [
+          "difficult singing show"
+        ],
+        "f": "Pertandingan nyanyian Astro Ria yang mempertaruhkan adilipur dalam penjurian."
+      },
+      {
+        "n": "The Hardest Singing Show",
+        "t": 85,
+        "a": [
+          "hardest singing show"
+        ],
+        "f": "Pertandingan nyanyian Astro Ria yang mempertaruhkan adilipur dalam penjurian."
+      },
+      {
+        "n": "Vokal Mania",
+        "t": 85,
+        "a": [
+          "vokalmania"
+        ],
+        "f": "Penyanyi profesional dicabar penyanyi amatur, bersiaran di TV3 pada 2020."
+      },
+      {
+        "n": "Muzikal Lawak Superstar",
+        "t": 60,
+        "a": [
+          "mls"
+        ],
+        "f": "Program realiti muzikal komedi, spin-off Maharaja Lawak Mega dan Liga Lawak Superstar."
+      },
+      {
+        "n": "Perang Jantina",
+        "t": 100,
+        "a": [
+          "perang jantina 2017"
+        ],
+        "f": "Permainan di Astro Ria di mana lelaki dan wanita bersaing dalam aksi setiap minggu."
+      },
+      {
+        "n": "Juara Parodi",
+        "t": 85,
+        "a": [
+          "juaraparodi"
+        ],
+        "f": "Pelawak dan penyanyi bergabung mencipta lagu parodi: Tukar Satu Line, Lagu Jadi Lain."
+      },
+      {
+        "n": "Ceria Megastar",
+        "t": 85,
+        "a": [
+          "ceria megastar ministar"
+        ],
+        "f": "Menghimpunkan alumni program realiti Astro Ceria seperti Ceria Popstar dalam satu pentas."
+      },
+      {
+        "n": "Ceria Popstar Xtra",
+        "t": 100,
+        "a": [
+          "ceria popstar extra"
+        ],
+        "f": "Program realiti nyanyian yang mengetengahkan bakat kanak-kanak di Astro Ceria."
+      },
+      {
+        "n": "Mualim Muda",
+        "t": 100,
+        "a": [
+          "mualim muda"
+        ],
+        "f": "Program realiti ilmuwan muda Malaysia."
+      },
+      {
+        "n": "Mari Menari",
+        "t": 100,
+        "a": [
+          "marimenari"
+        ],
+        "f": "Pencarian bakat tarian di Astro Ria yang menggantikan Sehati Berdansa."
+      },
+      {
+        "n": "Kamilah Bintang",
+        "t": 100,
+        "a": [
+          "kamilah bintang"
+        ],
+        "f": "Pencarian bakat nyanyian remaja di Astro Ceria bermula 19 November 2010."
+      },
+      {
+        "n": "Terpaling Juara",
+        "t": 85,
+        "a": [
+          "terpaling juara"
+        ],
+        "f": "Program nyanyian realiti berformat baharu di TV3 mulai 21 Ogos 2022."
+      },
+      {
+        "n": "The Chosen One",
+        "t": 100,
+        "a": [
+          "chosen one"
+        ],
+        "f": "Spin-off Big Stage yang menghimpunkan 30 bakat muda dari TikTok, Instagram dan YouTube."
+      },
+      {
+        "n": "All Stars Buka Panggung",
+        "t": 85,
+        "a": [
+          "buka panggung"
+        ],
+        "f": "Pertandingan komedi pentas (stagecom) yang mencabar pelakon terkenal mencuba komedi improv."
+      },
+      {
+        "n": "Terbaek Toqq",
+        "t": 100,
+        "a": [
+          "terbaek tok",
+          "terbaik tok"
+        ],
+        "f": "Realiti show komedi lakonan Bocey dan Douglas Lim di Astro Warna."
+      },
+      {
+        "n": "Maharaja Lawak",
+        "t": 60,
+        "a": [
+          "maharaja lawak 2011"
+        ],
+        "f": "Bekas finalis Raja Lawak musim 1 hingga 5 bersaing untuk gelaran juara Maharaja Lawak."
+      },
+      {
+        "n": "Kilauan Emas",
+        "t": 85,
+        "a": [
+          "otai masih berbisa"
+        ],
+        "f": "Pencarian bakat nyanyian warga emas berusia 40 tahun ke atas di Astro Prima."
+      },
+      {
+        "n": "Lagu Cinta Kita",
+        "t": 100,
+        "a": [
+          "lagu cinta kita"
+        ],
+        "f": "Rancangan realiti berdasarkan Love At First Song dari Korea Selatan."
+      },
+      {
+        "n": "Sinaran Pasport Kegemilangan",
+        "t": 60,
+        "a": [
+          "sinaran pasport kegemilangan",
+          "spk"
+        ],
+        "f": "Pertandingan mencungkil bakat seni di seluruh Malaysia, pertama disiarkan TV3 pada 1994."
+      },
+      {
+        "n": "Konsert Komedi 2017",
+        "t": 100,
+        "a": [
+          "konsert komedi"
+        ],
+        "f": "Dihoskan 8 pelawak terkenal Malaysia secara bergilir setiap minggu."
+      },
+      {
+        "n": "Anugerah Juara Lagu",
+        "t": 30,
+        "a": [
+          "ajl",
+          "juara lagu"
+        ],
+        "f": "Pertandingan muzik tahunan popular anjuran TV3 sejak 1986."
+      },
+      {
+        "n": "Muzik Muzik",
+        "t": 60,
+        "a": [
+          "muzik-muzik",
+          "muzikmuzik"
+        ],
+        "f": "Carta muzik mingguan TV3; lagu terbaik layak ke Anugerah Juara Lagu."
+      },
+      {
+        "n": "Estee Lauder Model Search",
+        "t": 100,
+        "a": [
+          "estee lauder model search"
+        ],
+        "f": "Rancangan realiti bertemakan fesyen yang diterbitkan dan disiarkan di Malaysia."
+      },
+      {
+        "n": "Malaysian Dreamgirl",
+        "t": 100,
+        "a": [
+          "mdg",
+          "malaysian dream girl"
+        ],
+        "f": "Rancangan realiti dalam talian di mana wanita muda bersaing untuk gelaran Malaysian Dreamgirl."
+      },
+      {
+        "n": "Yuttha Medai All Stars",
+        "t": 100,
+        "a": [
+          "yuttha medai"
+        ],
+        "f": "Pertandingan tarian realiti berbahasa Tamil dari Malaysia di Astro Vinmeen HD."
+      },
+      {
+        "n": "Actorlympics TV",
+        "t": 100,
+        "a": [
+          "actorlympics"
+        ],
+        "f": "Siri sketsa berdasarkan teater Actorlympics di mana pelakon bermain permainan spontan."
+      },
+      {
+        "n": "Anda Ada 60 Saat",
+        "t": 85,
+        "a": [
+          "60 saat",
+          "minute to win it malaysia"
+        ],
+        "f": "Rancangan permainan adaptasi Minute To Win It dari Amerika Syarikat."
+      },
+      {
+        "n": "Betul ke Bohong?",
+        "t": 60,
+        "a": [
+          "betul ke bohong",
+          "betul ke bohong kuasa 2"
+        ],
+        "f": "Game show Astro Warna yang episod pertamanya disiarkan pada 11 Jun 2012."
+      },
+      {
+        "n": "Bolos",
+        "t": 85,
+        "a": [
+          "bolos"
+        ],
+        "f": "Rancangan permainan di Astro Ria yang diacarakan oleh Zizan."
+      },
+      {
+        "n": "Celebrity Karaoke",
+        "t": 100,
+        "a": [
+          "celebrity karaoke"
+        ],
+        "f": "Rancangan permainan karaoke di ntv7, adaptasi francais antarabangsa."
+      },
+      {
+        "n": "Deal or No Deal Malaysia",
+        "t": 85,
+        "a": [
+          "deal or no deal"
+        ],
+        "f": "Hadiah utama versi bahasa Inggeris di ntv7 ialah RM100,000."
+      },
+      {
+        "n": "Double, Triple or Nothing",
+        "t": 100,
+        "a": [
+          "double triple or nothing"
+        ],
+        "f": "Rancangan permainan Malaysia berbahasa Mandarin terbitan 8TV."
+      },
+      {
+        "n": "Family Feud Malaysia Tamil",
+        "t": 100,
+        "a": [
+          "family feud tamil",
+          "family feud malaysia"
+        ],
+        "f": "Rancangan permainan berbahasa Tamil berdasarkan Family Feud, dihoskan Dr. J. Ram."
+      },
+      {
+        "n": "Fulus Mania!",
+        "t": 85,
+        "a": [
+          "fulus mania",
+          "fulusmania"
+        ],
+        "f": "Rancangan interaktif Astro Ria; fulus bermaksud duit dalam bahasa Arab."
+      },
+      {
+        "n": "Gerak Geri Gasing",
+        "t": 100,
+        "a": [
+          "gerak geri gasing"
+        ],
+        "f": "Rancangan interaktif berdasarkan permainan tradisional gasing di Astro Ceria."
+      },
+      {
+        "n": "Kan-Cheong Kitchen",
+        "t": 100,
+        "a": [
+          "kan cheong kitchen",
+          "kancheong kitchen"
+        ],
+        "f": "Permainan masakan 8TV di mana peserta tanpa kemahiran memasak diuji."
+      },
+      {
+        "n": "Kunci Khazanah",
+        "t": 85,
+        "a": [
+          "kunci khazanah"
+        ],
+        "f": "Kuiz perkataan di Astro Ria yang dihoskan oleh Fahrin Ahmad."
+      },
+      {
+        "n": "Pop Kuiz",
+        "t": 60,
+        "a": [
+          "popkuiz",
+          "pop quiz"
+        ],
+        "f": "Permainan hiburan interaktif TV3 dari 1992 hingga 2005 sebanyak 20 musim."
+      },
+      {
+        "n": "The Chase",
+        "t": 100,
+        "a": [
+          "the chase tv3"
+        ],
+        "f": "Rancangan realiti ekspedisi di TV3 mulai 17 Disember 2006."
+      },
+      {
+        "n": "Roda Impian",
+        "t": 60,
+        "a": [
+          "wheel of fortune malaysia"
+        ],
+        "f": "Rancangan kuiz yang pernah disiarkan di Astro Ria pada 1996 hingga 2006."
+      },
+      {
+        "n": "Clever! Edisi Malaysia",
+        "t": 100,
+        "a": [
+          "clever edisi malaysia",
+          "clever"
+        ],
+        "f": "Pertandingan berformat pendidikan dikendalikan Aznil Nawawi dan Rafidah Abdullah."
+      },
+      {
+        "n": "Fan Fanatik",
+        "t": 100,
+        "a": [
+          "fanfanatik"
+        ],
+        "f": "Game show 13 episod Astro Ria dengan selebriti dan kelab peminat mereka."
+      },
+      {
+        "n": "Drop The Beat",
+        "t": 100,
+        "a": [
+          "drop the beat"
+        ],
+        "f": "Game show lip sync terbitan Media Prima, dihoskan Sherry Alhadad dan Dennis Yin."
+      },
+      {
+        "n": "Dalang Prank",
+        "t": 85,
+        "a": [
+          "dalang prank"
+        ],
+        "f": "Game show komedi bersiri yang dihoskan oleh AC Mizal."
+      },
+      {
+        "n": "Smart Wheel",
+        "t": 100,
+        "a": [
+          "smart wheel"
+        ],
+        "f": "Rancangan permainan berbahasa Tamil di Astro Vinmeen HD mulai 17 September 2017."
+      },
+      {
+        "n": "MeleTOP",
+        "t": 10,
+        "a": [
+          "meletop",
+          "mele top"
+        ],
+        "f": "Rancangan bual bicara hiburan di Astro Ria sejak 30 Oktober 2012."
+      },
+      {
+        "n": "Tomtom Bak",
+        "t": 30,
+        "a": [
+          "tom tom bak",
+          "tomtombak"
+        ],
+        "f": "Rancangan aneka bakat dan ragam kanak-kanak di Astro Ceria bermula 24 Jun 2007."
+      },
+      {
+        "n": "Borak Kelamin",
+        "t": 85,
+        "a": [
+          "borak kelamin"
+        ],
+        "f": "Bual bicara tentang alam perkahwinan dihoskan Awal Ashaari dan Elly Mazlein."
+      },
+      {
+        "n": "Borak Kopitiam",
+        "t": 85,
+        "a": [
+          "borak kopitiam"
+        ],
+        "f": "Bual bicara pagi hujung minggu TV3 dari 9 Mac 2018 hingga 26 Jun 2022."
+      },
+      {
+        "n": "Borak SeeNI",
+        "t": 100,
+        "a": [
+          "borak seeni",
+          "borak sini"
+        ],
+        "f": "Bual bicara langsung di Astro Prima yang mula bersiaran pada 1 Oktober 2024."
+      },
+      {
+        "n": "Cit Cat Azwan",
+        "t": 85,
+        "a": [
+          "citcat azwan"
+        ],
+        "f": "Bual bicara dihoskan Azwan Ali di Astro Ria."
+      },
+      {
+        "n": "Fenomena Seni",
+        "t": 85,
+        "a": [
+          "fenomena seni"
+        ],
+        "f": "Bual bicara tentang perkembangan seni hiburan Malaysia dihoskan Rosyam Nor di RTM1."
+      },
+      {
+        "n": "Malaysia Hari Ini",
+        "t": 30,
+        "a": [
+          "mhi"
+        ],
+        "f": "Rancangan bual bicara pagi di TV3 sejak 3 Januari 1994."
+      },
+      {
+        "n": "Wanita Hari Ini",
+        "t": 30,
+        "a": [
+          "whi",
+          "whi vibe"
+        ],
+        "f": "Rancangan bual bicara wanita Malaysia di TV3."
+      },
+      {
+        "n": "Nasi Lemak Kopi O",
+        "t": 60,
+        "a": [
+          "nlko",
+          "nasi lemak kopi o"
+        ],
+        "f": "Bual bicara santai waktu pagi di TV9, dilancarkan semula pada 17 Januari 2024."
+      },
+      {
+        "n": "Selamat Pagi Malaysia",
+        "t": 30,
+        "a": [
+          "spm",
+          "selamat pagi malaysia"
+        ],
+        "f": "Bual bicara di TV1 yang bersiaran sejak 1 Januari 1984."
+      },
+      {
+        "n": "Infiniteen",
+        "t": 100,
+        "a": [
+          "infiniteen"
+        ],
+        "f": "Rancangan bual bicara terbitan RTM yang disiarkan di TV Okey."
+      },
+      {
+        "n": "Jangan Tidur Lagi",
+        "t": 100,
+        "a": [
+          "jangan tidur lagi"
+        ],
+        "f": "Bual bicara TV3 dihoskan Azwan Ali dan Adlin Aman Ramli."
+      },
+      {
+        "n": "Macam-macam Aznil",
+        "t": 60,
+        "a": [
+          "macam macam aznil",
+          "mma"
+        ],
+        "f": "Bual bicara dihoskan Aznil Nawawi, kini di Astro Prima dan dahulu di Astro Ria."
+      },
+      {
+        "n": "Melodi",
+        "t": 30,
+        "a": [
+          "melodi tv3"
+        ],
+        "f": "Program hiburan terkemuka TV3 yang menggabungkan gosip dan cerita selebriti."
+      },
+      {
+        "n": "The Sherry Show",
+        "t": 85,
+        "a": [
+          "sherry show"
+        ],
+        "f": "Bual bicara lewat malam TV3 dihoskan Sherry Alhadad sejak 19 November 2017."
+      },
+      {
+        "n": "Usik-usik Chef Wan",
+        "t": 100,
+        "a": [
+          "usik usik chef wan"
+        ],
+        "f": "Chef Wan mewawancara artis dan golongan profesional ternama di TV9."
+      },
+      {
+        "n": "Women Talk",
+        "t": 100,
+        "a": [
+          "women talk"
+        ],
+        "f": "Bual bicara TV3 sejak 2 April 2022 bersama tokoh-tokoh wanita."
+      },
+      {
+        "n": "Next To Neelofa",
+        "t": 85,
+        "a": [
+          "next to neelofa"
+        ],
+        "f": "Bual bicara di Astro Ria dihoskan Neelofa, bermula 23 Julai 2020."
+      },
+      {
+        "n": "SITI",
+        "t": 85,
+        "a": [
+          "siti hiburan dan inspirasi",
+          "siti show"
+        ],
+        "f": "Bual bicara hiburan dihoskan Siti Nurhaliza di Astro Ria mulai 12 Februari 2011."
+      },
+      {
+        "n": "AC Di Sini",
+        "t": 100,
+        "a": [
+          "ac disini"
+        ],
+        "f": "Bual bicara dihoskan AC Mizal dengan segmen Carta Gosip, Isu Panas dan Bual AC."
+      },
+      {
+        "n": "ALLY",
+        "t": 100,
+        "a": [
+          "ally iskandar show"
+        ],
+        "f": "Bual bicara hal terkini dihoskan Ally Iskandar, mula 31 Disember 2008 di TV3."
+      },
+      {
+        "n": "Hits 1",
+        "t": 85,
+        "a": [
+          "hits1",
+          "hits satu"
+        ],
+        "f": "Carta lagu popular mingguan di TV1, diperkenalkan pada September 2004."
+      },
+      {
+        "n": "Muzik@Ria",
+        "t": 100,
+        "a": [
+          "muzik at ria",
+          "muzik ria"
+        ],
+        "f": "Rancangan hiburan Astro Ria dihoskan Yasmin Hani selama enam musim."
+      },
+      {
+        "n": "Dari Studio 1",
+        "t": 100,
+        "a": [
+          "dari studio satu"
+        ],
+        "f": "Nyanyian secara langsung dari Studio-1 Astro oleh penyanyi terkenal."
+      },
+      {
+        "n": "Latido",
+        "t": 100,
+        "a": [
+          "latido"
+        ],
+        "f": "Rancangan muzik harian interaktif di TV9 yang memaparkan klip video terbaru."
+      },
+      {
+        "n": "Arena Global",
+        "t": 100,
+        "a": [
+          "arena global"
+        ],
+        "f": "Rancangan hiburan berteraskan Islam di Astro Oasis."
+      },
+      {
+        "n": "Beat TV",
+        "t": 100,
+        "a": [
+          "beattv"
+        ],
+        "f": "Rancangan hiburan tentang berita dan gosip artis serta selebriti."
+      },
+      {
+        "n": "Galaksi",
+        "t": 85,
+        "a": [
+          "galaksi tv9"
+        ],
+        "f": "Rancangan berita hiburan TV9 yang mula disiarkan pada 28 April 2006."
+      },
+      {
+        "n": "Temasya Aidilfitri",
+        "t": 85,
+        "a": [
+          "temasya raya"
+        ],
+        "f": "Rancangan hiburan khas Hari Raya terbitan RTM dengan lagu raya dan sketsa."
+      },
+      {
+        "n": "Wayang Kita",
+        "t": 100,
+        "a": [
+          "wayang kita"
+        ],
+        "f": "Rancangan Astro Ria tentang filem terkini dan carta pecah panggung."
+      },
+      {
+        "n": "The 8TV Quickie",
+        "t": 85,
+        "a": [
+          "8tv quickie",
+          "quickie"
+        ],
+        "f": "Rancangan variasi 15 minit setiap malam di 8TV sejak 8 Januari 2004."
+      },
+      {
+        "n": "Let's Talk",
+        "t": 100,
+        "a": [
+          "lets talk"
+        ],
+        "f": "Bual bicara hiburan bahasa Inggeris di TV2 dihoskan Alvin Anthons."
+      },
+      {
+        "n": "Life Session",
+        "t": 100,
+        "a": [
+          "life session"
+        ],
+        "f": "Bual bicara gaya hidup format majalah untuk warga kota di ntv7."
+      },
+      {
+        "n": "Teh Tarik with Geethanjali G",
+        "t": 100,
+        "a": [
+          "teh tarik with geethanjali"
+        ],
+        "f": "Bual bicara bahasa Tamil di Astro Vaanavil diacarakan Geethanjali G."
       }
     ],
     "edit": {
       "Akademi Fantasia": {
         "a": [
-          "AF"
+          "AF",
+          "akademi fantasia megastar",
+          "af megastar"
+        ],
+        "t": 10
+      },
+      "Raja Lawak": {
+        "a": [
+          "raja lawak astro"
+        ]
+      },
+      "Make Me a Supermodel": {
+        "a": [
+          "i wanna be a model"
         ]
       }
     },
     "cat": "hiburan",
-    "q": "Namakan satu rancangan realiti televisyen Malaysia yang mempunyai halaman Wikipedia"
+    "q": "Namakan satu rancangan realiti atau hiburan TV Malaysia yang mempunyai halaman Wikipedia"
   },
   "restoran": {
     "add": [

@@ -263,7 +263,8 @@ export function shareText(mode, day, results) {
   const sum = total(results)
   // Square grid like other daily games: the one place colour blocks stay, because it's plain text in WhatsApp.
   const grid = results.map((r) => m.tiers[r?.s || 0].sq).join('')
-  return `Tekalahh #${day} · ${m.name} · ${sum}/${MAX}\n${m.reach(sum)}\n${grid}\n${location.origin}`
+  const label = ACTIVE_MODES.length > 1 ? m.name : 'Main' // one mode live: it's just "Main"
+  return `Tekalahh #${day} · ${label} · ${sum}/${MAX}\n${m.reach(sum)}\n${grid}\n${location.origin}`
 }
 
 // ---- storage ----
