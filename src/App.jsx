@@ -4,11 +4,11 @@ import { rideTime } from './climbScene'
 import { SignArrow, Sound, Share } from './Icons'
 import { CAT_LABEL } from './lib/categories'
 import { isMuted, onMuteChange, setMuted, sfx } from './lib/sfx'
-import { buildIndex, findAnswer, suggestAnswer } from './lib/match'
+import { buildIndex, findAnswer, norm, suggestAnswer } from './lib/match'
 import { logAnswer } from './lib/log'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
-  markSeen, placeAt, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
+  markSeen, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
 } from './lib/game'
 
 const cache = new Map()
@@ -180,6 +180,7 @@ function MuteButton() {
 }
 
 function Home({ day, saved, promptCount, onOpen }) {
+  const allDone = ACTIVE_MODES.every((m) => isDone(saved[m]))
   return (
     <section className="home">
       <div className="sign big home-sign">
@@ -190,7 +191,6 @@ function Home({ day, saved, promptCount, onOpen }) {
         <div className="sign-facts"><span>{PER_DAY} soalan</span><span>{SECONDS} saat setiap satu</span></div>
       </div>
 
-      <div className="home-side">
       {ACTIVE_MODES.map((m) => {
         const M = MODES[m]
         const s = saved[m]
@@ -201,21 +201,18 @@ function Home({ day, saved, promptCount, onOpen }) {
           <button key={m} className={`mode-card ${m}`} onClick={() => { sfx.tap(); onOpen(m) }}>
             <span className="mode-arrow"><SignArrow dir={M.dir} size={34} /></span>
             <span className="mode-body">
-              <span className="mode-name">Main</span>
-              <span className="mode-tag">{M.tagline}</span>
-              <span className="mode-goal">{M.goal}</span>
-              <span className="mode-meta">
-                <span className="mode-cta">{done ? `Selesai  ${total(s.results)}/${MAX}` : started ? 'Sambung' : 'Mula'}</span>
-                {stats.streak > 0 && <span className="streak">{stats.streak} hari berturut-turut</span>}
-              </span>
+              <span className="mode-name">{done ? `Selesai · ${total(s.results)}/${MAX}` : started ? 'Sambung' : 'Main'}</span>
+              <span className="mode-goal">{done ? 'Lihat keputusan dan semua jawapan hari ini.' : M.goal}</span>
+              {stats.streak > 0 && <span className="streak">{stats.streak} hari berturut-turut</span>}
             </span>
           </button>
         )
       })}
 
-      {ACTIVE_MODES.every((m) => isDone(saved[m])) && <Countdown />}
-      <p className="note">{promptCount} topik · set baharu setiap hari pada pukul 12 tengah malam</p>
-      </div>
+      <p className="home-meta">
+        {allDone ? <Countdown /> : 'Set baharu setiap hari, 12 tengah malam'}
+        <span aria-hidden="true"> · </span>{promptCount} topik
+      </p>
     </section>
   )
 }
@@ -230,7 +227,7 @@ function Countdown() {
   const h = Math.floor(ms / 3600000)
   const m = Math.floor((ms % 3600000) / 60000)
   const s = Math.floor((ms % 60000) / 1000)
-  return <p className="note panel">Set baharu dalam {pad(h)}:{pad(m)}:{pad(s)}</p>
+  return <span>Set baharu dalam <b>{pad(h)}:{pad(m)}:{pad(s)}</b></span>
 }
 
 function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRide, logDay = null }) {
@@ -252,6 +249,8 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
   const plateRef = useRef(null)
   const indexRef = useRef(null)
   const lastSecond = useRef(SECONDS)
+  const nextRef = useRef(null)
+  useEffect(() => { if (phase === 'reveal') nextRef.current?.focus() }, [phase])
 
   useEffect(() => { ids.forEach((id) => loadPrompt(id).catch(() => {})) }, [ids])
   useEffect(() => { onScore(total(results)) }, [results, onScore])
@@ -418,80 +417,103 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
     else setResults(r)
   }
 
-  if (!prompt || phase === 'loading') return <p className="note panel">Memuatkan soalan…</p>
-  if (phase === 'climb' && last) return <Climb mode={mode} r={last} from={total(results)} />
+  const shownIdx = Math.min(idx, ids.length - 1)
+  const landed = (phase === 'climb' || phase === 'reveal') && last ? last.s : 0
+  const sum = total(results) + landed
+  const [where, level] = M.dir === 'up' ? placeParts(sum) : ['Bawah tanah', `${Math.round((sum / MAX) * 40)}m`]
+  const ready = prompt && phase !== 'loading'
 
   return (
     <section className="play">
-      <div className="q-col">
-      <div className="progress" aria-label={`Soalan ${idx + 1} daripada ${ids.length}`}>
-        {ids.map((_, i) => {
-          const r = i < idx ? results[i] : i === idx && phase === 'reveal' ? last : null
-          return <span key={i} className={`pip ${r ? M.tiers[r.s].cls : ''} ${i === idx ? 'now' : ''}`} />
-        })}
-      </div>
-
-      <div className="sign" key={idx}>
-        <span className="shield">{idx + 1}/{ids.length}</span>
-        {CAT_LABEL[prompt.cat] && <span className="sign-cat">{CAT_LABEL[prompt.cat]}</span>}
-        <h2>{prompt.q}</h2>
-        <div className="sign-sub goal">
-          <SignArrow dir={M.dir} size={13} />
-          {mode === 'naik' ? 'Cari jawapan paling jarang' : 'Cari jawapan paling lazim'}
+      <div className="hud">
+        <div className="hud-box">
+          <span className="hud-k">{where}</span>
+          <span className="hud-v">{level}</span>
+        </div>
+        <div className="hud-mid" aria-label={`Soalan ${shownIdx + 1} daripada ${ids.length}`}>
+          <div className="progress">
+            {ids.map((_, i) => {
+              const r = i < idx ? results[i] : i === idx && (phase === 'reveal' || phase === 'climb') ? last : null
+              return <span key={i} className={`pip ${r ? M.tiers[r.s].cls : ''} ${i === idx ? 'now' : ''}`} />
+            })}
+          </div>
+          <span className="hud-q">Soalan {shownIdx + 1} / {ids.length}</span>
+        </div>
+        <div className="hud-box right">
+          <span className="hud-k">Markah</span>
+          <span className="hud-v score" key={sum}>{sum}</span>
         </div>
       </div>
-      </div>
 
-      <div className="a-col">
+      {!ready && <div className="stage"><p className="note panel">Memuatkan soalan…</p></div>}
 
-      {phase === 'asking' && (
+      {ready && phase === 'climb' && last && <Climb mode={mode} r={last} from={total(results)} />}
+
+      {ready && phase === 'asking' && (
         <>
-          <div className={`timer ${left <= 8 ? 'low' : ''}`}>
-            <div className="bar" style={{ transform: `scaleX(${left / SECONDS})` }} />
-            <span>{Math.ceil(left)}</span>
-          </div>
-          <form onSubmit={submit} className="answer">
-            <div ref={plateRef} className={`plate ${wrong ? 'is-wrong' : ''}`} onClick={() => inputRef.current?.focus()}>
-              <div ref={textRef} className="plate-text" aria-hidden="true">
-                {input
-                  ? [...input].map((ch, i) => <span key={i} className="ch">{ch === ' ' ? '\u00a0' : ch}</span>)
-                  : <span className="ph">Taip jawapan Anda</span>}
+          <div className="stage">
+            <div className="sign q-sign" key={idx}>
+              {CAT_LABEL[prompt.cat] && <span className="sign-cat">{CAT_LABEL[prompt.cat]}</span>}
+              <h2>{prompt.q}</h2>
+              <div className="sign-sub goal">
+                <SignArrow dir={M.dir} size={13} />
+                {mode === 'naik' ? 'Cari jawapan paling jarang' : 'Cari jawapan paling lazim'}
               </div>
-              <input
-                ref={inputRef}
-                autoFocus
-                aria-label="Jawapan"
-                value={input}
-                onChange={(e) => type(e.target.value)}
-                onScroll={syncScroll}
-                onSelect={syncScroll}
-                autoComplete="off"
-                autoCorrect="off"
-                autoCapitalize="off"
-                spellCheck="false"
-                enterKeyHint="send"
-              />
             </div>
-            <button className="btn primary" type="submit">Hantar</button>
-          </form>
-          {suggest ? (
-            <div className="suggest" aria-live="polite">
-              <span>Hampir tepat. Adakah maksud Anda</span>
-              <button type="button" className="suggest-btn" onClick={takeSuggestion}>{suggest.n}</button>
+            {suggest ? (
+              <div className="suggest" aria-live="polite">
+                <span>Hampir tepat. Adakah maksud Anda</span>
+                <button type="button" className="suggest-btn" onClick={takeSuggestion}>{suggest.n}</button>
+              </div>
+            ) : (
+              <p className={`wrong ${wrong ? 'show' : ''}`} aria-live="polite">
+                {wrong ? <>“{wrong}” tiada dalam senarai. Cuba jawapan lain.</> : '\u00a0'}
+              </p>
+            )}
+          </div>
+          <div className="dock">
+            <div className={`timer ${left <= 8 ? 'low' : ''}`}>
+              <div className="bar" style={{ transform: `scaleX(${left / SECONDS})` }} />
+              <span>{Math.ceil(left)}</span>
             </div>
-          ) : (
-            <p className={`wrong ${wrong ? 'show' : ''}`} aria-live="polite">
-              {wrong ? <>“{wrong}” tiada dalam senarai. Cuba jawapan lain.</> : '\u00a0'}
-            </p>
-          )}
+            <form onSubmit={submit} className="answer">
+              <div ref={plateRef} className={`plate ${wrong ? 'is-wrong' : ''}`} onClick={() => inputRef.current?.focus()}>
+                <div ref={textRef} className="plate-text" aria-hidden="true">
+                  {input
+                    ? [...input].map((ch, i) => <span key={i} className="ch">{ch === ' ' ? '\u00a0' : ch}</span>)
+                    : <span className="ph">Taip jawapan Anda</span>}
+                </div>
+                <input
+                  ref={inputRef}
+                  autoFocus
+                  aria-label="Jawapan"
+                  value={input}
+                  onChange={(e) => type(e.target.value)}
+                  onScroll={syncScroll}
+                  onSelect={syncScroll}
+                  autoComplete="off"
+                  autoCorrect="off"
+                  autoCapitalize="off"
+                  spellCheck="false"
+                  enterKeyHint="send"
+                />
+              </div>
+              <button className="btn primary" type="submit">Hantar</button>
+            </form>
+          </div>
         </>
       )}
 
-      {phase === 'reveal' && last && (
-        <Reveal mode={mode} prompt={prompt} r={last} sum={total(results) + last.s} onNext={next} lastOne={idx === ids.length - 1} />
+      {ready && phase === 'reveal' && last && (
+        <>
+          <div className="stage">
+            <Reveal mode={mode} prompt={prompt} r={last} sum={sum} />
+          </div>
+          <div className="dock">
+            <button ref={nextRef} className="btn primary" onClick={next}>{idx === ids.length - 1 ? 'Lihat keputusan' : 'Seterusnya'}</button>
+          </div>
+        </>
       )}
-
-      </div>
     </section>
   )
 }
@@ -532,23 +554,20 @@ function Climb({ mode, r, from }) {
   )
 }
 
-function Reveal({ mode, prompt, r, sum, onNext, lastOne }) {
+// Full-screen verdict for one answer: tier, the answer, points and where the total got to.
+function Reveal({ mode, prompt, r, sum }) {
   const M = MODES[mode]
   const tier = M.tiers[r.s]
-  const common = prompt.answers.filter((a) => a.t === 10).slice(0, 3)
-  const rare = prompt.answers.filter((a) => a.t === 100)
-  const best = mode === 'naik' ? rare : common
-  const worst = mode === 'naik' ? common : rare
-  const btn = useRef(null)
-  useEffect(() => { btn.current?.focus() }, [])
+  const best = prompt.answers.filter((a) => M.score(a.t) === 100 && a.n !== r.n).slice(0, 3)
   return (
-    <div className="reveal">
-      <div className={`verdict ${tier.cls} ${r.s >= 100 ? 'top' : ''}`}>
-        <span className="pts">+{r.s}</span>
-        <div>
-          <div className="tname">{tier.name}</div>
-          <div className="yours">{r.n || 'Masa tamat'}</div>
-        </div>
+    <div className={`reveal ${r.s ? '' : 'missed'}`} aria-live="polite">
+      <div className={`verdict ${tier.cls} ${r.s >= 100 ? 'top' : ''}`}>{tier.name}</div>
+      <div className="reveal-ans">{r.n ? `“${r.n}”` : 'Masa tamat'}</div>
+      <div className="reveal-pts">
+        <span className="pts">+{r.s} mata</span>
+        <span className="dot" aria-hidden="true">·</span>
+        <SignArrow dir={M.dir} size={14} className="lift-arrow" />
+        <span>{M.dir === 'up' ? placeAt(sum) : tier.where}</span>
       </div>
       {r.n && (r.f || r.e) && (
         <div className="fact">
@@ -556,22 +575,10 @@ function Reveal({ mode, prompt, r, sum, onNext, lastOne }) {
           {r.e ? <p>Ada dalam peribahasa: <i>“{r.e}”</i></p> : <p>{r.f}</p>}
         </div>
       )}
-      <div className="lift">
-        <SignArrow dir={M.dir} size={16} className="lift-arrow" />
-        <span>{M.dir === 'up' ? placeAt(sum) : tier.where}</span>
-      </div>
-      <div className="lists">
-        <div>
-          <h3>{mode === 'naik' ? 'Paling jarang · 100' : 'Paling ramai · 100'}</h3>
-          <ul>{best.map((a) => <li key={a.n}>{a.n}</li>)}</ul>
-        </div>
-        <div>
-          <h3>{mode === 'naik' ? 'Paling lazim · 10' : 'Paling luar biasa · 10'}</h3>
-          <ul>{worst.map((a) => <li key={a.n}>{a.n}</li>)}</ul>
-        </div>
-      </div>
-      <p className="note panel">{prompt.answers.length} jawapan sah dalam senarai.</p>
-      <button ref={btn} className="btn primary" onClick={onNext}>{lastOne ? 'Lihat keputusan' : 'Seterusnya'}</button>
+      <p className="reveal-note">
+        {best.length > 0 && <>{mode === 'naik' ? 'Antara paling jarang' : 'Antara paling lazim'}: <b>{best.map((a) => a.n).join(', ')}</b><br /></>}
+        {prompt.answers.length} jawapan sah. Senarai penuh di hujung permainan.
+      </p>
     </div>
   )
 }
@@ -581,6 +588,7 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
   const sum = total(results)
   const [prompts, setPrompts] = useState({})
   const [copied, setCopied] = useState(false)
+  const [open, setOpen] = useState(null) // prompt id whose full answer list is showing
   useEffect(() => {
     Promise.all(ids.map((id) => loadPrompt(id).catch(() => null)))
       .then((ps) => setPrompts(Object.fromEntries(ps.filter(Boolean).map((p) => [p.id, p]))))
@@ -608,21 +616,6 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
         </div>
       </div>
 
-      <ul className="recap">
-        {ids.map((id, i) => {
-          const r = results[i] || { s: 0 }
-          return (
-            <li key={id}>
-              <span className={`chip ${M.tiers[r.s].cls}`}>{r.s}</span>
-              <div>
-                <div className="rq">{prompts[id]?.q || '…'}</div>
-                <div className="ra">{r.n || 'Terlepas'}</div>
-              </div>
-            </li>
-          )
-        })}
-      </ul>
-
       <div className="actions">
       {!practice && (
         <>
@@ -633,7 +626,91 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
       <button className="btn" onClick={() => { sfx.tap(); onPractice() }}>Main latihan{ACTIVE_MODES.length > 1 ? ` ${M.name}` : ''}</button>
       <button className="btn ghost" onClick={onHome}>Kembali</button>
       </div>
+
+      <div className="catch">
+        <h2 className="catch-h">Semua jawapan <span>Ketik soalan untuk senarai penuh</span></h2>
+        <ul className="recap">
+          {ids.map((id, i) => {
+            const r = results[i] || { s: 0 }
+            const p = prompts[id]
+            const isOpen = open === id
+            return (
+              <li key={id} className={isOpen ? 'open' : ''}>
+                <button className="recap-row" aria-expanded={isOpen} disabled={!p} onClick={() => { sfx.tap(); setOpen(isOpen ? null : id) }}>
+                  <span className={`chip ${M.tiers[r.s].cls}`}>{r.s}</span>
+                  <span className="recap-txt">
+                    <span className="rq">{p?.q || '…'}</span>
+                    <span className="ra">{r.n || 'Terlepas'}</span>
+                  </span>
+                  <span className="recap-more" aria-hidden="true">{isOpen ? '−' : '+'}</span>
+                </button>
+                {isOpen && p && <AnswerList mode={mode} prompt={p} mine={r.n} />}
+              </li>
+            )
+          })}
+        </ul>
+      </div>
     </section>
+  )
+}
+
+// Every valid answer for one prompt, rarest first: tier filter, search, yours pinned on top.
+const PAGE = 60
+function AnswerList({ mode, prompt, mine }) {
+  const M = MODES[mode]
+  const [tier, setTier] = useState('all') // 'all' or a score
+  const [q, setQ] = useState('')
+  const [limit, setLimit] = useState(PAGE)
+  const [openFact, setOpenFact] = useState(null)
+  const rows = useMemo(() => [...prompt.answers]
+    .map((a) => ({ ...a, s: M.score(a.t), key: [norm(a.n), ...(a.k || [])].join('|') }))
+    .sort((a, b) => b.s - a.s || a.n.localeCompare(b.n, 'ms')), [prompt, M])
+  const counts = useMemo(() => rows.reduce((c, a) => ({ ...c, [a.s]: (c[a.s] || 0) + 1 }), {}), [rows])
+  const you = mine ? rows.find((a) => a.n === mine) : null
+  const nq = norm(q)
+  const list = rows.filter((a) => a !== you && (tier === 'all' || a.s === tier) && (!nq || a.key.includes(nq)))
+  const pick = (t) => { setTier(t); setLimit(PAGE) }
+
+  const row = (a, isYou = false) => {
+    const t = M.tiers[a.s]
+    const hasFact = !!(a.f || a.e)
+    const showFact = isYou || openFact === a.n
+    return (
+      <li key={a.n} className={isYou ? 'you' : ''}>
+        <button className="al-row" disabled={!hasFact || isYou} aria-expanded={hasFact && !isYou ? showFact : undefined}
+          onClick={() => setOpenFact(showFact ? null : a.n)}>
+          <span className={`sq ${t.cls}`} aria-hidden="true" />
+          <span className="al-n">{a.n}{isYou && <em>Anda</em>}</span>
+          <span className={`al-s t-${t.cls}`}>+{a.s}</span>
+        </button>
+        {hasFact && showFact && <p className="al-fact">{a.e ? <>Ada dalam peribahasa: <i>“{a.e}”</i></> : a.f}</p>}
+      </li>
+    )
+  }
+
+  return (
+    <div className="al">
+      <div className="al-chips" role="group" aria-label="Tapis ikut tahap">
+        <button className={tier === 'all' ? 'on' : ''} onClick={() => pick('all')}>Semua <b>{rows.length}</b></button>
+        {[100, 85, 60, 30, 10].filter((s) => counts[s]).map((s) => (
+          <button key={s} className={`${tier === s ? 'on' : ''} t-${M.tiers[s].cls}`} onClick={() => pick(s)}>
+            {M.tiers[s].name} <b>{counts[s]}</b>
+          </button>
+        ))}
+      </div>
+      <input className="al-search" type="search" placeholder="Cari jawapan…" value={q}
+        onChange={(e) => { setQ(e.target.value); setLimit(PAGE) }} aria-label="Cari jawapan" />
+      <ul className="al-list">
+        {you && row(you, true)}
+        {list.slice(0, limit).map((a) => row(a))}
+      </ul>
+      {list.length === 0 && <p className="al-empty">Tiada jawapan sepadan.</p>}
+      {list.length > limit && (
+        <button className="btn small" onClick={() => setLimit((l) => l + PAGE * 2)}>
+          Tunjuk lagi · {list.length - limit} lagi
+        </button>
+      )}
+    </div>
   )
 }
 

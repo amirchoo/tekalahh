@@ -20,11 +20,11 @@ export const MODES = {
     score: (t) => t,
     // keyed by score
     tiers: {
-      0: { name: 'Terlepas', sq: '🟥', cls: 'miss', where: 'B2 · tidak naik langsung' },
-      10: { name: 'Lazim', sq: '⬛', cls: 'basi', where: 'Tkt 3 · Rumah Kedai' },
-      30: { name: 'Biasa', sq: '⬜', cls: 'biasa', where: 'Menara KL' },
-      60: { name: 'Agak Jarang', sq: '🟩', cls: 'boleh', where: 'Exchange 106' },
-      85: { name: 'Jarang', sq: '🟦', cls: 'jarang', where: 'Tkt 88 · Petronas' },
+      0: { name: 'Terlepas', sq: '⬛', cls: 'miss', where: 'B2 · tidak naik langsung' },
+      10: { name: 'Lazim', sq: '⬜', cls: 'basi', where: 'Tkt 3 · Rumah Kedai' },
+      30: { name: 'Biasa', sq: '🟩', cls: 'biasa', where: 'Menara KL' },
+      60: { name: 'Agak Jarang', sq: '🟥', cls: 'boleh', where: 'Exchange 106' },
+      85: { name: 'Jarang', sq: '🟪', cls: 'jarang', where: 'Tkt 88 · Petronas' },
       100: { name: 'Satu dalam Sejuta', sq: '🟨', cls: 'sejuta', where: 'Tkt 118 · Puncak Merdeka 118' },
     },
     band(total) {
@@ -43,11 +43,11 @@ export const MODES = {
     goal: 'Berikan jawapan yang paling ramai orang berikan. Semakin lazim jawapan Anda, semakin dalam Anda turun ke stesen MRT.',
     score: (t) => FLIP[t] ?? 0,
     tiers: {
-      0: { name: 'Terlepas', sq: '🟥', cls: 'miss', where: 'Kaki lima · tidak turun langsung' },
-      10: { name: 'Sangat Luar Biasa', sq: '⬛', cls: 'basi', where: 'Tangga masuk' },
-      30: { name: 'Lain Macam', sq: '⬜', cls: 'biasa', where: 'B1 Parking' },
-      60: { name: 'Sederhana', sq: '🟩', cls: 'boleh', where: 'B3 Parking' },
-      85: { name: 'Waktu Puncak', sq: '🟦', cls: 'jarang', where: 'Concourse MRT' },
+      0: { name: 'Terlepas', sq: '⬛', cls: 'miss', where: 'Kaki lima · tidak turun langsung' },
+      10: { name: 'Sangat Luar Biasa', sq: '⬜', cls: 'basi', where: 'Tangga masuk' },
+      30: { name: 'Lain Macam', sq: '🟩', cls: 'biasa', where: 'B1 Parking' },
+      60: { name: 'Sederhana', sq: '🟥', cls: 'boleh', where: 'B3 Parking' },
+      85: { name: 'Waktu Puncak', sq: '🟪', cls: 'jarang', where: 'Concourse MRT' },
       100: { name: 'Sardin MRT', sq: '🟨', cls: 'sejuta', where: 'Platform MRT, 6 petang' },
     },
     band(total) {
@@ -83,6 +83,15 @@ export function placeAt(a) {
   if (a >= s.to) return s.top
   const f = Math.round(s.fl[0] + ((s.fl[1] - s.fl[0]) * (a - s.from)) / (s.to - s.from))
   return s.unit ? `${s.name} · ${f}${s.unit}` : `${s.name} · Tkt ${f}`
+}
+
+// The same place split for the play HUD: [building, level].
+export function placeParts(a) {
+  if (a <= 0) return ['Mamak', 'Bawah']
+  const s = STAGES[stageAt(a)]
+  if (a >= s.to) return [s.name, 'Puncak']
+  const f = Math.round(s.fl[0] + ((s.fl[1] - s.fl[0]) * (a - s.from)) / (s.to - s.from))
+  return [s.name, s.unit ? `${f}${s.unit}` : `Tkt ${f}`]
 }
 
 // Day number in Malaysia time (1-based).

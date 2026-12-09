@@ -10,7 +10,7 @@ const LEAD = 0.2 // the answer's thump lands before the climber moves
 const LAST = STAGES.length - 1
 const ROOF = STAGES.map((s) => Math.round(s.to * PX))
 const BOT = -110 // every building canvas reaches this far below the street
-const TIER_COL = { 0: '#e0262c', 10: '#c7cfcb', 30: '#ffffff', 60: '#38d27e', 85: '#5b9bff', 100: '#ffc20e' }
+const TIER_COL = { 0: '#ff8a8f', 10: '#c7cfcb', 30: '#38d27e', 60: '#ff6a5c', 85: '#a98bff', 100: '#ffc20e' }
 const SHAKE = { 10: 1, 30: 1.2, 60: 1.8, 85: 2.4, 100: 3.4 } // arrival shake, in art pixels
 const SPARKS = ['#ffd166', '#ff5d8f', '#7ae0ff', '#ffffff', '#b8f35b', '#ff9f43']
 const ease = (p) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2)
