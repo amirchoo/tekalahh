@@ -24,8 +24,10 @@ Two ways in, same page:
 - **Local:** `npm run dev`, then http://localhost:5173/admin. Saves to `scripts/overrides.json` and rebuilds `public/data` at once; commit and push to put it live.
 - Vercel env (production, never in git): `ADMIN_PASSWORD` (20+ chars), `GITHUB_TOKEN` (fine-grained, this repo only, Contents read and write), `REVIEW_SECRET`. Input checks shared by both backends live in `scripts/adminRules.js`.
 - Browse every prompt, filter answers, type a guess to see what it matches, change name / tier / aliases / fact, remove or add answers, edit the question text, preview the next 14 days. Every fix has an Undo.
-- Prompts with fewer than 15 answers (`MIN_ANSWERS` in `scripts/overrides.py`) are left out of the daily list but still built; add answers in admin and they come back.
-- Adding or removing whole prompts (including crossing the 15-answer line) reshuffles the future schedule; other answer fixes do not.
+- Prompts with fewer than 30 answers (`MIN_ANSWERS` in `scripts/overrides.py`) are left out of the daily list but still built; add answers in admin and they come back.
+- Per-state variants ("pulau-sabah") are built only for the ids in `KEEP_VARIANTS` in `scripts/build_data.py`.
+- Bulk answer additions: write a list like `scripts/additions_food.py`, then `python3 scripts/merge_additions.py <module>` and `python3 scripts/overrides.py`. Anything an existing answer already owns is skipped.
+- Adding or removing whole prompts (including crossing the 30-answer line) reshuffles the future schedule; other answer fixes do not.
 
 ## AI review of wrong guesses
 

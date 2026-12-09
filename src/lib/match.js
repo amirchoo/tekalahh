@@ -74,3 +74,30 @@ export function findAnswer(input, index) {
   }
   return best
 }
+
+// Near miss: a guess that is close to a valid answer but not close enough to accept on its own.
+// Returns the closest answer for a "Maksud kau ...?" button, or null. Kept strict (4+ letters,
+// ~75% similar, or the start of a longer answer) so typing half a word doesn't fish out answers.
+export function suggestAnswer(input, index) {
+  const q = squash(keyify(input, index.strip))
+  if (q.length < 4) return null
+  let best = null
+  let bestSim = 0
+  for (const k of index.keys) {
+    const len = Math.max(q.length, k.length)
+    let sim = 0
+    if (k.length > q.length && k.startsWith(q) && q.length / k.length >= 0.6) sim = q.length / k.length
+    const max = Math.floor(len * 0.25)
+    if (max >= 1) {
+      const d = editDistance(q, k, max)
+      if (d <= max) sim = Math.max(sim, 1 - d / len)
+    }
+    if (sim < 0.6 || (sim < 0.75 && !k.startsWith(q))) continue
+    const a = index.exact.get(k)
+    if (sim > bestSim || (sim === bestSim && a.t < best.t)) {
+      best = a
+      bestSim = sim
+    }
+  }
+  return best
+}

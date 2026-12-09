@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import World, { CAMERA } from './World'
 import { SignArrow, Sound, Share } from './Icons'
 import { isMuted, onMuteChange, setMuted, sfx } from './lib/sfx'
-import { buildIndex, findAnswer } from './lib/match'
+import { buildIndex, findAnswer, suggestAnswer } from './lib/match'
 import { logAnswer } from './lib/log'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, SECONDS, isDone, loadDay, loadStats, msToNextDay, promptsForDay,
@@ -221,6 +221,8 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
   const [left, setLeft] = useState(SECONDS)
   const [input, setInput] = useState('')
   const [wrong, setWrong] = useState(null) // last rejected guess
+  const [suggest, setSuggest] = useState(null) // near-miss answer offered as a button
+  const suggestedRef = useRef(false) // one suggestion per question
   const deadline = useRef(0)
   const inputRef = useRef(null)
   const textRef = useRef(null)
@@ -241,6 +243,8 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
       setPrompt(p)
       setInput('')
       setWrong(null)
+      setSuggest(null)
+      suggestedRef.current = false
       setLeft(SECONDS)
       lastSecond.current = SECONDS
       onProgress([...results, { pending: true }])
@@ -293,10 +297,22 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
         log('wrong', { answer: guess })
       }
       setWrong(input.trim())
-      sfx.wrong()
+      const near = suggestedRef.current ? null : suggestAnswer(input, indexRef.current)
+      if (near) {
+        suggestedRef.current = true
+        sfx.hint()
+      } else sfx.wrong()
+      setSuggest(near)
       shakePlate()
       return
     }
+    finish({ t: a.t, s: M.score(a.t), n: a.n, e: a.e, f: a.f, input: input.trim() })
+  }
+
+  function takeSuggestion() {
+    if (phase !== 'asking' || !suggest) return
+    const a = suggest
+    setSuggest(null)
     finish({ t: a.t, s: M.score(a.t), n: a.n, e: a.e, f: a.f, input: input.trim() })
   }
 
@@ -379,9 +395,16 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
             </div>
             <button className="btn primary" type="submit">Hantar</button>
           </form>
-          <p className={`wrong ${wrong ? 'show' : ''}`} aria-live="polite">
-            {wrong ? <>Tak jumpa “{wrong}”. Cuba lain.</> : '\u00a0'}
-          </p>
+          {suggest ? (
+            <div className="suggest" aria-live="polite">
+              <span>Hampir. Maksud kau</span>
+              <button type="button" className="suggest-btn" onClick={takeSuggestion}>{suggest.n}</button>
+            </div>
+          ) : (
+            <p className={`wrong ${wrong ? 'show' : ''}`} aria-live="polite">
+              {wrong ? <>Tak jumpa “{wrong}”. Cuba lain.</> : '\u00a0'}
+            </p>
+          )}
         </>
       )}
 

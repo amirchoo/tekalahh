@@ -115,6 +115,12 @@ export const sfx = {
       buzz([20, 50, 20, 50, 60])
     } else buzz(score >= 85 ? [20, 40, 40] : 20)
   },
+  // Near miss: two soft questioning notes and a light tap.
+  hint() {
+    tone(660, { dur: 0.1, type: 'triangle', vol: 0.18 })
+    tone(880, { at: 0.09, dur: 0.14, type: 'triangle', vol: 0.16 })
+    buzz(12)
+  },
   tick(urgent) {
     tone(urgent ? 1250 : 880, { dur: 0.05, type: 'square', vol: 0.05 })
     if (urgent) buzz(10)

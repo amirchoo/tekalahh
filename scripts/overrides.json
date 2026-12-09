@@ -125,7 +125,19 @@
     "remove": [
       "Ampang",
       "Baram District"
-    ]
+    ],
+    "edit": {
+      "Johor Bahru": {
+        "a": [
+          "JB"
+        ]
+      },
+      "Kota Kinabalu": {
+        "a": [
+          "KK"
+        ]
+      }
+    }
   },
   "daerah-sarawak": {
     "add": [
@@ -395,49 +407,6 @@
       }
     ]
   },
-  "gunung-sarawak": {
-    "remove": [
-      "Bukit Tudal"
-    ],
-    "add": [
-      {
-        "n": "Gunung Gading",
-        "t": 60,
-        "a": [
-          "Gading"
-        ],
-        "f": "Gunung di Lundu, dalam Taman Negara Gunung Gading yang terkenal dengan bunga Rafflesia."
-      },
-      {
-        "n": "Gunung Penrissen",
-        "t": 60,
-        "a": [
-          "Penrissen",
-          "Penrisen"
-        ],
-        "f": "Gunung di sempadan Sarawak–Kalimantan berhampiran Padawan; pusat peranginan Borneo Highlands terletak di lerengnya."
-      },
-      {
-        "n": "Gunung Jagoi",
-        "t": 60,
-        "a": [
-          "Jagoi",
-          "Bukit Jagoi"
-        ],
-        "f": "Bukit di Bau, kampung asal masyarakat Bidayuh Jagoi."
-      },
-      {
-        "n": "Bukit Lambir",
-        "t": 60,
-        "a": [
-          "Gunung Lambir",
-          "Lambir",
-          "Lambir Hills"
-        ],
-        "f": "Bukit di Miri dalam Taman Negara Bukit Lambir, terkenal dengan air terjun dan hutannya yang sangat kaya spesies."
-      }
-    ]
-  },
   "gunung": {
     "remove": [
       "Tanah Tinggi Cameron",
@@ -609,6 +578,35 @@
           "Tapis"
         ],
         "f": "Gunung di daerah Kuantan, Pahang."
+      },
+      {
+        "n": "Bukit Broga",
+        "t": 30,
+        "a": [
+          "Broga Hill",
+          "Broga"
+        ],
+        "f": "Bukit popular untuk mendaki waktu subuh, di Semenyih, Selangor."
+      },
+      {
+        "n": "Bukit Fraser",
+        "t": 30,
+        "a": [
+          "Fraser's Hill",
+          "Fraser Hill",
+          "Fraser"
+        ],
+        "f": "Stesen bukit zaman British di Raub, Pahang."
+      },
+      {
+        "n": "Gunung Ulu Kali",
+        "t": 30,
+        "a": [
+          "Genting",
+          "Genting Highlands",
+          "Ulu Kali"
+        ],
+        "f": "Gunung tempat terletaknya Genting Highlands, di sempadan Pahang dan Selangor."
       }
     ]
   },
@@ -643,7 +641,8 @@
           "HCTM",
           "Hospital UKM",
           "PPUKM",
-          "Hospital Canselor Tuanku Muhriz"
+          "Hospital Canselor Tuanku Muhriz",
+          "HUKM"
         ]
       },
       "Sultan Abdul Aziz Shah Hospital": {
@@ -656,6 +655,17 @@
       },
       "Kek Lok Si Charitable Hospital": {
         "t": 100
+      },
+      "Institut Jantung Negara": {
+        "a": [
+          "IJN"
+        ]
+      },
+      "Gleneagles Hospital Kuala Lumpur": {
+        "a": [
+          "Gleneagles",
+          "Gleneagles KL"
+        ]
       }
     },
     "add": [
@@ -917,63 +927,6 @@
       }
     ]
   },
-  "jambatan-sarawak": {
-    "remove": [
-      "Sungai Sarawak Regulation Scheme"
-    ],
-    "add": [
-      {
-        "n": "Jambatan Batang Rambungan",
-        "t": 60,
-        "a": [
-          "Batang Rambungan",
-          "Batang Rambungan Bridge",
-          "Rambungan"
-        ],
-        "f": "Jambatan merentasi Batang Rambungan berhampiran Santubong, sebahagian jalan pesisir Sarawak."
-      },
-      {
-        "n": "Jambatan Batang Igan",
-        "t": 60,
-        "a": [
-          "Batang Igan",
-          "Batang Igan Bridge",
-          "Igan"
-        ],
-        "f": "Jambatan merentasi Batang Igan, sebahagian jalan pesisir Sarawak."
-      },
-      {
-        "n": "Jambatan Batang Saribas",
-        "t": 60,
-        "a": [
-          "Batang Saribas",
-          "Batang Saribas Bridge",
-          "Saribas"
-        ],
-        "f": "Jambatan merentasi Batang Saribas, sebahagian jalan pesisir Sarawak."
-      },
-      {
-        "n": "Jambatan Batang Paloh",
-        "t": 60,
-        "a": [
-          "Batang Paloh",
-          "Batang Paloh Bridge",
-          "Paloh"
-        ],
-        "f": "Jambatan merentasi Batang Paloh, sebahagian jalan pesisir Sarawak."
-      },
-      {
-        "n": "Jambatan Batang Rajang",
-        "t": 60,
-        "a": [
-          "Batang Rajang",
-          "Batang Rajang Bridge",
-          "Rajang"
-        ],
-        "f": "Jambatan merentasi Batang Rajang, sungai terpanjang di Malaysia, sebahagian jalan pesisir Sarawak."
-      }
-    ]
-  },
   "jambatan": {
     "remove": [
       "Jambatan Melaka-Dumai",
@@ -989,6 +942,23 @@
         "a": [
           "Sungai Damit",
           "Jambatan Bengkok"
+        ]
+      },
+      "Tambak Johor": {
+        "a": [
+          "Causeway"
+        ]
+      },
+      "Jambatan Sultan Abdul Halim Muadzam Shah": {
+        "a": [
+          "Jambatan Kedua",
+          "Jambatan Kedua Pulau Pinang"
+        ]
+      },
+      "Langkawi Sky Bridge": {
+        "a": [
+          "Sky Bridge",
+          "Skybridge"
         ]
       }
     },
@@ -1130,8 +1100,455 @@
           "Nautica"
         ],
         "f": "SUV kecil pertama Perodua (1998), berasaskan Daihatsu Terios; versi akhirnya dinamakan Nautica."
+      },
+      {
+        "n": "Honda City",
+        "t": 30,
+        "a": [
+          "City"
+        ],
+        "f": "Sedan kecil Honda yang antara paling laris di Malaysia."
+      },
+      {
+        "n": "Honda Civic",
+        "t": 30,
+        "a": [
+          "Civic",
+          "Civic Type R",
+          "Type R"
+        ]
+      },
+      {
+        "n": "Honda Accord",
+        "t": 60,
+        "a": [
+          "Accord"
+        ]
+      },
+      {
+        "n": "Honda CR-V",
+        "t": 30,
+        "a": [
+          "CR-V",
+          "CRV"
+        ]
+      },
+      {
+        "n": "Honda HR-V",
+        "t": 30,
+        "a": [
+          "HR-V",
+          "HRV"
+        ]
+      },
+      {
+        "n": "Honda Jazz",
+        "t": 60,
+        "a": [
+          "Jazz"
+        ]
+      },
+      {
+        "n": "Honda BR-V",
+        "t": 85,
+        "a": [
+          "BR-V",
+          "BRV"
+        ]
+      },
+      {
+        "n": "Honda WR-V",
+        "t": 85,
+        "a": [
+          "WR-V",
+          "WRV"
+        ]
+      },
+      {
+        "n": "Toyota Vios",
+        "t": 30,
+        "a": [
+          "Vios"
+        ],
+        "f": "Sedan kecil Toyota, pesaing utama Honda City."
+      },
+      {
+        "n": "Toyota Camry",
+        "t": 30,
+        "a": [
+          "Camry"
+        ]
+      },
+      {
+        "n": "Toyota Corolla",
+        "t": 60,
+        "a": [
+          "Corolla",
+          "Corolla Altis",
+          "Altis"
+        ]
+      },
+      {
+        "n": "Toyota Corolla Cross",
+        "t": 60,
+        "a": [
+          "Corolla Cross"
+        ]
+      },
+      {
+        "n": "Toyota Hilux",
+        "t": 30,
+        "a": [
+          "Hilux"
+        ],
+        "f": "Pikap paling biasa di jalan kampung dan ladang Malaysia."
+      },
+      {
+        "n": "Toyota Innova",
+        "t": 60,
+        "a": [
+          "Innova"
+        ]
+      },
+      {
+        "n": "Toyota Alphard",
+        "t": 30,
+        "a": [
+          "Alphard"
+        ]
+      },
+      {
+        "n": "Toyota Vellfire",
+        "t": 30,
+        "a": [
+          "Vellfire"
+        ]
+      },
+      {
+        "n": "Toyota Fortuner",
+        "t": 60,
+        "a": [
+          "Fortuner"
+        ]
+      },
+      {
+        "n": "Toyota Yaris",
+        "t": 60,
+        "a": [
+          "Yaris"
+        ]
+      },
+      {
+        "n": "Toyota Avanza",
+        "t": 60,
+        "a": [
+          "Avanza"
+        ]
+      },
+      {
+        "n": "Toyota Veloz",
+        "t": 85,
+        "a": [
+          "Veloz"
+        ]
+      },
+      {
+        "n": "Toyota Hiace",
+        "t": 60,
+        "a": [
+          "Hiace"
+        ]
+      },
+      {
+        "n": "Toyota Prius",
+        "t": 85,
+        "a": [
+          "Prius"
+        ]
+      },
+      {
+        "n": "Nissan Almera",
+        "t": 30,
+        "a": [
+          "Almera"
+        ]
+      },
+      {
+        "n": "Nissan X-Trail",
+        "t": 60,
+        "a": [
+          "X-Trail",
+          "XTrail"
+        ]
+      },
+      {
+        "n": "Nissan Navara",
+        "t": 60,
+        "a": [
+          "Navara"
+        ]
+      },
+      {
+        "n": "Nissan Serena",
+        "t": 60,
+        "a": [
+          "Serena"
+        ]
+      },
+      {
+        "n": "Nissan Grand Livina",
+        "t": 85,
+        "a": [
+          "Grand Livina",
+          "Livina"
+        ]
+      },
+      {
+        "n": "Nissan Urvan",
+        "t": 85,
+        "a": [
+          "Urvan"
+        ]
+      },
+      {
+        "n": "Mazda 2",
+        "t": 85,
+        "a": [
+          "2",
+          "Mazda2"
+        ]
+      },
+      {
+        "n": "Mazda 3",
+        "t": 60,
+        "a": [
+          "3",
+          "Mazda3"
+        ]
+      },
+      {
+        "n": "Mazda CX-5",
+        "t": 60,
+        "a": [
+          "CX-5",
+          "CX5"
+        ]
+      },
+      {
+        "n": "Mazda CX-30",
+        "t": 85,
+        "a": [
+          "CX-30",
+          "CX30"
+        ]
+      },
+      {
+        "n": "Mitsubishi Triton",
+        "t": 60,
+        "a": [
+          "Triton"
+        ]
+      },
+      {
+        "n": "Mitsubishi Xpander",
+        "t": 60,
+        "a": [
+          "Xpander"
+        ]
+      },
+      {
+        "n": "Mitsubishi Pajero",
+        "t": 85,
+        "a": [
+          "Pajero"
+        ]
+      },
+      {
+        "n": "Mitsubishi ASX",
+        "t": 85,
+        "a": [
+          "ASX"
+        ]
+      },
+      {
+        "n": "Isuzu D-Max",
+        "t": 60,
+        "a": [
+          "D-Max",
+          "DMax"
+        ]
+      },
+      {
+        "n": "Ford Ranger",
+        "t": 60,
+        "a": [
+          "Ranger"
+        ]
+      },
+      {
+        "n": "Suzuki Swift",
+        "t": 60,
+        "a": [
+          "Swift"
+        ]
+      },
+      {
+        "n": "Volkswagen Polo",
+        "t": 60,
+        "a": [
+          "Polo",
+          "VW Polo"
+        ]
+      },
+      {
+        "n": "Volkswagen Golf",
+        "t": 60,
+        "a": [
+          "Golf",
+          "VW Golf"
+        ]
+      },
+      {
+        "n": "Volkswagen Passat",
+        "t": 85,
+        "a": [
+          "Passat",
+          "VW Passat"
+        ]
+      },
+      {
+        "n": "Hyundai Elantra",
+        "t": 85,
+        "a": [
+          "Elantra"
+        ]
+      },
+      {
+        "n": "Kia Carnival",
+        "t": 85,
+        "a": [
+          "Carnival"
+        ]
+      },
+      {
+        "n": "BMW 3 Series",
+        "t": 60,
+        "a": [
+          "3 Series",
+          "BMW 3",
+          "BMW 320i",
+          "BMW 330e"
+        ]
+      },
+      {
+        "n": "BMW 5 Series",
+        "t": 85,
+        "a": [
+          "5 Series",
+          "BMW 5",
+          "BMW 530e"
+        ]
+      },
+      {
+        "n": "BMW X1",
+        "t": 85,
+        "a": [
+          "X1"
+        ]
+      },
+      {
+        "n": "Mercedes-Benz C-Class",
+        "t": 60,
+        "a": [
+          "C-Class",
+          "C Class",
+          "Mercedes C",
+          "Mercedes C200",
+          "C200",
+          "C300"
+        ]
+      },
+      {
+        "n": "Mercedes-Benz E-Class",
+        "t": 85,
+        "a": [
+          "E-Class",
+          "E Class",
+          "Mercedes E",
+          "E300"
+        ]
+      },
+      {
+        "n": "Mercedes-Benz A-Class",
+        "t": 85,
+        "a": [
+          "A-Class",
+          "A Class",
+          "A200"
+        ]
+      },
+      {
+        "n": "Tesla Model 3",
+        "t": 60,
+        "a": [
+          "Model 3"
+        ]
+      },
+      {
+        "n": "Tesla Model Y",
+        "t": 60,
+        "a": [
+          "Model Y"
+        ]
+      },
+      {
+        "n": "BYD Atto 3",
+        "t": 60,
+        "a": [
+          "Atto 3"
+        ],
+        "f": "SUV elektrik China yang antara EV paling laris di Malaysia."
+      },
+      {
+        "n": "BYD Seal",
+        "t": 85,
+        "a": [
+          "Seal"
+        ]
+      },
+      {
+        "n": "BYD Dolphin",
+        "t": 85,
+        "a": [
+          "Dolphin"
+        ]
+      },
+      {
+        "n": "Chery Omoda 5",
+        "t": 85,
+        "a": [
+          "Omoda 5",
+          "Omoda"
+        ]
+      },
+      {
+        "n": "Mini Cooper",
+        "t": 85,
+        "a": [
+          "Mini",
+          "Cooper"
+        ]
+      },
+      {
+        "n": "Daihatsu Gran Max",
+        "t": 85,
+        "a": [
+          "Gran Max",
+          "Granmax"
+        ]
       }
-    ]
+    ],
+    "q": "Namakan satu model kereta yang biasa nampak kat jalan Malaysia"
   },
   "kuih": {
     "remove": [
@@ -1514,6 +1931,31 @@
           "KL-Seremban",
           "Lebuhraya KL-Seremban"
         ]
+      },
+      "Lebuhraya Damansara–Puchong": {
+        "a": [
+          "LDP"
+        ]
+      },
+      "Lebuhraya Baru Pantai": {
+        "a": [
+          "NPE"
+        ]
+      },
+      "Lebuhraya Duta–Ulu Klang": {
+        "a": [
+          "DUKE"
+        ]
+      },
+      "Lebuhraya Guthrie": {
+        "a": [
+          "GCE"
+        ]
+      },
+      "Lebuhraya Bertingkat Damansara–Shah Alam": {
+        "a": [
+          "DASH"
+        ]
       }
     },
     "add": [
@@ -1526,198 +1968,6 @@
           "Lebuhraya Pan-Borneo"
         ],
         "f": "Lebuhraya sepanjang Sarawak dan Sabah yang menghubungkan bandar-bandar utama di Borneo."
-      }
-    ]
-  },
-  "mall-sabah": {
-    "remove": [
-      "Jesselton Residences",
-      "Aeropod"
-    ],
-    "edit": {
-      "Imago KK Times Square": {
-        "a": [
-          "Imago",
-          "Imago Mall",
-          "Imago Shopping Mall",
-          "Imago KK"
-        ]
-      }
-    },
-    "add": [
-      {
-        "n": "Karamunsing Complex",
-        "t": 60,
-        "a": [
-          "Kompleks Karamunsing",
-          "Karamunsing"
-        ],
-        "f": "Kompleks beli-belah di Kota Kinabalu yang terkenal dengan kedai gajet dan komputer."
-      },
-      {
-        "n": "Oceanus Waterfront Mall",
-        "t": 60,
-        "a": [
-          "Oceanus"
-        ],
-        "f": "Pusat beli-belah tepi laut di Kota Kinabalu."
-      },
-      {
-        "n": "KK Plaza",
-        "t": 60,
-        "a": [
-          "Kota Kinabalu Plaza"
-        ],
-        "f": "Pusat beli-belah lama di tengah bandar Kota Kinabalu."
-      },
-      {
-        "n": "ITCC Penampang",
-        "t": 60,
-        "a": [
-          "ITCC",
-          "ITCC Mall"
-        ],
-        "f": "Pusat beli-belah di Donggongon, Penampang."
-      },
-      {
-        "n": "City Mall Kota Kinabalu",
-        "t": 60,
-        "a": [
-          "City Mall",
-          "City Mall KK"
-        ],
-        "f": "Pusat beli-belah di Lintas, Kota Kinabalu."
-      },
-      {
-        "n": "Harbour Mall Sandakan",
-        "t": 60,
-        "a": [
-          "Harbour Mall",
-          "Harbour City Mall Sandakan"
-        ],
-        "f": "Pusat beli-belah tepi laut di bandar Sandakan."
-      },
-      {
-        "n": "Megalong Mall",
-        "t": 60,
-        "a": [
-          "Megalong",
-          "Megalong Shopping Mall"
-        ],
-        "f": "Pusat beli-belah di Donggongon, Penampang."
-      },
-      {
-        "n": "Warisan Square",
-        "t": 60,
-        "a": [
-          "Warisan"
-        ],
-        "f": "Pusat beli-belah tepi laut di tengah bandar Kota Kinabalu."
-      }
-    ]
-  },
-  "mall-sarawak": {
-    "edit": {
-      "ÆON Kuching Central Mall": {
-        "a": [
-          "AEON Kuching Central",
-          "AEON Mall Kuching Central",
-          "AEON Kuching",
-          "Aeon Kuching Central Mall"
-        ]
-      },
-      "Tun Jugah Shopping Centre": {
-        "a": [
-          "Tun Jugah",
-          "Tun Jugah Tower"
-        ]
-      }
-    },
-    "add": [
-      {
-        "n": "Vivacity Megamall",
-        "t": 60,
-        "a": [
-          "Vivacity",
-          "Vivacity Kuching"
-        ],
-        "f": "Antara pusat beli-belah terbesar di Kuching, di Jalan Wan Alwi."
-      },
-      {
-        "n": "Plaza Merdeka",
-        "t": 60,
-        "a": [
-          "Plaza Merdeka Kuching"
-        ],
-        "f": "Pusat beli-belah di tengah bandar Kuching, berhampiran Padang Merdeka."
-      },
-      {
-        "n": "Boulevard Shopping Mall",
-        "t": 60,
-        "a": [
-          "Boulevard Kuching",
-          "Boulevard"
-        ],
-        "f": "Pusat beli-belah di Kuching."
-      },
-      {
-        "n": "Green Heights Mall",
-        "t": 60,
-        "a": [
-          "Green Heights"
-        ],
-        "f": "Pusat beli-belah di Kuching."
-      },
-      {
-        "n": "Bintang Megamall",
-        "t": 60,
-        "a": [
-          "Bintang Plaza",
-          "Bintang Miri"
-        ],
-        "f": "Pusat beli-belah di bandar Miri."
-      },
-      {
-        "n": "Imperial Mall Miri",
-        "t": 60,
-        "a": [
-          "Imperial Mall",
-          "Imperial Shopping Complex"
-        ],
-        "f": "Pusat beli-belah di tengah bandar Miri."
-      },
-      {
-        "n": "Permaisuri Imperial City Mall",
-        "t": 60,
-        "a": [
-          "Permaisuri Mall"
-        ],
-        "f": "Pusat beli-belah di Miri."
-      },
-      {
-        "n": "Delta Mall",
-        "t": 60,
-        "a": [
-          "Delta Mall Sibu"
-        ],
-        "f": "Pusat beli-belah di Sibu."
-      },
-      {
-        "n": "Wisma Sanyan",
-        "t": 60,
-        "a": [
-          "Sanyan"
-        ],
-        "f": "Bangunan tertinggi di Sibu, dengan pusat beli-belah di bahagian bawahnya."
-      },
-      {
-        "n": "Parkcity Mall",
-        "t": 60,
-        "a": [
-          "Parkcity Mall Bintulu",
-          "Parkcity Bintulu"
-        ],
-        "f": "Pusat beli-belah di Bintulu."
       }
     ]
   },
@@ -1780,6 +2030,34 @@
         "a": [
           "Pavilion",
           "Pavilion KL"
+        ]
+      },
+      "Suria KLCC": {
+        "a": [
+          "KLCC"
+        ]
+      },
+      "Berjaya Times Square": {
+        "a": [
+          "Times Square"
+        ]
+      },
+      "Plaza Sungei Wang": {
+        "a": [
+          "Sungei Wang",
+          "Sungai Wang"
+        ]
+      },
+      "Plaza Low Yat": {
+        "a": [
+          "Low Yat",
+          "Lowyat"
+        ]
+      },
+      "LaLaport Bukit Bintang City Centre": {
+        "a": [
+          "LaLaport",
+          "BBCC"
         ]
       }
     },
@@ -2099,7 +2377,8 @@
       "Masjid Tengku Tengah Zaharah": {
         "a": [
           "Masjid Terapung",
-          "Masjid Terapung Kuala Terengganu"
+          "Masjid Terapung Kuala Terengganu",
+          "Floating Mosque"
         ]
       },
       "Masjid Putra": {
@@ -2130,6 +2409,11 @@
         "a": [
           "Masjid Negeri Sembilan",
           "Masjid Negeri Seremban"
+        ]
+      },
+      "Masjid Negara": {
+        "a": [
+          "National Mosque"
         ]
       }
     },
@@ -3987,6 +4271,108 @@
       "Perdana University-Royal College of Surgeons in Ireland School of Medicine",
       "Sentral College Penang",
       "UCSI University, Sarawak Campus"
+    ],
+    "edit": {
+      "Universiti Putra Malaysia": {
+        "a": [
+          "UPM"
+        ]
+      },
+      "Universiti Sains Malaysia": {
+        "a": [
+          "USM"
+        ]
+      },
+      "Universiti Teknologi Malaysia": {
+        "a": [
+          "UTM"
+        ]
+      },
+      "Universiti Malaya": {
+        "a": [
+          "UM"
+        ]
+      },
+      "Universiti Utara Malaysia": {
+        "a": [
+          "UUM"
+        ]
+      },
+      "Universiti Islam Antarabangsa Malaysia": {
+        "a": [
+          "UIAM",
+          "IIUM",
+          "UIA"
+        ]
+      },
+      "Universiti Malaysia Sabah": {
+        "a": [
+          "UMS"
+        ]
+      },
+      "Universiti Teknologi Petronas": {
+        "a": [
+          "UTP"
+        ]
+      },
+      "Universiti Multimedia": {
+        "a": [
+          "MMU"
+        ]
+      },
+      "Monash University Malaysia": {
+        "a": [
+          "Monash",
+          "Universiti Monash"
+        ]
+      },
+      "Asia Pacific University of Technology & Innovation": {
+        "a": [
+          "APU"
+        ]
+      },
+      "Universiti Kuala Lumpur": {
+        "a": [
+          "UniKL"
+        ]
+      },
+      "Universiti Pendidikan Sultan Idris": {
+        "a": [
+          "UPSI"
+        ]
+      },
+      "Universiti Malaysia Terengganu": {
+        "a": [
+          "UMT"
+        ]
+      },
+      "Universiti Malaysia Pahang Al-Sultan Abdullah": {
+        "a": [
+          "UMP",
+          "UMPSA"
+        ]
+      },
+      "Universiti Sains Islam Malaysia": {
+        "a": [
+          "USIM"
+        ]
+      },
+      "Universiti Malaysia Kelantan": {
+        "a": [
+          "UMK"
+        ]
+      }
+    },
+    "add": [
+      {
+        "n": "Universiti Kebangsaan Malaysia",
+        "t": 30,
+        "a": [
+          "UKM",
+          "National University of Malaysia"
+        ],
+        "f": "Universiti awam yang ditubuhkan pada 1970. Kampus utamanya di Bangi, Selangor."
+      }
     ]
   },
   "airport": {
@@ -3996,6 +4382,11 @@
     "edit": {
       "Lapangan Terbang Mulu, WBMU": {
         "n": "Lapangan Terbang Mulu"
+      },
+      "Lapangan Terbang Antarabangsa Kota Kinabalu": {
+        "a": [
+          "KKIA"
+        ]
       }
     }
   },
@@ -4021,6 +4412,288 @@
       "Stesen kereta api Batang Kali",
       "Stesen kereta api Kuala Lumpur",
       "Stesen kereta api Rawang"
+    ],
+    "add": [
+      {
+        "n": "Stesen KLCC",
+        "t": 60,
+        "a": [
+          "KLCC",
+          "LRT KLCC"
+        ]
+      },
+      {
+        "n": "Stesen Masjid Jamek",
+        "t": 60,
+        "a": [
+          "Masjid Jamek",
+          "LRT Masjid Jamek"
+        ]
+      },
+      {
+        "n": "Stesen Pasar Seni",
+        "t": 60,
+        "a": [
+          "Pasar Seni",
+          "LRT Pasar Seni"
+        ]
+      },
+      {
+        "n": "Stesen Ampang Park",
+        "t": 60,
+        "a": [
+          "Ampang Park",
+          "LRT Ampang Park"
+        ]
+      },
+      {
+        "n": "Stesen Gombak",
+        "t": 60,
+        "a": [
+          "Gombak",
+          "LRT Gombak"
+        ]
+      },
+      {
+        "n": "Stesen Plaza Rakyat",
+        "t": 60,
+        "a": [
+          "Plaza Rakyat",
+          "LRT Plaza Rakyat"
+        ]
+      },
+      {
+        "n": "Stesen Bangsar",
+        "t": 60,
+        "a": [
+          "Bangsar",
+          "LRT Bangsar"
+        ]
+      },
+      {
+        "n": "Stesen Universiti",
+        "t": 60,
+        "a": [
+          "Universiti",
+          "LRT Universiti"
+        ]
+      },
+      {
+        "n": "Stesen Kerinchi",
+        "t": 60,
+        "a": [
+          "Kerinchi",
+          "LRT Kerinchi"
+        ]
+      },
+      {
+        "n": "Stesen Abdullah Hukum",
+        "t": 60,
+        "a": [
+          "Abdullah Hukum",
+          "LRT Abdullah Hukum"
+        ]
+      },
+      {
+        "n": "Stesen Taman Bahagia",
+        "t": 60,
+        "a": [
+          "Taman Bahagia",
+          "LRT Taman Bahagia"
+        ]
+      },
+      {
+        "n": "Stesen Taman Paramount",
+        "t": 60,
+        "a": [
+          "Taman Paramount",
+          "LRT Taman Paramount"
+        ]
+      },
+      {
+        "n": "Stesen Asia Jaya",
+        "t": 60,
+        "a": [
+          "Asia Jaya",
+          "LRT Asia Jaya"
+        ]
+      },
+      {
+        "n": "Stesen Taman Jaya",
+        "t": 60,
+        "a": [
+          "Taman Jaya",
+          "LRT Taman Jaya"
+        ]
+      },
+      {
+        "n": "Stesen Dang Wangi",
+        "t": 60,
+        "a": [
+          "Dang Wangi",
+          "LRT Dang Wangi"
+        ]
+      },
+      {
+        "n": "Stesen Kampung Baru",
+        "t": 60,
+        "a": [
+          "Kampung Baru",
+          "LRT Kampung Baru"
+        ]
+      },
+      {
+        "n": "Stesen Damai",
+        "t": 60,
+        "a": [
+          "Damai",
+          "LRT Damai"
+        ]
+      },
+      {
+        "n": "Stesen Dato' Keramat",
+        "t": 60,
+        "a": [
+          "Dato' Keramat",
+          "LRT Dato' Keramat"
+        ]
+      },
+      {
+        "n": "Stesen Jelatek",
+        "t": 60,
+        "a": [
+          "Jelatek",
+          "LRT Jelatek"
+        ]
+      },
+      {
+        "n": "Stesen Setiawangsa",
+        "t": 60,
+        "a": [
+          "Setiawangsa",
+          "LRT Setiawangsa"
+        ]
+      },
+      {
+        "n": "Stesen Sri Rampai",
+        "t": 60,
+        "a": [
+          "Sri Rampai",
+          "LRT Sri Rampai"
+        ]
+      },
+      {
+        "n": "Stesen Wangsa Maju",
+        "t": 60,
+        "a": [
+          "Wangsa Maju",
+          "LRT Wangsa Maju"
+        ]
+      },
+      {
+        "n": "Stesen Taman Melati",
+        "t": 60,
+        "a": [
+          "Taman Melati",
+          "LRT Taman Melati"
+        ]
+      },
+      {
+        "n": "Stesen Lembah Subang",
+        "t": 60,
+        "a": [
+          "Lembah Subang",
+          "LRT Lembah Subang"
+        ]
+      },
+      {
+        "n": "Stesen Ara Damansara",
+        "t": 60,
+        "a": [
+          "Ara Damansara",
+          "LRT Ara Damansara"
+        ]
+      },
+      {
+        "n": "Stesen Glenmarie",
+        "t": 60,
+        "a": [
+          "Glenmarie",
+          "LRT Glenmarie"
+        ]
+      },
+      {
+        "n": "Stesen SS18",
+        "t": 60,
+        "a": [
+          "SS18",
+          "LRT SS18"
+        ]
+      },
+      {
+        "n": "Stesen SS15",
+        "t": 60,
+        "a": [
+          "SS15",
+          "LRT SS15"
+        ]
+      },
+      {
+        "n": "Stesen Sentul Timur",
+        "t": 60,
+        "a": [
+          "Sentul Timur",
+          "LRT Sentul Timur"
+        ]
+      },
+      {
+        "n": "Stesen Sentul",
+        "t": 60,
+        "a": [
+          "Sentul",
+          "LRT Sentul"
+        ]
+      },
+      {
+        "n": "Stesen PWTC",
+        "t": 60,
+        "a": [
+          "PWTC",
+          "LRT PWTC"
+        ]
+      },
+      {
+        "n": "Stesen Sultan Ismail",
+        "t": 60,
+        "a": [
+          "Sultan Ismail",
+          "LRT Sultan Ismail"
+        ]
+      },
+      {
+        "n": "Stesen Bandaraya",
+        "t": 60,
+        "a": [
+          "Bandaraya",
+          "LRT Bandaraya"
+        ]
+      },
+      {
+        "n": "Stesen Kelana Jaya",
+        "t": 60,
+        "a": [
+          "Kelana Jaya",
+          "LRT Kelana Jaya"
+        ]
+      },
+      {
+        "n": "Stesen Wawasan",
+        "t": 60,
+        "a": [
+          "Wawasan",
+          "LRT Wawasan"
+        ]
+      }
     ]
   },
   "realiti": {
@@ -4479,235 +5152,36 @@
           "Pavilion",
           "Pavilion KL"
         ]
+      },
+      "Suria KLCC": {
+        "a": [
+          "KLCC"
+        ]
+      },
+      "Berjaya Times Square": {
+        "a": [
+          "Times Square"
+        ]
+      },
+      "Plaza Sungei Wang": {
+        "a": [
+          "Sungei Wang",
+          "Sungai Wang"
+        ]
+      },
+      "Plaza Low Yat": {
+        "a": [
+          "Low Yat",
+          "Lowyat"
+        ]
+      },
+      "LaLaport Bukit Bintang City Centre": {
+        "a": [
+          "LaLaport",
+          "BBCC"
+        ]
       }
     }
-  },
-  "restoran-kafe": {
-    "add": [
-      {
-        "n": "Richiamo Coffee",
-        "t": 85,
-        "a": [
-          "Richiamo"
-        ],
-        "f": "Rangkaian kedai kopi dari Malaysia."
-      },
-      {
-        "n": "Daboba",
-        "t": 60,
-        "a": [],
-        "f": "Rangkaian minuman boba gula perang dari Malaysia."
-      },
-      {
-        "n": "Bober Tea",
-        "t": 60,
-        "a": [
-          "Bober"
-        ],
-        "f": "Rangkaian bubble tea dari Malaysia."
-      },
-      {
-        "n": "Each A Cup",
-        "t": 60,
-        "a": [
-          "Each-A-Cup"
-        ],
-        "f": "Rangkaian bubble tea yang banyak di kawasan Lembah Klang."
-      },
-      {
-        "n": "Presotea",
-        "t": 85,
-        "a": [],
-        "f": "Rangkaian teh Taiwan yang membancuh teh secara espresso."
-      },
-      {
-        "n": "Machi Machi",
-        "t": 85,
-        "a": [],
-        "f": "Jenama bubble tea Taiwan yang terkenal dengan minuman berasaskan susu."
-      },
-      {
-        "n": "Sharetea",
-        "t": 85,
-        "a": [],
-        "f": "Rangkaian bubble tea dari Taiwan."
-      },
-      {
-        "n": "Yi Fang",
-        "t": 85,
-        "a": [
-          "Yifang",
-          "Yi Fang Taiwan Fruit Tea"
-        ],
-        "f": "Rangkaian teh buah dari Taiwan."
-      },
-      {
-        "n": "R&B Tea",
-        "t": 85,
-        "a": [
-          "RB Tea"
-        ],
-        "f": "Rangkaian bubble tea dari Taiwan."
-      },
-      {
-        "n": "Coolblog",
-        "t": 60,
-        "a": [
-          "Cool Blog"
-        ],
-        "f": "Rangkaian minuman sejuk dari Malaysia yang banyak di mall dan pasar raya."
-      },
-      {
-        "n": "Killiney Kopitiam",
-        "t": 85,
-        "a": [
-          "Killiney"
-        ],
-        "f": "Kopitiam dari Singapura yang terkenal dengan roti bakar kaya."
-      },
-      {
-        "n": "Ya Kun Kaya Toast",
-        "t": 85,
-        "a": [
-          "Ya Kun"
-        ],
-        "f": "Rangkaian roti kaya dan kopi dari Singapura, bermula 1944."
-      },
-      {
-        "n": "Hock Kee Kopitiam",
-        "t": 85,
-        "a": [
-          "Hock Kee"
-        ],
-        "f": "Rangkaian kopitiam Malaysia."
-      }
-    ]
-  },
-  "restoran-francais": {
-    "add": [
-      {
-        "n": "Richiamo Coffee",
-        "t": 85,
-        "a": [
-          "Richiamo"
-        ],
-        "f": "Rangkaian kedai kopi dari Malaysia."
-      },
-      {
-        "n": "Coolblog",
-        "t": 60,
-        "a": [
-          "Cool Blog"
-        ],
-        "f": "Rangkaian minuman sejuk Malaysia yang banyak di mall dan pasar raya."
-      },
-      {
-        "n": "Bober Tea",
-        "t": 60,
-        "a": [
-          "Bober"
-        ],
-        "f": "Rangkaian bubble tea dari Malaysia."
-      },
-      {
-        "n": "Daboba",
-        "t": 60,
-        "a": [],
-        "f": "Rangkaian minuman boba gula perang dari Malaysia."
-      },
-      {
-        "n": "Ali, Muthu & Ah Hock",
-        "t": 85,
-        "a": [
-          "Ali Muthu Ah Hock",
-          "Ali Muthu dan Ah Hock"
-        ],
-        "f": "Kafe gaya kopitiam yang menggabungkan menu Melayu, India dan Cina."
-      },
-      {
-        "n": "Mohd Chan",
-        "t": 85,
-        "a": [
-          "Mohd Chan Restaurant"
-        ],
-        "f": "Rangkaian restoran masakan Cina Muslim dari Malaysia."
-      },
-      {
-        "n": "Dolly Dim Sum",
-        "t": 60,
-        "a": [
-          "Dolly"
-        ],
-        "f": "Rangkaian restoran dim sum halal dari Malaysia."
-      },
-      {
-        "n": "Nyonya Colors",
-        "t": 85,
-        "a": [],
-        "f": "Rangkaian kedai kuih dan makanan Nyonya dari Malaysia."
-      },
-      {
-        "n": "Go Noodle House",
-        "t": 60,
-        "a": [
-          "Go Noodle"
-        ],
-        "f": "Rangkaian kedai mi dari Malaysia yang terkenal dengan mi dalam mangkuk tanah."
-      },
-      {
-        "n": "Little Penang Kafe",
-        "t": 85,
-        "a": [
-          "Little Penang"
-        ],
-        "f": "Rangkaian kafe masakan Pulau Pinang di mall-mall Lembah Klang."
-      },
-      {
-        "n": "Uncle Don's",
-        "t": 85,
-        "a": [
-          "Uncle Dons"
-        ],
-        "f": "Rangkaian restoran dan bar santai dari Malaysia."
-      },
-      {
-        "n": "Ayamas",
-        "t": 60,
-        "a": [],
-        "f": "Jenama ayam goreng dan ayam panggang dari Malaysia."
-      },
-      {
-        "n": "1901 Hot Dogs",
-        "t": 85,
-        "a": [
-          "1901"
-        ],
-        "f": "Rangkaian kiosk hot dog dari Malaysia yang banyak di mall."
-      },
-      {
-        "n": "Rasamas",
-        "t": 85,
-        "a": [],
-        "f": "Rangkaian restoran makanan Melayu dan mamak dari Malaysia."
-      },
-      {
-        "n": "Stuff'd",
-        "t": 85,
-        "a": [
-          "Stuffd"
-        ],
-        "f": "Rangkaian kebab dan burrito dari Malaysia."
-      },
-      {
-        "n": "Johnny's Restaurant",
-        "t": 85,
-        "a": [
-          "Johnny's",
-          "Johnnys"
-        ],
-        "f": "Rangkaian restoran stimbot dan masakan Thai dari Malaysia."
-      }
-    ]
   },
   "tasik": {
     "add": [
@@ -5121,12 +5595,17 @@
       {
         "n": "Starbucks",
         "t": 30,
-        "a": []
+        "a": [
+          "sbux",
+          "starbuck"
+        ]
       },
       {
         "n": "Tealive",
         "t": 30,
-        "a": []
+        "a": [
+          "live"
+        ]
       },
       {
         "n": "PappaRich",
@@ -5149,7 +5628,10 @@
         "n": "Coffee Bean",
         "t": 60,
         "a": [
-          "The Coffee Bean & Tea Leaf"
+          "The Coffee Bean & Tea Leaf",
+          "bean",
+          "bean and leaf",
+          "cbtl"
         ]
       },
       {
@@ -5237,7 +5719,8 @@
         "t": 60,
         "a": [
           "Manhattan Fish Market",
-          "Manhattan"
+          "Manhattan",
+          "mfm"
         ]
       },
       {
@@ -5328,7 +5811,397 @@
         "n": "Chagee",
         "t": 60,
         "a": []
+      },
+      {
+        "n": "Tim Hortons",
+        "t": 30,
+        "a": [
+          "tim horton",
+          "tim hortons",
+          "timmies"
+        ],
+        "f": "Rangkaian kopi dan donut dari Kanada, diasaskan pada 1964 oleh pemain hoki ais Tim Horton."
+      },
+      {
+        "n": "Tiger Sugar",
+        "t": 30,
+        "a": [
+          "tiger sugar"
+        ],
+        "f": "Jenama teh susu gula perang dari Taichung, Taiwan, terkenal dengan corak 'belang harimau' dalam cawan."
+      },
+      {
+        "n": "Gong Cha",
+        "t": 30,
+        "a": [
+          "gong cha",
+          "gongcha"
+        ],
+        "f": "Jenama teh bubble dari Taiwan yang diasaskan pada 2006."
+      },
+      {
+        "n": "San Francisco Coffee",
+        "t": 30,
+        "a": [
+          "san francisco",
+          "sf"
+        ],
+        "f": "Walaupun namanya Amerika, jenama kafe ini lahir di Malaysia."
+      },
+      {
+        "n": "CoCo",
+        "t": 30,
+        "a": [
+          "coco",
+          "coco fresh",
+          "coco fresh and juice"
+        ],
+        "f": "Jenama teh bubble dari Taiwan yang diasaskan pada 1997."
+      },
+      {
+        "n": "Xing Fu Tang",
+        "t": 60,
+        "a": [
+          "xing fu tang",
+          "xingfutang"
+        ],
+        "f": "Jenama teh susu gula perang dari Taiwan yang terkenal dengan gula dimasak di depan pelanggan."
+      },
+      {
+        "n": "KOI Thé",
+        "t": 60,
+        "a": [
+          "koi"
+        ],
+        "f": "Jenama teh bubble dari Taiwan, terkenal dengan teh susu dan mutiara emas."
+      },
+      {
+        "n": "Daboba",
+        "t": 60,
+        "a": [
+          "daboba"
+        ],
+        "f": "Rangkaian minuman boba gula perang dari Malaysia."
+      },
+      {
+        "n": "Bober Tea",
+        "t": 60,
+        "a": [
+          "bober"
+        ],
+        "f": "Rangkaian bubble tea dari Malaysia."
+      },
+      {
+        "n": "Each A Cup",
+        "t": 60,
+        "a": [
+          "each a cup"
+        ],
+        "f": "Rangkaian bubble tea yang banyak di kawasan Lembah Klang."
+      },
+      {
+        "n": "Coolblog",
+        "t": 60,
+        "a": [
+          "cool blog",
+          "coolblog"
+        ],
+        "f": "Rangkaian minuman sejuk dari Malaysia yang banyak di mall dan pasar raya."
+      },
+      {
+        "n": "The Alley",
+        "t": 60,
+        "a": [
+          "alley"
+        ],
+        "f": "Jenama teh dari Taiwan yang dikenali dengan logo rusa."
+      },
+      {
+        "n": "%Arabica",
+        "t": 60,
+        "a": [
+          "arabica"
+        ],
+        "f": "Jenama kopi dari Kyoto, Jepun, dengan logo simbol peratus dan reka bentuk kedai yang minimalis."
+      },
+      {
+        "n": "Hailam Kopitiam",
+        "t": 60,
+        "a": [
+          "hailam",
+          "hailam kopitiam"
+        ],
+        "f": "Kopitiam gaya Hainan di Malaysia yang terkenal dengan roti bakar dan kopi."
+      },
+      {
+        "n": "Pak Li Kopitiam",
+        "t": 60,
+        "a": [
+          "pak li",
+          "pak li kopitiam"
+        ],
+        "f": "Rangkaian kopitiam Malaysia yang menghidangkan sarapan dan masakan Melayu-Cina."
+      },
+      {
+        "n": "Kluang Rail Coffee",
+        "t": 60,
+        "a": [
+          "kluang",
+          "kluang rail"
+        ],
+        "f": "Bermula di stesen keretapi Kluang, Johor, tempat pengembara minum kopi sambil menunggu kereta api."
+      },
+      {
+        "n": "Richiamo Coffee",
+        "t": 60,
+        "a": [
+          "richiamo"
+        ],
+        "f": "Rangkaian kedai kopi dari Malaysia."
+      },
+      {
+        "n": "Presotea",
+        "t": 60,
+        "a": [
+          "presotea"
+        ],
+        "f": "Rangkaian teh Taiwan yang membancuh teh secara espresso."
+      },
+      {
+        "n": "Machi Machi",
+        "t": 85,
+        "a": [
+          "machi machi"
+        ],
+        "f": "Jenama bubble tea Taiwan yang terkenal dengan minuman berasaskan susu."
+      },
+      {
+        "n": "Sharetea",
+        "t": 85,
+        "a": [
+          "sharetea"
+        ],
+        "f": "Rangkaian bubble tea dari Taiwan."
+      },
+      {
+        "n": "Yi Fang",
+        "t": 85,
+        "a": [
+          "yi fang",
+          "yi fang taiwan fruit",
+          "yifang"
+        ],
+        "f": "Rangkaian teh buah dari Taiwan."
+      },
+      {
+        "n": "R&B Tea",
+        "t": 85,
+        "a": [
+          "r and b",
+          "rb"
+        ],
+        "f": "Rangkaian bubble tea dari Taiwan."
+      },
+      {
+        "n": "Killiney Kopitiam",
+        "t": 85,
+        "a": [
+          "killiney",
+          "killiney kopitiam"
+        ],
+        "f": "Kopitiam dari Singapura yang terkenal dengan roti bakar kaya."
+      },
+      {
+        "n": "Ya Kun Kaya Toast",
+        "t": 85,
+        "a": [
+          "ya kun",
+          "ya kun kaya toast"
+        ],
+        "f": "Rangkaian roti kaya dan kopi dari Singapura, bermula 1944."
+      },
+      {
+        "n": "Hock Kee Kopitiam",
+        "t": 85,
+        "a": [
+          "hock kee",
+          "hock kee kopitiam"
+        ],
+        "f": "Rangkaian kopitiam Malaysia."
+      },
+      {
+        "n": "Rotiboy",
+        "t": 30,
+        "a": [
+          "roti boy",
+          "rotiboy"
+        ],
+        "f": "Kedai roti dari Malaysia yang terkenal dengan roti bertopping kopi dan inti mentega."
+      },
+      {
+        "n": "myBurgerLab",
+        "t": 30,
+        "a": [
+          "mbl",
+          "my burger lab",
+          "myburgerlab"
+        ],
+        "f": "Kedai burger Malaysia yang bermula di Seapark, Petaling Jaya, terkenal dengan roti hitam."
+      },
+      {
+        "n": "Dolly Dim Sum",
+        "t": 60,
+        "a": [
+          "dolly",
+          "dolly dim sum"
+        ],
+        "f": "Rangkaian restoran dim sum halal dari Malaysia."
+      },
+      {
+        "n": "Go Noodle House",
+        "t": 60,
+        "a": [
+          "go noodle",
+          "go noodle house"
+        ],
+        "f": "Rangkaian kedai mi dari Malaysia yang terkenal dengan mi dalam mangkuk tanah."
+      },
+      {
+        "n": "Wong Kok Char Chan Teng",
+        "t": 60,
+        "a": [
+          "wong kok",
+          "wong kok char chan teng"
+        ],
+        "f": "Rangkaian restoran gaya kafe Hong Kong yang lahir di Malaysia."
+      },
+      {
+        "n": "Inside Scoop",
+        "t": 60,
+        "a": [
+          "inside scoop"
+        ],
+        "f": "Kedai aiskrim Malaysia yang dikenali dengan perisa tempatan."
+      },
+      {
+        "n": "Ali, Muthu & Ah Hock",
+        "t": 60,
+        "a": [
+          "ali muthu ah hock",
+          "ali muthu and ah hock",
+          "ali muthu dan ah hock"
+        ],
+        "f": "Kafe gaya kopitiam yang menggabungkan menu Melayu, India dan Cina."
+      },
+      {
+        "n": "Nyonya Colors",
+        "t": 85,
+        "a": [
+          "nyonya colors"
+        ],
+        "f": "Rangkaian kedai kuih dan makanan Nyonya dari Malaysia."
+      },
+      {
+        "n": "Little Penang Kafe",
+        "t": 85,
+        "a": [
+          "little penang"
+        ],
+        "f": "Rangkaian kafe masakan Pulau Pinang di mall-mall Lembah Klang."
+      },
+      {
+        "n": "Uncle Don's",
+        "t": 85,
+        "a": [
+          "uncle don s",
+          "uncle dons"
+        ],
+        "f": "Rangkaian restoran dan bar santai dari Malaysia."
+      },
+      {
+        "n": "1901 Hot Dogs",
+        "t": 85,
+        "a": [
+          "1901",
+          "1901 hot dogs"
+        ],
+        "f": "Rangkaian kiosk hot dog dari Malaysia yang banyak di mall."
+      },
+      {
+        "n": "Rasamas",
+        "t": 85,
+        "a": [
+          "rasamas"
+        ],
+        "f": "Rangkaian restoran makanan Melayu dan mamak dari Malaysia."
+      },
+      {
+        "n": "Stuff'd",
+        "t": 85,
+        "a": [
+          "stuff d",
+          "stuffd"
+        ],
+        "f": "Rangkaian kebab dan burrito dari Malaysia."
+      },
+      {
+        "n": "Johnny's Restaurant",
+        "t": 85,
+        "a": [
+          "johnny s",
+          "johnnys"
+        ],
+        "f": "Rangkaian restoran stimbot dan masakan Thai dari Malaysia."
       }
-    ]
+    ],
+    "edit": {
+      "OldTown White Coffee": {
+        "a": [
+          "old town",
+          "oldtown",
+          "oldtown white"
+        ]
+      },
+      "Pelita Nasi Kandar": {
+        "a": [
+          "pelita"
+        ]
+      },
+      "The Chicken Rice Shop": {
+        "a": [
+          "chicken rice",
+          "tcrs"
+        ]
+      },
+      "Big Apple Donuts and Coffee": {
+        "a": [
+          "big apple"
+        ]
+      },
+      "Sate Kajang Haji Samuri": {
+        "a": [
+          "haji samuri",
+          "samuri",
+          "sate kajang"
+        ]
+      }
+    },
+    "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman di Malaysia"
+  },
+  "penyanyi": {
+    "edit": {
+      "Mona Fandey": {
+        "t": 85
+      }
+    }
+  },
+  "stadium": {
+    "edit": {
+      "Stadium Sultan Mizan Zainal Abidin": {
+        "a": [
+          "Sultan Mizan"
+        ]
+      }
+    }
   }
 }

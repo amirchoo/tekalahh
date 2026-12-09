@@ -30,6 +30,9 @@ CACHE = os.path.join(ROOT, "scripts", ".cache")
 OUT = os.path.join(ROOT, "scripts", "base")  # raw output; overrides.py makes public/data
 UA = "SejutaDataBuilder/0.1 (educational trivia game)"
 MIN_ANSWERS = 15
+# Per-state variants ("pulau-sabah") are built only for these ids. The rest were too small or too
+# obscure to play (Cho, 2026-12-09: deleted 33 of them). Add an id here to bring one back.
+KEEP_VARIANTS = {"daerah-sarawak", "pulau-sabah"}
 
 PERSON_STOP = {
     "bin", "binti", "bt", "b", "a/l", "a/p", "al", "ap", "mohd", "muhammad", "mohammad",
@@ -394,6 +397,8 @@ def build(p):
                     seen.add(id(a))
                     uniq.append(a)
             if len(uniq) < sp.get("min", 8) or len(uniq) >= n:
+                continue
+            if f"{p['id']}-{slug(label)}" not in KEEP_VARIANTS:
                 continue
             uniq.sort(key=lambda a: -a["v"])
             out.append({"id": f"{p['id']}-{slug(label)}", "q": sp["q"].format(label),

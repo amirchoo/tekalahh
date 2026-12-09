@@ -54,7 +54,7 @@
   {
    "id": "gunung",
    "q": "Namakan satu gunung atau bukit di Malaysia",
-   "count": 84
+   "count": 87
   },
   {
    "id": "hantu",
@@ -83,8 +83,8 @@
   },
   {
    "id": "kereta",
-   "q": "Namakan satu model kereta Proton atau Perodua",
-   "count": 37
+   "q": "Namakan satu model kereta yang biasa nampak kat jalan Malaysia",
+   "count": 95
   },
   {
    "id": "kuih",
@@ -202,19 +202,9 @@
    "count": 45
   },
   {
-   "id": "restoran-francais",
-   "q": "Namakan satu rangkaian kedai makan yang asal dari Malaysia",
-   "count": 41
-  },
-  {
-   "id": "restoran-kafe",
-   "q": "Namakan satu rangkaian kedai kopi atau minuman di Malaysia",
-   "count": 40
-  },
-  {
    "id": "restoran",
-   "q": "Namakan satu rangkaian restoran atau kafe di Malaysia",
-   "count": 60
+   "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman di Malaysia",
+   "count": 99
   },
   {
    "id": "rnr",
@@ -239,7 +229,7 @@
   {
    "id": "stesen",
    "q": "Namakan satu stesen LRT, MRT atau Monorel di Lembah Klang",
-   "count": 125
+   "count": 160
   },
   {
    "id": "sungai",
@@ -254,174 +244,8 @@
   {
    "id": "uni",
    "q": "Namakan satu universiti di Malaysia",
-   "count": 74
+   "count": 75
   }
  ],
- "hidden": [
-  {
-   "id": "daerah-johor",
-   "q": "Namakan satu daerah di Johor",
-   "count": 10
-  },
-  {
-   "id": "daerah-kedah",
-   "q": "Namakan satu daerah di Kedah",
-   "count": 12
-  },
-  {
-   "id": "daerah-kelantan",
-   "q": "Namakan satu daerah di Kelantan",
-   "count": 10
-  },
-  {
-   "id": "daerah-pahang",
-   "q": "Namakan satu daerah di Pahang",
-   "count": 11
-  },
-  {
-   "id": "daerah-perak",
-   "q": "Namakan satu daerah di Perak",
-   "count": 12
-  },
-  {
-   "id": "daerah-sabah",
-   "q": "Namakan satu daerah di Sabah",
-   "count": 29
-  },
-  {
-   "id": "daerah-selangor",
-   "q": "Namakan satu daerah di Selangor",
-   "count": 9
-  },
-  {
-   "id": "daerah-terengganu",
-   "q": "Namakan satu daerah di Terengganu",
-   "count": 8
-  },
-  {
-   "id": "gunung-perak",
-   "q": "Namakan satu gunung atau bukit di Perak",
-   "count": 9
-  },
-  {
-   "id": "gunung-sabah",
-   "q": "Namakan satu gunung atau bukit di Sabah",
-   "count": 16
-  },
-  {
-   "id": "gunung-sarawak",
-   "q": "Namakan satu gunung atau bukit di Sarawak",
-   "count": 21
-  },
-  {
-   "id": "hospital-kuala-lumpur",
-   "q": "Namakan satu hospital di Kuala Lumpur",
-   "count": 9
-  },
-  {
-   "id": "hospital-pulau-pinang",
-   "q": "Namakan satu hospital di Pulau Pinang",
-   "count": 12
-  },
-  {
-   "id": "jambatan-johor",
-   "q": "Namakan satu jambatan di Johor",
-   "count": 12
-  },
-  {
-   "id": "jambatan-kelantan",
-   "q": "Namakan satu jambatan di Kelantan",
-   "count": 8
-  },
-  {
-   "id": "jambatan-perak",
-   "q": "Namakan satu jambatan di Perak",
-   "count": 10
-  },
-  {
-   "id": "jambatan-putrajaya",
-   "q": "Namakan satu jambatan di Putrajaya",
-   "count": 9
-  },
-  {
-   "id": "jambatan-sarawak",
-   "q": "Namakan satu jambatan di Sarawak",
-   "count": 19
-  },
-  {
-   "id": "mall-pulau-pinang",
-   "q": "Namakan satu shopping mall di Pulau Pinang",
-   "count": 17
-  },
-  {
-   "id": "mall-sabah",
-   "q": "Namakan satu shopping mall di Sabah",
-   "count": 16
-  },
-  {
-   "id": "mall-sarawak",
-   "q": "Namakan satu shopping mall di Sarawak",
-   "count": 21
-  },
-  {
-   "id": "mall-selangor",
-   "q": "Namakan satu shopping mall di Selangor",
-   "count": 19
-  },
-  {
-   "id": "masjid-johor-bahru",
-   "q": "Namakan satu masjid di Johor Bahru",
-   "count": 8
-  },
-  {
-   "id": "masjid-kuala-lumpur",
-   "q": "Namakan satu masjid di Kuala Lumpur",
-   "count": 14
-  },
-  {
-   "id": "masjid-selangor",
-   "q": "Namakan satu masjid di Selangor",
-   "count": 18
-  },
-  {
-   "id": "pulau-johor",
-   "q": "Namakan satu pulau di Johor",
-   "count": 13
-  },
-  {
-   "id": "pulau-pulau-pinang",
-   "q": "Namakan satu pulau di Pulau Pinang",
-   "count": 13
-  },
-  {
-   "id": "pulau-terengganu",
-   "q": "Namakan satu pulau di Terengganu",
-   "count": 8
-  },
-  {
-   "id": "sungai-johor",
-   "q": "Namakan satu sungai di Johor",
-   "count": 17
-  },
-  {
-   "id": "sungai-pahang",
-   "q": "Namakan satu sungai di Pahang",
-   "count": 9
-  },
-  {
-   "id": "sungai-sabah",
-   "q": "Namakan satu sungai di Sabah",
-   "count": 10
-  },
-  {
-   "id": "sungai-sarawak",
-   "q": "Namakan satu sungai di Sarawak",
-   "count": 16
-  },
-  {
-   "id": "sungai-selangor",
-   "q": "Namakan satu sungai di Selangor",
-   "count": 10
-  }
- ]
+ "hidden": []
 }
