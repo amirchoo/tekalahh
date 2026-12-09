@@ -7,7 +7,7 @@ import { buildIndex, findAnswer, suggestAnswer } from './lib/match'
 import { logAnswer } from './lib/log'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
-  randomPrompts, recordFinish, saveDay, shareText, todayNumber, total,
+  markSeen, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
 } from './lib/game'
 
 const cache = new Map()
@@ -31,14 +31,13 @@ export default function App() {
   const [burst, setBurst] = useState(null) // fireworks on a great answer
   const [dayIds, setDayIds] = useState([]) // locked when a daily mode is opened
   const day = todayNumber()
-  const wide = useWide()
   const [saved, setSaved] = useState(() => ({ naik: loadDay('naik', day), turun: loadDay('turun', day) }))
 
   useEffect(() => {
     fetch('/data/index.json')
       .then((r) => r.json())
       .then(setIndex)
-      .catch(() => setError('Tak dapat load soalan. Cuba refresh.'))
+      .catch(() => setError('Soalan tidak dapat dimuatkan. Sila muat semula halaman.'))
   }, [])
 
   const ids = useMemo(() => (index ? index.prompts.map((p) => p.id) : []), [index])
@@ -46,14 +45,20 @@ export default function App() {
 
   const startPractice = (m) => {
     setMode(m)
-    setPractice({ ids: randomPrompts(ids), results: null })
+    // not today's daily questions, and not anything already played on this device
+    const today = ACTIVE_MODES.flatMap((x) => saved[x]?.ids?.length ? saved[x].ids : promptsForDay(plan, day, x))
+    const set = practicePrompts(plan, today)
+    markSeen(set)
+    setPractice({ ids: set, results: null })
     setLive(0)
     setScreen('practice')
   }
   const openMode = (m) => {
     setMode(m)
     const s = saved[m]
-    setDayIds(s?.ids?.length ? s.ids : promptsForDay(plan, day, m))
+    const todays = s?.ids?.length ? s.ids : promptsForDay(plan, day, m)
+    markSeen(todays)
+    setDayIds(todays)
     setLive(s ? total(s.results) : 0)
     setScreen(isDone(s) ? 'result' : 'play')
   }
@@ -63,7 +68,7 @@ export default function App() {
 
   let body
   if (error) body = <p className="note panel">{error}</p>
-  else if (!index) body = <p className="note panel">Loading…</p>
+  else if (!index) body = <p className="note panel">Memuatkan…</p>
   else if (screen === 'play') {
     const s = saved[mode]
     body = (
@@ -129,9 +134,8 @@ export default function App() {
   const playing = screen === 'play' || screen === 'practice'
   return (
     <>
-      {/* Phones play on plain asphalt (keyboard covers half the screen, and the canvas costs
-          battery while typing). Desktop keeps the city, dimmed, climbing with the score. */}
-      {(!playing || wide) && <World target={camera} burst={burst} />}
+      {/* The city stays behind play on every screen, dimmed, climbing with the score. */}
+      <World target={camera} burst={burst} />
       <div className={`shell ${playing ? 'on-road' : ''}`}>
         <header className="top">
           <div className="brand">
@@ -146,23 +150,10 @@ export default function App() {
           </div>
         </header>
         <main>{body}</main>
-        {!playing && <footer className="foot">Jawapan & tahap jarang dari Wikipedia (CC BY-SA). Versi awal.</footer>}
+        {!playing && <footer className="foot">Jawapan dan tahap kejarangan berdasarkan Wikipedia (CC BY-SA). Versi awal.</footer>}
       </div>
     </>
   )
-}
-
-// Same breakpoint as the desktop layout in index.css.
-const WIDE = '(min-width: 900px)'
-function useWide() {
-  const [wide, setWide] = useState(() => typeof matchMedia !== 'undefined' && matchMedia(WIDE).matches)
-  useEffect(() => {
-    const mq = matchMedia(WIDE)
-    const on = () => setWide(mq.matches)
-    mq.addEventListener('change', on)
-    return () => mq.removeEventListener('change', on)
-  }, [])
-  return wide
 }
 
 function MuteButton() {
@@ -206,8 +197,8 @@ function Home({ day, saved, promptCount, onOpen }) {
               <span className="mode-tag">{M.tagline}</span>
               <span className="mode-goal">{M.goal}</span>
               <span className="mode-meta">
-                <span className="mode-cta">{done ? `Siap  ${total(s.results)}/${MAX}` : started ? 'Sambung' : 'Main'}</span>
-                {stats.streak > 0 && <span className="streak">{stats.streak} hari berturut</span>}
+                <span className="mode-cta">{done ? `Selesai  ${total(s.results)}/${MAX}` : started ? 'Sambung' : 'Main'}</span>
+                {stats.streak > 0 && <span className="streak">{stats.streak} hari berturut-turut</span>}
               </span>
             </span>
           </button>
@@ -215,7 +206,7 @@ function Home({ day, saved, promptCount, onOpen }) {
       })}
 
       {ACTIVE_MODES.every((m) => isDone(saved[m])) && <Countdown />}
-      <p className="note">{promptCount} topik · set baru setiap hari pukul 12 tengah malam</p>
+      <p className="note">{promptCount} topik · set baharu setiap hari pada pukul 12 tengah malam</p>
       </div>
     </section>
   )
@@ -231,7 +222,7 @@ function Countdown() {
   const h = Math.floor(ms / 3600000)
   const m = Math.floor((ms % 3600000) / 60000)
   const s = Math.floor((ms % 60000) / 1000)
-  return <p className="note panel">Set baru dalam {pad(h)}:{pad(m)}:{pad(s)}</p>
+  return <p className="note panel">Set baharu dalam {pad(h)}:{pad(m)}:{pad(s)}</p>
 }
 
 function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCelebrate, logDay = null }) {
@@ -368,7 +359,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
     else setResults(r)
   }
 
-  if (!prompt || phase === 'loading') return <p className="note panel">Loading soalan…</p>
+  if (!prompt || phase === 'loading') return <p className="note panel">Memuatkan soalan…</p>
 
   return (
     <section className="play">
@@ -386,7 +377,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
         <h2>{prompt.q}</h2>
         <div className="sign-sub goal">
           <SignArrow dir={M.dir} size={13} />
-          {mode === 'naik' ? 'Cari jawapan paling jarang' : 'Cari jawapan paling biasa'}
+          {mode === 'naik' ? 'Cari jawapan paling jarang' : 'Cari jawapan paling lazim'}
         </div>
       </div>
       </div>
@@ -404,7 +395,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
               <div ref={textRef} className="plate-text" aria-hidden="true">
                 {input
                   ? [...input].map((ch, i) => <span key={i} className="ch">{ch === ' ' ? '\u00a0' : ch}</span>)
-                  : <span className="ph">Taip jawapan</span>}
+                  : <span className="ph">Taip jawapan Anda</span>}
               </div>
               <input
                 ref={inputRef}
@@ -425,12 +416,12 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
           </form>
           {suggest ? (
             <div className="suggest" aria-live="polite">
-              <span>Hampir. Maksud kau</span>
+              <span>Hampir tepat. Adakah maksud Anda</span>
               <button type="button" className="suggest-btn" onClick={takeSuggestion}>{suggest.n}</button>
             </div>
           ) : (
             <p className={`wrong ${wrong ? 'show' : ''}`} aria-live="polite">
-              {wrong ? <>Tak jumpa “{wrong}”. Cuba lain.</> : '\u00a0'}
+              {wrong ? <>“{wrong}” tiada dalam senarai. Cuba jawapan lain.</> : '\u00a0'}
             </p>
           )}
         </>
@@ -440,7 +431,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
         <Reveal mode={mode} prompt={prompt} r={last} onNext={next} lastOne={idx === ids.length - 1} />
       )}
 
-      {phase === 'asking' && <button className="btn ghost small" onClick={onQuit}>Keluar. Soalan ni dikira terlepas.</button>}
+      {phase === 'asking' && <button className="btn ghost small" onClick={onQuit}>Keluar. Soalan ini akan dikira terlepas.</button>}
       </div>
     </section>
   )
@@ -466,7 +457,7 @@ function Reveal({ mode, prompt, r, onNext, lastOne }) {
       </div>
       {r.n && (r.f || r.e) && (
         <div className="fact">
-          <span className="fact-tag">Tahukah kau</span>
+          <span className="fact-tag">Tahukah Anda</span>
           {r.e ? <p>Ada dalam peribahasa: <i>“{r.e}”</i></p> : <p>{r.f}</p>}
         </div>
       )}
@@ -480,12 +471,12 @@ function Reveal({ mode, prompt, r, onNext, lastOne }) {
           <ul>{best.map((a) => <li key={a.n}>{a.n}</li>)}</ul>
         </div>
         <div>
-          <h3>{mode === 'naik' ? 'Paling basi · 10' : 'Paling pelik · 10'}</h3>
+          <h3>{mode === 'naik' ? 'Paling lazim · 10' : 'Paling luar biasa · 10'}</h3>
           <ul>{worst.map((a) => <li key={a.n}>{a.n}</li>)}</ul>
         </div>
       </div>
       <p className="note panel">{prompt.answers.length} jawapan sah dalam senarai.</p>
-      <button ref={btn} className="btn primary" onClick={onNext}>{lastOne ? 'Tengok keputusan' : 'Seterusnya'}</button>
+      <button ref={btn} className="btn primary" onClick={onNext}>{lastOne ? 'Lihat keputusan' : 'Seterusnya'}</button>
     </div>
   )
 }
@@ -540,12 +531,12 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
       <div className="actions">
       {!practice && (
         <>
-          <a className="btn wa" href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noreferrer">Share ke WhatsApp</a>
-          <button className="btn with-icon" onClick={share}><Share size={18} />{copied ? 'Dah copy' : 'Share atau copy'}</button>
+          <a className="btn wa" href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noreferrer">Kongsi ke WhatsApp</a>
+          <button className="btn with-icon" onClick={share}><Share size={18} />{copied ? 'Telah disalin' : 'Kongsi atau salin'}</button>
         </>
       )}
       <button className="btn" onClick={() => { sfx.tap(); onPractice() }}>Main latihan {M.name}</button>
-      <button className="btn ghost" onClick={onHome}>Balik</button>
+      <button className="btn ghost" onClick={onHome}>Kembali</button>
       </div>
     </section>
   )

@@ -63,7 +63,7 @@ button { -webkit-user-select: none; user-select: none; }
   display: flex;
   flex-direction: column;
 }
-/* Play screen: plain asphalt with faint lane edges, nothing moving behind the question. */
+/* Play screen: the city shows through, dimmed so the question stays the loudest thing. */
 .shell.on-road::before {
   content: '';
   position: fixed;
@@ -71,7 +71,7 @@ button { -webkit-user-select: none; user-select: none; }
   z-index: -1;
   background:
     linear-gradient(90deg, transparent calc(50% - var(--lane) - 1px), rgba(255, 255, 255, 0.07) calc(50% - var(--lane) - 1px) calc(50% - var(--lane) + 1px), transparent calc(50% - var(--lane) + 1px) calc(50% + var(--lane) - 1px), rgba(255, 255, 255, 0.07) calc(50% + var(--lane) - 1px) calc(50% + var(--lane) + 1px), transparent calc(50% + var(--lane) + 1px)),
-    var(--asphalt);
+    rgba(20, 27, 23, 0.55);
 }
 main { flex: 1; }
 .panel { background: rgba(14, 21, 17, 0.86); border-radius: 10px; padding: 8px 12px 6px; }
@@ -343,16 +343,13 @@ main { flex: 1; }
 .brand-tag { display: none; }
 .home-side { display: flex; flex-direction: column; gap: 18px; }
 .q-col, .a-col, .actions { display: flex; flex-direction: column; gap: 14px; }
+.a-col > .btn.ghost { align-self: center; width: auto; background: rgba(14, 21, 17, 0.82); color: #ccd6d0; padding: 8px 14px 6px; }
+/* feedback lines sit on the city now, so they get the same dark pill */
+.a-col > .wrong.show, .a-col > .suggest { align-self: center; background: rgba(14, 21, 17, 0.86); border-radius: 9px; padding: 7px 14px 5px; }
 
 /* ---- desktop: a real site, not a stretched phone ---- */
 @media (min-width: 900px) {
   :root { --lane: 560px; }
-  /* city shows through on the play screen, dimmed so the question stays the loudest thing */
-  .shell.on-road::before {
-    background:
-      linear-gradient(90deg, transparent calc(50% - var(--lane) - 1px), rgba(255, 255, 255, 0.07) calc(50% - var(--lane) - 1px) calc(50% - var(--lane) + 1px), transparent calc(50% - var(--lane) + 1px) calc(50% + var(--lane) - 1px), rgba(255, 255, 255, 0.07) calc(50% + var(--lane) - 1px) calc(50% + var(--lane) + 1px), transparent calc(50% + var(--lane) + 1px)),
-      rgba(20, 27, 23, 0.55);
-  }
   .shell { max-width: 1180px; padding: 0 40px 24px; }
 
   /* full-bleed nav bar, content lined up with the page */
@@ -387,7 +384,6 @@ main { flex: 1; }
   .play .sign h2 { font-size: 34px; }
   .play .sign-sub.goal { font-size: 15px; }
   .a-col { padding-top: 14px; }
-  .a-col > .btn.ghost { align-self: center; width: auto; background: rgba(14, 21, 17, 0.82); color: #ccd6d0; padding: 8px 14px 6px; }
   .plate { height: 68px; }
   .plate-text, .plate input { padding: 19px 20px 15px; font-size: 26px; }
   .btn { font-size: 18px; }

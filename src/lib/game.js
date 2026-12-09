@@ -16,37 +16,37 @@ export const MODES = {
     dir: 'up',
     name: 'Naik',
     tagline: 'Satu dalam Sejuta',
-    goal: 'Jawab benda yang orang lain tak terfikir. Makin jarang, makin tinggi kau naik.',
+    goal: 'Berikan jawapan yang tidak terfikir oleh orang lain. Semakin jarang jawapan Anda, semakin tinggi Anda naik.',
     score: (t) => t,
     // keyed by score
     tiers: {
-      0: { name: 'Terlepas', sq: '🟥', cls: 'miss', where: 'B2 · tak naik pun' },
-      10: { name: 'Basi', sq: '⬛', cls: 'basi', where: 'Tkt 3 · Rumah Kedai' },
+      0: { name: 'Terlepas', sq: '🟥', cls: 'miss', where: 'B2 · tidak naik langsung' },
+      10: { name: 'Lazim', sq: '⬛', cls: 'basi', where: 'Tkt 3 · Rumah Kedai' },
       30: { name: 'Biasa', sq: '⬜', cls: 'biasa', where: 'Menara KL' },
-      60: { name: 'Boleh Tahan', sq: '🟩', cls: 'boleh', where: 'Exchange 106' },
+      60: { name: 'Agak Jarang', sq: '🟩', cls: 'boleh', where: 'Exchange 106' },
       85: { name: 'Jarang', sq: '🟦', cls: 'jarang', where: 'Tkt 88 · Petronas' },
       100: { name: 'Satu dalam Sejuta', sq: '🟨', cls: 'sejuta', where: 'Tkt 118 · Puncak Merdeka 118' },
     },
     band(total) {
       if (total >= 450) return 'Otak Sejuta'
-      if (total >= 300) return 'Terer'
-      if (total >= 150) return 'Boleh La'
-      return 'Basi Gila'
+      if (total >= 300) return 'Hebat'
+      if (total >= 150) return 'Sederhana'
+      return 'Cuba Lagi'
     },
-    reach: (total) => `Sampai tingkat ${Math.round((total / MAX) * 118)}`,
+    reach: (total) => `Mencapai tingkat ${Math.round((total / MAX) * 118)}`,
   },
   turun: {
     id: 'turun',
     dir: 'down',
     name: 'Turun',
     tagline: 'Ikut Ramai',
-    goal: 'Jawab apa yang semua orang jawab. Makin biasa, makin dalam kau turun ke MRT.',
+    goal: 'Berikan jawapan yang paling ramai orang berikan. Semakin lazim jawapan Anda, semakin dalam Anda turun ke stesen MRT.',
     score: (t) => FLIP[t] ?? 0,
     tiers: {
-      0: { name: 'Terlepas', sq: '🟥', cls: 'miss', where: 'Kaki lima · tak turun pun' },
-      10: { name: 'Pelik Gila', sq: '⬛', cls: 'basi', where: 'Tangga masuk' },
+      0: { name: 'Terlepas', sq: '🟥', cls: 'miss', where: 'Kaki lima · tidak turun langsung' },
+      10: { name: 'Sangat Luar Biasa', sq: '⬛', cls: 'basi', where: 'Tangga masuk' },
       30: { name: 'Lain Macam', sq: '⬜', cls: 'biasa', where: 'B1 Parking' },
-      60: { name: 'Boleh La', sq: '🟩', cls: 'boleh', where: 'B3 Parking' },
+      60: { name: 'Sederhana', sq: '🟩', cls: 'boleh', where: 'B3 Parking' },
       85: { name: 'Waktu Puncak', sq: '🟦', cls: 'jarang', where: 'Concourse MRT' },
       100: { name: 'Sardin MRT', sq: '🟨', cls: 'sejuta', where: 'Platform MRT, 6 petang' },
     },
@@ -54,7 +54,7 @@ export const MODES = {
       if (total >= 450) return 'Otak Sardin'
       if (total >= 300) return 'Ikut Arus'
       if (total >= 150) return 'Separuh Jalan'
-      return 'Lain Sorang'
+      return 'Berbeza Sendiri'
     },
     reach: (total) => `Turun ${Math.round((total / MAX) * 40)}m bawah tanah`,
   },
@@ -98,7 +98,8 @@ export const ACTIVE_MODES = TURUN_ENABLED ? ['naik', 'turun'] : ['naik']
 // Walk the schedule forward from day 1 so it's the same for everyone: every prompt is used once
 // before any repeats (shuffled per cycle), and a day never has two prompts from one topic family
 // ("daerah" and "daerah-johor" share answers). With Turun on, each mode gets its own 7.
-const familyOf = (id) => id.split('-')[0]
+// "manual-" is only where a question was made (scripts/manual), not a topic: each is its own family
+const familyOf = (id) => (id.startsWith('manual-') ? id : id.split('-')[0])
 const scheduleCache = new Map()
 
 // What the daily schedule needs from index.json. pool = every prompt the walk below runs over,
@@ -177,8 +178,57 @@ function walk(ids, day, mode, catOf, sinceOf) {
   return at === -1 ? [] : today.slice(at * PER_DAY, (at + 1) * PER_DAY)
 }
 
-export function randomPrompts(ids) {
-  return shuffled(ids, Math.floor(Math.random() * 1e9)).slice(0, PER_DAY)
+// ---- practice sets ----
+// Questions this device has already seen (daily or practice). A practice set draws only from the
+// rest, so nothing repeats until every question has come up once; then the pool starts over.
+const SEEN_KEY = 'tekalahh:seen'
+function loadSeen() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(SEEN_KEY)) || [])
+  } catch {
+    return new Set()
+  }
+}
+export function markSeen(ids) {
+  const seen = loadSeen()
+  ids.forEach((id) => seen.add(id))
+  try { localStorage.setItem(SEEN_KEY, JSON.stringify([...seen])) } catch { /* private mode */ }
+}
+
+// A random practice set: unseen questions first, never today's daily set (exclude), and the same
+// mix rules as the daily schedule (one question per topic family, at most MAX_PER_CAT a category).
+export function practicePrompts(plan, exclude = []) {
+  const skip = new Set(exclude)
+  const seen = loadSeen()
+  const rnd = () => Math.floor(Math.random() * 1e9)
+  const unseen = shuffled(plan.playable.filter((id) => !skip.has(id) && !seen.has(id)), rnd())
+  let rest = []
+  if (unseen.length < PER_DAY) {
+    // the round is ending: use up what's left, fill from a fresh round, and count those as seen
+    try { localStorage.setItem(SEEN_KEY, '[]') } catch { /* ignore */ }
+    rest = shuffled(plan.playable.filter((id) => !skip.has(id) && !unseen.includes(id)), rnd())
+  }
+  const catOf = plan.catOf || {}
+  const out = []
+  const fits = (id, strict) =>
+    !out.includes(id) &&
+    (!strict || (!out.some((t) => familyOf(t) === familyOf(id)) &&
+      (!catOf[id] || out.filter((t) => catOf[t] === catOf[id]).length < MAX_PER_CAT)))
+  // Unplayed first, then the fresh round. Each pick takes from the category with the most
+  // unplayed questions left, so no category is left clumped at the end of a round. The mix rules
+  // only bend if nothing else fits.
+  const deck = [...unseen, ...rest]
+  const left = (id) => unseen.filter((u) => !out.includes(u) && catOf[u] === catOf[id]).length
+  for (const strict of [true, false]) {
+    while (out.length < PER_DAY) {
+      const ok = deck.filter((id) => fits(id, strict))
+      if (!ok.length) break
+      const fresh = ok.filter((id) => unseen.includes(id))
+      const from = fresh.length ? fresh : ok
+      out.push(from.reduce((best, id) => (left(id) > left(best) ? id : best)))
+    }
+  }
+  return out
 }
 
 export const total = (rs) => rs.reduce((a, r) => a + (r?.s || 0), 0)
