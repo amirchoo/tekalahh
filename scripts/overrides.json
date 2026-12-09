@@ -1,7 +1,7 @@
 {
   "airport": {
     "cat": "pengangkutan",
-    "q": "Namakan satu lapangan terbang di Malaysia (termasuk lapangan terbang lama yang telah ditutup)"
+    "q": "Namakan satu lapangan terbang di Malaysia, termasuk yang telah ditutup, yang mempunyai halaman Wikipedia"
   },
   "app": {
     "q": "Namakan satu aplikasi mudah alih yang dibangunkan oleh syarikat Malaysia (bukan syarikat luar negara seperti Shopee atau Grab)",
@@ -302,7 +302,7 @@
   },
   "badminton": {
     "cat": "sukan",
-    "q": "Namakan satu pemain badminton yang pernah mewakili Malaysia"
+    "q": "Namakan satu pemain badminton yang pernah mewakili Malaysia dan mempunyai halaman Wikipedia"
   },
   "bank": {
     "remove": [
@@ -551,7 +551,7 @@
       "BNP Paribas Malaysia Berhad"
     ],
     "cat": "syarikat",
-    "q": "Namakan satu bank yang beroperasi di Malaysia"
+    "q": "Namakan satu bank yang beroperasi di Malaysia dan mempunyai halaman Wikipedia"
   },
   "bas": {
     "edit": {
@@ -933,7 +933,7 @@
     "cat": "pengangkutan"
   },
   "bola": {
-    "q": "Namakan satu pemain yang pernah bermain untuk pasukan bola sepak kebangsaan Malaysia (Harimau Malaya)",
+    "q": "Namakan satu pemain bola sepak kebangsaan Malaysia (Harimau Malaya) yang mempunyai halaman Wikipedia",
     "cat": "sukan",
     "edit": {
       "Yusri Che Lah": {
@@ -2074,7 +2074,7 @@
       "Daerah Tebedu",
       "Daerah Pakan"
     ],
-    "q": "Namakan satu daerah pentadbiran di Malaysia",
+    "q": "Namakan satu daerah pentadbiran di Malaysia yang mempunyai halaman Wikipedia",
     "remove": [
       "Ampang",
       "Baram District"
@@ -2511,7 +2511,7 @@
       }
     ],
     "cat": "hiburan",
-    "q": "Namakan satu drama bersiri Melayu yang pernah disiarkan di Malaysia"
+    "q": "Namakan satu drama bersiri Melayu yang pernah disiarkan di Malaysia dan mempunyai halaman Wikipedia"
   },
   "gunung": {
     "remove": [
@@ -3777,7 +3777,7 @@
       }
     ],
     "cat": "geografi",
-    "q": "Namakan satu gunung di Malaysia (bukan bukit)"
+    "q": "Namakan satu gunung di Malaysia yang mempunyai halaman Wikipedia (bukan bukit)"
   },
   "hantu": {
     "remove": [
@@ -3905,7 +3905,7 @@
       }
     ],
     "cat": "budaya",
-    "q": "Namakan satu hantu atau makhluk mistik dalam cerita rakyat Melayu"
+    "q": "Namakan satu hantu atau makhluk mistik Melayu yang mempunyai halaman Wikipedia"
   },
   "hospital": {
     "remove": [
@@ -4768,7 +4768,7 @@
       }
     ],
     "cat": "tempat",
-    "q": "Namakan satu hospital kerajaan di Malaysia"
+    "q": "Namakan satu hospital kerajaan di Malaysia yang mempunyai halaman Wikipedia"
   },
   "jambatan": {
     "remove": [
@@ -5450,7 +5450,7 @@
       }
     ],
     "cat": "hiburan",
-    "q": "Namakan satu siri kartun atau filem animasi terbitan Malaysia"
+    "q": "Namakan satu siri kartun atau filem animasi terbitan Malaysia yang mempunyai halaman Wikipedia"
   },
   "kelabbola": {
     "remove": [
@@ -5515,7 +5515,7 @@
       }
     ],
     "cat": "sukan",
-    "q": "Namakan satu kelab bola sepak dari Malaysia"
+    "q": "Namakan satu kelab bola sepak dari Malaysia yang mempunyai halaman Wikipedia"
   },
   "kereta": {
     "remove": [
@@ -6021,7 +6021,7 @@
         ]
       }
     ],
-    "q": "Namakan satu model kereta yang biasa dilihat di jalan raya Malaysia",
+    "q": "Namakan satu model kereta yang biasa dilihat di jalan raya Malaysia dan mempunyai halaman Wikipedia",
     "cat": "pengangkutan"
   },
   "kuih": {
@@ -6350,7 +6350,7 @@
       }
     ],
     "cat": "makanan",
-    "q": "Namakan satu jenis kuih tradisional"
+    "q": "Namakan satu jenis kuih tradisional yang mempunyai halaman Wikipedia"
   },
   "lebuhraya": {
     "remove": [
@@ -6447,7 +6447,7 @@
       }
     ],
     "cat": "pengangkutan",
-    "q": "Namakan satu lebuh raya di Malaysia"
+    "q": "Namakan satu lebuh raya di Malaysia yang mempunyai halaman Wikipedia"
   },
   "mall": {
     "remove": [
@@ -7531,7 +7531,7 @@
       }
     ],
     "cat": "makanan",
-    "q": "Namakan satu pencuci mulut atau kuih manis Malaysia"
+    "q": "Namakan satu pencuci mulut atau kuih manis Malaysia yang mempunyai halaman Wikipedia"
   },
   "manual-kenduri": {
     "add": [
@@ -8711,7 +8711,7 @@
       }
     ],
     "cat": "tempat",
-    "q": "Namakan satu masjid negeri, masjid diraja atau masjid bandar raya di Malaysia",
+    "q": "Namakan satu masjid negeri, masjid diraja atau masjid bandar raya di Malaysia yang mempunyai halaman Wikipedia",
     "remove": [
       "Abdul Rahman Auf Mosque",
       "Al Hidayah Mosque",
@@ -9273,11 +9273,11 @@
       }
     ],
     "cat": "makanan",
-    "q": "Namakan satu hidangan berasaskan mi (termasuk bihun dan kuey teow)"
+    "q": "Namakan satu hidangan mi, bihun atau kuey teow yang mempunyai halaman Wikipedia"
   },
   "mrsm": {
     "cat": "tempat",
-    "q": "Namakan satu Maktab Rendah Sains MARA (MRSM)"
+    "q": "Namakan satu Maktab Rendah Sains MARA (MRSM) yang mempunyai halaman Wikipedia"
   },
   "nasi": {
     "remove": [
@@ -9625,7 +9625,7 @@
       }
     ],
     "cat": "makanan",
-    "q": "Namakan satu hidangan berasaskan nasi"
+    "q": "Namakan satu hidangan berasaskan nasi yang mempunyai halaman Wikipedia"
   },
   "pantai": {
     "add": [
@@ -10015,7 +10015,7 @@
       }
     ],
     "cat": "geografi",
-    "q": "Namakan satu pantai di Malaysia",
+    "q": "Namakan satu pantai di Malaysia yang mempunyai halaman Wikipedia",
     "edit": {
       "Teluk Assam Beach": {
         "n": "Pantai Teluk Assam"
@@ -10254,7 +10254,7 @@
       }
     ],
     "cat": "hiburan",
-    "q": "Namakan satu pelawak atau komedian Malaysia"
+    "q": "Namakan satu pelawak atau komedian Malaysia yang mempunyai halaman Wikipedia"
   },
   "penyanyi": {
     "edit": {
@@ -10263,7 +10263,7 @@
       }
     },
     "cat": "hiburan",
-    "q": "Namakan satu penyanyi pop Malaysia"
+    "q": "Namakan satu penyanyi pop Malaysia yang mempunyai halaman Wikipedia"
   },
   "peribahasa-badan": {
     "add": [
@@ -10478,7 +10478,7 @@
       "Tiga Island National Park"
     ],
     "cat": "geografi",
-    "q": "Namakan satu pulau di Malaysia"
+    "q": "Namakan satu pulau di Malaysia yang mempunyai halaman Wikipedia"
   },
   "pulau-sabah": {
     "remove": [
@@ -10785,7 +10785,7 @@
       }
     },
     "cat": "hiburan",
-    "q": "Namakan satu rancangan realiti televisyen Malaysia"
+    "q": "Namakan satu rancangan realiti televisyen Malaysia yang mempunyai halaman Wikipedia"
   },
   "restoran": {
     "add": [
@@ -11451,7 +11451,7 @@
         ]
       }
     },
-    "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman yang beroperasi di Malaysia",
+    "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman di Malaysia yang mempunyai halaman Wikipedia",
     "cat": "syarikat"
   },
   "rnr": {
@@ -11642,7 +11642,7 @@
       }
     ],
     "cat": "hiburan",
-    "q": "Namakan satu filem seram terbitan Malaysia",
+    "q": "Namakan satu filem seram terbitan Malaysia yang mempunyai halaman Wikipedia",
     "edit": {
       "Takut Ke Tak": {
         "f": "Takut Ke Tak ialah filem komedi seram Malaysia (2020) tentang lima pelajar universiti yang membuat penggambaran di sebuah rumah berhantu, lalu turut dihantui."
@@ -11877,7 +11877,7 @@
       }
     },
     "cat": "makanan",
-    "q": "Namakan satu snek atau makanan ringan Malaysia"
+    "q": "Namakan satu snek atau makanan ringan Malaysia yang mempunyai halaman Wikipedia"
   },
   "stadium": {
     "add": [
@@ -12073,7 +12073,7 @@
         ]
       }
     },
-    "q": "Namakan satu stadium bola sepak di Malaysia"
+    "q": "Namakan satu stadium bola sepak di Malaysia yang mempunyai halaman Wikipedia"
   },
   "stesen": {
     "remove": [
@@ -12409,11 +12409,11 @@
       }
     ],
     "cat": "pengangkutan",
-    "q": "Namakan satu stesen LRT, MRT atau Monorel di Lembah Klang"
+    "q": "Namakan satu stesen LRT, MRT atau Monorel di Lembah Klang yang mempunyai halaman Wikipedia"
   },
   "sungai": {
     "cat": "geografi",
-    "q": "Namakan satu sungai di Malaysia"
+    "q": "Namakan satu sungai di Malaysia yang mempunyai halaman Wikipedia"
   },
   "tasik": {
     "add": [
@@ -12823,7 +12823,7 @@
       }
     ],
     "cat": "geografi",
-    "q": "Namakan satu empangan di Malaysia",
+    "q": "Namakan satu empangan di Malaysia yang mempunyai halaman Wikipedia",
     "remove": [
       "Air Terjun Kanching",
       "Air Terjun Sungai Pandan",
@@ -13208,7 +13208,7 @@
       }
     ],
     "cat": "tempat",
-    "q": "Namakan satu universiti awam atau swasta di Malaysia"
+    "q": "Namakan satu universiti awam atau swasta di Malaysia yang mempunyai halaman Wikipedia"
   },
   "agensi-kerajaan": {
     "cat": "kerajaan"
@@ -13217,7 +13217,8 @@
     "cat": "kerajaan"
   },
   "lagu-siti": {
-    "cat": "hiburan"
+    "cat": "hiburan",
+    "q": "Namakan satu lagu nyanyian Dato' Sri Siti Nurhaliza yang tersenarai di Wikipedia"
   },
   "artis": {
     "cat": "hiburan",
@@ -13231,7 +13232,17 @@
           "Dato' Sri Siti Nurhaliza"
         ]
       }
-    }
+    },
+    "add": [
+      {
+        "n": "Aaron Aziz",
+        "a": [
+          "Aaron"
+        ],
+        "f": "Pelakon kelahiran Singapura yang menjadi warganegara Malaysia. Terkenal dengan filem KL Gangster dan Suamiku, Encik Perfect 10."
+      }
+    ],
+    "q": "Namakan seorang artis Malaysia (penyanyi atau pelakon) yang mempunyai halaman Wikipedia"
   },
   "kumpulan": {
     "cat": "hiburan",
@@ -13329,10 +13340,12 @@
         "a": [],
         "f": "Kumpulan rock tahun 1980-an yang terkenal dengan lagu Mentari Merah di Ufuk Timur."
       }
-    ]
+    ],
+    "q": "Namakan satu kumpulan muzik atau band dari Malaysia yang mempunyai halaman Wikipedia"
   },
   "parlimen": {
-    "cat": "politik"
+    "cat": "politik",
+    "q": "Namakan seorang Ahli Dewan Rakyat Parlimen ke-15 (sejak PRU15, 2022) yang mempunyai halaman Wikipedia"
   },
   "menteri": {
     "cat": "politik",
@@ -13349,7 +13362,8 @@
           "KJ"
         ]
       }
-    }
+    },
+    "q": "Namakan seorang menteri kabinet Malaysia, semasa atau bekas, yang mempunyai halaman Wikipedia"
   },
   "menteribesar": {
     "cat": "politik",
@@ -13396,7 +13410,8 @@
         ],
         "f": "Ketua Menteri Sabah sejak 2020."
       }
-    ]
+    ],
+    "q": "Namakan seorang Menteri Besar atau Ketua Menteri, semasa atau bekas, yang mempunyai halaman Wikipedia"
   },
   "parti": {
     "cat": "politik",
@@ -13527,6 +13542,7 @@
           "MUDA"
         ]
       }
-    }
+    },
+    "q": "Namakan satu parti atau gabungan politik Malaysia, termasuk yang telah dibubarkan, yang mempunyai halaman Wikipedia"
   }
 }

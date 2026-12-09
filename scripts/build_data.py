@@ -132,13 +132,14 @@ PROMPTS = [
     dict(id="penyanyi", q="Namakan satu penyanyi pop Malaysia",
          sources=[("en", "Malaysian male pop singers", 0), ("en", "Malaysian women pop singers", 0)],
          take="pages", person=True, strip=[]),
-    # top: keep only the N most viewed (Cho, 2026-12-09: "top 100 Malaysian artists by Wikipedia")
-    dict(id="artis", q="Namakan satu artis Malaysia (penyanyi atau pelakon)", top=100,
-         sources=[("en", "Malaysian singers", 1), ("en", "Malaysian film actresses", 0),
-                  ("en", "Malaysian male film actors", 0), ("en", "Malaysian television actresses", 0),
-                  ("en", "Malaysian male television actors", 0)],
-         take="pages", descend=r"Malaysian (male |women |female )?(pop |rock |child )?singers$",
-         exclude=r"^List of", person=True, strip=[]),
+    # Every Malaysian singer/actor on Wikipedia. Cho tried a top-100 cap (2026-12-09) and dropped it: pageview top 100
+    # rejected M. Nasir, Ziana Zain, Noh Salleh. Optional top=N keeps only the N most viewed.
+    dict(id="artis", q="Namakan seorang artis Malaysia (penyanyi atau pelakon)",
+         sources=[("en", "Malaysian singers", 3), ("en", "Malaysian actresses", 3), ("en", "Malaysian male actors", 3)],
+         take="pages",
+         # century, genre, film/TV and singer-songwriter subcats; anything else is never crawled
+         descend=r"(Malaysian (male |women |female )?([\w -]+ )?(singers|singer-songwriters|actresses|actors)( by (century|medium))?|(Male actors|Actresses) from .+)$",
+         skipcat=r"stubs|child|voice|stage", exclude=r"^List of", person=True, strip=[]),
     dict(id="kumpulan", q="Namakan satu kumpulan muzik atau band dari Malaysia",
          sources=[("en", "Malaysian musical groups", 2)], take="pages",
          descend=r"Malaysian .*(groups|bands)", exclude=r"^List of|discography", strip=["band", "kumpulan", "the"]),

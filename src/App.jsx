@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
-import World, { CAMERA } from './World'
+import World, { CAMERA, RIDE_PAN, rideTime } from './World'
 import { SignArrow, Sound, Share } from './Icons'
 import { CAT_LABEL } from './lib/categories'
 import { isMuted, onMuteChange, setMuted, sfx } from './lib/sfx'
@@ -28,7 +28,7 @@ export default function App() {
   const [mode, setMode] = useState('naik')
   const [practice, setPractice] = useState(null) // { ids, results }
   const [live, setLive] = useState(0) // running score, drives the camera
-  const [burst, setBurst] = useState(null) // fireworks on a great answer
+  const [ride, setRide] = useState(null) // lift ride after an answer (World draws it)
   const [dayIds, setDayIds] = useState([]) // locked when a daily mode is opened
   const day = todayNumber()
   const [saved, setSaved] = useState(() => ({ naik: loadDay('naik', day), turun: loadDay('turun', day) }))
@@ -79,7 +79,7 @@ export default function App() {
         ids={dayIds}
         initial={(s?.results || []).filter((r) => r && !r.pending)}
         onScore={setLive}
-        onCelebrate={(t) => setBurst({ t, id: Date.now() })}
+        onRide={setRide}
         onProgress={(results) => {
           const next = { ids: dayIds, results }
           saveDay(mode, day, next)
@@ -108,7 +108,7 @@ export default function App() {
         ids={practice.ids}
         initial={[]}
         onScore={setLive}
-        onCelebrate={(t) => setBurst({ t, id: Date.now() })}
+        onRide={setRide}
         onProgress={() => {}}
         onDone={(results) => { setPractice((p) => ({ ...p, results })); setScreen('result') }}
         onQuit={goHome}
@@ -135,8 +135,8 @@ export default function App() {
   return (
     <>
       {/* The city stays behind play on every screen, dimmed, climbing with the score. */}
-      <World target={camera} burst={burst} />
-      <div className={`shell ${playing ? 'on-road' : ''}`}>
+      <World target={camera} ride={playing ? ride : null} />
+      <div className={`shell ${playing ? 'on-road' : ''} ${playing && ride ? 'climbing' : ''}`}>
         <header className="top">
           <div className="brand">
             {playing ? <span className="logo">Tekalahh</span> : <button className="logo" onClick={goHome}>Tekalahh</button>}
@@ -225,12 +225,13 @@ function Countdown() {
   return <p className="note panel">Set baharu dalam {pad(h)}:{pad(m)}:{pad(s)}</p>
 }
 
-function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCelebrate, logDay = null }) {
+function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onRide, logDay = null }) {
   const M = MODES[mode]
   const [results, setResults] = useState(initial) // finished prompts only
   const idx = results.length
   const [prompt, setPrompt] = useState(null)
-  const [phase, setPhase] = useState('loading') // loading | asking | reveal
+  const [phase, setPhase] = useState('loading') // loading | asking | climb | reveal
+  const climbRef = useRef({ timers: [], arrived: true })
   const [last, setLast] = useState(null)
   const [left, setLeft] = useState(SECONDS)
   const [input, setInput] = useState('')
@@ -292,13 +293,57 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
   function finish(r) {
     log(r.n ? 'hit' : 'miss', r.n ? { answer: r.n, tier: r.t, score: r.s } : {})
     triedRef.current = new Set()
-    if (r.s >= 85) onCelebrate?.(r.s)
-    sfx.hit(r.s)
     setLast(r)
-    setPhase('reveal')
     onProgress([...results, r])
     onScore(total(results) + r.s)
+    // The lift ride: street -> the landmark of this tier, then the result card. Tap skips.
+    const dur = rideTime(r.s, M.dir)
+    if (!dur || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      sfx.hit(r.s)
+      setPhase(r.s ? 'reveal' : 'climb')
+      if (!r.s) climbRef.current = { timers: [setTimeout(showReveal, 1100)], arrived: true }
+      return
+    }
+    sfx.climb(RIDE_PAN + dur, M.dir === 'up')
+    climbRef.current = {
+      arrived: false,
+      timers: [
+        setTimeout(arrive, (RIDE_PAN + dur) * 1000),
+        setTimeout(showReveal, (RIDE_PAN + dur + 0.9) * 1000),
+      ],
+    }
+    onRide({ id: Date.now(), s: r.s, dir: M.dir })
+    setPhase('climb')
+    function arrive() {
+      climbRef.current.arrived = true
+      sfx.hit(r.s)
+    }
   }
+
+  function showReveal() {
+    const c = climbRef.current
+    c.timers.forEach(clearTimeout)
+    c.timers = []
+    onRide(null)
+    setPhase('reveal')
+  }
+
+  // Tap / key anywhere skips the ride (the arrival sound still plays once).
+  useEffect(() => {
+    if (phase !== 'climb') return
+    const skip = (e) => {
+      if (e.type === 'keydown' && e.repeat) return
+      if (!climbRef.current.arrived) { climbRef.current.arrived = true; sfx.hit(last?.s || 0) }
+      showReveal()
+    }
+    const t = setTimeout(() => {
+      window.addEventListener('pointerdown', skip)
+      window.addEventListener('keydown', skip)
+    }, 250) // the Enter that submitted the answer must not skip straight away
+    return () => { clearTimeout(t); window.removeEventListener('pointerdown', skip); window.removeEventListener('keydown', skip) }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase])
+  useEffect(() => () => { climbRef.current.timers.forEach(clearTimeout); onRide(null) }, [onRide])
 
   function submit(e) {
     e.preventDefault()
@@ -360,6 +405,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
   }
 
   if (!prompt || phase === 'loading') return <p className="note panel">Memuatkan soalan…</p>
+  if (phase === 'climb' && last) return <Climb mode={mode} r={last} />
 
   return (
     <section className="play">
@@ -433,6 +479,43 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onCeleb
 
       {phase === 'asking' && <button className="btn ghost small" onClick={onQuit}>Keluar. Soalan ini akan dikira terlepas.</button>}
       </div>
+    </section>
+  )
+}
+
+// Shown over the city while the lift rides: points count up with the climb, the landmark at the top.
+function Climb({ mode, r }) {
+  const M = MODES[mode]
+  const tier = M.tiers[r.s]
+  const dur = rideTime(r.s, M.dir)
+  const [n, setN] = useState(0)
+  const [there, setThere] = useState(!dur)
+  useEffect(() => {
+    if (!dur) { setN(r.s); return }
+    let raf
+    const t0 = performance.now() + RIDE_PAN * 1000
+    const tick = (now) => {
+      const p = Math.min(1, Math.max(0, (now - t0) / (dur * 1000)))
+      const e = p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2
+      setN(Math.round(r.s * e))
+      if (p < 1) raf = requestAnimationFrame(tick)
+      else setThere(true)
+    }
+    raf = requestAnimationFrame(tick)
+    return () => cancelAnimationFrame(raf)
+  }, [dur, r.s])
+  return (
+    <section className={`climb ${r.s ? '' : 'missed'}`} aria-live="polite">
+      <div className={`climb-badge ${tier.cls}`}>
+        <span className="pts">+{n}</span>
+        <span className="tname">{tier.name}</span>
+      </div>
+      <div className="climb-ans">{r.n || 'Masa tamat'}</div>
+      <div className={`climb-where ${there ? 'show' : ''}`}>
+        <SignArrow dir={M.dir} size={14} />
+        <span>{tier.where}</span>
+      </div>
+      <p className="climb-skip">Ketik untuk langkau</p>
     </section>
   )
 }

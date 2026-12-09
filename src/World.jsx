@@ -23,6 +23,22 @@ export const CAMERA = {
   turun: (p) => 40 - p * 255,
 }
 
+// Per-answer lift ride (Cho, 2026-12-09): after each answer a lift climbs from the street to the
+// landmark of that answer's tier (the same places the tier labels name), or down into the MRT in
+// Turun. Purely a show: the camera returns to the running-score height afterwards.
+const RIDE_STOPS = {
+  up: { 10: ['shop', 12], 30: ['kl', 62], 60: ['ex', 97], 85: ['pet', 104], 100: ['mer', 172] },
+  down: { 10: ['shaft', -6], 30: ['shaft', -32], 60: ['shaft', -104], 85: ['shaft', -152], 100: ['shaft', -222] },
+}
+const RIDE_COL = { 10: '#c7cfcb', 30: '#ffffff', 60: '#38d27e', 85: '#5b9bff', 100: '#ffc20e' }
+export const RIDE_PAN = 0.35 // seconds to swing the camera to the street before the lift moves
+export function rideTime(score, dir) {
+  const stop = RIDE_STOPS[dir]?.[score]
+  if (!stop) return 0
+  return 0.9 + 1.9 * (Math.abs(stop[1]) / (dir === 'up' ? 172 : 222))
+}
+const easeInOut = (p) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2)
+
 function rng(seed) {
   let s = seed >>> 0
   return () => {
@@ -298,9 +314,13 @@ function makeCrowd(W) {
 // Fireworks palette: KL New Year's Eve, but pixel.
 const SPARKS = ['#ffd166', '#ff5d8f', '#7ae0ff', '#ffffff', '#b8f35b', '#ff9f43']
 
-export default function World({ target, burst }) {
+export default function World({ target, burst, ride }) {
   const ref = useRef(null)
   const targetRef = useRef(target)
+  const rideRef = useRef(null) // { s, dir, at (s), camFrom, arrived }
+  useEffect(() => {
+    rideRef.current = ride && RIDE_STOPS[ride.dir]?.[ride.s] ? { ...ride, at: null, camFrom: null, arrived: false } : null
+  }, [ride])
   const burstsRef = useRef([]) // pending firework requests {t, at}
   useEffect(() => { targetRef.current = target }, [target])
   useEffect(() => {
@@ -349,7 +369,32 @@ export default function World({ target, burst }) {
       acc = 0
       const t = now / 1000
       const tgt = targetRef.current
-      cam = reduce ? tgt : cam + (tgt - cam) * Math.min(1, step * 2.2)
+      const L0 = layout(W)
+      let car = null // lift car this frame: { x, y, moving }
+      const rd = rideRef.current
+      if (rd && !reduce) {
+        if (rd.at === null) { rd.at = t; rd.camFrom = cam }
+        const [where, top] = RIDE_STOPS[rd.dir][rd.s]
+        const dur = rideTime(rd.s, rd.dir)
+        const e = t - rd.at
+        const p = easeInOut(Math.min(1, Math.max(0, (e - RIDE_PAN) / dur)))
+        const y0 = rd.dir === 'up' ? 1 : -2
+        // lift positions beside each landmark; Merdeka's runs in the gap by Exchange 106 so it stays on a phone screen
+        const raw = { shop: L0.cx - 3, kl: L0.kl + 2, ex: L0.ex + 16, pet: L0.pet + 34, mer: L0.mer - 15, shaft: W - 40 }[where]
+        const x = Math.min(W - 7, Math.max(2, raw))
+        car = { x, y: y0 + (top - y0) * p, moving: p > 0 && p < 1, y0 }
+        // keep the car a little below centre going up (so you see where it's heading), above going down
+        const follow = car.y + (rd.dir === 'up' ? 1 : -1) * H * 0.12
+        const k = easeInOut(Math.min(1, e / RIDE_PAN))
+        cam = rd.camFrom + (follow - rd.camFrom) * k
+        if (p >= 1 && !rd.arrived) {
+          rd.arrived = true
+          if (rd.s >= 85) burstsRef.current.push({ t: rd.s })
+          if (rd.s >= 100) rd.flash = t
+        }
+      } else {
+        cam = reduce ? tgt : cam + (tgt - cam) * Math.min(1, step * 2.2)
+      }
       const topRow = Math.round(SKY_TOP - cam - anchor())
       ctx.fillStyle = '#121838'
       ctx.fillRect(0, 0, W, H)
@@ -511,6 +556,38 @@ export default function World({ target, burst }) {
           RR(p.x, fy + 7 + bob, 1, 2, p.skin)
           RR(p.x, fy + 5 + bob, 1, 3, p.shirt)
           RR(p.x, fy + 2 + bob, 1, 3, '#1f2937')
+        }
+      }
+
+      if (car) {
+        const col = RIDE_COL[rd.s]
+        const up = rd.dir === 'up'
+        // guide rail along the building, cable from the car
+        ctx.globalAlpha = 0.35
+        RR(car.x + 2, up ? car.y : car.y0, 1, Math.abs(car.y - car.y0), '#ffffff')
+        ctx.globalAlpha = 0.25
+        RR(car.x - 1, car.y + 2, 7, 8, col) // glow
+        ctx.globalAlpha = 1
+        RR(car.x, car.y + 1, 5, 6, '#1b2430') // car body: dark frame, lit glass, coloured roof
+        RR(car.x + 1, car.y, 3, 4, '#fff6c8')
+        RR(car.x, car.y + 1, 5, 1, col)
+        if (car.moving && rd.s >= 60) {
+          // speed streaks trailing the car
+          for (let k = 0; k < 3; k++) {
+            const ly = up ? car.y - 8 - k * 4 - ((t * 40) % 4) : car.y + 4 + k * 4 + ((t * 40) % 4)
+            ctx.globalAlpha = 0.6 - k * 0.18
+            RR(car.x + (k % 2 ? 0 : 4), ly, 1, 3, col)
+          }
+          ctx.globalAlpha = 1
+        }
+      }
+      if (rd?.flash) {
+        const a = 1 - (t - rd.flash) / 0.6
+        if (a > 0) {
+          ctx.globalAlpha = a * 0.8
+          ctx.fillStyle = '#fff8dc'
+          ctx.fillRect(0, 0, W, H)
+          ctx.globalAlpha = 1
         }
       }
     }

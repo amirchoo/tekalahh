@@ -121,6 +121,11 @@ export const sfx = {
     tone(880, { at: 0.09, dur: 0.14, type: 'triangle', vol: 0.16 })
     buzz(12)
   },
+  // Lift ride: a soft hum that slides up (or down) over the ride, then the hit plays on arrival.
+  climb(dur, up = true) {
+    tone(up ? 220 : 330, { dur, type: 'sawtooth', vol: 0.025, slide: up ? 2.2 : 0.45 })
+    tone(up ? 110 : 165, { dur, type: 'sine', vol: 0.08, slide: up ? 2.2 : 0.45 })
+  },
   tick(urgent) {
     tone(urgent ? 1250 : 880, { dur: 0.05, type: 'square', vol: 0.05 })
     if (urgent) buzz(10)
