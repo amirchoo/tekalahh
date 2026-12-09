@@ -432,7 +432,14 @@ main { flex: 1; }
 .climb-where svg { color: var(--yellow); margin-top: -2px; }
 .climb-where.show { opacity: 1; transform: none; }
 .climb-skip { margin: 0; font-size: 12px; color: rgba(255, 255, 255, 0.6); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
-.climb.missed .climb-badge { animation: stamp 0.45s var(--ease-spring); }
+.climb.missed .climb-badge { animation: stamp 0.45s var(--ease-spring), jolt 0.4s 0.05s; }
+.climb-badge.landed { animation: jolt 0.45s; }
+@keyframes jolt {
+  20% { transform: translate(-4px, 2px) rotate(-1.5deg); }
+  40% { transform: translate(4px, -2px) rotate(1.5deg); }
+  60% { transform: translate(-3px, 1px); }
+  80% { transform: translate(2px, -1px); }
+}
 @media (prefers-reduced-motion: reduce) {
   .climb, .climb-where { animation: none; transition: none; }
 }

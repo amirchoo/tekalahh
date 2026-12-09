@@ -33,7 +33,7 @@ export const MODES = {
       if (total >= 150) return 'Sederhana'
       return 'Cuba Lagi'
     },
-    reach: (total) => `Mencapai tingkat ${Math.round((total / MAX) * 118)}`,
+    reach: (total) => `Sampai: ${placeAt(total)}`,
   },
   turun: {
     id: 'turun',
@@ -58,6 +58,31 @@ export const MODES = {
     },
     reach: (total) => `Turun ${Math.round((total / MAX) * 40)}m bawah tanah`,
   },
+}
+
+// Naik climb ladder (Cho, 2026-12-09): the day's running total climbs one building at a time,
+// from the mamak at 0 to the top of Merdeka 118 at a perfect 700. One building on screen at a time;
+// passing a roof jumps to the next, taller one. fl = floor (or metre) range shown while on it.
+export const STAGES = [
+  { key: 'mamak', name: 'Rumah Kedai', to: 40, fl: [1, 3], top: 'Bumbung rumah kedai' },
+  { key: 'flat', name: 'Pangsapuri', to: 120, fl: [4, 21], top: 'Bumbung pangsapuri' },
+  { key: 'kl', name: 'Menara KL', to: 250, fl: [90, 421], unit: 'm', top: 'Puncak Menara KL' },
+  { key: 'ex', name: 'Exchange 106', to: 420, fl: [70, 106], top: 'Puncak Exchange 106' },
+  { key: 'pet', name: 'Petronas', to: 600, fl: [60, 88], top: 'Puncak Menara Petronas' },
+  { key: 'mer', name: 'Merdeka 118', to: 700, fl: [80, 118], top: 'Puncak Merdeka 118' },
+]
+STAGES.forEach((s, i) => { s.from = i ? STAGES[i - 1].to : 0 })
+// a total exactly on a roof stays on that building (standing on top); the next point jumps across
+export function stageAt(a) {
+  const i = STAGES.findIndex((s) => a <= s.to)
+  return i === -1 ? STAGES.length - 1 : i
+}
+export function placeAt(a) {
+  if (a <= 0) return 'Mamak bawah rumah kedai'
+  const s = STAGES[stageAt(a)]
+  if (a >= s.to) return s.top
+  const f = Math.round(s.fl[0] + ((s.fl[1] - s.fl[0]) * (a - s.from)) / (s.to - s.from))
+  return s.unit ? `${s.name} · ${f}${s.unit}` : `${s.name} · Tkt ${f}`
 }
 
 // Day number in Malaysia time (1-based).

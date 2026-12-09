@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
-import World, { CAMERA, RIDE_PAN, rideTime } from './World'
+import World, { CAMERA } from './World'
+import { rideTime } from './climbScene'
 import { SignArrow, Sound, Share } from './Icons'
 import { CAT_LABEL } from './lib/categories'
 import { isMuted, onMuteChange, setMuted, sfx } from './lib/sfx'
@@ -7,7 +8,7 @@ import { buildIndex, findAnswer, suggestAnswer } from './lib/match'
 import { logAnswer } from './lib/log'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
-  markSeen, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
+  markSeen, placeAt, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
 } from './lib/game'
 
 const cache = new Map()
@@ -135,7 +136,7 @@ export default function App() {
   return (
     <>
       {/* The city stays behind play on every screen, dimmed, climbing with the score. */}
-      <World target={camera} ride={playing ? ride : null} />
+      <World target={camera} alt={screen !== 'home' && MODES[mode].dir === 'up' ? live : null} ride={playing ? ride : null} />
       <div className={`shell ${playing ? 'on-road' : ''} ${playing && ride ? 'climbing' : ''}`}>
         <header className="top">
           <div className="brand">
@@ -295,24 +296,28 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onRide,
     triedRef.current = new Set()
     setLast(r)
     onProgress([...results, r])
-    onScore(total(results) + r.s)
-    // The lift ride: street -> the landmark of this tier, then the result card. Tap skips.
-    const dur = rideTime(r.s, M.dir)
-    if (!dur || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const from = total(results)
+    onScore(from + r.s)
+    // The climb: the day's total climbs building by building (World draws it), then the result
+    // card. A miss just shakes. Tap skips.
+    const up = M.dir === 'up'
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches
+    const dur = up ? rideTime(from, from + r.s) : 0
+    if (up && !reduce) onRide({ id: Date.now(), s: r.s, from, to: from + r.s })
+    if (!dur || reduce) {
       sfx.hit(r.s)
       setPhase(r.s ? 'reveal' : 'climb')
       if (!r.s) climbRef.current = { timers: [setTimeout(showReveal, 1100)], arrived: true }
       return
     }
-    sfx.climb(RIDE_PAN + dur, M.dir === 'up')
+    sfx.climb(dur, true)
     climbRef.current = {
       arrived: false,
       timers: [
-        setTimeout(arrive, (RIDE_PAN + dur) * 1000),
-        setTimeout(showReveal, (RIDE_PAN + dur + 0.9) * 1000),
+        setTimeout(arrive, dur * 1000),
+        setTimeout(showReveal, (dur + 0.9) * 1000),
       ],
     }
-    onRide({ id: Date.now(), s: r.s, dir: M.dir })
     setPhase('climb')
     function arrive() {
       climbRef.current.arrived = true
@@ -405,7 +410,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onRide,
   }
 
   if (!prompt || phase === 'loading') return <p className="note panel">Memuatkan soalan…</p>
-  if (phase === 'climb' && last) return <Climb mode={mode} r={last} />
+  if (phase === 'climb' && last) return <Climb mode={mode} r={last} from={total(results)} />
 
   return (
     <section className="play">
@@ -474,7 +479,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onRide,
       )}
 
       {phase === 'reveal' && last && (
-        <Reveal mode={mode} prompt={prompt} r={last} onNext={next} lastOne={idx === ids.length - 1} />
+        <Reveal mode={mode} prompt={prompt} r={last} sum={total(results) + last.s} onNext={next} lastOne={idx === ids.length - 1} />
       )}
 
       {phase === 'asking' && <button className="btn ghost small" onClick={onQuit}>Keluar. Soalan ini akan dikira terlepas.</button>}
@@ -483,21 +488,20 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onQuit, onRide,
   )
 }
 
-// Shown over the city while the lift rides: points count up with the climb, the landmark at the top.
-function Climb({ mode, r }) {
+// Shown over the city while the climber climbs: points count up, then where the day's total got to.
+function Climb({ mode, r, from }) {
   const M = MODES[mode]
   const tier = M.tiers[r.s]
-  const dur = rideTime(r.s, M.dir)
+  const dur = M.dir === 'up' ? rideTime(from, from + r.s) : 0
   const [n, setN] = useState(0)
   const [there, setThere] = useState(!dur)
   useEffect(() => {
     if (!dur) { setN(r.s); return }
     let raf
-    const t0 = performance.now() + RIDE_PAN * 1000
+    const t0 = performance.now()
     const tick = (now) => {
       const p = Math.min(1, Math.max(0, (now - t0) / (dur * 1000)))
-      const e = p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2
-      setN(Math.round(r.s * e))
+      setN(Math.round(r.s * p))
       if (p < 1) raf = requestAnimationFrame(tick)
       else setThere(true)
     }
@@ -506,21 +510,21 @@ function Climb({ mode, r }) {
   }, [dur, r.s])
   return (
     <section className={`climb ${r.s ? '' : 'missed'}`} aria-live="polite">
-      <div className={`climb-badge ${tier.cls}`}>
+      <div className={`climb-badge ${tier.cls} ${there && r.s ? 'landed' : ''}`}>
         <span className="pts">+{n}</span>
         <span className="tname">{tier.name}</span>
       </div>
       <div className="climb-ans">{r.n || 'Masa tamat'}</div>
       <div className={`climb-where ${there ? 'show' : ''}`}>
         <SignArrow dir={M.dir} size={14} />
-        <span>{tier.where}</span>
+        <span>{M.dir === 'up' ? placeAt(from + r.s) : tier.where}</span>
       </div>
       <p className="climb-skip">Ketik untuk langkau</p>
     </section>
   )
 }
 
-function Reveal({ mode, prompt, r, onNext, lastOne }) {
+function Reveal({ mode, prompt, r, sum, onNext, lastOne }) {
   const M = MODES[mode]
   const tier = M.tiers[r.s]
   const common = prompt.answers.filter((a) => a.t === 10).slice(0, 3)
@@ -546,7 +550,7 @@ function Reveal({ mode, prompt, r, onNext, lastOne }) {
       )}
       <div className="lift">
         <SignArrow dir={M.dir} size={16} className="lift-arrow" />
-        <span>{tier.where}</span>
+        <span>{M.dir === 'up' ? placeAt(sum) : tier.where}</span>
       </div>
       <div className="lists">
         <div>
