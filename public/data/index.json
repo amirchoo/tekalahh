@@ -3,14 +3,14 @@
  "prompts": [
   {
    "id": "agensi-kerajaan",
-   "q": "Namakan satu agensi, jabatan atau badan berkanun kerajaan persekutuan Malaysia (bukan kementerian; nama penuh atau singkatan)",
+   "q": "Namakan satu agensi, jabatan atau badan berkanun (badan yang ditubuhkan melalui akta) kerajaan persekutuan Malaysia, bukan kementerian; nama penuh atau singkatan",
    "count": 166,
    "cat": "kerajaan",
    "since": 4
   },
   {
    "id": "agensi-penguatkuasa",
-   "q": "Namakan satu pihak penguatkuasa di Malaysia (nama penuh atau singkatan)",
+   "q": "Namakan satu agensi penguatkuasa undang-undang di Malaysia (nama penuh atau singkatan)",
    "count": 60,
    "cat": "kerajaan",
    "since": 4
@@ -69,13 +69,13 @@
   },
   {
    "id": "bas",
-   "q": "Namakan satu syarikat bas ekspres atau bas henti-henti berlesen di Malaysia (tidak termasuk bas sekolah, bas kilang dan bas persiaran)",
+   "q": "Namakan satu syarikat bas ekspres atau bas henti-henti (bas awam) berlesen di Malaysia, tidak termasuk bas sekolah, bas kilang dan bas persiaran",
    "count": 104,
    "cat": "pengangkutan"
   },
   {
    "id": "biasiswa",
-   "q": "Namakan satu biasiswa atau tajaan pendidikan yang ditawarkan di Malaysia",
+   "q": "Namakan satu biasiswa, tajaan atau pinjaman pendidikan yang ditawarkan di Malaysia",
    "count": 117,
    "cat": "kerajaan",
    "since": 5
@@ -113,7 +113,7 @@
   },
   {
    "id": "glc",
-   "q": "Namakan satu syarikat milik kerajaan (GLC) atau badan pelaburan kerajaan Malaysia",
+   "q": "Namakan satu GLC (syarikat milik atau dikawal kerajaan) atau badan pelaburan kerajaan Malaysia",
    "count": 91,
    "cat": "kerajaan",
    "since": 5
@@ -303,7 +303,7 @@
   },
   {
    "id": "parlimen",
-   "q": "Namakan seorang Ahli Dewan Rakyat Parlimen ke-15 (sejak PRU15, 2022)",
+   "q": "Namakan seorang Ahli Parlimen Dewan Rakyat penggal ke-15 (sejak Pilihan Raya Umum ke-15, PRU15, 2022)",
    "count": 225,
    "cat": "politik",
    "since": 4
@@ -317,14 +317,14 @@
   },
   {
    "id": "pasaraya",
-   "q": "Namakan satu rangkaian pasar raya, hypermarket atau kedai serbaneka di Malaysia, termasuk yang sudah ditutup",
+   "q": "Namakan satu rangkaian pasar raya, hypermarket atau kedai serbaneka (convenience store) di Malaysia, termasuk yang sudah ditutup",
    "count": 104,
    "cat": "syarikat",
    "since": 5
   },
   {
    "id": "pasukan",
-   "q": "Namakan satu pasukan, rejimen atau unit keselamatan di Malaysia (ATM, PDRM atau agensi lain)",
+   "q": "Namakan satu pasukan, rejimen atau unit keselamatan di Malaysia (Angkatan Tentera Malaysia, Polis Diraja Malaysia atau agensi lain)",
    "count": 62,
    "cat": "kerajaan",
    "since": 5

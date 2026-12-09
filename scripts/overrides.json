@@ -1630,7 +1630,7 @@
         "f": "Operator bas henti-henti Johor sejak 1938; laluan 56 Kluang–Batu Pahat."
       }
     ],
-    "q": "Namakan satu syarikat bas ekspres atau bas henti-henti berlesen di Malaysia (tidak termasuk bas sekolah, bas kilang dan bas persiaran)",
+    "q": "Namakan satu syarikat bas ekspres atau bas henti-henti (bas awam) berlesen di Malaysia, tidak termasuk bas sekolah, bas kilang dan bas persiaran",
     "cat": "pengangkutan"
   },
   "bola": {
@@ -32902,7 +32902,8 @@
           "agensi kawalan dan perlindungan sempadan"
         ]
       }
-    }
+    },
+    "q": "Namakan satu agensi, jabatan atau badan berkanun (badan yang ditubuhkan melalui akta) kerajaan persekutuan Malaysia, bukan kementerian; nama penuh atau singkatan"
   },
   "agensi-penguatkuasa": {
     "cat": "kerajaan",
@@ -33337,7 +33338,8 @@
           "auxiliary police"
         ]
       }
-    }
+    },
+    "q": "Namakan satu agensi penguatkuasa undang-undang di Malaysia (nama penuh atau singkatan)"
   },
   "lagu-siti": {
     "cat": "hiburan",
@@ -37690,7 +37692,7 @@
   },
   "parlimen": {
     "cat": "politik",
-    "q": "Namakan seorang Ahli Dewan Rakyat Parlimen ke-15 (sejak PRU15, 2022)",
+    "q": "Namakan seorang Ahli Parlimen Dewan Rakyat penggal ke-15 (sejak Pilihan Raya Umum ke-15, PRU15, 2022)",
     "add": [
       {
         "n": "Wan Azizah Wan Ismail",
@@ -39599,7 +39601,8 @@
     "cat": "syarikat"
   },
   "pasaraya": {
-    "cat": "syarikat"
+    "cat": "syarikat",
+    "q": "Namakan satu rangkaian pasar raya, hypermarket atau kedai serbaneka (convenience store) di Malaysia, termasuk yang sudah ditutup"
   },
   "permainan": {
     "cat": "budaya"
@@ -39620,12 +39623,15 @@
     "cat": "budaya"
   },
   "glc": {
-    "cat": "kerajaan"
+    "cat": "kerajaan",
+    "q": "Namakan satu GLC (syarikat milik atau dikawal kerajaan) atau badan pelaburan kerajaan Malaysia"
   },
   "pasukan": {
-    "cat": "kerajaan"
+    "cat": "kerajaan",
+    "q": "Namakan satu pasukan, rejimen atau unit keselamatan di Malaysia (Angkatan Tentera Malaysia, Polis Diraja Malaysia atau agensi lain)"
   },
   "biasiswa": {
-    "cat": "kerajaan"
+    "cat": "kerajaan",
+    "q": "Namakan satu biasiswa, tajaan atau pinjaman pendidikan yang ditawarkan di Malaysia"
   }
 }
