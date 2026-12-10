@@ -28,3 +28,18 @@ export function logAnswer({ day, mode, promptId, kind, answer = null, tier = nul
     /* logging must never affect play */
   }
 }
+
+// Player feedback (see supabase/migrations/*_feedback.sql). Resolves true when the server took it.
+export async function sendFeedback({ kind, promptId = null, body }) {
+  if (!URL || !KEY) return false
+  try {
+    const r = await fetch(`${URL}/rest/v1/rpc/send_feedback`, {
+      method: 'POST',
+      headers: { apikey: KEY, Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ p_kind: kind, p_prompt_id: promptId, p_body: body, p_player: playerId() }),
+    })
+    return r.ok
+  } catch {
+    return false
+  }
+}

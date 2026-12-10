@@ -1,15 +1,18 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import World, { CAMERA } from './World'
 import { rideTime } from './climbScene'
-import { SignArrow, Sound, Share } from './Icons'
+import { Mail, SignArrow, Sound, Share } from './Icons'
 import { CAT_LABEL } from './lib/categories'
 import { isMuted, onMuteChange, setMuted, sfx } from './lib/sfx'
 import { buildIndex, findAnswer, norm, suggestAnswer } from './lib/match'
-import { logAnswer } from './lib/log'
+import { logAnswer, sendFeedback } from './lib/log'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
   markSeen, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
 } from './lib/game'
+
+// Shown in the contact panel on the home page.
+const CREATOR_EMAIL = 'amirhazif7711@gmail.com'
 
 const cache = new Map()
 function loadPrompt(id) {
@@ -154,6 +157,7 @@ export default function App() {
             {screen !== 'home' && ACTIVE_MODES.length > 1 && (
               <span className={`route ${mode}`}><SignArrow dir={MODES[mode].dir} size={14} />{MODES[mode].name}</span>
             )}
+            {screen === 'home' && <ContactButton />}
             <MuteButton />
           </div>
         </header>
@@ -161,6 +165,72 @@ export default function App() {
         {!playing && <footer className="foot">Jawapan daripada Wikipedia (CC BY-SA) dan sumber lain yang dipercayai. Versi awal.</footer>}
       </div>
     </>
+  )
+}
+
+function ContactButton() {
+  const [open, setOpen] = useState(false)
+  const [copied, setCopied] = useState(false)
+  const ref = useRef(null)
+  useEffect(() => {
+    if (!open) return
+    const close = (e) => { if (e.key === 'Escape' || (e.type === 'pointerdown' && !ref.current?.contains(e.target))) setOpen(false) }
+    window.addEventListener('pointerdown', close)
+    window.addEventListener('keydown', close)
+    return () => { window.removeEventListener('pointerdown', close); window.removeEventListener('keydown', close) }
+  }, [open])
+  async function copy() {
+    try { await navigator.clipboard.writeText(CREATOR_EMAIL); setCopied(true) } catch { /* no clipboard */ }
+  }
+  return (
+    <div className="contact" ref={ref}>
+      <button className="icon-btn" onClick={() => { sfx.tap(); setOpen(!open); setCopied(false) }} aria-label="Hubungi pencipta" aria-expanded={open}>
+        <Mail />
+      </button>
+      {open && (
+        <div className="contact-pop" role="dialog" aria-label="Hubungi pencipta">
+          <span className="contact-k">Pencipta Tekalahh</span>
+          <a className="contact-mail" href={`mailto:${CREATOR_EMAIL}?subject=Tekalahh`}>{CREATOR_EMAIL}</a>
+          <button className="btn small" onClick={copy}>{copied ? 'Telah disalin' : 'Salin emel'}</button>
+        </div>
+      )}
+    </div>
+  )
+}
+
+// Collapsed link that opens a short form; sends to the feedback table (see lib/log.js).
+function FeedbackBox({ kind, promptId = null, cta, title, placeholder }) {
+  const [open, setOpen] = useState(false)
+  const [text, setText] = useState('')
+  const [state, setState] = useState('idle') // idle | sending | sent | failed
+  const inputRef = useRef(null)
+  useEffect(() => { if (open) inputRef.current?.focus() }, [open])
+  async function send(e) {
+    e.preventDefault()
+    if (!text.trim() || state === 'sending') return
+    setState('sending')
+    const ok = await sendFeedback({ kind, promptId, body: text.trim() })
+    setState(ok ? 'sent' : 'failed')
+    if (ok) sfx.tap()
+  }
+  if (state === 'sent') return <p className="fb fb-done" aria-live="polite">Terima kasih! Admin kami akan semak.</p>
+  if (!open) {
+    return <button type="button" className="fb fb-open" onClick={() => { sfx.tap(); setOpen(true) }}>{cta}</button>
+  }
+  return (
+    <form className="fb fb-form" onSubmit={send}>
+      <label className="fb-title" htmlFor={`fb-${kind}`}>{title}</label>
+      <textarea id={`fb-${kind}`} ref={inputRef} rows={2} maxLength={300} value={text} placeholder={placeholder}
+        onChange={(e) => { setText(e.target.value); if (state === 'failed') setState('idle') }}
+        onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) send(e) }} />
+      {state === 'failed' && <p className="fb-err">Tidak dapat dihantar. Cuba lagi sebentar.</p>}
+      <div className="fb-row">
+        <button type="button" className="btn small ghost" onClick={() => setOpen(false)}>Batal</button>
+        <button type="submit" className="btn small primary" disabled={!text.trim() || state === 'sending'}>
+          {state === 'sending' ? 'Menghantar…' : 'Hantar'}
+        </button>
+      </div>
+    </form>
   )
 }
 
@@ -213,6 +283,13 @@ function Home({ day, saved, promptCount, onOpen }) {
         {allDone ? <Countdown /> : 'Set baharu setiap hari, 12 tengah malam'}
         <span aria-hidden="true"> · </span>{promptCount} topik
       </p>
+
+      <FeedbackBox
+        kind="question"
+        cta="Ada idea soalan? Cadangkan kepada kami"
+        title="Cadang soalan baharu"
+        placeholder="Contoh: Namakan satu jenis sambal"
+      />
     </section>
   )
 }
@@ -579,6 +656,14 @@ function Reveal({ mode, prompt, r, sum }) {
         {best.length > 0 && <>{mode === 'naik' ? 'Antara paling jarang' : 'Antara paling lazim'}: <b>{best.map((a) => a.n).join(', ')}</b><br /></>}
         {prompt.answers.length} jawapan sah. Senarai penuh di hujung permainan.
       </p>
+      <FeedbackBox
+        key={prompt.id}
+        kind="answer"
+        promptId={prompt.id}
+        cta="Jawapan anda tiada? Tulis dan admin kami akan semak!"
+        title="Jawapan yang patut diterima"
+        placeholder="Taip jawapan anda"
+      />
     </div>
   )
 }
