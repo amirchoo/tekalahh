@@ -342,30 +342,6 @@
    "cat": "hiburan"
   },
   {
-   "id": "peribahasa-badan",
-   "q": "Namakan satu anggota badan yang terdapat dalam peribahasa Melayu",
-   "count": 53,
-   "cat": "budaya"
-  },
-  {
-   "id": "peribahasa-buah",
-   "q": "Namakan satu buah atau tumbuhan yang terdapat dalam peribahasa Melayu",
-   "count": 63,
-   "cat": "budaya"
-  },
-  {
-   "id": "peribahasa-dapur",
-   "q": "Namakan satu makanan atau barang dapur yang terdapat dalam peribahasa Melayu",
-   "count": 63,
-   "cat": "budaya"
-  },
-  {
-   "id": "peribahasa-haiwan",
-   "q": "Namakan satu haiwan yang terdapat dalam peribahasa Melayu",
-   "count": 83,
-   "cat": "budaya"
-  },
-  {
    "id": "permainan",
    "q": "Namakan satu permainan tradisional di Malaysia",
    "count": 49,
@@ -493,6 +469,30 @@
    "q": "Namakan satu pusat beli-belah di Malaysia",
    "count": 125,
    "cat": "tempat"
+  },
+  {
+   "id": "peribahasa-badan",
+   "q": "Namakan satu anggota badan yang terdapat dalam peribahasa Melayu",
+   "count": 53,
+   "cat": "budaya"
+  },
+  {
+   "id": "peribahasa-buah",
+   "q": "Namakan satu buah atau tumbuhan yang terdapat dalam peribahasa Melayu",
+   "count": 63,
+   "cat": "budaya"
+  },
+  {
+   "id": "peribahasa-dapur",
+   "q": "Namakan satu makanan atau barang dapur yang terdapat dalam peribahasa Melayu",
+   "count": 63,
+   "cat": "budaya"
+  },
+  {
+   "id": "peribahasa-haiwan",
+   "q": "Namakan satu haiwan yang terdapat dalam peribahasa Melayu",
+   "count": 83,
+   "cat": "budaya"
   },
   {
    "id": "pulau-sabah",

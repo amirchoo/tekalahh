@@ -8,7 +8,7 @@ import { buildIndex, findAnswer, norm, suggestAnswer } from './lib/match'
 import { logAnswer, sendFeedback } from './lib/log'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
-  markSeen, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
+  altOf, markSeen, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
 } from './lib/game'
 
 // Shown in the contact panel on the home page.
@@ -145,7 +145,7 @@ export default function App() {
   return (
     <>
       {/* The city stays behind play on every screen, dimmed, climbing with the score. */}
-      <World target={camera} alt={screen !== 'home' && MODES[mode].dir === 'up' ? live : null} ride={playing ? ride : null} />
+      <World target={camera} alt={screen !== 'home' ? altOf(mode, live) : null} ride={playing ? ride : null} />
       <div className={`shell ${playing ? 'on-road' : ''} ${playing && ride ? 'climbing' : ''}`}>
         <header className="top">
           <div className="brand">
@@ -271,7 +271,10 @@ function Home({ day, saved, promptCount, onOpen }) {
           <button key={m} className={`mode-card ${m}`} onClick={() => { sfx.tap(); onOpen(m) }}>
             <span className="mode-arrow"><SignArrow dir={M.dir} size={34} /></span>
             <span className="mode-body">
-              <span className="mode-name">{done ? `Selesai · ${total(s.results)}/${MAX}` : started ? 'Sambung' : 'Main'}</span>
+              <span className="mode-name">{(() => {
+                const what = done ? `Selesai · ${total(s.results)}/${MAX}` : started ? 'Sambung' : 'Main'
+                return ACTIVE_MODES.length > 1 ? `${M.name} · ${what}` : what // two modes: say which
+              })()}</span>
               <span className="mode-goal">{done ? 'Lihat keputusan dan semua jawapan hari ini.' : M.goal}</span>
               {stats.streak > 0 && <span className="streak">{stats.streak} hari berturut-turut</span>}
             </span>
@@ -385,10 +388,9 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
     onScore(from + r.s)
     // The climb: the day's total climbs building by building (World draws it), then the result
     // card. A miss just shakes. Tap skips.
-    const up = M.dir === 'up'
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches
-    const dur = up ? rideTime(from, from + r.s) : 0
-    if (up && !reduce) onRide({ id: Date.now(), s: r.s, from, to: from + r.s })
+    const dur = rideTime(altOf(mode, from), altOf(mode, from + r.s))
+    if (!reduce) onRide({ id: Date.now(), s: r.s, from: altOf(mode, from), to: altOf(mode, from + r.s) })
     if (!dur || reduce) {
       sfx.hit(r.s)
       setPhase(r.s ? 'reveal' : 'climb')
@@ -497,7 +499,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
   const shownIdx = Math.min(idx, ids.length - 1)
   const landed = (phase === 'climb' || phase === 'reveal') && last ? last.s : 0
   const sum = total(results) + landed
-  const [where, level] = M.dir === 'up' ? placeParts(sum) : ['Bawah tanah', `${Math.round((sum / MAX) * 40)}m`]
+  const [where, level] = placeParts(altOf(mode, sum))
   const ready = prompt && phase !== 'loading'
 
   return (
@@ -599,7 +601,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
 function Climb({ mode, r, from }) {
   const M = MODES[mode]
   const tier = M.tiers[r.s]
-  const dur = M.dir === 'up' ? rideTime(from, from + r.s) : 0
+  const dur = rideTime(altOf(mode, from), altOf(mode, from + r.s))
   const [n, setN] = useState(0)
   const [there, setThere] = useState(!dur)
   useEffect(() => {
@@ -624,7 +626,7 @@ function Climb({ mode, r, from }) {
       <div className="climb-ans">{r.n || 'Masa tamat'}</div>
       <div className={`climb-where ${there ? 'show' : ''}`}>
         <SignArrow dir={M.dir} size={14} />
-        <span>{M.dir === 'up' ? placeAt(from + r.s) : tier.where}</span>
+        <span>{placeAt(altOf(mode, from + r.s))}</span>
       </div>
       <p className="climb-skip">Ketik untuk langkau</p>
     </section>
@@ -644,7 +646,7 @@ function Reveal({ mode, prompt, r, sum }) {
         <span className="pts">+{r.s} mata</span>
         <span className="dot" aria-hidden="true">·</span>
         <SignArrow dir={M.dir} size={14} className="lift-arrow" />
-        <span>{M.dir === 'up' ? placeAt(sum) : tier.where}</span>
+        <span>{placeAt(altOf(mode, sum))}</span>
       </div>
       {r.n && (r.f || r.e) && (
         <div className="fact">

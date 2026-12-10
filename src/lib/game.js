@@ -20,12 +20,12 @@ export const MODES = {
     score: (t) => t,
     // keyed by score
     tiers: {
-      0: { name: 'Terlepas', sq: '⬛', cls: 'miss', where: 'B2 · tidak naik langsung' },
-      10: { name: 'Lazim', sq: '⬜', cls: 'basi', where: 'Tkt 3 · Rumah Kedai' },
-      30: { name: 'Biasa', sq: '🟩', cls: 'biasa', where: 'Menara KL' },
-      60: { name: 'Agak Jarang', sq: '🟥', cls: 'boleh', where: 'Exchange 106' },
-      85: { name: 'Jarang', sq: '🟪', cls: 'jarang', where: 'Tkt 88 · Petronas' },
-      100: { name: 'Satu dalam Sejuta', sq: '🟨', cls: 'sejuta', where: 'Tkt 118 · Puncak Merdeka 118' },
+      0: { name: 'Terlepas', sq: '⬛', cls: 'miss' },
+      10: { name: 'Lazim', sq: '⬜', cls: 'basi' },
+      30: { name: 'Biasa', sq: '🟩', cls: 'biasa' },
+      60: { name: 'Agak Jarang', sq: '🟥', cls: 'boleh' },
+      85: { name: 'Jarang', sq: '🟪', cls: 'jarang' },
+      100: { name: 'Satu dalam Sejuta', sq: '🟨', cls: 'sejuta' },
     },
     band(total) {
       if (total >= 450) return 'Otak Sejuta'
@@ -40,15 +40,15 @@ export const MODES = {
     dir: 'down',
     name: 'Turun',
     tagline: 'Ikut Ramai',
-    goal: 'Berikan jawapan yang paling ramai orang berikan. Semakin lazim jawapan Anda, semakin dalam Anda turun ke stesen MRT.',
+    goal: 'Berikan jawapan yang paling ramai orang berikan. Mula di puncak Merdeka 118: semakin lazim jawapan Anda, semakin jauh Anda turun.',
     score: (t) => FLIP[t] ?? 0,
     tiers: {
-      0: { name: 'Terlepas', sq: '⬛', cls: 'miss', where: 'Kaki lima · tidak turun langsung' },
-      10: { name: 'Sangat Luar Biasa', sq: '⬜', cls: 'basi', where: 'Tangga masuk' },
-      30: { name: 'Lain Macam', sq: '🟩', cls: 'biasa', where: 'B1 Parking' },
-      60: { name: 'Sederhana', sq: '🟥', cls: 'boleh', where: 'B3 Parking' },
-      85: { name: 'Waktu Puncak', sq: '🟪', cls: 'jarang', where: 'Concourse MRT' },
-      100: { name: 'Sardin MRT', sq: '🟨', cls: 'sejuta', where: 'Platform MRT, 6 petang' },
+      0: { name: 'Terlepas', sq: '⬛', cls: 'miss' },
+      10: { name: 'Sangat Luar Biasa', sq: '⬜', cls: 'basi' },
+      30: { name: 'Lain Macam', sq: '🟩', cls: 'biasa' },
+      60: { name: 'Sederhana', sq: '🟥', cls: 'boleh' },
+      85: { name: 'Waktu Puncak', sq: '🟪', cls: 'jarang' },
+      100: { name: 'Sardin MRT', sq: '🟨', cls: 'sejuta' },
     },
     band(total) {
       if (total >= 450) return 'Otak Sardin'
@@ -56,9 +56,13 @@ export const MODES = {
       if (total >= 150) return 'Separuh Jalan'
       return 'Berbeza Sendiri'
     },
-    reach: (total) => `Turun ${Math.round((total / MAX) * 40)}m bawah tanah`,
+    reach: (total) => `Sampai: ${placeAt(MAX - total)}`,
   },
 }
+
+// Where the climber is for a running total. Naik climbs from the mamak (0) to the Merdeka 118 summit
+// (700); Turun (Cho, 2026-12-10) starts on that summit and climbs down the same towers to the mamak.
+export const altOf = (mode, total) => (MODES[mode].dir === 'up' ? total : MAX - total)
 
 // Naik climb ladder (Cho, 2026-12-09): the day's running total climbs one building at a time,
 // from the mamak at 0 to the top of Merdeka 118 at a perfect 700. One building on screen at a time;
@@ -124,10 +128,13 @@ function shuffled(arr, seed) {
   return a
 }
 
-// Turun ("most common answer wins") is built but not released yet. Flip this to launch it;
-// the schedule then gives each mode its own 7 prompts a day so the reveal can't spoil the other.
-export const TURUN_ENABLED = false
+// Turun ("most common answer wins") released on day 3, 10 Dec 2026 (Cho). From TURUN_FROM the
+// schedule gives each mode its own 7 prompts a day so the reveal can't spoil the other; days before
+// it keep 7 a day, so past days and Naik's picks on day 3 stay exactly what players already saw.
+export const TURUN_ENABLED = true
+export const TURUN_FROM = 3
 export const ACTIVE_MODES = TURUN_ENABLED ? ['naik', 'turun'] : ['naik']
+const modesOn = (day) => (TURUN_ENABLED && day >= TURUN_FROM ? 2 : 1)
 
 // Walk the schedule forward from day 1 so it's the same for everyone: every prompt is used once
 // before any repeats (shuffled per cycle), and a day never has two prompts from one topic family
@@ -136,6 +143,8 @@ export const ACTIVE_MODES = TURUN_ENABLED ? ['naik', 'turun'] : ['naik']
 const familyOf = (id) => (id.startsWith('manual-') ? id : id.split('-')[0])
 const scheduleCache = new Map()
 const SPARE_SINCE_FROM = 5 // see promptsForDay
+// Prompts deleted after launch -> the day they left. Before that day they still play/sub as they did.
+const LEFT_ON = { 'peribahasa-badan': 3, 'peribahasa-buah': 3, 'peribahasa-dapur': 3, 'peribahasa-haiwan': 3 }
 
 // What the daily schedule needs from index.json. pool = every prompt the walk below runs over,
 // including ones too small to play or deleted, so adding or removing one only touches the days
@@ -159,17 +168,28 @@ export function promptsForDay(plan, day, mode) {
     if (j !== -1) out[j] = out[i] // pinned prompt was already elsewhere today: swap
     out[i] = id
   })
-  const ok = new Set(plan.playable)
+  // Prompts deleted later still count as playable on days before they left, so past days don't change.
+  const kept = Object.keys(LEFT_ON).filter((id) => day < LEFT_ON[id])
+  const playable = [...plan.playable, ...kept.filter((id) => !plan.playable.includes(id))]
+  const ok = new Set(playable)
   // A prompt joining later (since > day) can't be a sub before it joins, so adding one never
   // reshuffles past days' subs. Prompts with since < SPARE_SINCE_FROM were already subs before
   // this rule existed (2026-12-10) and stay in, so days 1-4 keep exactly what players saw.
   const since = (id) => (plan.sinceOf || {})[id] || 1
-  const live = plan.playable.filter((id) => since(id) < SPARE_SINCE_FROM || since(id) <= day)
+  const live = playable.filter((id) => since(id) < SPARE_SINCE_FROM || since(id) <= day)
   const spare = shuffled(live.sort(), 4409 + day)
+  // From TURUN_FROM a sub never borrows (or shares a family with) the other mode's prompts that day,
+  // and after it avoids yesterday's and tomorrow's too: the reveal would spoil it. Days 1-3 are untouched.
+  const raw = (d, m) => walk(plan.pool, d, m, plan.catOf || {}, plan.sinceOf || {})
+  const other = mode === 'turun' ? promptsForDay(plan, day, 'naik') : day >= TURUN_FROM ? raw(day, 'turun') : []
+  const near1 = (d) => ACTIVE_MODES.flatMap((m) => raw(d, m))
+  const before = day > TURUN_FROM || (mode === 'turun' && day === TURUN_FROM) ? [...near1(day - 1), ...near1(day + 1)] : []
   for (let i = 0; i < out.length; i++) {
     if (ok.has(out[i])) continue
-    const free = (id) => !out.includes(id)
-    const sub = spare.find((id) => free(id) && !out.some((t) => familyOf(t) === familyOf(id))) || spare.find(free)
+    const free = (id) => !out.includes(id) && !other.includes(id)
+    const fresh = (id) => free(id) && !before.includes(id)
+    const near = (id) => out.some((t) => familyOf(t) === familyOf(id)) || other.some((t) => familyOf(t) === familyOf(id))
+    const sub = spare.find((id) => fresh(id) && !near(id)) || spare.find((id) => free(id) && !near(id)) || spare.find(free)
     out[i] = sub
   }
   return out.filter(Boolean)
@@ -189,7 +209,7 @@ function walk(ids, day, mode, catOf, sinceOf) {
     const today = []
     const sorted = live(days.length + 1)
     const n = sorted.length
-    const perDay = Math.min(PER_DAY, n) * ACTIVE_MODES.length
+    const perDay = Math.min(PER_DAY, n) * modesOn(days.length + 1)
     let tries = 0
     while (today.length < perDay && tries++ < n * 4) {
       if (!queue.length) queue = shuffled(sorted, 9173 + ++cycle)
@@ -215,7 +235,7 @@ function walk(ids, day, mode, catOf, sinceOf) {
   days.queue = queue
   const today = days[day - 1]
   const at = ACTIVE_MODES.indexOf(mode)
-  return at === -1 ? [] : today.slice(at * PER_DAY, (at + 1) * PER_DAY)
+  return at === -1 || at >= modesOn(day) ? [] : today.slice(at * PER_DAY, (at + 1) * PER_DAY)
 }
 
 // ---- practice sets ----

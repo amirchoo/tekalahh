@@ -28793,6 +28793,7 @@
     ]
   },
   "peribahasa-badan": {
+    "hide": true,
     "add": [
       {
         "n": "telunjuk",
@@ -28890,6 +28891,7 @@
     }
   },
   "peribahasa-buah": {
+    "hide": true,
     "add": [
       {
         "n": "ruyung",
@@ -29010,6 +29012,7 @@
     }
   },
   "peribahasa-dapur": {
+    "hide": true,
     "add": [
       {
         "n": "ikan",
@@ -29177,6 +29180,7 @@
     }
   },
   "peribahasa-haiwan": {
+    "hide": true,
     "cat": "budaya",
     "q": "Namakan satu haiwan yang terdapat dalam peribahasa Melayu",
     "add": [

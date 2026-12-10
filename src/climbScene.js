@@ -16,24 +16,40 @@ const SPARKS = ['#ffd166', '#ff5d8f', '#7ae0ff', '#ffffff', '#b8f35b', '#ff9f43'
 const ease = (p) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2)
 
 // Phases of one ride: climb to the roof, leap, climb the next... Shared with App for timing.
+// Turun rides go the other way (to < from): climb down a face to the height of the next, shorter
+// roof, leap down onto it, climb down that one... A jump phase carries k to k + dk.
 export function ridePlan(from, to) {
   const ph = []
   let a = from
   let t = LEAD
   let k = stageAt(from)
-  while (a < to - 1e-6) {
-    if (a >= STAGES[k].to) {
-      if (k === LAST) break
-      ph.push({ kind: 'jump', k, t0: t, d: JUMP, a })
-      t += JUMP
-      k++
-      continue
-    }
-    const b = Math.min(to, STAGES[k].to)
-    const d = 0.35 + ((b - a) / 100) * 1.5
+  const climb = (b) => {
+    const d = 0.35 + (Math.abs(b - a) / 100) * 1.5
     ph.push({ kind: 'climb', k, t0: t, d, a, b })
     t += d
     a = b
+  }
+  const leap = (dk) => {
+    ph.push({ kind: 'jump', k, dk, t0: t, d: JUMP, a })
+    t += JUMP
+    k += dk
+  }
+  if (to >= from) {
+    while (a < to - 1e-6) {
+      if (a >= STAGES[k].to) {
+        if (k === LAST) break
+        leap(1)
+        continue
+      }
+      climb(Math.min(to, STAGES[k].to))
+    }
+  } else {
+    // standing on a roof (or the summit) you climb down that building; level with the next roof, leap
+    while (a > to + 1e-6) {
+      if (k > 0 && a <= STAGES[k].from + 1e-6) { leap(-1); continue }
+      climb(Math.max(to, k > 0 ? STAGES[k].from : to))
+    }
+    if (k > 0 && a <= STAGES[k].from + 1e-6 && a > 0) leap(-1) // landed level with a roof: step onto it
   }
   return { ph, dur: ph.length ? t : 0 }
 }
@@ -432,12 +448,12 @@ export function makeClimb(W, H) {
     if (rd) {
       if (rd.t0 === null) {
         rd.t0 = t
-        kick(t, rd.to > rd.from ? 1.2 : 2.6, rd.to > rd.from ? 0.22 : 0.45, rd.to <= rd.from) // the answer lands
+        kick(t, rd.s ? 1.2 : 2.6, rd.s ? 0.22 : 0.45, !rd.s) // the answer lands
       }
       const e = t - rd.t0
       a = rd.from
-      k = stageAt(rd.from)
-      if (rd.to <= rd.from && e < 0.7 && a > 0 && a < STAGES[k].to) { // a miss: lose grip, slide, catch on
+      k = rd.plan.ph[0]?.k ?? stageAt(rd.from)
+      if (!rd.s && e < 0.7 && a > 0 && a < STAGES[k].to) { // a miss: lose grip, slide, catch on
         slip = Math.sin((e / 0.7) * Math.PI) * 4
         pose = 'jump'
       }
@@ -452,11 +468,11 @@ export function makeClimb(W, H) {
         } else if (q < 1) {
           a = p.a
           k = p.k
-          jump = { q: ease(q), raw: q }
+          jump = { q: ease(q), raw: q, dk: p.dk }
           pose = 'jump'
         } else {
           a = p.a
-          k = p.k + 1
+          k = p.k + p.dk
           pose = null
           if (!p.landed) { p.landed = true; kick(t, 1.4, 0.18); cheerUntil = 0 }
         }
@@ -519,7 +535,7 @@ export function makeClimb(W, H) {
 
     // ---- distant layers (parallax; they sink away as you climb) ----
     const cam0 = H * 0.25
-    const pan = k + (jump ? jump.q : 0) // background drifts sideways a little per building
+    const pan = k + (jump ? jump.q * jump.dk : 0) // background drifts sideways a little per building
     const layer = (img, f, fx) => {
       const base = Math.round(anchor + cam0 + (cam - cam0) * f)
       if (base - img.height > H) return
@@ -541,7 +557,8 @@ export function makeClimb(W, H) {
 
     // ---- the building(s) ----
     const D = Math.round(W * 0.62) // both buildings stay partly in view mid-leap
-    const shown = jump ? [[k, -Math.round(jump.q * D)], [k + 1, Math.round((1 - jump.q) * D)]] : [[k, 0]]
+    // up: the next building slides in from the right; down (Turun): the shorter one from the left
+    const shown = jump ? [[k, -jump.dk * Math.round(jump.q * D)], [k + jump.dk, jump.dk * Math.round((1 - jump.q) * D)]] : [[k, 0]]
     const tick = Math.floor(t * 1.5)
     const blink = Math.floor(t * 1.2) % 2 === 0
     const RR = (x, y, w, h, col) => { ctx.fillStyle = col; ctx.fillRect(Math.round(x), sy(y), w, h) }
