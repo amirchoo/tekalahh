@@ -711,10 +711,10 @@ function shape(n) {
     const d = x - f
     return d > 0.5 ? f + 1 : d < 0.5 ? f : f % 2 === 0 ? f : f + 1
   }
-  const top = Math.min(n >= SMALL ? 3 : 2, Math.max(n - 1, 0))
+  const top = Math.min(Math.max(1, Math.min(5, rnd(n * 0.05))), Math.max(n - 1, 0))
   const mid = n > top ? n - top - 1 : 0
-  const c30 = rnd(mid * 0.45)
-  const c60 = rnd(mid * 0.35)
+  const c30 = rnd(mid * 0.15)
+  const c60 = rnd(mid * 0.45)
   const t = [...Array(top).fill(10), ...Array(c30).fill(30), ...Array(c60).fill(60), ...Array(mid - c30 - c60).fill(85), 100]
   return n < t.length ? t.slice(-n) : t
 }
@@ -767,8 +767,8 @@ function PasteList({ prompt, index, busy, onApply, onCancel }) {
     <div className="adm-form adm-paste">
       <h4>Tampal senarai · ganti semua jawapan</h4>
       <p className="adm-muted adm-hint">
-        Satu jawapan satu baris. <b>Paling biasa di atas, paling jarang paling bawah.</b> Atas sekali jadi 10 ({kept.length >= SMALL ? 3 : 2} jawapan),
-        bawah sekali jadi satu-satunya 100, tengah dibahagi 45% · 35% · 20% ke 30 · 60 · 85. Nombor dan bullet di depan dibuang sendiri.
+        Satu jawapan satu baris. <b>Paling biasa di atas, paling jarang paling bawah.</b> Atas sekali jadi 10 ({tiers.filter((t) => t === 10).length} jawapan, ~5%, 1–5),
+        bawah sekali jadi satu-satunya 100, tengah dibahagi 15% · 45% · 40% ke 30 · 60 · 85. Nombor dan bullet di depan dibuang sendiri.
         Lepas ni boleh edit macam biasa; tahap yang kau set sendiri kekal.
       </p>
       <textarea className="adm-input" rows={10} value={text} onChange={(e) => setText(e.target.value)} placeholder={'Petronas Twin Towers\nKL Tower\n...\nyang paling jarang'} autoFocus />

@@ -41,12 +41,12 @@ TIERS = (10, 30, 60, 85, 100)
 # just means "knows the list". Their files are still written (players mid-round keep working)
 # and they come back on their own once fixes push them over the line. Cho's call: 15 on 2026-12-08, raised to 30 on 2026-12-09.
 MIN_ANSWERS = 30
-# Tier shape for every prompt (Cho, 2026-12-08): exactly one 100 (the rarest answer), only the
-# 2 most common at 10 (3 when the list has 30+ answers), and the rest split mostly towards
-# Biasa: 45% at 30, 35% at 60, 20% at 85. Rank = current tier, then list order (the builders
-# list most-viewed / most-obvious first), so builder and admin tiers act as rank hints.
-TOP_SMALL, TOP_BIG, TOP_BIG_FROM = 2, 3, 30
-MIDDLE = ((30, 0.45), (60, 0.35), (85, 0.20))
+# Tier shape for every prompt (Cho, 2026-12-10): exactly one 100 (the rarest answer), the most
+# common ~5% at 10 (at least 1, at most 5), and the rest split mostly towards the rare end:
+# 15% at 30, 45% at 60, 40% at 85. Rank = current tier, then list order (the builders list
+# most-viewed / most-obvious first), so builder and admin tiers act as rank hints.
+TOP_SHARE, TOP_MIN, TOP_MAX = 0.05, 1, 5
+MIDDLE = ((30, 0.15), (60, 0.45), (85, 0.40))
 # A prompt's "order" (pasted in the admin, most common first) replaces its base list: base answers
 # not in it are dropped, and it is the rank. Answers added by hand stay even if not listed.
 # Tiers set by hand stick exactly; everything else gets the shape above around them.
@@ -158,7 +158,7 @@ def retier(answers, pinned=(), ranked=(), fixed=None):
         return (2, TIERS.index(a["t"]), i)
 
     ranked = [a for _, a in sorted(enumerate(answers), key=key)]
-    top = min(TOP_BIG if n >= TOP_BIG_FROM else TOP_SMALL, max(n - 1, 0))
+    top = min(max(TOP_MIN, min(TOP_MAX, round(n * TOP_SHARE))), max(n - 1, 0))
     mid = n - top - 1 if n > top else 0
     counts = [round(mid * share) for _, share in MIDDLE[:-1]]
     counts.append(mid - sum(counts))
