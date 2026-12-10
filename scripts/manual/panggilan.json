@@ -1,0 +1,1216 @@
+{
+ "id": "panggilan",
+ "q": "Namakan satu panggilan untuk ahli keluarga yang digunakan di Malaysia (dalam apa-apa bahasa)",
+ "strip": [],
+ "answers": [
+  {
+   "n": "Mak",
+   "a": [
+    "emak"
+   ],
+   "t": 10,
+   "f": "Emak dan mak ialah panggilan biasa untuk ibu dalam bahasa Melayu."
+  },
+  {
+   "n": "Ayah",
+   "a": [
+    "ayoh"
+   ],
+   "t": 10,
+   "f": "Ayah, abah dan bapa ialah panggilan untuk bapa; bapa lebih formal, abah lebih santai."
+  },
+  {
+   "n": "Abang",
+   "a": [],
+   "t": 10,
+   "f": "Abang ialah panggilan untuk abang kandung, dan juga hormat untuk lelaki yang lebih tua."
+  },
+  {
+   "n": "Kakak",
+   "a": [
+    "kak"
+   ],
+   "t": 10,
+   "f": "Kakak ialah panggilan untuk kakak kandung, dan juga hormat untuk wanita yang lebih tua."
+  },
+  {
+   "n": "Atuk",
+   "a": [
+    "atok",
+    "datuk",
+    "datok",
+    "tuk"
+   ],
+   "t": 10,
+   "f": "Datuk ialah panggilan standard untuk datuk, dan sering dipendekkan jadi atuk atau tok."
+  },
+  {
+   "n": "Nenek",
+   "a": [
+    "nek"
+   ],
+   "t": 10,
+   "f": "Nenek ialah panggilan standard untuk nenek dalam bahasa Melayu."
+  },
+  {
+   "n": "Adik",
+   "a": [],
+   "t": 10,
+   "f": "Adik ialah panggilan untuk adik lelaki atau perempuan, dan juga untuk budak yang lebih muda."
+  },
+  {
+   "n": "Pak Cik",
+   "a": [
+    "pak chik",
+    "pak acik",
+    "pak achik"
+   ],
+   "t": 10,
+   "f": "Pak cik ialah panggilan umum untuk bapa saudara atau lelaki dewasa yang lebih tua."
+  },
+  {
+   "n": "Mak Cik",
+   "a": [
+    "mak chik",
+    "mak acik",
+    "mak achik"
+   ],
+   "t": 10,
+   "f": "Mak cik ialah panggilan umum untuk ibu saudara atau wanita dewasa yang lebih tua."
+  },
+  {
+   "n": "Abah",
+   "a": [],
+   "t": 30,
+   "f": "Abah ialah panggilan lebih santai untuk bapa."
+  },
+  {
+   "n": "Ibu",
+   "a": [],
+   "t": 30,
+   "f": "Ibu ialah panggilan untuk mak yang lebih formal."
+  },
+  {
+   "n": "Bapa",
+   "a": [
+    "bapak"
+   ],
+   "t": 30,
+   "f": "Bapa ialah panggilan bapa yang lebih formal, biasa dalam buku dan akhbar."
+  },
+  {
+   "n": "Mama",
+   "a": [],
+   "t": 30,
+   "f": "Mama ialah panggilan untuk ibu (Melayu dan Inggeris), tetapi dalam bahasa Tamil 'Mama' ialah bapa saudara sebelah ibu (adik-beradik lelaki ibu)."
+  },
+  {
+   "n": "Papa",
+   "a": [],
+   "t": 30,
+   "f": "Papa ialah panggilan untuk bapa, biasa dalam keluarga bandar."
+  },
+  {
+   "n": "Tok",
+   "a": [],
+   "t": 30,
+   "f": "Tok ialah bentuk pendek untuk datuk atau nenek."
+  },
+  {
+   "n": "Opah",
+   "a": [],
+   "t": 30,
+   "f": "Opah ialah antara panggilan untuk nenek, bersama nenek dan wan."
+  },
+  {
+   "n": "Cucu",
+   "a": [],
+   "t": 30,
+   "f": "Cucu ialah anak kepada anak sendiri, untuk lelaki dan perempuan."
+  },
+  {
+   "n": "Along",
+   "a": [
+    "long",
+    "sulung",
+    "yong",
+    "sulong"
+   ],
+   "t": 30,
+   "f": "Along ialah panggilan untuk anak sulung; di Perak 'Yong' juga digunakan untuk anak sulung."
+  },
+  {
+   "n": "Angah",
+   "a": [
+    "ngah",
+    "ongah",
+    "tengah"
+   ],
+   "t": 30,
+   "f": "Angah ialah panggilan untuk anak kedua; ia bentuk pendek daripada 'tengah' (tengah)."
+  },
+  {
+   "n": "Alang",
+   "a": [
+    "lang"
+   ],
+   "t": 30,
+   "f": "Alang dipanggil untuk anak ketiga, dan kadang-kadang untuk adik-beradik yang bukan sulung atau bongsu."
+  },
+  {
+   "n": "Achik",
+   "a": [
+    "acik",
+    "chik",
+    "achek",
+    "ecik"
+   ],
+   "t": 30,
+   "f": "Acik/Achik ialah anak kedua bongsu atau bongsu, dan juga panggilan untuk bapa atau ibu saudara."
+  },
+  {
+   "n": "Busu",
+   "a": [
+    "bongsu",
+    "bungsu",
+    "usu",
+    "ucu",
+    "su"
+   ],
+   "t": 30,
+   "f": "Busu/Usu ialah panggilan untuk anak bongsu; bongsu bermaksud yang paling akhir lahir."
+  },
+  {
+   "n": "Kak Long",
+   "a": [
+    "kakak long",
+    "kakak sulung"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kak Ngah",
+   "a": [
+    "kakak ngah",
+    "kak angah",
+    "kakak angah"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kak Chik",
+   "a": [
+    "kak cik",
+    "kak acik",
+    "kak achik",
+    "kakak chik"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Abang Long",
+   "a": [
+    "abg long",
+    "abang sulung",
+    "bang long"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Pak Long",
+   "a": [
+    "pak sulung",
+    "pak along"
+   ],
+   "t": 30,
+   "f": "Pak Long ialah abang sulung kepada ibu atau bapa. Long dan Ngah kadang-kadang jadi nama sebenar seperti Long Jaafar."
+  },
+  {
+   "n": "Mak Long",
+   "a": [
+    "mak sulung",
+    "mak along"
+   ],
+   "t": 30,
+   "f": "Mak Long ialah kakak sulung kepada ibu atau bapa."
+  },
+  {
+   "n": "Pak Ngah",
+   "a": [
+    "pak angah",
+    "pak tengah",
+    "pak ongah"
+   ],
+   "t": 30,
+   "f": "Pak Ngah ialah abang kedua kepada ibu atau bapa; 'ngah' berasal daripada 'tengah'."
+  },
+  {
+   "n": "Mak Ngah",
+   "a": [
+    "mak angah",
+    "mak tengah",
+    "mak ongah"
+   ],
+   "t": 30,
+   "f": "Mak Ngah ialah kakak kedua kepada ibu atau bapa."
+  },
+  {
+   "n": "Pak Lang",
+   "a": [
+    "pak alang"
+   ],
+   "t": 30,
+   "f": "Pak Lang atau Pak Alang untuk bapa saudara ketiga."
+  },
+  {
+   "n": "Mak Lang",
+   "a": [
+    "mak alang"
+   ],
+   "t": 30,
+   "f": "Mak Lang atau Mak Alang untuk ibu saudara ketiga."
+  },
+  {
+   "n": "Pak Su",
+   "a": [
+    "pak ucu",
+    "pak usu",
+    "pak busu",
+    "pak bongsu"
+   ],
+   "t": 30,
+   "f": "Pak Su (Pak Ucu) ialah adik lelaki bongsu kepada ibu atau bapa."
+  },
+  {
+   "n": "Mak Su",
+   "a": [
+    "mak ucu",
+    "mak usu",
+    "mak busu",
+    "mak bongsu"
+   ],
+   "t": 30,
+   "f": "Mak Su (Mak Ucu) ialah adik perempuan bongsu kepada ibu atau bapa."
+  },
+  {
+   "n": "Bapa Saudara",
+   "a": [
+    "pak saudara"
+   ],
+   "t": 30,
+   "f": "Bapa saudara ialah adik-beradik lelaki kepada ibu atau bapa (bentuk formal)."
+  },
+  {
+   "n": "Ibu Saudara",
+   "a": [
+    "mak saudara"
+   ],
+   "t": 30,
+   "f": "Ibu saudara ialah adik-beradik perempuan kepada ibu atau bapa (bentuk formal)."
+  },
+  {
+   "n": "Anak Saudara",
+   "a": [
+    "anak buah"
+   ],
+   "t": 30,
+   "f": "Anak saudara digunakan untuk lelaki dan perempuan."
+  },
+  {
+   "n": "Sepupu",
+   "a": [
+    "pupu",
+    "sepupu satu"
+   ],
+   "t": 30,
+   "f": "Sepupu ialah sepupu pertama; dua pupu ialah sepupu kedua."
+  },
+  {
+   "n": "Mertua",
+   "a": [
+    "mentua"
+   ],
+   "t": 30,
+   "f": "Mertua ialah ibu bapa kepada suami atau isteri."
+  },
+  {
+   "n": "Menantu",
+   "a": [
+    "menantu lelaki",
+    "menantu perempuan"
+   ],
+   "t": 30,
+   "f": "Menantu ialah suami atau isteri kepada anak sendiri."
+  },
+  {
+   "n": "Ipar",
+   "a": [],
+   "t": 30,
+   "f": "Ipar ialah adik-beradik pasangan, atau pasangan kepada adik-beradik."
+  },
+  {
+   "n": "Ah Ma",
+   "a": [
+    "ah mah",
+    "a ma",
+    "ah mar"
+   ],
+   "t": 30,
+   "f": "Ah Ma ialah panggilan untuk nenek dalam keluarga Cina (Hokkien/Teochew/Kantonis)."
+  },
+  {
+   "n": "Ah Gong",
+   "a": [
+    "ah kong",
+    "a gong",
+    "ah kung",
+    "ah gung"
+   ],
+   "t": 30,
+   "f": "Ah Gong atau Ah Kong ialah panggilan untuk datuk dalam keluarga Cina."
+  },
+  {
+   "n": "Ah Pek",
+   "a": [
+    "ah paek",
+    "ah pak"
+   ],
+   "t": 30,
+   "f": "Ah Pek ialah panggilan untuk bapa saudara sebelah bapa yang lebih tua, atau lelaki tua."
+  },
+  {
+   "n": "Ah Chim",
+   "a": [
+    "ah cim",
+    "ah sam"
+   ],
+   "t": 30,
+   "f": "Ah Chim ialah isteri kepada adik lelaki bapa dalam Hokkien/Teochew."
+  },
+  {
+   "n": "Ah Yee",
+   "a": [
+    "ah ee",
+    "ah yi",
+    "yi yi"
+   ],
+   "t": 30,
+   "f": "Ah Yee (Yi Yi) ialah kakak atau adik perempuan ibu."
+  },
+  {
+   "n": "Ah Koo",
+   "a": [
+    "ah ku",
+    "a koo"
+   ],
+   "t": 30,
+   "f": "Ah Koo (Ah Ku) ialah abang atau adik lelaki ibu dalam Hokkien/Teochew."
+  },
+  {
+   "n": "Kor Kor",
+   "a": [
+    "ko ko",
+    "gor gor",
+    "ah ko",
+    "ah kor"
+   ],
+   "t": 30,
+   "f": "Ko Ko dalam Hokkien ialah abang; Tua Ko ialah abang sulung."
+  },
+  {
+   "n": "Jie Jie",
+   "a": [
+    "je je",
+    "chee chee",
+    "che che",
+    "cece",
+    "ze ze",
+    "ah chee",
+    "ah chi",
+    "ah ci"
+   ],
+   "t": 30,
+   "f": "Chee Chee dalam Hokkien dan Jie Jie dalam Mandarin ialah kakak."
+  },
+  {
+   "n": "Mei Mei",
+   "a": [
+    "moi moi",
+    "mui mui",
+    "sio moi",
+    "ah mui",
+    "ah moi"
+   ],
+   "t": 30,
+   "f": "Mei Mei (Moi Moi) ialah adik perempuan."
+  },
+  {
+   "n": "Di Di",
+   "a": [
+    "dai dai",
+    "tee tee",
+    "sio tee"
+   ],
+   "t": 30,
+   "f": "Di Di (Tee Tee) ialah adik lelaki."
+  },
+  {
+   "n": "Appa",
+   "a": [
+    "apa",
+    "appaa",
+    "appah"
+   ],
+   "t": 30,
+   "f": "Appa ialah bapa dalam bahasa Tamil."
+  },
+  {
+   "n": "Amma",
+   "a": [
+    "ammah",
+    "ammaa"
+   ],
+   "t": 30,
+   "f": "Amma ialah ibu dalam bahasa Tamil."
+  },
+  {
+   "n": "Thatha",
+   "a": [
+    "thaatha"
+   ],
+   "t": 30,
+   "f": "Thatha ialah datuk dalam bahasa Tamil."
+  },
+  {
+   "n": "Paati",
+   "a": [
+    "patti",
+    "paatti",
+    "paathi",
+    "pati"
+   ],
+   "t": 30,
+   "f": "Paati ialah nenek dalam bahasa Tamil."
+  },
+  {
+   "n": "Anna",
+   "a": [],
+   "t": 30,
+   "f": "Anna ialah abang dalam bahasa Tamil, dan digunakan hormat untuk lelaki yang lebih tua."
+  },
+  {
+   "n": "Akka",
+   "a": [
+    "akkaa",
+    "akkah"
+   ],
+   "t": 30,
+   "f": "Akka ialah kakak dalam bahasa Tamil."
+  },
+  {
+   "n": "Thambi",
+   "a": [
+    "tambi",
+    "thampi"
+   ],
+   "t": 30,
+   "f": "Thambi ialah adik lelaki dalam bahasa Tamil."
+  },
+  {
+   "n": "Thangachi",
+   "a": [
+    "thangai",
+    "thangaichi"
+   ],
+   "t": 30,
+   "f": "Thangai ialah adik perempuan dalam bahasa Tamil."
+  },
+  {
+   "n": "Umi",
+   "a": [
+    "ummi",
+    "umie",
+    "ummy"
+   ],
+   "t": 60,
+   "f": "Ummi ialah panggilan untuk ibu yang berasal daripada bahasa Arab, biasa dalam keluarga Muslim Melayu."
+  },
+  {
+   "n": "Abi",
+   "a": [
+    "abie"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bonda",
+   "a": [
+    "bunda",
+    "ibunda"
+   ],
+   "t": 60,
+   "f": "Bonda ialah panggilan ibu yang penuh kasih sayang dan lebih formal."
+  },
+  {
+   "n": "Wan",
+   "a": [
+    "wann"
+   ],
+   "t": 60,
+   "f": "Wan ialah antara panggilan untuk nenek."
+  },
+  {
+   "n": "Tok Wan",
+   "a": [
+    "atok wan",
+    "atuk wan",
+    "tuk wan"
+   ],
+   "t": 60,
+   "f": "Tok Wan ialah antara panggilan untuk datuk."
+  },
+  {
+   "n": "Tok Ayah",
+   "a": [
+    "atuk ayah",
+    "tuk ayah"
+   ],
+   "t": 60,
+   "f": "Tok Ayah ialah antara panggilan untuk datuk."
+  },
+  {
+   "n": "Moyang",
+   "a": [],
+   "t": 60,
+   "f": "Moyang ialah ibu bapa kepada datuk atau nenek (moyang = datuk-nenek bagi ibu bapa)."
+  },
+  {
+   "n": "Cicit",
+   "a": [],
+   "t": 60,
+   "f": "Cicit ialah anak kepada cucu."
+  },
+  {
+   "n": "Teh",
+   "a": [
+    "ateh",
+    "uteh",
+    "iteh"
+   ],
+   "t": 60,
+   "f": "Ateh/Teh ialah panggilan untuk anak keempat dalam sesetengah senarai susunan anak."
+  },
+  {
+   "n": "Andak",
+   "a": [
+    "pandak"
+   ],
+   "t": 60,
+   "f": "Andak berasal daripada 'pandak' (pendek), digunakan untuk anak kelima."
+  },
+  {
+   "n": "Uda",
+   "a": [
+    "muda",
+    "oda"
+   ],
+   "t": 60,
+   "f": "Uda berasal daripada 'muda'; di Negeri Sembilan ia juga untuk anak tengah."
+  },
+  {
+   "n": "Anjang",
+   "a": [
+    "panjang"
+   ],
+   "t": 60,
+   "f": "Anjang berasal daripada 'panjang', digunakan untuk anak keempat atau kesembilan mengikut susunan."
+  },
+  {
+   "n": "Abang Ngah",
+   "a": [
+    "abang angah",
+    "abg ngah",
+    "bang ngah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pak Andak",
+   "a": [
+    "pak pandak"
+   ],
+   "t": 60,
+   "f": "Pak Andak untuk bapa saudara kelima; 'andak' berasal daripada 'pandak' (pendek)."
+  },
+  {
+   "n": "Mak Andak",
+   "a": [
+    "mak pandak"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pak Uda",
+   "a": [
+    "pak muda"
+   ],
+   "t": 60,
+   "f": "Pak Uda untuk bapa saudara keenam; 'uda' berasal daripada 'muda'."
+  },
+  {
+   "n": "Mak Uda",
+   "a": [
+    "mak muda"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pak Anjang",
+   "a": [
+    "pak panjang"
+   ],
+   "t": 60,
+   "f": "Pak Panjang/Pak Anjang untuk bapa saudara keempat; 'panjang' bermaksud tinggi."
+  },
+  {
+   "n": "Mak Anjang",
+   "a": [
+    "mak panjang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pak Teh",
+   "a": [
+    "pak uteh",
+    "pak ateh",
+    "pak iteh"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Mak Teh",
+   "a": [
+    "mak uteh",
+    "mak ateh",
+    "mak iteh"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bapa Mertua",
+   "a": [
+    "ayah mertua",
+    "bapa mentua"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ibu Mertua",
+   "a": [
+    "mak mertua",
+    "emak mertua",
+    "ibu mentua"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Abang Ipar",
+   "a": [
+    "abg ipar",
+    "bang ipar"
+   ],
+   "t": 60,
+   "f": "Abang ipar ialah abang kepada pasangan."
+  },
+  {
+   "n": "Kakak Ipar",
+   "a": [
+    "kak ipar"
+   ],
+   "t": 60,
+   "f": "Kakak ipar ialah kakak kepada pasangan."
+  },
+  {
+   "n": "Adik Ipar",
+   "a": [
+    "dik ipar"
+   ],
+   "t": 60,
+   "f": "Adik ipar ialah adik kepada pasangan."
+  },
+  {
+   "n": "Biras",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Besan",
+   "a": [],
+   "t": 60,
+   "f": "Besan ialah hubungan antara ibu bapa kepada pasangan suami isteri, iaitu ibu bapa kepada menantu."
+  },
+  {
+   "n": "Anak Angkat",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ah Chek",
+   "a": [
+    "ah cek",
+    "ah tsek"
+   ],
+   "t": 60,
+   "f": "Ah Chek ialah panggilan untuk adik lelaki bapa (Hokkien), dan lelaki berumur lima puluhan ke atas."
+  },
+  {
+   "n": "Yi Ma",
+   "a": [],
+   "t": 60,
+   "f": "Yi Ma ialah kakak ibu dalam bahasa Kantonis."
+  },
+  {
+   "n": "Kou Fu",
+   "a": [
+    "kau fu",
+    "kow fu"
+   ],
+   "t": 60,
+   "f": "Kau Fu ialah abang atau adik lelaki ibu dalam bahasa Kantonis."
+  },
+  {
+   "n": "Ah Kim",
+   "a": [
+    "kim"
+   ],
+   "t": 60,
+   "f": "Ah Kim ialah isteri kepada abang atau adik lelaki ibu dalam Hokkien."
+  },
+  {
+   "n": "Ah Soh",
+   "a": [
+    "soh",
+    "ah sou",
+    "sou sou"
+   ],
+   "t": 60,
+   "f": "Ah Soh ialah isteri kepada abang dalam Hokkien (kakak ipar)."
+  },
+  {
+   "n": "Bak Fu",
+   "a": [
+    "baak fu"
+   ],
+   "t": 60,
+   "f": "Bak Fu ialah abang bapa dalam bahasa Kantonis."
+  },
+  {
+   "n": "Suk Suk",
+   "a": [
+    "shu shu",
+    "ah suk",
+    "suk",
+    "ah suk suk"
+   ],
+   "t": 60,
+   "f": "Suk Suk ialah adik lelaki bapa dalam bahasa Kantonis/Mandarin."
+  },
+  {
+   "n": "Gu Gu",
+   "a": [
+    "gu",
+    "ah koh"
+   ],
+   "t": 60,
+   "f": "Gu Gu ialah kakak atau adik perempuan bapa dalam Mandarin."
+  },
+  {
+   "n": "Gu Ma",
+   "a": [
+    "ku ma",
+    "gu mar"
+   ],
+   "t": 60,
+   "f": "Gu Ma ialah kakak bapa dalam bahasa Kantonis."
+  },
+  {
+   "n": "Gu Je",
+   "a": [
+    "gu jie",
+    "gu ze"
+   ],
+   "t": 60,
+   "f": "Gu Je ialah adik perempuan bapa dalam bahasa Kantonis."
+  },
+  {
+   "n": "Tua Ko",
+   "a": [
+    "da ge",
+    "dai gor",
+    "tai ko",
+    "da ko",
+    "tua kor"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tua Chee",
+   "a": [
+    "da jie",
+    "dai je",
+    "tai chee"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ye Ye",
+   "a": [
+    "yeh yeh",
+    "ah ye",
+    "ah yeh"
+   ],
+   "t": 60,
+   "f": "Ye Ye ialah datuk sebelah bapa dalam bahasa Mandarin dan Kantonis."
+  },
+  {
+   "n": "Gung Gung",
+   "a": [
+    "gong gong",
+    "wai gong",
+    "gua kong",
+    "goai gung",
+    "ngoi gung",
+    "wai gung"
+   ],
+   "t": 60,
+   "f": "Gung Gung ialah datuk sebelah ibu dalam bahasa Kantonis; dalam Hokkien ia disebut Gua Kong."
+  },
+  {
+   "n": "Po Po",
+   "a": [
+    "por por",
+    "wai po",
+    "gua mah"
+   ],
+   "t": 60,
+   "f": "Po Po ialah nenek sebelah ibu dalam bahasa Kantonis."
+  },
+  {
+   "n": "Baba",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Athai",
+   "a": [
+    "attai",
+    "athe",
+    "athei",
+    "aththai"
+   ],
+   "t": 60,
+   "f": "Athai ialah kakak atau adik perempuan bapa dalam bahasa Tamil."
+  },
+  {
+   "n": "Periyappa",
+   "a": [
+    "periappa",
+    "periya appa",
+    "periyapa"
+   ],
+   "t": 60,
+   "f": "Periyappa ialah abang bapa dalam bahasa Tamil."
+  },
+  {
+   "n": "Chithappa",
+   "a": [
+    "sithappa",
+    "chittappa",
+    "chitappa",
+    "cittappa"
+   ],
+   "t": 60,
+   "f": "Chithappa ialah adik lelaki bapa dalam bahasa Tamil."
+  },
+  {
+   "n": "Periyamma",
+   "a": [
+    "periamma",
+    "periya amma"
+   ],
+   "t": 60,
+   "f": "Periyamma ialah kakak ibu atau isteri abang bapa dalam bahasa Tamil."
+  },
+  {
+   "n": "Chithi",
+   "a": [
+    "sithi",
+    "citti",
+    "chitti",
+    "chiti"
+   ],
+   "t": 60,
+   "f": "Chithi ialah adik perempuan ibu atau isteri adik lelaki bapa dalam bahasa Tamil."
+  },
+  {
+   "n": "Anni",
+   "a": [],
+   "t": 60,
+   "f": "Anni ialah isteri kepada abang dalam bahasa Tamil."
+  },
+  {
+   "n": "Machan",
+   "a": [
+    "machaan"
+   ],
+   "t": 60,
+   "f": "Machan ialah ipar lelaki dalam bahasa Tamil, dan digunakan juga untuk kawan rapat."
+  },
+  {
+   "n": "Walid",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ayahanda",
+   "a": [
+    "ayahnda"
+   ],
+   "t": 85,
+   "f": "Ayahanda ialah bentuk sangat formal untuk ayah."
+  },
+  {
+   "n": "Mok",
+   "a": [],
+   "t": 85,
+   "f": "Mok ialah panggilan ibu dalam loghat Pantai Timur; Emak/Mok antara panggilan ibu paling banyak digunakan di sana."
+  },
+  {
+   "n": "Tok Ki",
+   "a": [
+    "tok kei",
+    "atok ki",
+    "tuk ki"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tok Ma",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tok Mak",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tok Abah",
+   "a": [
+    "atok abah",
+    "tuk abah"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Cek",
+   "a": [],
+   "t": 85,
+   "f": "Cek ialah panggilan untuk adik perempuan di Kedah dan utara, dan juga untuk kanak-kanak."
+  },
+  {
+   "n": "Yeop",
+   "a": [
+    "yop"
+   ],
+   "t": 85,
+   "f": "Yeop atau Yop ialah panggilan untuk abang sulung di Perak."
+  },
+  {
+   "n": "Abe",
+   "a": [],
+   "t": 85,
+   "f": "Abe ialah panggilan abang di Kelantan dan Terengganu."
+  },
+  {
+   "n": "Mek",
+   "a": [],
+   "t": 85,
+   "f": "Mek ialah panggilan kakak atau budak perempuan di Kelantan dan Terengganu."
+  },
+  {
+   "n": "Dua Pupu",
+   "a": [
+    "sepupu dua",
+    "dua sepupu",
+    "sepupu dua kali"
+   ],
+   "t": 85,
+   "f": "Dua pupu ialah sepupu kedua."
+  },
+  {
+   "n": "Anak Tiri",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bapa Tiri",
+   "a": [
+    "ayah tiri"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ibu Tiri",
+   "a": [
+    "mak tiri"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bapa Angkat",
+   "a": [
+    "ayah angkat"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ibu Angkat",
+   "a": [
+    "mak angkat"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Aki",
+   "a": [],
+   "t": 85,
+   "f": "Aki ialah panggilan datuk dalam bahasa Kadazandusun dan Iban."
+  },
+  {
+   "n": "Apai",
+   "a": [
+    "apak"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Indai",
+   "a": [
+    "indae"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yi Jeung",
+   "a": [
+    "yi zhang",
+    "yi cheong",
+    "yi jeong"
+   ],
+   "t": 85,
+   "f": "Yi Jeung ialah suami kepada adik-beradik perempuan ibu dalam bahasa Kantonis."
+  },
+  {
+   "n": "Gu Jeung",
+   "a": [
+    "gu zhang",
+    "gu cheong",
+    "gu jeong"
+   ],
+   "t": 85,
+   "f": "Gu Jeung ialah suami kepada adik-beradik perempuan bapa."
+  },
+  {
+   "n": "Maami",
+   "a": [
+    "mami"
+   ],
+   "t": 85,
+   "f": "Maami ialah isteri kepada abang atau adik lelaki ibu dalam bahasa Tamil."
+  },
+  {
+   "n": "Uwan",
+   "a": [
+    "uan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Piut",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Buyut",
+   "a": [
+    "moyang buyut"
+   ],
+   "t": 100,
+   "f": "Buyut ialah ibu bapa kepada moyang, atau datuk nenek kepada datuk nenek sendiri."
+  },
+  {
+   "n": "Tam",
+   "a": [
+    "etam"
+   ],
+   "t": 100,
+   "f": "Dalam satu senarai panggilan mengikut susunan anak, Tam ialah anak ketujuh."
+  },
+  {
+   "n": "Ini",
+   "a": [
+    "inie"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Patua",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Matua",
+   "a": [
+    "matuah"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

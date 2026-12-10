@@ -1,0 +1,1002 @@
+{
+ "id": "perayaan",
+ "q": "Namakan satu perayaan atau hari cuti umum yang disambut di Malaysia",
+ "strip": [
+  "hari",
+  "perayaan",
+  "sambutan",
+  "festival",
+  "pesta",
+  "the",
+  "day"
+ ],
+ "answers": [
+  {
+   "n": "Hari Raya Aidilfitri",
+   "a": [
+    "raya",
+    "hari raya",
+    "raya puasa",
+    "hari raya puasa",
+    "aidilfitri",
+    "eid al-fitr",
+    "eid",
+    "hari raya aidil fitri",
+    "aidil fitri",
+    "eidulfitri",
+    "syawal",
+    "1 syawal"
+   ],
+   "t": 10,
+   "f": "Hari Raya Aidilfitri disambut pada 1 Syawal dan dikenali juga sebagai Hari Raya Puasa; cutinya dua hari."
+  },
+  {
+   "n": "Hari Merdeka",
+   "a": [
+    "hari kebangsaan",
+    "merdeka",
+    "31 ogos",
+    "national day",
+    "independence day",
+    "hari kemerdekaan"
+   ],
+   "t": 10,
+   "f": "Hari Kebangsaan disambut pada 31 Ogos untuk mengingati pengisytiharan kemerdekaan 1957."
+  },
+  {
+   "n": "Tahun Baru Cina",
+   "a": [
+    "cny",
+    "chinese new year",
+    "lunar new year",
+    "spring festival",
+    "gong xi fa cai",
+    "chun jie"
+   ],
+   "t": 10,
+   "f": "Tahun Baru Cina disambut dua hari, dan hari kedua juga cuti negeri di Kelantan dan Terengganu."
+  },
+  {
+   "n": "Deepavali",
+   "a": [
+    "diwali",
+    "hari deepavali",
+    "hari dipavali",
+    "dipavali",
+    "festival of lights"
+   ],
+   "t": 30,
+   "f": "Deepavali ialah cuti persekutuan, dikenali juga sebagai Pesta Cahaya."
+  },
+  {
+   "n": "Hari Krismas",
+   "a": [
+    "krismas",
+    "christmas",
+    "christmas day",
+    "25 disember",
+    "xmas"
+   ],
+   "t": 30,
+   "f": "Hari Krismas disambut pada 25 Disember dan merupakan cuti persekutuan."
+  },
+  {
+   "n": "Hari Raya Aidiladha",
+   "a": [
+    "raya haji",
+    "hari raya haji",
+    "raya korban",
+    "hari raya korban",
+    "aidiladha",
+    "hari raya qurban",
+    "raya qurban",
+    "eid al-adha",
+    "eid adha",
+    "aidil adha",
+    "hari raya aidil adha",
+    "raya aidiladha",
+    "korban",
+    "qurban"
+   ],
+   "t": 30,
+   "f": "Hari Raya Aidiladha pada 10 Zulhijjah; cuti dua hari di Kelantan dan Terengganu, sehari di negeri lain."
+  },
+  {
+   "n": "Hari Malaysia",
+   "a": [
+    "16 september",
+    "malaysia day",
+    "16 sept"
+   ],
+   "t": 30,
+   "f": "Hari Malaysia pada 16 September ialah cuti seluruh negara sejak 2010."
+  },
+  {
+   "n": "Hari Wesak",
+   "a": [
+    "wesak",
+    "vesak",
+    "vesak day",
+    "wesak day",
+    "hari vesak"
+   ],
+   "t": 30,
+   "f": "Hari Wesak ialah cuti persekutuan, jatuh pada bulan purnama pertama Mei."
+  },
+  {
+   "n": "Hari Pekerja",
+   "a": [
+    "labour day",
+    "labor day",
+    "hari pekerja antarabangsa",
+    "hari pekerja antarbangsa",
+    "1 mei",
+    "workers day",
+    "may day"
+   ],
+   "t": 30,
+   "f": "Hari Pekerja pada 1 Mei ialah cuti persekutuan."
+  },
+  {
+   "n": "Thaipusam",
+   "a": [
+    "hari thaipusam",
+    "thaipoosam"
+   ],
+   "t": 30,
+   "f": "Thaipusam bukan cuti di semua negeri; hanya sebahagian negeri dan wilayah persekutuan mewartakannya."
+  },
+  {
+   "n": "Awal Muharram",
+   "a": [
+    "maal hijrah",
+    "awal muharam",
+    "tahun baru islam",
+    "islamic new year",
+    "muharram",
+    "1 muharram",
+    "hijrah"
+   ],
+   "t": 30,
+   "f": "Awal Muharram ialah cuti persekutuan pada 1 Muharram."
+  },
+  {
+   "n": "Maulidur Rasul",
+   "a": [
+    "maulid nabi",
+    "maulid",
+    "maulud nabi",
+    "maulidul rasul",
+    "mawlid",
+    "hari keputeraan nabi muhammad",
+    "12 rabiulawal",
+    "maulidur rasul saw"
+   ],
+   "t": 30,
+   "f": "Maulidur Rasul disambut pada 12 Rabiulawal."
+  },
+  {
+   "n": "Hari Tahun Baru",
+   "a": [
+    "tahun baru",
+    "tahun baru masihi",
+    "new year",
+    "new year's day",
+    "new years day",
+    "1 januari",
+    "tahun baharu",
+    "tahun baharu masihi"
+   ],
+   "t": 30,
+   "f": "1 Januari bukan cuti di Johor, Kedah, Kelantan, Perlis dan Terengganu."
+  },
+  {
+   "n": "Hari Gawai",
+   "a": [
+    "gawai",
+    "gawai dayak",
+    "hari gawai dayak",
+    "perayaan hari gawai dayak",
+    "gawai day"
+   ],
+   "t": 30,
+   "f": "Hari Gawai Dayak disambut di Sarawak pada 1 dan 2 Jun."
+  },
+  {
+   "n": "Pesta Kaamatan",
+   "a": [
+    "kaamatan",
+    "tadau kaamatan",
+    "pesta menuai",
+    "menuai",
+    "harvest festival",
+    "kaamatan festival",
+    "pesta kaamatan sabah"
+   ],
+   "t": 30,
+   "f": "Tadau Kaamatan disambut di Sabah dan Labuan pada 30 dan 31 Mei."
+  },
+  {
+   "n": "Hari Keputeraan Yang di-Pertuan Agong",
+   "a": [
+    "hari keputeraan agong",
+    "keputeraan agong",
+    "agong birthday",
+    "agong's birthday",
+    "yang di-pertuan agong's birthday",
+    "birthday of the agong",
+    "hari keputeraan yang dipertuan agong",
+    "hari keputeraan ydpa",
+    "birthday agong"
+   ],
+   "t": 30,
+   "f": "Hari Keputeraan Yang di-Pertuan Agong disambut pada Isnin pertama bulan Jun."
+  },
+  {
+   "n": "Nuzul Al-Quran",
+   "a": [
+    "nuzul quran",
+    "nuzul al quran",
+    "nuzul alquran",
+    "hari nuzul al-quran",
+    "hari nuzul quran",
+    "17 ramadan",
+    "nuzulul quran"
+   ],
+   "t": 30,
+   "f": "Nuzul Al-Quran disambut pada 17 Ramadan."
+  },
+  {
+   "n": "Israk Mikraj",
+   "a": [
+    "israk dan mikraj",
+    "isra mikraj",
+    "isra miraj",
+    "isra and mi'raj",
+    "isra' mi'raj",
+    "27 rejab",
+    "israk mi'raj"
+   ],
+   "t": 30,
+   "f": "Israk dan Mikraj pada 27 Rejab ialah cuti negeri di Kedah, Negeri Sembilan, Perlis dan Terengganu."
+  },
+  {
+   "n": "Jumaat Agung",
+   "a": [
+    "good friday",
+    "hari jumaat agung"
+   ],
+   "t": 30,
+   "f": "Jumaat Agung ialah satu-satunya cuti umum Kristian untuk Sabah dan Sarawak selain Krismas."
+  },
+  {
+   "n": "Hari Wilayah Persekutuan",
+   "a": [
+    "hari wilayah",
+    "federal territory day",
+    "wilayah persekutuan",
+    "hari wilayah kl",
+    "1 februari"
+   ],
+   "t": 30,
+   "f": "Hari Wilayah Persekutuan pada 1 Februari disambut di Kuala Lumpur, Labuan dan Putrajaya."
+  },
+  {
+   "n": "Hari Guru",
+   "a": [
+    "teachers day",
+    "teacher's day",
+    "hari guru kebangsaan",
+    "16 mei"
+   ],
+   "t": 30,
+   "f": "Hari Guru disambut pada 16 Mei di seluruh negara; bukan cuti umum."
+  },
+  {
+   "n": "Hari Ibu",
+   "a": [
+    "mother's day",
+    "mothers day"
+   ],
+   "t": 30,
+   "f": "Hari Ibu disambut pada Ahad kedua bulan Mei; bukan cuti umum."
+  },
+  {
+   "n": "Chap Goh Mei",
+   "a": [
+    "chap goh meh",
+    "lantern festival",
+    "cap go meh",
+    "yuan xiao",
+    "15 hari tahun baru cina"
+   ],
+   "t": 30,
+   "f": "Chap Goh Mei ialah hari ke-15 Tahun Baru Cina; bukan cuti umum."
+  },
+  {
+   "n": "Pesta Tanglung",
+   "a": [
+    "mid-autumn festival",
+    "mid autumn festival",
+    "mid autumn",
+    "mooncake festival",
+    "festival kuih bulan",
+    "kuih bulan",
+    "pesta kuih bulan",
+    "lantern festival mid autumn",
+    "tanglung",
+    "zhong qiu"
+   ],
+   "t": 30,
+   "f": "Pesta Tanglung atau Pesta Kuih Bulan disambut pada pertengahan musim luruh (Mid-Autumn)."
+  },
+  {
+   "n": "Ponggal",
+   "a": [
+    "pongal",
+    "thai pongal",
+    "pesta menuai india",
+    "thai ponggal"
+   ],
+   "t": 30,
+   "f": "Ponggal ialah pesta menuai orang Tamil pada 1 Thai; bukan cuti persekutuan."
+  },
+  {
+   "n": "Hari Sarawak",
+   "a": [
+    "hari kemerdekaan sarawak",
+    "sarawak day",
+    "sarawak independence day",
+    "22 julai"
+   ],
+   "t": 60,
+   "f": "Hari Kemerdekaan Sarawak pada 22 Julai ialah cuti negeri di Sarawak."
+  },
+  {
+   "n": "Hari Keputeraan Sultan",
+   "a": [
+    "keputeraan sultan",
+    "hari keputeraan sultan negeri",
+    "sultan's birthday",
+    "sultan birthday",
+    "hari keputeraan raja",
+    "hari keputeraan sultan johor",
+    "hari keputeraan sultan selangor",
+    "hari keputeraan sultan perak",
+    "hari keputeraan sultan kedah",
+    "hari keputeraan sultan kelantan",
+    "hari keputeraan sultan terengganu",
+    "hari keputeraan sultan pahang",
+    "hari keputeraan raja perlis",
+    "hari keputeraan yang di-pertuan besar negeri sembilan",
+    "keputeraan yang di-pertuan besar"
+   ],
+   "t": 60,
+   "f": "Johor, Selangor, Perak, Kedah, Kelantan, Terengganu, Pahang, Perlis dan Negeri Sembilan masing-masing ada cuti hari keputeraan raja."
+  },
+  {
+   "n": "Hari Hol Pahang",
+   "a": [
+    "hol pahang",
+    "hol sultan pahang",
+    "22 mei"
+   ],
+   "t": 60,
+   "f": "Hari Hol Pahang disambut pada 22 Mei dan merupakan cuti negeri Pahang."
+  },
+  {
+   "n": "Hari Hol Almarhum Sultan Iskandar",
+   "a": [
+    "hol sultan iskandar",
+    "hari hol johor",
+    "hol johor",
+    "hol almarhum sultan iskandar",
+    "hari hol sultan iskandar",
+    "hol sultan johor"
+   ],
+   "t": 60,
+   "f": "Hari Hol Almarhum Sultan Iskandar ialah cuti negeri Johor mengikut kalendar Hijrah (6 Safar)."
+  },
+  {
+   "n": "Hari Pertabalan Sultan Terengganu",
+   "a": [
+    "hari ulang tahun pertabalan sultan terengganu",
+    "pertabalan sultan terengganu",
+    "hari pertabalan",
+    "pertabalan sultan",
+    "hari pertabalan sultan"
+   ],
+   "t": 60,
+   "f": "Hari Ulang Tahun Pertabalan Sultan Terengganu pada 4 Mac ialah cuti negeri Terengganu."
+  },
+  {
+   "n": "Hari Perisytiharan Melaka Bandaraya Bersejarah",
+   "a": [
+    "hari ulang tahun melaka bandaraya bersejarah",
+    "melaka bandaraya bersejarah",
+    "hari melaka bandaraya bersejarah",
+    "declaration of malacca as a historical city",
+    "melaka historical city day",
+    "15 april",
+    "hari bandaraya bersejarah",
+    "hari ulang tahun melaka sebagai bandaraya bersejarah",
+    "hari perisytiharan melaka sebagai bandaraya bersejarah"
+   ],
+   "t": 60,
+   "f": "Cuti negeri Melaka pada 15 April untuk Melaka sebagai Bandaraya Bersejarah."
+  },
+  {
+   "n": "Hari Pengisytiharan Tarikh Kemerdekaan",
+   "a": [
+    "hari pengisytiharan kemerdekaan",
+    "hari pengisytiharan tarikh kemerdekaan melaka",
+    "20 februari",
+    "pengisytiharan kemerdekaan",
+    "hari perisytiharan kemerdekaan"
+   ],
+   "t": 60,
+   "f": "Cuti negeri Melaka pada 20 Februari."
+  },
+  {
+   "n": "Hari Jadi Yang di-Pertua Negeri",
+   "a": [
+    "hari jadi tyt",
+    "hari jadi yang dipertua negeri",
+    "hari jadi gabenor",
+    "governor's birthday",
+    "hari jadi tuan yang terutama",
+    "hari jadi tyt melaka",
+    "hari jadi tyt sabah",
+    "hari jadi tyt sarawak",
+    "hari jadi tyt pulau pinang",
+    "hari jadi yang di-pertua negeri sabah",
+    "hari jadi yang di-pertua negeri sarawak",
+    "hari jadi yang di-pertua negeri melaka",
+    "hari jadi yang di-pertua negeri pulau pinang"
+   ],
+   "t": 60,
+   "f": "Sabah, Pulau Pinang, Melaka dan Sarawak masing-masing ada cuti hari jadi Yang di-Pertua Negeri."
+  },
+  {
+   "n": "Hari Pengisytiharan Tapak Warisan Dunia George Town",
+   "a": [
+    "hari ulang tahun perisytiharan tapak warisan dunia",
+    "hari warisan dunia george town",
+    "george town world heritage day",
+    "hari tapak warisan dunia",
+    "7 julai",
+    "hari warisan dunia",
+    "hari ulang tahun perisytiharan tapak warisan dunia pulau pinang"
+   ],
+   "t": 60,
+   "f": "Cuti negeri Pulau Pinang pada 7 Julai."
+  },
+  {
+   "n": "Awal Ramadan",
+   "a": [
+    "awal ramadhan",
+    "awal berpuasa",
+    "1 ramadan",
+    "first day of ramadan",
+    "hari awal ramadan"
+   ],
+   "t": 60,
+   "f": "Awal Ramadan ialah cuti negeri di Johor."
+  },
+  {
+   "n": "Hari Arafah",
+   "a": [
+    "arafah",
+    "9 zulhijjah",
+    "day of arafah"
+   ],
+   "t": 60,
+   "f": "Hari Arafah pada 9 Zulhijjah ialah cuti negeri di Kelantan dan Terengganu."
+  },
+  {
+   "n": "Hari Sebelum Krismas",
+   "a": [
+    "christmas eve",
+    "malam krismas",
+    "24 disember",
+    "krismas eve",
+    "hari sebelum krismas sabah"
+   ],
+   "t": 60,
+   "f": "Hari Sebelum Krismas ialah cuti negeri Sabah."
+  },
+  {
+   "n": "Festa San Pedro",
+   "a": [
+    "san pedro",
+    "festa san pedro melaka",
+    "feast of st peter",
+    "festa de san pedro",
+    "pesta san pedro",
+    "kristang festa san pedro"
+   ],
+   "t": 60,
+   "f": "Festa San Pedro disambut komuniti Kristang di Melaka pada 29 Jun."
+  },
+  {
+   "n": "Hari Bapa",
+   "a": [
+    "father's day",
+    "fathers day"
+   ],
+   "t": 60,
+   "f": "Hari Bapa disambut pada Ahad ketiga bulan Jun; bukan cuti umum."
+  },
+  {
+   "n": "Pesta Hantu Lapar",
+   "a": [
+    "hungry ghost festival",
+    "festival hantu lapar",
+    "hantu lapar",
+    "ghost festival",
+    "zhong yuan",
+    "hungry ghost",
+    "pesta hantu"
+   ],
+   "t": 60,
+   "f": "Festival Hantu Lapar disambut komuniti Cina sekitar Ogos hingga September."
+  },
+  {
+   "n": "Qingming",
+   "a": [
+    "cheng beng",
+    "qing ming",
+    "ching ming",
+    "qingming festival",
+    "cheng beng festival",
+    "tomb sweeping day",
+    "hari cheng beng",
+    "ceng beng"
+   ],
+   "t": 60,
+   "f": "Qingming atau Cheng Beng ialah perayaan Cina pada bulan April untuk menziarah kubur."
+  },
+  {
+   "n": "Tang Yuan",
+   "a": [
+    "dongzhi",
+    "dong zhi",
+    "winter solstice",
+    "winter solstice festival",
+    "tang chek",
+    "tang yuen",
+    "pesta tang yuan",
+    "dongzhi festival"
+   ],
+   "t": 60,
+   "f": "Dongzhi atau perayaan Winter Solstice disambut komuniti Cina pada bulan Disember."
+  },
+  {
+   "n": "Pesta Bot Naga",
+   "a": [
+    "dragon boat festival",
+    "duanwu",
+    "festival bot naga",
+    "chang festival",
+    "dumpling festival",
+    "festival kuih bak chang",
+    "dragon boat",
+    "pesta bakchang",
+    "bak chang festival"
+   ],
+   "t": 60,
+   "f": "Duanwu atau Festival Bot Naga disambut komuniti Cina sekitar bulan Mei atau Jun."
+  },
+  {
+   "n": "Navarathri",
+   "a": [
+    "navaratri",
+    "navarathiri",
+    "navratri",
+    "nava rathri",
+    "navarathri festival",
+    "dussehra",
+    "vijayadashami"
+   ],
+   "t": 60,
+   "f": "Navaratri ialah perayaan Hindu sekitar Ogos hingga September yang berakhir dengan Vijayadashami."
+  },
+  {
+   "n": "Songkran",
+   "a": [
+    "songkran festival",
+    "tahun baru siam",
+    "thai new year",
+    "pesta air songkran",
+    "hari songkran"
+   ],
+   "t": 60,
+   "f": "Songkran ialah perayaan tahun baru Siam, disambut di Semenanjung pada bulan April."
+  },
+  {
+   "n": "Regatta Lepa",
+   "a": [
+    "regata lepa",
+    "lepa regatta",
+    "pesta regatta lepa",
+    "regata lepa semporna",
+    "semporna regatta lepa",
+    "pesta lepa"
+   ],
+   "t": 60,
+   "f": "Regatta Lepa disambut oleh Bajau pantai timur di Semporna, Sabah, sekitar April."
+  },
+  {
+   "n": "Vaisakhi",
+   "a": [
+    "baisakhi",
+    "hari vaisakhi"
+   ],
+   "t": 60,
+   "f": "Tahun baru masyarakat Sikh, disambut sekitar bulan April."
+  },
+  {
+   "n": "Festival Sembilan Maharaja Dewa",
+   "a": [
+    "nine emperor gods festival",
+    "nine emperor gods",
+    "kew ong yah",
+    "jiu huang da di",
+    "festival sembilan dewa",
+    "pesta sembilan maharaja dewa",
+    "jiu wang ye",
+    "festival sembilan maharaja",
+    "kew ong ya"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Hari Ibu Bapa",
+   "a": [
+    "parents day",
+    "hari ibu dan bapa",
+    "hari ibu bapa kebangsaan"
+   ],
+   "t": 85,
+   "f": "Hari Ibu Bapa disambut pada Ahad pertama bulan Julai."
+  },
+  {
+   "n": "Hari Raya Enam",
+   "a": [
+    "raya enam",
+    "hari raya puasa enam",
+    "puasa enam",
+    "syawal enam",
+    "enam syawal",
+    "raya 6",
+    "puasa 6"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Holi",
+   "a": [
+    "festival holi",
+    "holi festival",
+    "pesta holi",
+    "holi festival of colours"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Thimithi",
+   "a": [
+    "theemithi",
+    "thimithi festival",
+    "festival thimithi",
+    "fire walking festival",
+    "tamil fire walking",
+    "pesta thimithi",
+    "theemithi festival"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Maha Shivaratri",
+   "a": [
+    "maha shivarathri",
+    "shivaratri",
+    "sivarathiri",
+    "maha sivarathri",
+    "maha shivarathiri",
+    "sivaratri"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Hari Kanak-Kanak",
+   "a": [
+    "hari kanak kanak",
+    "children's day",
+    "childrens day",
+    "hari kanak-kanak sedunia",
+    "hari kanak"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pesta Kaul",
+   "a": [
+    "kaul",
+    "pesta kaul mukah",
+    "kaul festival",
+    "festival kaul"
+   ],
+   "t": 85,
+   "f": "Pesta Kaul disambut orang Melanau di Mukah, Sarawak, pada Mac atau awal April."
+  },
+  {
+   "n": "Tamu Besar",
+   "a": [
+    "tamu besar kota belud",
+    "pesta tamu besar",
+    "tamu besar festival"
+   ],
+   "t": 85,
+   "f": "Tamu Besar diadakan di Kota Belud, Sabah, pada akhir Oktober."
+  },
+  {
+   "n": "Loi Krathong",
+   "a": [
+    "loy kratong",
+    "loy krathong",
+    "loi kratong",
+    "krathong",
+    "pesta loy krathong"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Hari Wanita",
+   "a": [
+    "international women's day",
+    "women's day",
+    "hari wanita antarabangsa",
+    "8 mac",
+    "hari wanita sedunia"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Hari Valentine",
+   "a": [
+    "valentine's day",
+    "valentines day",
+    "valentine",
+    "hari kekasih",
+    "14 februari"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Onam",
+   "a": [
+    "onam festival",
+    "pesta onam",
+    "hari onam"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Puthandu",
+   "a": [
+    "tahun baru tamil",
+    "tamil new year",
+    "varusha pirappu",
+    "puthandu vazhthukal"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Intrudu",
+   "a": [
+    "intrudu water festival",
+    "festival air intrudu",
+    "pesta air intrudu",
+    "kristang intrudu"
+   ],
+   "t": 100,
+   "f": "Intrudu ialah festival air Kristang di Melaka pada Ahad sebelum Rabu Abu."
+  },
+  {
+   "n": "Pesta Rumbia",
+   "a": [
+    "festival rumbia",
+    "rumbia festival",
+    "pesta rumbia kuala penyu"
+   ],
+   "t": 100,
+   "f": "Pesta Rumbia diadakan di Kuala Penyu, Sabah."
+  },
+  {
+   "n": "Pesta Kelapa",
+   "a": [
+    "festival kelapa",
+    "coconut festival",
+    "pesta kelapa kudat"
+   ],
+   "t": 100,
+   "f": "Pesta Kelapa diadakan di Kudat, Sabah."
+  },
+  {
+   "n": "Pesta Jagung",
+   "a": [
+    "festival jagung",
+    "maize festival",
+    "corn festival",
+    "pesta jagung kota marudu"
+   ],
+   "t": 100,
+   "f": "Pesta Jagung diadakan di Kota Marudu, Sabah."
+  },
+  {
+   "n": "Pesta Kalimaran",
+   "a": [
+    "kalimaran",
+    "kalimaran festival",
+    "festival kalimaran"
+   ],
+   "t": 100,
+   "f": "Pesta Kalimaran ialah perayaan kaum Murut di Sabah."
+  },
+  {
+   "n": "Krishna Jayanthi",
+   "a": [
+    "janmashtami",
+    "krishna janmashtami",
+    "krishna jayanti"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Vinayagar Chaturthi",
+   "a": [
+    "ganesh chaturthi",
+    "vinayaka chaturthi",
+    "vinayagar chathurthi",
+    "ganesha chaturthi"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kartika Deepam",
+   "a": [
+    "karthigai deepam",
+    "karthikai deepam",
+    "kartika purnima",
+    "karthigai",
+    "kartigai deepam"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pesta Qixi",
+   "a": [
+    "qixi festival",
+    "qixi",
+    "chinese valentine's day",
+    "chinese valentines day",
+    "valentine cina",
+    "hari valentine cina",
+    "qi xi"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Hari Chung Yeung",
+   "a": [
+    "double ninth festival",
+    "chung yeung",
+    "chong yang",
+    "double ninth",
+    "chung yeung festival"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pai Ti Kong",
+   "a": [
+    "hari lahir maharaja jed",
+    "festival tian gong",
+    "tian gong",
+    "hari lahir maharaja langit",
+    "jade emperor",
+    "bai tian gong",
+    "pai tee kong",
+    "jade emperor birthday",
+    "ti kong dan",
+    "jade emperor day"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ugadi",
+   "a": [
+    "ugadi festival",
+    "telugu new year",
+    "ugadi telugu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Saraswati Puja",
+   "a": [
+    "saraswathi puja",
+    "saraswati pooja",
+    "saraswathi pooja",
+    "saraswati"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Skanda Sashti",
+   "a": [
+    "skanda sasti",
+    "kanda sashti",
+    "kanda sasti",
+    "skanda shashti"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Panguni Uthiram",
+   "a": [
+    "panguni uthiram festival"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Rama Navami",
+   "a": [
+    "ram navami",
+    "sri rama navami"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Akshaya Tritiya",
+   "a": [
+    "akshay tritiya"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Raksha Bandhan",
+   "a": [
+    "rakhi",
+    "raksha bandan",
+    "rakhi festival"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

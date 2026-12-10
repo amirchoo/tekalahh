@@ -112,6 +112,13 @@
    "cat": "hiburan"
   },
   {
+   "id": "filem",
+   "q": "Namakan satu filem Malaysia (tajuk filem)",
+   "count": 623,
+   "cat": "hiburan",
+   "since": 5
+  },
+  {
    "id": "glc",
    "q": "Namakan satu GLC (syarikat milik atau dikawal kerajaan) atau badan pelaburan kerajaan Malaysia",
    "count": 91,
@@ -154,6 +161,13 @@
    "q": "Namakan satu kelab bola sepak dari Malaysia",
    "count": 179,
    "cat": "sukan"
+  },
+  {
+   "id": "kerajaan-lama",
+   "q": "Namakan satu kerajaan, kesultanan atau empayar lama yang pernah memerintah sebahagian Malaysia hari ini",
+   "count": 41,
+   "cat": "sejarah",
+   "since": 5
   },
   {
    "id": "kereta",
@@ -296,6 +310,13 @@
    "since": 5
   },
   {
+   "id": "panggilan",
+   "q": "Namakan satu panggilan untuk ahli keluarga yang digunakan di Malaysia (dalam apa-apa bahasa)",
+   "count": 141,
+   "cat": "budaya",
+   "since": 5
+  },
+  {
    "id": "pantai",
    "q": "Namakan satu pantai di Malaysia",
    "count": 118,
@@ -340,6 +361,13 @@
    "q": "Namakan satu penyanyi pop Malaysia",
    "count": 267,
    "cat": "hiburan"
+  },
+  {
+   "id": "perayaan",
+   "q": "Namakan satu perayaan atau hari cuti umum yang disambut di Malaysia",
+   "count": 79,
+   "cat": "budaya",
+   "since": 5
   },
   {
    "id": "permainan",
@@ -448,6 +476,13 @@
    "q": "Namakan satu universiti awam atau swasta di Malaysia",
    "count": 108,
    "cat": "tempat"
+  },
+  {
+   "id": "zoo",
+   "q": "Namakan satu zoo, taman burung, akuarium atau pusat haiwan di Malaysia yang boleh dilawati",
+   "count": 40,
+   "cat": "tempat",
+   "since": 5
   }
  ],
  "hidden": [],

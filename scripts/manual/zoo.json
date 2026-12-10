@@ -1,0 +1,521 @@
+{
+ "id": "zoo",
+ "q": "Namakan satu zoo, taman burung, akuarium atau pusat haiwan di Malaysia yang boleh dilawati",
+ "strip": [
+  "the",
+  "pusat",
+  "taman"
+ ],
+ "answers": [
+  {
+   "n": "Zoo Negara",
+   "a": [
+    "national zoo",
+    "zoo negara malaysia",
+    "national zoo of malaysia",
+    "zoo ampang",
+    "zoo negara ulu klang",
+    "pusat konservasi panda gergasi",
+    "giant panda conservation centre"
+   ],
+   "t": 10,
+   "f": "Zoo Negara dibuka pada 14 November 1963 oleh Tunku Abdul Rahman. Panda Xing Xing dan Liang Liang tiba pada 21 Mei 2014 dan pulang ke China pada Mei 2025."
+  },
+  {
+   "n": "Aquaria KLCC",
+   "a": [
+    "aquaria",
+    "aquarium klcc",
+    "akuarium klcc",
+    "oceanarium klcc",
+    "aquaria kuala lumpur"
+   ],
+   "t": 10,
+   "f": "Aquaria KLCC dirasmikan pada Ogos 2005 di bawah Pusat Konvensyen Kuala Lumpur, dengan terowong akuarium sepanjang 90 meter dan lebih 250 spesies."
+  },
+  {
+   "n": "Taman Burung Kuala Lumpur",
+   "a": [
+    "kl bird park",
+    "bird park kl",
+    "kuala lumpur bird park",
+    "taman burung kl",
+    "taman burung tasik perdana",
+    "kl bird park lake gardens"
+   ],
+   "t": 10,
+   "f": "Dibuka pada 15 November 1991 di atas 20.9 ekar, dengan lebih 3,000 ekor burung daripada lebih 200 spesies, di bawah jaring bumbung yang besar."
+  },
+  {
+   "n": "Zoo Taiping & Night Safari",
+   "a": [
+    "zoo taiping",
+    "taiping zoo",
+    "zoo taiping night safari",
+    "night safari taiping",
+    "taiping night safari",
+    "zoo taiping dan night safari"
+   ],
+   "t": 30,
+   "f": "Zoo Taiping ditubuhkan pada 1961 dan Night Safarinya yang dibuka pada 2003 diiktiraf Malaysia Book of Records sebagai yang pertama di negara ini."
+  },
+  {
+   "n": "Zoo Melaka",
+   "a": [
+    "melaka zoo",
+    "malacca zoo",
+    "zoo melaka night safari",
+    "melaka zoo and night safari",
+    "zoo ayer keroh",
+    "zoo air keroh",
+    "zoo melaka dan night safari"
+   ],
+   "t": 30,
+   "f": "Dibuka kepada umum pada 13 Ogos 1987, dan merupakan zoo kedua terbesar di Malaysia selepas Zoo Negara."
+  },
+  {
+   "n": "Zoo Johor",
+   "a": [
+    "johor zoo",
+    "kebun binatang johor",
+    "zoo johor bahru",
+    "zoo jb",
+    "jb zoo",
+    "kebun binatang sultan ibrahim"
+   ],
+   "t": 30,
+   "f": "Dibuka pada 1928 oleh Sultan Sir Ibrahim sebagai Kebun Binatang, dikatakan zoo tertua di Malaysia dan satu-satunya yang ditadbir kerajaan negeri."
+  },
+  {
+   "n": "Pusat Pemulihan Orang Utan Sepilok",
+   "a": [
+    "sepilok orangutan rehabilitation centre",
+    "sepilok",
+    "sepilok orang utan",
+    "pusat pemulihan orangutan sepilok",
+    "sepilok orangutan",
+    "sepilok orang utan rehabilitation centre",
+    "sepilok orangutan sanctuary"
+   ],
+   "t": 30,
+   "f": "Dibuka pada 1964 berhampiran Sandakan, Sabah, dan dikenali sebagai projek pemulihan orang utan rasmi yang pertama di kawasan itu. Sekitar 60 hingga 80 orang utan hidup bebas di hutan rizabnya."
+  },
+  {
+   "n": "Taman Hidupan Liar Lok Kawi",
+   "a": [
+    "lok kawi wildlife park",
+    "lok kawi zoo",
+    "lok kawi",
+    "zoo lok kawi",
+    "taman hidupan liar lok kawi sabah"
+   ],
+   "t": 30,
+   "f": "Dibuka pada 17 Februari 2007 dan diuruskan Jabatan Hidupan Liar Sabah, memamerkan haiwan terutamanya yang endemik Sabah."
+  },
+  {
+   "n": "A'Famosa Safari Wonderland",
+   "a": [
+    "afamosa safari wonderland",
+    "a famosa safari",
+    "afamosa safari",
+    "safari wonderland",
+    "a'famosa safari",
+    "a famosa safari wonderland",
+    "safari wonderland melaka"
+   ],
+   "t": 30,
+   "f": "Di sini pengunjung naik trak safari untuk tengok jerapah, harimau, rusa dan banyak lagi, dalam kompleks A'Famosa di Alor Gajah."
+  },
+  {
+   "n": "Taman Burung Pulau Pinang",
+   "a": [
+    "penang bird park",
+    "bird park penang",
+    "taman burung seberang jaya",
+    "bird park seberang jaya",
+    "taman burung penang",
+    "penang bird park seberang jaya"
+   ],
+   "t": 30,
+   "f": "Dibuka pada 1988 di Seberang Jaya. Idea asalnya datang daripada Tun Dr Lim Chong Eu, dan taman ini menempatkan kira-kira 300 spesies burung."
+  },
+  {
+   "n": "Entopia",
+   "a": [
+    "entopia penang",
+    "entopia by penang butterfly farm",
+    "penang butterfly farm",
+    "ladang rama-rama pulau pinang",
+    "ladang rama rama penang",
+    "butterfly farm penang",
+    "taman rama-rama pulau pinang"
+   ],
+   "t": 30,
+   "f": "Bermula sebagai Penang Butterfly Farm di Teluk Bahang, diasaskan David Goh pada 1986, dan dijenamakan semula sebagai Entopia sekitar 2015."
+  },
+  {
+   "n": "Underwater World Langkawi",
+   "a": [
+    "underwater world",
+    "dunia bawah air langkawi",
+    "akuarium langkawi",
+    "langkawi aquarium",
+    "underwater world pantai cenang",
+    "aquarium langkawi"
+   ],
+   "t": 30,
+   "f": "Di Pantai Cenang, ada terowong kaca menembusi tangki air masin dan penguin rockhopper, sesuatu yang agak pelik untuk pulau tropika."
+  },
+  {
+   "n": "Sunway Lagoon Wildlife Park",
+   "a": [
+    "sunway lagoon zoo",
+    "zoo sunway lagoon",
+    "sunway lagoon wildlife",
+    "wildlife park sunway lagoon",
+    "taman hidupan liar sunway lagoon"
+   ],
+   "t": 30,
+   "f": "Zoo dalam taman tema Sunway Lagoon, Bandar Sunway, dengan lebih 150 spesies haiwan."
+  },
+  {
+   "n": "Pusat Konservasi Gajah Kebangsaan Kuala Gandah",
+   "a": [
+    "kuala gandah elephant conservation centre",
+    "kuala gandah",
+    "pusat konservasi gajah",
+    "national elephant conservation centre",
+    "pusat konservasi gajah kuala gandah",
+    "kuala gandah elephant sanctuary",
+    "pkgk kuala gandah"
+   ],
+   "t": 30,
+   "f": "Ditubuhkan pada 1989 oleh Perhilitan di kawasan 30 hektar dalam Hutan Perlindungan Krau, Pahang. Di sinilah gajah liar yang bermasalah dipindahkan dan dijaga."
+  },
+  {
+   "n": "Pusat Hidupan Liar Semenggoh",
+   "a": [
+    "semenggoh wildlife centre",
+    "semenggoh",
+    "semenggoh orang utan",
+    "semenggoh orangutan",
+    "pusat hidupan liar semenggoh kuching",
+    "semenggoh wildlife rehabilitation centre",
+    "semenggoh nature reserve"
+   ],
+   "t": 30,
+   "f": "Ditubuhkan pada 1975 berhampiran Kuching dan terkenal dengan orang utan separa liar. Ritchie, jantan paling terkenal di sana, lahir pada 1981."
+  },
+  {
+   "n": "Taman Rama-Rama Kuala Lumpur",
+   "a": [
+    "kl butterfly park",
+    "kuala lumpur butterfly park",
+    "taman rama rama kuala lumpur",
+    "taman rama-rama kl",
+    "taman rama rama kl",
+    "butterfly park kl"
+   ],
+   "t": 30,
+   "f": "Dibuka pada 1992 di Tasik Perdana, dengan lebih 5,000 rama-rama dalam kawasan 80,000 kaki persegi."
+  },
+  {
+   "n": "Sea Life Malaysia",
+   "a": [
+    "sea life legoland",
+    "sea life legoland malaysia",
+    "legoland sea life",
+    "akuarium legoland",
+    "sealife legoland",
+    "sealife malaysia",
+    "sea life johor",
+    "sea life johor bahru"
+   ],
+   "t": 30,
+   "f": "Akuarium dalam Legoland Malaysia, Johor, dibuka pada 2019 dan menempatkan lebih 13,000 haiwan marin daripada 120 spesies."
+  },
+  {
+   "n": "Farm in the City",
+   "a": [
+    "farm in the city seri kembangan",
+    "farm in d city",
+    "farm in city"
+   ],
+   "t": 30,
+   "f": "Zoo interaktif seluas kira-kira 7 ekar di Seri Kembangan, tempat budak bandar boleh suap dan pegang haiwan."
+  },
+  {
+   "n": "Taman Buaya Melaka",
+   "a": [
+    "melaka crocodile farm",
+    "melaka crocodile and recreational park",
+    "taman buaya dan rekreasi melaka",
+    "crocodile farm melaka",
+    "malacca crocodile farm",
+    "taman buaya dan rekreasi"
+   ],
+   "t": 30,
+   "f": "Dibuka pada Julai 1987 di Ayer Keroh, dikatakan ladang buaya terbesar di Malaysia, siap dengan replika mini mercu tanda Malaysia."
+  },
+  {
+   "n": "Taman Pulau Penyu",
+   "a": [
+    "turtle islands park",
+    "turtle islands",
+    "pulau selingan",
+    "selingan island",
+    "turtle island",
+    "selingan turtle islands park",
+    "taman pulau-pulau penyu",
+    "taman kepulauan penyu",
+    "turtle islands national park"
+   ],
+   "t": 30,
+   "f": "Terletak kira-kira 40 km dari Sandakan dan ditadbir Taman-Taman Sabah. Hatceri penyu pertama dibina di Pulau Selingan pada 1966, dan hanya Selingan dibuka untuk pelancong bermalam."
+  },
+  {
+   "n": "Labuk Bay Proboscis Monkey Sanctuary",
+   "a": [
+    "labuk bay",
+    "santuari monyet belanda labuk bay",
+    "monyet belanda labuk bay",
+    "labuk bay sanctuary",
+    "labuk bay proboscis monkey"
+   ],
+   "t": 30,
+   "f": "Santuari monyet belanda ini dibuka kepada umum sekitar 2001 di tengah ladang kelapa sawit berhampiran Sandakan, dan monyet disuap di dua pelantar setiap hari."
+  },
+  {
+   "n": "Langkawi Wildlife Park",
+   "a": [
+    "langkawi bird paradise",
+    "taman hidupan liar langkawi",
+    "langkawi bird park",
+    "taman burung langkawi",
+    "langkawi wildlife park kuah"
+   ],
+   "t": 60,
+   "f": "Dahulu dikenali sebagai Langkawi Bird Paradise, namanya ditukar kepada Langkawi Wildlife Park pada 1 Januari 2006."
+  },
+  {
+   "n": "Pusat Konservasi Beruang Matahari Borneo",
+   "a": [
+    "bornean sun bear conservation centre",
+    "bsbcc",
+    "sun bear conservation centre",
+    "sun bear centre sepilok",
+    "sun bear sepilok",
+    "pusat beruang matahari sepilok",
+    "pusat konservasi beruang matahari"
+   ],
+   "t": 60,
+   "f": "Diasaskan oleh pakar biologi Wong Siew Te di Sepilok, bersebelahan pusat orang utan, dan dikatakan satu-satunya pusat penyelamatan beruang matahari di dunia."
+  },
+  {
+   "n": "Pusat Hidupan Liar Matang",
+   "a": [
+    "matang wildlife centre",
+    "matang",
+    "pusat hidupan liar matang kuching",
+    "matang wildlife centre kubah"
+   ],
+   "t": 60,
+   "f": "Terletak di pinggir Taman Negara Kubah berhampiran Kuching dan diuruskan Perbadanan Perhutanan Sarawak, merawat orang utan, beruang matahari dan haiwan terlindung lain."
+  },
+  {
+   "n": "Pulau Orang Utan Bukit Merah",
+   "a": [
+    "bukit merah orang utan island",
+    "orang utan island",
+    "orangutan island bukit merah",
+    "pulau orang utan",
+    "pulau orangutan bukit merah",
+    "orang utan island bukit merah"
+   ],
+   "t": 60,
+   "f": "Bermula pada Februari 2000 di Bukit Merah, Perak, dan dahulunya dikenali sebagai Pulau Panjang."
+  },
+  {
+   "n": "Jong's Crocodile Farm",
+   "a": [
+    "jong's crocodile farm and zoo",
+    "jongs crocodile farm",
+    "ladang buaya jong",
+    "ladang buaya siburan",
+    "jong crocodile farm",
+    "jong's crocodile farm & zoo"
+   ],
+   "t": 60,
+   "f": "Di Siburan, Kuching. Pengasasnya Yong Kian Sen mula mengumpul buaya sejak 1963, dan ladang ini dibuka pada 1979."
+  },
+  {
+   "n": "Miri Crocodile Farm",
+   "a": [
+    "miri crocodile farm cum mini zoo",
+    "ladang buaya miri",
+    "miri crocodile farm and mini zoo",
+    "miri crocodile farm and zoo"
+   ],
+   "t": 60,
+   "f": "Dibuka pada 16 Ogos 1998, ladang buaya kedua di Sarawak selepas Jong's."
+  },
+  {
+   "n": "Melaka Butterfly and Reptile Sanctuary",
+   "a": [
+    "melaka butterfly reptile sanctuary",
+    "taman rama-rama dan reptilia melaka",
+    "melaka butterfly farm",
+    "ayer keroh butterfly farm",
+    "mbrs",
+    "melaka butterfly and reptile"
+   ],
+   "t": 60,
+   "f": "Dibuka pada 1 Februari 1991 di Ayer Keroh, bermula sebagai rumah rama-rama di atas 11 hektar hutan."
+  },
+  {
+   "n": "Taman Burung Melaka",
+   "a": [
+    "melaka bird park",
+    "malacca bird park",
+    "bird park ayer keroh",
+    "bird park melaka",
+    "taman burung ayer keroh"
+   ],
+   "t": 60,
+   "f": "Dibuka pada 2013 di Ayer Keroh atas tanah 2.02 hektar, dikatakan taman burung terbesar di Asia menurut laporan 2013."
+  },
+  {
+   "n": "Zoo Kemaman",
+   "a": [
+    "kemaman zoo",
+    "zoo kemaman and recreation park",
+    "zoo dan taman rekreasi kemaman",
+    "taman rekreasi dan zoo mini kemaman",
+    "mini zoo kemaman",
+    "kemaman zoo and recreation park"
+   ],
+   "t": 60,
+   "f": "Dibuka pada 11 Ogos 2009 dan diuruskan Majlis Perbandaran Kemaman."
+  },
+  {
+   "n": "Zoo Mini Taman Teruntum",
+   "a": [
+    "mini zoo taman teruntum",
+    "zoo teruntum",
+    "taman teruntum",
+    "teruntum mini zoo",
+    "mini zoo kuantan",
+    "zoo mini teruntum",
+    "zoo mini kuantan"
+   ],
+   "t": 60,
+   "f": "Taman rekreasi dan zoo mini di Kuantan, bertentangan dengan Royal Pahang Golf Club."
+  },
+  {
+   "n": "Crocodile Adventureland Langkawi",
+   "a": [
+    "crocodile adventureland",
+    "taman buaya langkawi",
+    "langkawi crocodile farm",
+    "ladang buaya langkawi",
+    "langkawi crocodile adventureland",
+    "crocodile adventureland kuah"
+   ],
+   "t": 60,
+   "f": "Ladang buaya di Jalan Datai, Langkawi, dibuka setiap hari."
+  },
+  {
+   "n": "Pusat Konservasi dan Maklumat Penyu Rantau Abang",
+   "a": [
+    "rantau abang turtle centre",
+    "rantau abang turtle conservation and information centre",
+    "rantau abang",
+    "pusat penyu rantau abang",
+    "rantau abang tcic",
+    "pusat maklumat penyu rantau abang",
+    "pusat penyu rantau abang dungun"
+   ],
+   "t": 60,
+   "f": "Di Dungun, Terengganu, pantai Rantau Abang menerima pendaratan penyu belimbing, penyu agar dan penyu karah, dan pusat ini dibuka setiap hari."
+  },
+  {
+   "n": "Pusat Konservasi Penyu Chendor",
+   "a": [
+    "chendor turtle sanctuary",
+    "pantai chendor",
+    "chendor turtle beach",
+    "pusat penyu chendor",
+    "pusat konservasi dan maklumat penyu cherating",
+    "cherating turtle sanctuary",
+    "chendor"
+   ],
+   "t": 60,
+   "f": "Di Chendor, Kuantan, ada program pengeraman dan konservasi penyu yang terbuka kepada orang ramai."
+  },
+  {
+   "n": "Bukit Gambang Safari Park",
+   "a": [
+    "bukit gambang safari",
+    "bukit gambang zoo",
+    "safari park bukit gambang",
+    "bukit gambang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kebun Binatang Saleng",
+   "a": [
+    "zoo saleng",
+    "saleng zoo",
+    "zoo saleng kulai"
+   ],
+   "t": 85,
+   "f": "Zoo persendirian popular di Kulai, Johor, kemudian ditutup, dan pernah dirancang dibuka semula dengan nama baharu dan haiwan lebih sedikit."
+  },
+  {
+   "n": "Taman Wetland Paya Indah",
+   "a": [
+    "paya indah wetlands",
+    "paya indah",
+    "taman paya indah",
+    "taman wetland paya indah"
+   ],
+   "t": 85,
+   "f": "Kawasan seluas lebih 1,100 ekar di Kuala Langat, Selangor, berfungsi sebagai tempat perlindungan hidupan liar."
+  },
+  {
+   "n": "Ladang Buaya Teluk Sengat",
+   "a": [
+    "teluk sengat crocodile farm",
+    "teluk sengat",
+    "zoo teluk sengat",
+    "taman buaya teluk sengat"
+   ],
+   "t": 85,
+   "f": "Ladang buaya di Ayer Tawar, Johor."
+  },
+  {
+   "n": "Pusat Penyu Ma' Daerah",
+   "a": [
+    "ma daerah turtle sanctuary",
+    "pusat konservasi penyu ma daerah",
+    "ma'daerah turtle sanctuary",
+    "pusat konservasi penyu kerteh",
+    "ma daerah kerteh turtle sanctuary"
+   ],
+   "t": 100,
+   "f": "Salah satu daripada 10 tapak yang diurus di bawah pusat penyu Rantau Abang, terletak di Kerteh, Terengganu."
+  },
+  {
+   "n": "Zoo Mini Kuala Krai",
+   "a": [
+    "kuala krai mini zoo",
+    "zoo kuala krai",
+    "mini zoo kuala krai"
+   ],
+   "t": 100,
+   "f": "Zoo mini di Kuala Krai, Kelantan."
+  }
+ ]
+}

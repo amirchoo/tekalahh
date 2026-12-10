@@ -5,7 +5,7 @@ import { Mail, SignArrow, Sound, Share } from './Icons'
 import { CAT_LABEL } from './lib/categories'
 import { isMuted, onMuteChange, setMuted, sfx } from './lib/sfx'
 import { buildIndex, findAnswer, norm, suggestAnswer } from './lib/match'
-import { logAnswer, sendFeedback } from './lib/log'
+import { logAnswer, playerCount, sendFeedback } from './lib/log'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
   altOf, dateOf, markSeen, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
@@ -266,6 +266,8 @@ function MuteButton() {
 
 function Home({ day, saved, promptCount, onOpen }) {
   const allDone = ACTIVE_MODES.every((m) => isDone(saved[m]))
+  const [players, setPlayers] = useState(null)
+  useEffect(() => { playerCount().then(setPlayers) }, [])
   return (
     <section className="home">
       <div className="sign big home-sign">
@@ -300,6 +302,7 @@ function Home({ day, saved, promptCount, onOpen }) {
       <p className="home-meta">
         {allDone ? <Countdown /> : 'Set baharu setiap hari, 12 tengah malam'}
         <span aria-hidden="true"> · </span>{promptCount} topik
+        {players > 0 && <><span aria-hidden="true"> · </span><b>{players.toLocaleString('en-MY')}</b> pemain</>}
       </p>
 
       <FeedbackBox

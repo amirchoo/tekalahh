@@ -1,0 +1,521 @@
+{
+ "id": "kerajaan-lama",
+ "q": "Namakan satu kerajaan, kesultanan atau empayar lama yang pernah memerintah sebahagian Malaysia hari ini",
+ "strip": [
+  "kerajaan",
+  "kesultanan",
+  "empayar",
+  "negeri",
+  "the",
+  "of",
+  "kingdom",
+  "sultanate",
+  "empire",
+  "koloni",
+  "pendudukan"
+ ],
+ "answers": [
+  {
+   "n": "Kesultanan Melaka",
+   "a": [
+    "melaka",
+    "malacca",
+    "kesultanan melayu melaka",
+    "empayar melaka",
+    "kerajaan melayu melaka",
+    "melaka sultanate",
+    "malacca sultanate"
+   ],
+   "t": 10,
+   "f": "Kesultanan Melaka diasaskan sekitar 1400 oleh Parameswara."
+  },
+  {
+   "n": "British",
+   "a": [
+    "british empire",
+    "empayar british",
+    "inggeris",
+    "british malaya",
+    "england",
+    "united kingdom",
+    "uk",
+    "tanah melayu british",
+    "kerajaan inggeris"
+   ],
+   "t": 10,
+   "f": "British bertapak di Pulau Pinang pada 1786 melalui Francis Light."
+  },
+  {
+   "n": "Kesultanan Johor",
+   "a": [
+    "johor",
+    "johor riau",
+    "johor lama",
+    "johor-riau",
+    "empayar johor",
+    "empayar johor riau",
+    "johor riau lingga",
+    "johor darul takzim",
+    "kerajaan johor lama"
+   ],
+   "t": 10,
+   "f": "Kesultanan Johor ditubuhkan sekitar 1528."
+  },
+  {
+   "n": "Kesultanan Kedah",
+   "a": [
+    "kedah",
+    "kedah darul aman",
+    "kedah sultanate"
+   ],
+   "t": 10,
+   "f": "Kesultanan Kedah dikatakan bermula 1136 apabila Phra Ong Mahawangsa memeluk Islam."
+  },
+  {
+   "n": "Srivijaya",
+   "a": [
+    "sriwijaya",
+    "sri vijaya",
+    "seri wijaya",
+    "empayar srivijaya",
+    "empayar sriwijaya",
+    "kerajaan sriwijaya",
+    "srivijaya empire"
+   ],
+   "t": 10,
+   "f": "Srivijaya dominan di Semenanjung Tanah Melayu dari sekitar abad ke-7, dan menakluk Langkasuka sekitar 750."
+  },
+  {
+   "n": "Melaka Portugis",
+   "a": [
+    "portugis",
+    "portuguese",
+    "portugal",
+    "portuguese malacca",
+    "a famosa portugis",
+    "melaka portugal"
+   ],
+   "t": 30,
+   "f": "Portugis menguasai Melaka dari 1511 hingga 1641."
+  },
+  {
+   "n": "Melaka Belanda",
+   "a": [
+    "belanda",
+    "dutch",
+    "voc",
+    "dutch malacca",
+    "dutch east india company",
+    "holland",
+    "syarikat hindia timur belanda"
+   ],
+   "t": 30,
+   "f": "Belanda memerintah Melaka dari 1641."
+  },
+  {
+   "n": "Negeri-Negeri Selat",
+   "a": [
+    "straits settlements",
+    "negeri negeri selat",
+    "negeri selat",
+    "koloni negeri selat"
+   ],
+   "t": 30,
+   "f": "Negeri-Negeri Selat (Pulau Pinang, Melaka, Singapura) ditubuhkan 1826, jadi tanah jajahan Mahkota 1 April 1867 dan dibubarkan 1 April 1946."
+  },
+  {
+   "n": "Negeri-Negeri Melayu Bersekutu",
+   "a": [
+    "federated malay states",
+    "fms",
+    "nmb",
+    "negeri melayu bersekutu",
+    "negeri negeri melayu bersekutu"
+   ],
+   "t": 30,
+   "f": "Dibentuk 1896 dan terdiri daripada Selangor, Perak, Negeri Sembilan dan Pahang."
+  },
+  {
+   "n": "Malayan Union",
+   "a": [
+    "kesatuan tanah melayu",
+    "kesatuan malaya",
+    "malayan union 1946"
+   ],
+   "t": 30,
+   "f": "Malayan Union bermula 1 April 1946 dan digantikan Persekutuan Tanah Melayu pada 1948 selepas bantahan orang Melayu."
+  },
+  {
+   "n": "Persekutuan Tanah Melayu",
+   "a": [
+    "federation of malaya",
+    "malaya",
+    "tanah melayu",
+    "persekutuan malaya",
+    "federation malaya"
+   ],
+   "t": 30,
+   "f": "Persekutuan Tanah Melayu ditubuhkan 1948 dan merdeka pada 31 Ogos 1957."
+  },
+  {
+   "n": "Pendudukan Jepun",
+   "a": [
+    "jepun",
+    "japan",
+    "japanese occupation",
+    "empayar jepun",
+    "japanese empire",
+    "tentera jepun",
+    "kerajaan jepun",
+    "nippon"
+   ],
+   "t": 30,
+   "f": "Jepun menyerang Tanah Melayu pada 8 Disember 1941 dan menyerah kalah pada 14 Ogos 1945."
+  },
+  {
+   "n": "Kesultanan Perak",
+   "a": [
+    "perak",
+    "perak darul ridzuan"
+   ],
+   "t": 30,
+   "f": "Kesultanan Perak ditubuhkan sekitar 1528."
+  },
+  {
+   "n": "Kesultanan Pahang",
+   "a": [
+    "pahang",
+    "pahang darul makmur",
+    "pahang sultanate"
+   ],
+   "t": 30,
+   "f": "Kesultanan Pahang dikatakan ditubuhkan sekitar 1470."
+  },
+  {
+   "n": "Kesultanan Kelantan",
+   "a": [
+    "kelantan",
+    "kelantan darul naim",
+    "kelantan sultanate"
+   ],
+   "t": 30,
+   "f": "Long Muhammad mengisytiharkan dirinya Sultan Muhammad I pada 1800."
+  },
+  {
+   "n": "Kesultanan Terengganu",
+   "a": [
+    "terengganu",
+    "trengganu",
+    "terengganu darul iman",
+    "terengganu sultanate"
+   ],
+   "t": 30,
+   "f": "Kesultanan Terengganu ditubuhkan sekitar 1708."
+  },
+  {
+   "n": "Kesultanan Selangor",
+   "a": [
+    "selangor",
+    "selangor darul ehsan",
+    "selangor sultanate"
+   ],
+   "t": 30,
+   "f": "Kesultanan Selangor ditubuhkan sekitar 1766."
+  },
+  {
+   "n": "Negeri Sembilan",
+   "a": [
+    "yang di pertuan besar",
+    "yamtuan besar",
+    "negeri sembilan darul khusus",
+    "sembilan",
+    "sistem yang di pertuan besar"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Majapahit",
+   "a": [
+    "empayar majapahit",
+    "kerajaan majapahit",
+    "majapahit empire",
+    "majapahit jawa"
+   ],
+   "t": 30,
+   "f": "Nagarakretagama (1365) menyenaraikan Pahang, Kedah, Kelantan dan Terengganu sebagai jajahan Majapahit, tetapi sarjana menganggap kuasanya di sini kebanyakannya nominal."
+  },
+  {
+   "n": "Kerajaan Siam",
+   "a": [
+    "siam",
+    "thai",
+    "thailand",
+    "ayutthaya",
+    "ayuthia",
+    "kerajaan ayutthaya",
+    "rattanakosin",
+    "ayodhya",
+    "siam thai"
+   ],
+   "t": 30,
+   "f": "Menerusi Perjanjian Bangkok 10 Mac 1909, Siam menyerahkan hak ke atas Kedah, Kelantan, Terengganu dan Perlis kepada British."
+  },
+  {
+   "n": "Kesultanan Brunei",
+   "a": [
+    "brunei",
+    "brunei darussalam",
+    "empayar brunei",
+    "kerajaan brunei",
+    "bruneian sultanate"
+   ],
+   "t": 30,
+   "f": "Brunei pernah menguasai pantai Sarawak dan Sabah, dan menyerahkan Labuan kepada British pada 1846."
+  },
+  {
+   "n": "Kesultanan Sulu",
+   "a": [
+    "sulu",
+    "sultan sulu",
+    "sulu sultanate",
+    "kerajaan sulu"
+   ],
+   "t": 30,
+   "f": "Pada 1878 Sulu memberi konsesi Borneo Utara kepada Overbeck; waris Sulu mendakwa ia pajakan, bukan jualan."
+  },
+  {
+   "n": "Kerajaan Sarawak (Brooke)",
+   "a": [
+    "brooke",
+    "raj sarawak",
+    "white rajah",
+    "rajah putih",
+    "raja putih",
+    "dinasti brooke",
+    "kerajaan brooke",
+    "sarawak brooke",
+    "rajah brooke",
+    "sarawak",
+    "kerajaan sarawak",
+    "rajah sarawak"
+   ],
+   "t": 30,
+   "f": "James Brooke memerintah Sarawak dari 1841; Sarawak diserahkan kepada British dan jadi Tanah Jajahan Mahkota pada 1 Julai 1946."
+  },
+  {
+   "n": "Borneo Utara British",
+   "a": [
+    "north borneo",
+    "british north borneo",
+    "borneo utara",
+    "syarikat borneo utara british",
+    "british north borneo company",
+    "north borneo chartered company",
+    "chartered company",
+    "syarikat borneo utara",
+    "sabah lama",
+    "borneo utara british"
+   ],
+   "t": 30,
+   "f": "British North Borneo Company mendapat piagam daripada Queen Victoria pada 1 November 1881."
+  },
+  {
+   "n": "Langkasuka",
+   "a": [
+    "langkasuka kuno",
+    "lengkasuka",
+    "langkasukha",
+    "langkasuka kedah"
+   ],
+   "t": 30,
+   "f": "Langkasuka kerajaan awal Semenanjung; letaknya masih dipertikaikan (Kedah atau Patani)."
+  },
+  {
+   "n": "Gangga Negara",
+   "a": [
+    "ganga negara",
+    "gangga nagara",
+    "ganga nagara",
+    "gangganegara",
+    "kerajaan gangga negara"
+   ],
+   "t": 30,
+   "f": "Gangga Negara separa lagenda dalam Sejarah Melayu; ibu negaranya biasanya dikaitkan dengan Beruas, Perak."
+  },
+  {
+   "n": "Negeri-Negeri Melayu Tidak Bersekutu",
+   "a": [
+    "unfederated malay states",
+    "ums",
+    "nmtb",
+    "negeri melayu tidak bersekutu",
+    "negeri negeri melayu tidak bersekutu"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kesultanan Perlis",
+   "a": [
+    "perlis",
+    "perlis indera kayangan",
+    "raja perlis"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kesultanan Aceh",
+   "a": [
+    "aceh",
+    "acheh",
+    "aceh darussalam",
+    "kesultanan aceh darussalam",
+    "acehnese"
+   ],
+   "t": 60,
+   "f": "Iskandar Muda menakluk Pahang (1617), Kedah (1619) dan Perak (1620)."
+  },
+  {
+   "n": "Kerajaan Beruas",
+   "a": [
+    "beruas",
+    "kerajaan melayu beruas",
+    "beruas perak",
+    "kota beruas"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kedah Tua",
+   "a": [
+    "kedah purba",
+    "kataha",
+    "kadaram",
+    "kedaram",
+    "kerajaan kedah tua",
+    "kedah kuno",
+    "kedah lama",
+    "old kedah",
+    "ancient kedah",
+    "lembah bujang"
+   ],
+   "t": 60,
+   "f": "Kedah Tua dikaitkan dengan pelabuhan Kalah dan tapak Lembah Bujang."
+  },
+  {
+   "n": "Chi Tu",
+   "a": [
+    "chitu",
+    "tanah merah",
+    "red earth land",
+    "red earth",
+    "chi tu tanah merah",
+    "kerajaan chi tu"
+   ],
+   "t": 60,
+   "f": "Chi Tu (Tanah Merah) dikenali melalui rekod Cina dan lokasinya masih dipertikaikan."
+  },
+  {
+   "n": "Koloni Labuan",
+   "a": [
+    "labuan",
+    "crown colony of labuan",
+    "jajahan labuan",
+    "koloni mahkota labuan",
+    "tanah jajahan labuan"
+   ],
+   "t": 85,
+   "f": "Brunei menyerahkan Labuan kepada British pada 1846 dan ia jadi Tanah Jajahan Mahkota pada 1848."
+  },
+  {
+   "n": "Kerajaan Santubong",
+   "a": [
+    "santubong",
+    "sawaku",
+    "kerajaan sawaku",
+    "santubong kuno"
+   ],
+   "t": 85,
+   "f": "Seramik Dinasti Tang dan Song ditemui di Santubong, berhampiran Kuching."
+  },
+  {
+   "n": "Kerajaan Pahang Tua",
+   "a": [
+    "pahang tua",
+    "pahang purba",
+    "pahang kuno",
+    "pam pam",
+    "pahang lama",
+    "old pahang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kerajaan Kelantan Tua",
+   "a": [
+    "kelantan tua",
+    "kelantan purba",
+    "kelantan kuno",
+    "kelantan lama",
+    "old kelantan",
+    "ancient kelantan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pan Pan",
+   "a": [
+    "panpan",
+    "pan-pan",
+    "kerajaan pan pan"
+   ],
+   "t": 100,
+   "f": "Pan Pan dikenali melalui rekod Cina, lokasinya dipertikaikan."
+  },
+  {
+   "n": "Kerajaan Samadong",
+   "a": [
+    "samadong",
+    "sadong",
+    "kerajaan sadong"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kerajaan Melano",
+   "a": [
+    "melano",
+    "malano",
+    "kerajaan malano"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kerajaan Jembal",
+   "a": [
+    "jembal",
+    "kesultanan jembal",
+    "jembal kelantan"
+   ],
+   "t": 100,
+   "f": "Jembal ialah kerajaan kecil di timur laut Kelantan; keturunan pemerintahnya membawa kepada dinasti Long Yunus."
+  },
+  {
+   "n": "Kerajaan Reman",
+   "a": [
+    "reman",
+    "kingdom of reman",
+    "raja reman"
+   ],
+   "t": 100,
+   "f": "Sempadan Hulu Perak dengan Reman dimuktamadkan melalui Perjanjian Bangkok 10 Mac 1909."
+  }
+ ]
+}

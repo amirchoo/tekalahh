@@ -29,6 +29,23 @@ export function logAnswer({ day, mode, promptId, kind, answer = null, tier = nul
   }
 }
 
+// How many devices have played (see supabase/migrations/*_player_count.sql). null if unknown.
+export async function playerCount() {
+  if (!URL || !KEY) return null
+  try {
+    const r = await fetch(`${URL}/rest/v1/rpc/player_count`, {
+      method: 'POST',
+      headers: { apikey: KEY, Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' },
+      body: '{}',
+    })
+    if (!r.ok) return null
+    const n = Number(await r.json())
+    return Number.isFinite(n) ? n : null
+  } catch {
+    return null
+  }
+}
+
 // Player feedback (see supabase/migrations/*_feedback.sql). Resolves true when the server took it.
 export async function sendFeedback({ kind, promptId = null, body }) {
   if (!URL || !KEY) return false
