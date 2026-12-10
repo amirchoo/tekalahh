@@ -501,5 +501,14 @@
    "cat": "geografi"
   }
  ],
- "schedule": {}
+ "schedule": {
+  "3": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "agensi-kerajaan"
+  ]
+ }
 }
