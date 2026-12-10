@@ -20,43 +20,45 @@ export const MODES = {
     score: (t) => t,
     // keyed by score
     tiers: {
-      0: { name: 'Terlepas', sq: '⬛', cls: 'miss' },
-      10: { name: 'Lazim', sq: '⬜', cls: 'basi' },
+      0: { name: 'Tak Sempat', sq: '⬛', cls: 'miss' },
+      10: { name: 'Awam', sq: '⬜', cls: 'basi' },
       30: { name: 'Biasa', sq: '🟩', cls: 'biasa' },
-      60: { name: 'Agak Jarang', sq: '🟥', cls: 'boleh' },
-      85: { name: 'Jarang', sq: '🟪', cls: 'jarang' },
-      100: { name: 'Satu dalam Sejuta', sq: '🟨', cls: 'sejuta' },
+      60: { name: 'Bijak!', sq: '🟥', cls: 'boleh' },
+      85: { name: 'Genius!', sq: '🟪', cls: 'jarang' },
+      100: { name: 'Satu dalam Sejuta!', sq: '🟨', cls: 'sejuta' },
     },
     band(total) {
-      if (total >= 450) return 'Otak Sejuta'
+      if (total >= 450) return 'Otak Genius'
       if (total >= 300) return 'Hebat'
       if (total >= 150) return 'Sederhana'
       return 'Cuba Lagi'
     },
-    reach: (total) => `Sampai: ${placeAt(total)}`,
+    reach: (total) => `Tahniah! anda berjaya ke tingkat ${placeAt(total)}`,
   },
   turun: {
     id: 'turun',
     dir: 'down',
     name: 'Turun',
-    tagline: 'Ikut Ramai',
-    goal: 'Berikan jawapan yang paling ramai orang berikan. Mula di puncak Merdeka 118: semakin lazim jawapan Anda, semakin jauh Anda turun.',
+    tagline: 'Awam',
+    goal: 'Berikan jawapan yang paling awam. Mula di puncak Merdeka 118: semakin awam jawapan Anda, semakin jauh Anda turun.',
     score: (t) => FLIP[t] ?? 0,
     tiers: {
-      0: { name: 'Terlepas', sq: '⬛', cls: 'miss' },
-      10: { name: 'Sangat Luar Biasa', sq: '⬜', cls: 'basi' },
-      30: { name: 'Lain Macam', sq: '🟩', cls: 'biasa' },
-      60: { name: 'Sederhana', sq: '🟥', cls: 'boleh' },
-      85: { name: 'Waktu Puncak', sq: '🟪', cls: 'jarang' },
-      100: { name: 'Sardin MRT', sq: '🟨', cls: 'sejuta' },
+      0: { name: 'Tak Sempat', sq: '⬛', cls: 'miss' },
+      // keyed by score, named by the answer's rarity like Naik (Cho, 2026-12-10): Awam scores 100 here.
+      // Colours follow the score, so the best result in either mode is the yellow one.
+      10: { name: 'Satu dalam Sejuta!', sq: '⬜', cls: 'basi' },
+      30: { name: 'Genius!', sq: '🟩', cls: 'biasa' },
+      60: { name: 'Bijak!', sq: '🟥', cls: 'boleh' },
+      85: { name: 'Biasa', sq: '🟪', cls: 'jarang' },
+      100: { name: 'Awam', sq: '🟨', cls: 'sejuta' },
     },
     band(total) {
-      if (total >= 450) return 'Otak Sardin'
-      if (total >= 300) return 'Ikut Arus'
-      if (total >= 150) return 'Separuh Jalan'
-      return 'Berbeza Sendiri'
+      if (total >= 450) return 'Terpaling Awam'
+      if (total >= 300) return 'FOMO'
+      if (total >= 150) return 'Cerdik'
+      return 'Lain dari yang Lain'
     },
-    reach: (total) => `Sampai: ${placeAt(MAX - total)}`,
+    reach: (total) => `Tahniah! anda berjaya ke tingkat ${placeAt(MAX - total)}`,
   },
 }
 
@@ -68,7 +70,7 @@ export const altOf = (mode, total) => (MODES[mode].dir === 'up' ? total : MAX - 
 // from the mamak at 0 to the top of Merdeka 118 at a perfect 700. One building on screen at a time;
 // passing a roof jumps to the next, taller one. fl = floor (or metre) range shown while on it.
 export const STAGES = [
-  { key: 'mamak', name: 'Rumah Kedai', to: 40, fl: [1, 3], top: 'Bumbung rumah kedai' },
+  { key: 'mamak', name: 'Flat', to: 40, fl: [1, 3], top: 'Bumbung Flat' },
   { key: 'flat', name: 'Pangsapuri', to: 120, fl: [4, 21], top: 'Bumbung pangsapuri' },
   { key: 'kl', name: 'Menara KL', to: 250, fl: [90, 421], unit: 'm', top: 'Puncak Menara KL' },
   { key: 'ex', name: 'Exchange 106', to: 420, fl: [70, 106], top: 'Puncak Exchange 106' },
@@ -82,23 +84,30 @@ export function stageAt(a) {
   return i === -1 ? STAGES.length - 1 : i
 }
 export function placeAt(a) {
-  if (a <= 0) return 'Mamak bawah rumah kedai'
+  if (a <= 0) return 'Mamak'
   const s = STAGES[stageAt(a)]
   if (a >= s.to) return s.top
   const f = Math.round(s.fl[0] + ((s.fl[1] - s.fl[0]) * (a - s.from)) / (s.to - s.from))
-  return s.unit ? `${s.name} · ${f}${s.unit}` : `${s.name} · Tkt ${f}`
+  return s.unit ? `${s.name} · ${f}${s.unit}` : `${s.name} · Tingkat ${f}`
 }
 
 // The same place split for the play HUD: [building, level].
 export function placeParts(a) {
-  if (a <= 0) return ['Mamak', 'Bawah']
+  if (a <= 0) return ['Mamak', 'Tingkat 2']
   const s = STAGES[stageAt(a)]
   if (a >= s.to) return [s.name, 'Puncak']
   const f = Math.round(s.fl[0] + ((s.fl[1] - s.fl[0]) * (a - s.from)) / (s.to - s.from))
-  return [s.name, s.unit ? `${f}${s.unit}` : `Tkt ${f}`]
+  return [s.name, s.unit ? `${f}${s.unit}` : `Tingkat ${f}`]
 }
 
 // Day number in Malaysia time (1-based).
+// The date a day number falls on, Malaysia time, e.g. "10 Dis 2026" (Cho: date instead of "Hari 3").
+const BULAN = ['Jan', 'Feb', 'Mac', 'Apr', 'Mei', 'Jun', 'Jul', 'Ogo', 'Sep', 'Okt', 'Nov', 'Dis']
+export function dateOf(day) {
+  const d = new Date(LAUNCH_UTC + (day - 1) * 86400000)
+  return `${d.getUTCDate()} ${BULAN[d.getUTCMonth()]} ${d.getUTCFullYear()}`
+}
+
 export function todayNumber(now = Date.now()) {
   return Math.floor((now + MYT_OFFSET - LAUNCH_UTC) / 86400000) + 1
 }

@@ -340,7 +340,7 @@ main { flex: 1; display: flex; flex-direction: column; }
   animation: stamp 0.45s var(--ease-spring);
 }
 @keyframes stamp { from { transform: scale(1.9) rotate(-6deg); opacity: 0; } }
-.verdict.top { animation: stamp 0.45s var(--ease-spring), shine 1.1s 0.3s var(--ease-out); }
+.verdict.best { animation: stamp 0.45s var(--ease-spring), shine 1.1s 0.3s var(--ease-out); }
 @keyframes shine {
   0% { box-shadow: 0 0 0 0 rgba(255, 194, 14, 0.9), 0 14px 30px -12px rgba(0, 0, 0, 0.6); }
   100% { box-shadow: 0 0 0 26px rgba(255, 194, 14, 0), 0 14px 30px -12px rgba(0, 0, 0, 0.6); }

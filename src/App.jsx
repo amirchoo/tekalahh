@@ -8,7 +8,7 @@ import { buildIndex, findAnswer, norm, suggestAnswer } from './lib/match'
 import { logAnswer, sendFeedback } from './lib/log'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
-  altOf, markSeen, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
+  altOf, dateOf, markSeen, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
 } from './lib/game'
 
 // Shown in the contact panel on the home page.
@@ -42,7 +42,7 @@ export default function App() {
     fetch('/data/index.json')
       .then((r) => r.json())
       .then(setIndex)
-      .catch(() => setError('Soalan tidak dapat dimuatkan. Sila muat semula halaman.'))
+      .catch(() => setError('Alamak, Data Tekalahh dah habis! Cuba reload page ini'))
   }, [])
 
   const ids = useMemo(() => (index ? index.prompts.map((p) => p.id) : []), [index])
@@ -130,7 +130,7 @@ export default function App() {
 
   const playing = screen === 'play' || screen === 'practice'
   const quit = () => {
-    if (!window.confirm('Keluar? Soalan ini akan dikira terlepas.')) return
+    if (!window.confirm('Keluar? Soalan ini akan dikira tak sempat.')) return
     if (screen === 'play') {
       // Leaving mid-question burns it, same as a refresh.
       const cur = loadDay(mode, day)
@@ -150,7 +150,7 @@ export default function App() {
         <header className="top">
           <div className="brand">
             {playing ? <span className="logo">Tekalahh</span> : <button className="logo" onClick={goHome}>Tekalahh</button>}
-            <span className="brand-tag">Trivia harian Malaysia</span>
+            <span className="brand-tag">Sejauh mana anda tahu Tanah Air tercinta?</span>
           </div>
           <div className="top-right">
             {playing && asking && <button className="quit" onClick={quit}>Keluar</button>}
@@ -254,11 +254,11 @@ function Home({ day, saved, promptCount, onOpen }) {
   return (
     <section className="home">
       <div className="sign big home-sign">
-        <span className="shield">Hari {day}</span>
+        <span className="shield">{dateOf(day)}</span>
         <h1>Tekalahh</h1>
-        <div className="sign-sub">Trivia harian Malaysia</div>
+        <div className="sign-sub">Sejauh mana anda tahu Tanah Air tercinta?</div>
         <div className="sign-rule" />
-        <div className="sign-facts"><span>{PER_DAY} soalan</span><span>{SECONDS} saat setiap satu</span></div>
+        <div className="sign-facts"><span>{PER_DAY} Soalan</span><span>{SECONDS} Saat</span></div>
       </div>
 
       {ACTIVE_MODES.map((m) => {
@@ -524,7 +524,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
         </div>
       </div>
 
-      {!ready && <div className="stage"><p className="note panel">Memuatkan soalan…</p></div>}
+      {!ready && <div className="stage"><p className="note panel">Sedang Fikirkan Soalan…</p></div>}
 
       {ready && phase === 'climb' && last && <Climb mode={mode} r={last} from={total(results)} />}
 
@@ -536,7 +536,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
               <h2>{prompt.q}</h2>
               <div className="sign-sub goal">
                 <SignArrow dir={M.dir} size={13} />
-                {mode === 'naik' ? 'Cari jawapan paling jarang' : 'Cari jawapan paling lazim'}
+                {mode === 'naik' ? 'Cari jawapan paling jarang' : 'Cari jawapan paling awam'}
               </div>
             </div>
             {suggest ? (
@@ -628,7 +628,7 @@ function Climb({ mode, r, from }) {
         <SignArrow dir={M.dir} size={14} />
         <span>{placeAt(altOf(mode, from + r.s))}</span>
       </div>
-      <p className="climb-skip">Ketik untuk langkau</p>
+      <p className="climb-skip">Tekan untuk skip</p>
     </section>
   )
 }
@@ -640,7 +640,7 @@ function Reveal({ mode, prompt, r, sum }) {
   const best = prompt.answers.filter((a) => M.score(a.t) === 100 && a.n !== r.n).slice(0, 3)
   return (
     <div className={`reveal ${r.s ? '' : 'missed'}`} aria-live="polite">
-      <div className={`verdict ${tier.cls} ${r.s >= 100 ? 'top' : ''}`}>{tier.name}</div>
+      <div className={`verdict ${tier.cls} ${r.s >= 100 ? 'best' : ''}`}>{tier.name}</div>
       <div className="reveal-ans">{r.n ? `“${r.n}”` : 'Masa tamat'}</div>
       <div className="reveal-pts">
         <span className="pts">+{r.s} mata</span>
@@ -655,7 +655,7 @@ function Reveal({ mode, prompt, r, sum }) {
         </div>
       )}
       <p className="reveal-note">
-        {best.length > 0 && <>{mode === 'naik' ? 'Antara paling jarang' : 'Antara paling lazim'}: <b>{best.map((a) => a.n).join(', ')}</b><br /></>}
+        {best.length > 0 && <>{mode === 'naik' ? 'Antara paling jarang' : 'Antara paling awam'}: <b>{best.map((a) => a.n).join(', ')}</b><br /></>}
         {prompt.answers.length} jawapan sah. Senarai penuh di hujung permainan.
       </p>
       <FeedbackBox
@@ -694,7 +694,7 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
   return (
     <section className="result">
       <div className="sign big">
-        <span className="shield">{practice ? 'Latihan' : `Hari ${day}`}</span>
+        <span className="shield">{practice ? 'Main Lagi!' : dateOf(day)}</span>
         <div className="total">{shown}<small>/{MAX}</small></div>
         <h1>{M.band(sum)}</h1>
         <div className="sign-sub">{M.reach(sum)}</div>
@@ -715,7 +715,7 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
       </div>
 
       <div className="catch">
-        <h2 className="catch-h">Semua jawapan <span>Ketik soalan untuk senarai penuh</span></h2>
+        <h2 className="catch-h">Semua jawapan <span>Klik soalan untuk senarai penuh</span></h2>
         <ul className="recap">
           {ids.map((id, i) => {
             const r = results[i] || { s: 0 }
@@ -727,7 +727,7 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
                   <span className={`chip ${M.tiers[r.s].cls}`}>{r.s}</span>
                   <span className="recap-txt">
                     <span className="rq">{p?.q || '…'}</span>
-                    <span className="ra">{r.n || 'Terlepas'}</span>
+                    <span className="ra">{r.n || 'Tak Sempat'}</span>
                   </span>
                   <span className="recap-more" aria-hidden="true">{isOpen ? '−' : '+'}</span>
                 </button>
