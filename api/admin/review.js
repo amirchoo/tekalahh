@@ -7,7 +7,7 @@ const FN = process.env.REVIEW_FUNCTION_URL ||
   `${process.env.VITE_SUPABASE_URL || 'https://imdvfnbfuwptluvwwvfo.supabase.co'}/functions/v1/review-guesses`
 
 export default async function handler(req, res) {
-  if (!guard(req, res)) return
+  if (!(await guard(req, res))) return
   if (req.method !== 'POST') return res.status(405).send('method')
   if (!process.env.REVIEW_SECRET) return res.status(503).send('REVIEW_SECRET belum diset di Vercel')
   let body = null

@@ -1,14 +1,10 @@
-// Dev-server endpoints for the /admin page (apply: 'serve', never in a production build).
-// The live site uses api/admin/* instead, which commit to GitHub rather than writing files.
-//   /__admin/overrides  read and write scripts/overrides.json, then rebuild public/data
-//                       with scripts/overrides.py
+// Dev-server endpoint for the /admin page (apply: 'serve', never in a production build).
+// Questions and answers go straight to Supabase from the page (src/lib/adminDb.js); this is
+// only the AI review proxy. The live site uses api/admin/review.js instead.
 //   /__admin/review     pass list/decide/run to the review-guesses edge function, adding
 //                       REVIEW_SECRET from .env.local here so the browser never sees it
-import { execFile } from 'node:child_process'
-import fs from 'node:fs/promises'
-import path from 'node:path'
 import { loadEnv } from 'vite'
-import { MAX_BODY, reviewBody, serialize, tidy, valid } from './adminRules.js'
+import { reviewBody } from './adminRules.js'
 
 const LOCAL = new Set(['localhost', '127.0.0.1', '[::1]'])
 
@@ -43,8 +39,6 @@ export default function adminPlugin() {
     apply: 'serve',
     configureServer(server) {
       const root = server.config.root
-      const file = path.join(root, 'scripts', 'overrides.json')
-
       const env = loadEnv(server.config.mode, root, '')
       const fnUrl = env.REVIEW_FUNCTION_URL || (env.VITE_SUPABASE_URL ? `${env.VITE_SUPABASE_URL}/functions/v1/review-guesses` : '')
 
@@ -73,37 +67,6 @@ export default function adminPlugin() {
           } catch (e) {
             bad(res, 502, `function unreachable: ${e.message}`)
           }
-        })
-      })
-
-      server.middlewares.use('/__admin/overrides', (req, res) => {
-        if (!allowed(req)) return bad(res, 403, 'forbidden')
-
-        if (req.method === 'GET') {
-          fs.readFile(file, 'utf8')
-            .catch(() => '{}')
-            .then((txt) => {
-              res.setHeader('Content-Type', 'application/json')
-              res.end(txt)
-            })
-          return
-        }
-        if (req.method !== 'POST') return bad(res, 405, 'method')
-
-        readBody(req, MAX_BODY, async (txt) => {
-          let ov
-          try {
-            ov = JSON.parse(txt)
-          } catch {
-            return bad(res, 400, 'bad json')
-          }
-          if (!valid(ov)) return bad(res, 400, 'bad overrides')
-          await fs.writeFile(file, serialize(tidy(ov)))
-          execFile('python3', [path.join(root, 'scripts', 'overrides.py')], { cwd: root, timeout: 30000 }, (err, _out, log) => {
-            res.setHeader('Content-Type', 'application/json')
-            res.statusCode = err ? 500 : 200
-            res.end(JSON.stringify({ ok: !err, log: String(log || err?.message || '').trim() }))
-          })
         })
       })
     },

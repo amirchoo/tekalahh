@@ -1,58 +1,55 @@
-// Review page at /admin. Same page, two backends:
-//   npm run dev  scripts/adminPlugin.js writes scripts/overrides.json and rebuilds public/data
-//                at once; push with git to put fixes live.
-//   live site    api/admin/* asks for the admin password and commits overrides.json to GitHub;
-//                Vercel rebuilds and the fix is live in ~1-2 min. git pull before editing locally.
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+// Review page at /admin. Questions and answers live in Supabase (supabase/migrations/*_content.sql).
+// Each admin signs in with their own email and password (users made by hand in the Supabase
+// dashboard and listed in public.admins); RLS refuses everyone else. Every save goes straight to
+// the database, then the changed question's file and index.json are rebuilt and uploaded to the
+// public "data" bucket, which the game reads (cached ~1 min). Every change is kept in
+// public.revisions with who made it, and can be undone from the Sejarah list.
+// Same in dev and live: npm run dev uses whichever project .env.local points at.
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { buildIndex, findAnswer, keyify, norm } from './lib/match.js'
-import { MODES, PER_DAY, promptsForDay, todayNumber } from './lib/game.js'
-import { SCHEDULE } from '../scripts/adminRules.js'
+import { ACTIVE_MODES, MODES, PER_DAY, promptsForDay, todayNumber } from './lib/game.js'
 import { CATEGORIES, CAT_LABEL } from './lib/categories.js'
+import { MIN_ANSWERS as SMALL, retier, shape } from './lib/publish.js'
+import * as db from './lib/adminDb.js'
 import './admin.css'
 
 const TIERS = [10, 30, 60, 85, 100]
 const DEV = import.meta.env.DEV
-const API = DEV ? '/__admin' : '/api/admin'
-const KEY = 'tekalahh-admin-key'
-const apiHeaders = (extra) => ({ 'x-tekalahh-admin': '1', ...(DEV ? {} : { 'x-admin-key': localStorage.getItem(KEY) || '' }), ...extra })
-// Live only: the GitHub version of overrides.json this page last read or wrote. A save names it,
-// so a page that is out of date (another device saved since) gets a 409 instead of overwriting.
-let version = ''
-const SMALL = 30 // same as MIN_ANSWERS in scripts/overrides.py: fewer = hidden from the daily list
 const PAGE = 80
+const AUTO_HINT = 60 // an answer added with "Auto" ranks at the end of the 60s
 const tierName = (t) => MODES.naik.tiers[t]?.name || t
 const LAUNCH = Date.UTC(2026, 11, 8)
 const dateOf = (day) =>
   new Date(LAUNCH + (day - 1) * 86400000).toLocaleDateString('ms-MY', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })
-
-async function fetchJSON(url, opts) {
-  const r = await fetch(url, { cache: 'no-store', ...opts })
-  if (!r.ok) throw Object.assign(new Error(`${r.status} ${await r.text()}`), { status: r.status })
-  const v = r.headers.get('x-version')
-  if (v) version = v
-  return r.json()
+const ago = (ts) => {
+  const s = (Date.now() - new Date(ts)) / 1000
+  if (s < 60) return 'baru tadi'
+  if (s < 3600) return `${Math.round(s / 60)} min lalu`
+  if (s < 86400) return `${Math.round(s / 3600)} jam lalu`
+  return new Date(ts).toLocaleDateString('ms-MY', { day: 'numeric', month: 'short' })
 }
 
-const getOverrides = () => fetchJSON(`${API}/overrides`, { headers: apiHeaders() })
-const putOverrides = (next, msg) =>
-  fetchJSON(`${API}/overrides`, {
-    method: 'POST',
-    headers: apiHeaders({ 'Content-Type': 'application/json', 'x-version': version, 'x-admin-msg': encodeURIComponent(msg) }),
-    body: JSON.stringify(next),
-  })
-
-const clone = (x) => JSON.parse(JSON.stringify(x))
 const splitAliases = (s) => s.split(',').map((x) => x.trim()).filter(Boolean)
 const hasFact = (a) => !!(a.f || a.e)
-const fixCountOf = (p) =>
-  p ? (p.q ? 1 : 0) + (p.hide ? 1 : 0) + (p.order ? 1 : 0) + Object.keys(p.edit || {}).length + (p.remove || []).length + (p.add || []).length : 0
+const unpublished = (p) => !p.published_at || new Date(p.updated_at) > new Date(p.published_at)
+// every spelling for a name and its aliases, as the game matches them
+const keysFor = (strip, ...texts) => [...new Set(texts.flat().map((x) => keyify(x, strip)).filter((k) => /^[a-z0-9]+( [a-z0-9]+)*$/.test(k)))]
+// "Namakan satu air terjun di Malaysia" -> "air-terjun-malaysia"
+const slug = (q) =>
+  norm(q.replace(/^\s*namakan\s+(satu|sebuah|seorang|seekor)\s+/i, '')).split(' ').filter((w) => !['di', 'dan', 'yang', 'atau', 'ke', 'dari'].includes(w)).slice(0, 4).join('-').slice(0, 48)
 
-// where a displayed answer lives in the overrides: an added entry, or an edit keyed by its base name
-function locate(fixes, name) {
-  const ai = (fixes.add || []).findIndex((a) => a.n === name)
-  if (ai !== -1) return { kind: 'add', at: ai }
-  const key = Object.keys(fixes.edit || {}).find((k) => (fixes.edit[k].n || k) === name)
-  return { kind: 'edit', key: key || name }
+// A prompt as the page shows it: published tiers worked out from the rows, like the game file.
+function view(prompt, rows) {
+  return {
+    id: prompt.id,
+    q: prompt.q,
+    strip: prompt.strip || [],
+    row: prompt,
+    answers: retier(rows).map((a) => ({
+      id: a.id, n: a.name, k: a.keys, t: a.t, f: a.fact || '', e: a.example || '',
+      pinned: a.pinned, hint: a.tier, pos: a.pos, source: a.source, edited: a.edited, by: a.updated_by, at: a.updated_at,
+    })),
+  }
 }
 
 function stats(d) {
@@ -61,141 +58,185 @@ function stats(d) {
   return { n: d.answers.length, dist, factless }
 }
 
+/* ---------- sign in ---------- */
+
 export default function Admin() {
-  const [unlocked, setUnlocked] = useState(() => DEV || !!localStorage.getItem(KEY))
+  const [user, setUser] = useState(undefined) // undefined = checking, null = signed out
   const [why, setWhy] = useState('')
-  const lock = useCallback((msg) => {
-    localStorage.removeItem(KEY)
-    setWhy(msg)
-    setUnlocked(false)
+
+  const check = useCallback(async () => {
+    try {
+      setUser(await db.me())
+    } catch (e) {
+      setWhy(e.message)
+      setUser(null)
+    }
   }, [])
-  if (!unlocked) return <Login why={why} onDone={() => setUnlocked(true)} />
-  return <AdminApp onLocked={lock} />
+  useEffect(() => {
+    if (!db.configured) return
+    check()
+    const { data } = db.sb.auth.onAuthStateChange((ev) => { if (ev === 'SIGNED_OUT') setUser(null) })
+    return () => data.subscription.unsubscribe()
+  }, [check])
+
+  if (!db.configured) return <div className="adm"><p className="adm-loading">VITE_SUPABASE_URL dan VITE_SUPABASE_ANON_KEY belum diset.</p></div>
+  if (user === undefined) return <div className="adm"><p className="adm-loading">Memeriksa…</p></div>
+  if (!user) return <Login why={why} onDone={check} />
+  if (!user.admin) {
+    return (
+      <div className="adm">
+        <div className="adm-login">
+          <strong>Tekalahh Admin</strong>
+          <p className="adm-login-err">{user.email} bukan admin. Minta Cho tambah akaun ni dalam jadual admins.</p>
+          <button onClick={() => db.signOut()}>Log keluar</button>
+        </div>
+      </div>
+    )
+  }
+  return <AdminApp user={user} />
 }
 
+// The shared login: one admin account whose password is ADMIN_PASSWORD in .env.local
+// (set with `node scripts/db_sync.mjs --admin`). Supabase checks it and rate-limits guesses;
+// the password is never in this code. People with their own admin account use "emel sendiri".
+const SHARED_EMAIL = import.meta.env.VITE_ADMIN_EMAIL || 'admin@tekalahh.app'
+
 function Login({ why, onDone }) {
+  const [own, setOwn] = useState(false)
+  const [email, setEmail] = useState('')
   const [pw, setPw] = useState('')
+  const [err, setErr] = useState(why)
+  const [busy, setBusy] = useState(false)
   return (
     <div className="adm">
       <form
         className="adm-login"
-        onSubmit={(e) => {
+        onSubmit={async (e) => {
           e.preventDefault()
-          if (!pw) return
-          localStorage.setItem(KEY, pw)
-          onDone()
+          if (!pw || (own && !email)) return
+          setBusy(true)
+          try {
+            await db.signIn(own ? email.trim() : SHARED_EMAIL, pw)
+            onDone()
+          } catch (x) {
+            setErr(/invalid/i.test(x.message) ? 'Kata laluan salah.' : /rate|too many/i.test(x.message) ? 'Terlalu banyak cubaan. Tunggu sekejap.' : x.message)
+          } finally {
+            setBusy(false)
+          }
         }}
       >
         <strong>Tekalahh Admin</strong>
-        {why && <p className="adm-login-err">{why}</p>}
-        <input type="password" autoComplete="current-password" autoFocus placeholder="Kata laluan" value={pw} onChange={(e) => setPw(e.target.value)} />
-        <button type="submit">Masuk</button>
+        {err && <p className="adm-login-err">{err}</p>}
+        {own && <input type="email" autoComplete="username" autoFocus placeholder="Emel" value={email} onChange={(e) => setEmail(e.target.value)} />}
+        {!own && <input type="text" name="username" autoComplete="username" value={SHARED_EMAIL} readOnly hidden />}
+        <input type="password" autoComplete="current-password" autoFocus={!own} placeholder="Kata laluan" value={pw} onChange={(e) => setPw(e.target.value)} />
+        <button type="submit" disabled={busy}>{busy ? 'Masuk…' : 'Masuk'}</button>
+        <button type="button" className="adm-link" onClick={() => { setOwn(!own); setErr('') }}>
+          {own ? 'Guna kata laluan admin' : 'Ada akaun sendiri? Masuk dengan emel'}
+        </button>
       </form>
     </div>
   )
 }
 
-function AdminApp({ onLocked }) {
-  const [all, setAll] = useState(null) // id -> prompt data (local, ~1 MB)
-  const [order, setOrder] = useState([]) // every prompt id, hidden ones included
-  const [visible, setVisible] = useState([]) // ids in the daily list
-  const [sinceOf, setSinceOf] = useState({}) // id -> day it joins the schedule (from index.json)
-  const [ov, setOv] = useState({})
+/* ---------- app ---------- */
+
+function AdminApp({ user }) {
+  const [prompts, setPrompts] = useState(null) // id -> prompt row
+  const [rows, setRows] = useState({}) // id -> answer rows (not deleted)
+  const [schedule, setSchedule] = useState([])
+  const [names, setNames] = useState({}) // admin user id -> name
   const [sel, setSel] = useState(null)
   const [tab, setTab] = useState('ringkasan')
   const [busy, setBusy] = useState(false)
   const [toast, setToast] = useState(null) // {msg, err}
-  const toastTimer = useRef(0)
-  const pending = useRef(new Map()) // live only: prompt id -> {before, saves, left} waiting for a deploy
-  const [waiting, setWaiting] = useState(0)
+  const [histKey, setHistKey] = useState(0) // bumped after each save so Sejarah reloads
 
   const say = useCallback((msg, err = false) => {
-    clearTimeout(toastTimer.current)
     setToast({ msg, err })
-    if (!err) toastTimer.current = setTimeout(() => setToast(null), 2500)
+    if (!err) setTimeout(() => setToast((t) => (t?.msg === msg ? null : t)), 2500)
+  }, [])
+
+  const loadAll = useCallback(async () => {
+    const d = await db.loadAll()
+    const by = Object.fromEntries(d.prompts.map((p) => [p.id, []]))
+    for (const a of d.answers) by[a.prompt_id]?.push(a)
+    setPrompts(Object.fromEntries(d.prompts.map((p) => [p.id, p])))
+    setRows(by)
+    setSchedule(d.schedule)
+    setNames(Object.fromEntries(d.admins.map((a) => [a.user_id, a.name])))
   }, [])
 
   useEffect(() => {
-    ;(async () => {
-      const [idx, o] = await Promise.all([fetchJSON('/data/index.json'), getOverrides()])
-      const every = [...idx.prompts, ...(idx.hidden || []), ...(idx.deleted || [])].sort((a, b) => a.id.localeCompare(b.id))
-      const data = await Promise.all(every.map((p) => fetchJSON(`/data/p/${p.id}.json`)))
-      setOrder(every.map((p) => p.id))
-      setSinceOf(Object.fromEntries(every.filter((p) => p.since > 1).map((p) => [p.id, p.since])))
-      setVisible(idx.prompts.map((p) => p.id))
-      setAll(Object.fromEntries(data.map((d) => [d.id, d])))
-      setOv(o)
-    })().catch((e) => (e.status === 401 ? onLocked('Kata laluan salah.') : say(`Tak dapat load: ${e.message}`, true)))
-  }, [say, onLocked])
+    loadAll().catch((e) => say(`Tak dapat load: ${e.message}`, true))
+  }, [loadAll, say])
 
-  // Live only: after a save, poll the changed prompts until the new deploy serves them.
-  useEffect(() => {
-    if (DEV) return
-    const t = setInterval(async () => {
-      for (const [pid, w] of pending.current) {
-        if (--w.left < 0) {
-          pending.current.delete(pid)
-          continue
-        }
-        try {
-          const fresh = await fetchJSON(`/data/p/${pid}.json?v=${Date.now()}`)
-          if (JSON.stringify(fresh) === w.before) continue
-          const idx = await fetchJSON(`/data/index.json?v=${Date.now()}`)
-          setAll((a) => ({ ...a, [pid]: fresh }))
-          setVisible(idx.prompts.map((p) => p.id))
-          w.before = JSON.stringify(fresh)
-          if (--w.saves <= 0) pending.current.delete(pid)
-          say(`Live: ${fresh.q}`)
-        } catch {
-          // keep trying until w.left runs out
-        }
-      }
-      setWaiting(pending.current.size)
-    }, 10000)
-    return () => clearInterval(t)
-  }, [say])
+  const all = useMemo(() => {
+    if (!prompts) return null
+    return Object.fromEntries(Object.values(prompts).map((p) => [p.id, view(p, rows[p.id] || [])]))
+  }, [prompts, rows])
 
-  const open = (id) => { setSel(id); setTab('soalan') }
+  const take = useCallback((fresh) => {
+    setPrompts((ps) => ({ ...ps, ...Object.fromEntries(Object.entries(fresh).map(([id, f]) => [id, f.prompt])) }))
+    setRows((rs) => ({ ...rs, ...Object.fromEntries(Object.entries(fresh).map(([id, f]) => [id, f.answers])) }))
+  }, [])
 
-  // Write the whole overrides object. Dev: rebuilt at once, reload the changed prompt.
-  // Live: committed to GitHub, the prompt updates when the deploy lands. Resolves true on success.
-  const save = async (next, msg, pid = sel) => {
+  // Open a prompt with its latest rows (someone else may have changed it).
+  const open = useCallback(async (id, toTab = 'soalan') => {
+    setSel(id)
+    setTab(toTab)
+    try {
+      take({ [id]: await db.loadPrompt(id) })
+    } catch {
+      /* keep what we have */
+    }
+  }, [take])
+
+  // Write, then rebuild and upload that prompt's file and the index. Resolves true on success.
+  const run = useCallback(async (pid, write, msg) => {
     setBusy(true)
     try {
-      const r = await putOverrides(next, msg)
-      if (!r.ok) throw new Error(r.log)
-      if (!DEV && !pid) {
-        setOv(clone(next))
-        say(`✓ ${msg} · live dalam ~2 minit`)
-        return true
-      }
-      if (!DEV) {
-        setOv(clone(next))
-        const w = pending.current.get(pid)
-        if (w) {
-          w.saves += 1
-          w.left = 30
-        } else {
-          pending.current.set(pid, { before: JSON.stringify(all[pid]), saves: 1, left: 30 })
-        }
-        setWaiting(pending.current.size)
-        say(`✓ ${msg} · live dalam ~2 minit`)
-        return true
-      }
-      const [o, fresh, idx] = await Promise.all([
-        getOverrides(),
-        pid ? fetchJSON(`/data/p/${pid}.json`) : null,
-        fetchJSON('/data/index.json'),
-      ])
-      setOv(o)
-      setVisible(idx.prompts.map((p) => p.id))
-      if (fresh) setAll((a) => ({ ...a, [pid]: fresh }))
-      say(`✓ ${msg}`)
-      return true
+      await write()
     } catch (e) {
-      if (e.status === 401) onLocked('Kata laluan salah atau dah ditukar.')
       say(`Gagal simpan: ${e.message}`, true)
+      setBusy(false)
       return false
+    }
+    try {
+      take(await db.publish([pid]))
+      say(`✓ ${msg} · live dalam ~1 minit`)
+    } catch (e) {
+      say(`Disimpan, tapi gagal terbit: ${e.message}. Tekan “Terbit” di atas.`, true)
+      try { take({ [pid]: await db.loadPrompt(pid) }) } catch { /* ignore */ }
+    } finally {
+      setBusy(false)
+      setHistKey((k) => k + 1)
+    }
+    return true
+  }, [say, take])
+
+  const publishPending = async (ids) => {
+    setBusy(true)
+    try {
+      take(await db.publish(ids))
+      say(`✓ ${ids.length} soalan diterbitkan`)
+    } catch (e) {
+      say(`Gagal terbit: ${e.message}`, true)
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  const pin = async (day, slots, msg) => {
+    setBusy(true)
+    try {
+      await db.pinSlot(day, slots)
+      await db.publishIndex()
+      const fresh = await db.loadAll()
+      setSchedule(fresh.schedule)
+      say(`✓ ${msg}`)
+    } catch (e) {
+      say(`Gagal: ${e.message}`, true)
     } finally {
       setBusy(false)
     }
@@ -204,16 +245,23 @@ function AdminApp({ onLocked }) {
   if (!all) {
     return (
       <div className="adm">
-        <p className="adm-loading">{toast?.msg || 'Loading 78 soalan…'}</p>
+        <p className="adm-loading">{toast?.msg || 'Loading soalan…'}</p>
       </div>
     )
   }
 
-  const totalFixes = Object.entries(ov).reduce((s, [k, p]) => s + (k === SCHEDULE ? 0 : fixCountOf(p)), 0)
-  const deleted = order.filter((id) => ov[id]?.hide)
-  // what the game will serve once the latest save is live
-  const catOf = Object.fromEntries(order.filter((id) => ov[id]?.cat).map((id) => [id, ov[id].cat]))
-  const plan = { pool: order, playable: visible.filter((id) => !ov[id]?.hide), pins: ov[SCHEDULE] || {}, catOf, sinceOf }
+  const order = Object.keys(all).sort()
+  const visible = order.filter((id) => !prompts[id].hidden && all[id].answers.length >= SMALL)
+  const deleted = order.filter((id) => prompts[id].hidden)
+  const pending = order.filter((id) => unpublished(prompts[id]))
+  const pins = Object.fromEntries(schedule.map((s) => [s.day, s.slots]))
+  const catOf = Object.fromEntries(order.filter((id) => prompts[id].cat).map((id) => [id, prompts[id].cat]))
+  const sinceOf = Object.fromEntries(order.filter((id) => prompts[id].since > 1).map((id) => [id, prompts[id].since]))
+  const plan = { pool: order, playable: visible, pins, catOf, sinceOf }
+  const today = todayNumber()
+  // Today's questions: removing, renaming or re-tiering an answer would change the score of
+  // people who already played today, so the editor locks those until tomorrow.
+  const todays = new Set(ACTIVE_MODES.flatMap((m) => promptsForDay(plan, today, m)))
 
   return (
     <div className="adm">
@@ -233,19 +281,46 @@ function AdminApp({ onLocked }) {
           ))}
         </nav>
         <span className="adm-top-note">
-          {plan.playable.length} dalam jadual · {order.length - visible.length - deleted.filter((id) => !visible.includes(id)).length} tersembunyi{deleted.length ? ` · ${deleted.length} dipadam` : ''} · {totalFixes ? `${totalFixes} fix` : 'tiada fix'} · {DEV ? 'dev' : 'live'}
-          {waiting > 0 && ` · ${waiting} menunggu deploy`}
+          {visible.length} dalam jadual · {order.length - visible.length - deleted.length} tersembunyi{deleted.length ? ` · ${deleted.length} dipadam` : ''}
+          {pending.length > 0 && (
+            <button className="adm-link" disabled={busy} onClick={() => publishPending(pending)} title={pending.join(', ')}> · {pending.length} belum terbit: Terbit</button>
+          )}
+          {' · '}{user.email}{DEV ? ' · dev' : ''}
+          <button className="adm-link" onClick={() => db.signOut()}> · Keluar</button>
         </span>
       </header>
 
-      {tab === 'ringkasan' && <Overview all={all} order={order} ov={ov} onOpen={open} />}
-      {tab === 'jadual' && <Schedule all={all} plan={plan} ov={ov} busy={busy} save={save} onOpen={open} />}
-      {tab === 'cadangan' && <Suggestions all={all} ov={ov} busy={busy} save={save} say={say} onOpen={open} />}
+      {tab === 'ringkasan' && <Overview all={all} order={order} prompts={prompts} names={names} onOpen={open} />}
+      {tab === 'jadual' && <Schedule all={all} plan={plan} busy={busy} pin={pin} onOpen={open} />}
+      {tab === 'cadangan' && <Suggestions all={all} busy={busy} run={run} say={say} onOpen={open} />}
       {tab === 'soalan' && (
         <div className="adm-split">
-          <Sidebar all={all} order={order} ov={ov} sel={sel} onSel={setSel} />
+          <Sidebar all={all} order={order} prompts={prompts} sel={sel} onSel={(id) => open(id)} busy={busy} onCreate={async (row) => {
+            setBusy(true)
+            try {
+              await db.createPrompt(row)
+              take(await db.publish([row.id]))
+              say(`✓ Soalan baru: ${row.q}`)
+              setSel(row.id)
+              return true
+            } catch (e) {
+              say(/duplicate|unique/i.test(e.message) ? `ID “${row.id}” dah wujud` : `Gagal: ${e.message}`, true)
+              return false
+            } finally {
+              setBusy(false)
+            }
+          }} />
           {sel && all[sel] ? (
-            <Editor key={sel} prompt={all[sel]} fixes={ov[sel] || {}} ov={ov} busy={busy} save={save} pinnedOn={pinnedDays(ov[SCHEDULE], sel)} />
+            <Editor
+              key={sel}
+              prompt={all[sel]}
+              busy={busy}
+              run={run}
+              names={names}
+              histKey={histKey}
+              locked={todays.has(sel)}
+              pinnedOn={Object.entries(pins).filter(([d, s]) => Number(d) >= today && s.includes(sel)).map(([d]) => Number(d))}
+            />
           ) : (
             <section className="adm-empty">Pilih soalan di kiri, atau buka dari Ringkasan.</section>
           )}
@@ -269,27 +344,30 @@ const COLS = [
   ['n', 'Jawapan'],
   ['factless', 'Tiada fakta'],
   ['dist', 'Taburan tahap'],
-  ['fixes', 'Fix'],
+  ['at', 'Terakhir diubah'],
 ]
 
-function Overview({ all, order, ov, onOpen }) {
+function Overview({ all, order, prompts, names, onOpen }) {
   const [sort, setSort] = useState({ k: 'q', dir: 1 })
   const [filter, setFilter] = useState('')
-  const [only, setOnly] = useState(null) // 'small' | 'factless' | 'fixed'
+  const [only, setOnly] = useState(null) // 'small' | 'factless' | 'manual'
 
-  const rows = order.map((id) => ({ id, q: all[id].q, fixes: fixCountOf(ov[id]), ...stats(all[id]) }))
+  const rows = order.map((id) => ({
+    id, q: all[id].q, at: prompts[id].updated_at, by: names[prompts[id].updated_by], manual: prompts[id].source === 'manual',
+    ...stats(all[id]),
+  }))
   const sum = {
     prompts: rows.length,
     answers: rows.reduce((s, r) => s + r.n, 0),
     factless: rows.reduce((s, r) => s + r.factless, 0),
     small: rows.filter((r) => r.n < SMALL).length,
-    fixed: rows.filter((r) => r.fixes).length,
+    manual: rows.filter((r) => r.manual).length,
   }
 
   const f = filter.trim().toLowerCase()
   const shown = rows
     .filter((r) => !f || r.id.includes(f) || r.q.toLowerCase().includes(f))
-    .filter((r) => !only || (only === 'small' ? r.n < SMALL : only === 'factless' ? r.factless : r.fixes))
+    .filter((r) => !only || (only === 'small' ? r.n < SMALL : only === 'factless' ? r.factless : r.manual))
     .sort((a, b) => {
       const k = sort.k
       const va = k === 'q' ? a.id : k === 'dist' ? a.dist[4] / (a.n || 1) : a[k]
@@ -308,11 +386,11 @@ function Overview({ all, order, ov, onOpen }) {
   return (
     <main className="adm-page">
       <div className="adm-stats">
-        {card(null, sum.prompts - sum.small, 'soalan dalam jadual')}
+        {card(null, sum.prompts - sum.small, 'soalan cukup jawapan')}
         {card(null, sum.answers.toLocaleString(), 'jawapan')}
         {card('factless', sum.factless, 'tiada fakta', 'klik untuk tapis')}
         {card('small', sum.small, `tersembunyi (<${SMALL} jawapan)`, 'tambah jawapan untuk hidupkan')}
-        {card('fixed', sum.fixed, 'soalan ada fix')}
+        {card('manual', sum.manual, 'soalan buatan sendiri')}
       </div>
 
       <div className="adm-bar">
@@ -346,7 +424,7 @@ function Overview({ all, order, ov, onOpen }) {
                 </td>
                 <td className="num">{r.factless || <span className="adm-muted">0</span>}</td>
                 <td className="num"><TierBar dist={r.dist} /></td>
-                <td className="num">{r.fixes ? <span className="adm-flag fix">{r.fixes}</span> : <span className="adm-muted">–</span>}</td>
+                <td className="num adm-muted">{ago(r.at)}{r.by ? ` · ${r.by}` : ''}</td>
               </tr>
             ))}
           </tbody>
@@ -367,41 +445,39 @@ function TierBar({ dist }) {
 
 /* ---------- sidebar ---------- */
 
-function Sidebar({ all, order, ov, sel, onSel }) {
+function Sidebar({ all, order, prompts, sel, onSel, busy, onCreate }) {
   const [q, setQ] = useState('')
   const [closed, setClosed] = useState({})
-  // grouped by topic category (admin-set), in the order of src/lib/categories.js
+  const [creating, setCreating] = useState(false)
+  // grouped by topic category, in the order of src/lib/categories.js
   const groups = useMemo(() => {
     const g = new Map([...CATEGORIES.map(([k]) => [k, []]), ['', []]])
-    for (const id of order) g.get(CAT_LABEL[ov[id]?.cat] ? ov[id].cat : '').push(id)
+    for (const id of order) g.get(CAT_LABEL[prompts[id].cat] ? prompts[id].cat : '').push(id)
     return [...g.entries()].filter(([, ids]) => ids.length)
-  }, [order, ov])
+  }, [order, prompts])
 
   const f = q.trim().toLowerCase()
   return (
     <aside className="adm-side">
+      <button className="primary adm-new" onClick={() => setCreating(!creating)}>{creating ? 'Tutup' : '+ Soalan baru'}</button>
+      {creating && <NewPrompt busy={busy} taken={new Set(order)} onCreate={async (row) => { if (await onCreate(row)) setCreating(false) }} />}
       <input className="adm-input" placeholder={`Cari ${order.length} soalan…`} value={q} onChange={(e) => setQ(e.target.value)} />
       <div className="adm-groups">
         {groups.map(([fam, ids]) => {
           const hits = ids.filter((id) => !f || id.includes(f) || all[id].q.toLowerCase().includes(f))
           if (!hits.length) return null
           const isClosed = closed[fam] && !f
-          const fixes = ids.reduce((s, id) => s + fixCountOf(ov[id]), 0)
           return (
             <section key={fam}>
-              {(
-                <button className="adm-group" onClick={() => setClosed({ ...closed, [fam]: !closed[fam] })}>
-                  <span className="caret">{isClosed ? '▸' : '▾'}</span>
-                  {CAT_LABEL[fam] || 'Tiada kategori'}
-                  <span className="adm-muted"> {ids.length}</span>
-                  {fixes ? <span className="adm-flag fix">{fixes}</span> : null}
-                </button>
-              )}
+              <button className="adm-group" onClick={() => setClosed({ ...closed, [fam]: !closed[fam] })}>
+                <span className="caret">{isClosed ? '▸' : '▾'}</span>
+                {CAT_LABEL[fam] || 'Tiada kategori'}
+                <span className="adm-muted"> {ids.length}</span>
+              </button>
               {!isClosed &&
                 hits.map((id) => {
                   const d = all[id]
-                  const fx = fixCountOf(ov[id])
-                  const gone = !!ov[id]?.hide
+                  const gone = prompts[id].hidden
                   return (
                     <button key={id} className={`adm-item ${id === sel ? 'on' : ''} nested ${gone ? 'gone' : ''}`} onClick={() => onSel(id)}>
                       <span className="adm-item-q">{d.q.replace(/^Namakan satu /, '')}</span>
@@ -409,7 +485,7 @@ function Sidebar({ all, order, ov, sel, onSel }) {
                         {d.answers.length}
                         {gone && <span className="adm-flag warn">dipadam</span>}
                         {!gone && d.answers.length < SMALL && <span className="dot warn" title={`tersembunyi: kurang ${SMALL} jawapan`} />}
-                        {fx ? <span className="dot fix" title={`${fx} fix`} /> : null}
+                        {unpublished(prompts[id]) ? <span className="dot fix" title="belum terbit" /> : null}
                       </span>
                     </button>
                   )
@@ -422,10 +498,56 @@ function Sidebar({ all, order, ov, sel, onSel }) {
   )
 }
 
+function NewPrompt({ busy, taken, onCreate }) {
+  const [q, setQ] = useState('Namakan satu ')
+  const [id, setId] = useState('')
+  const [idTouched, setIdTouched] = useState(false)
+  const [cat, setCat] = useState('')
+  const [err, setErr] = useState('')
+  const theId = idTouched ? id : slug(q)
+  return (
+    <form
+      className="adm-form adm-newq"
+      onSubmit={(e) => {
+        e.preventDefault()
+        if (q.trim().length < 10) return setErr('Soalan terlalu pendek')
+        if (!/^[a-z0-9-]{1,48}$/.test(theId)) return setErr('ID: huruf kecil, nombor dan - sahaja')
+        if (taken.has(theId)) return setErr(`ID “${theId}” dah wujud`)
+        onCreate({ id: theId, q: q.trim(), cat: cat || null, source: 'manual' })
+      }}
+    >
+      <label className="wide">
+        <span>Soalan</span>
+        <input className="adm-input" value={q} onChange={(e) => setQ(e.target.value)} autoFocus maxLength={200} />
+      </label>
+      <label>
+        <span>ID (dalam URL fail, tak boleh tukar)</span>
+        <input className="adm-input adm-mono" value={theId} onChange={(e) => { setId(e.target.value.toLowerCase()); setIdTouched(true) }} maxLength={48} />
+      </label>
+      <label>
+        <span>Kategori</span>
+        <select className="adm-input" value={cat} onChange={(e) => setCat(e.target.value)}>
+          <option value="">Tiada kategori</option>
+          {CATEGORIES.map(([k, label]) => <option key={k} value={k}>{label}</option>)}
+        </select>
+      </label>
+      <p className="wide adm-muted adm-hint">
+        Lepas buat, tambah jawapan satu-satu atau guna “Tampal senarai”. Masuk jadual harian bila ada {SMALL} jawapan, paling awal hari #{todayNumber() + 2}.
+      </p>
+      {err && <p className="wide adm-bad">{err}</p>}
+      <div className="wide adm-actions">
+        <button type="submit" className="primary" disabled={busy}>Buat soalan</button>
+      </div>
+    </form>
+  )
+}
+
 /* ---------- editor ---------- */
 
-function Editor({ prompt, fixes, ov, busy, save, pinnedOn }) {
+function Editor({ prompt, busy, run, names, histKey, locked, pinnedOn }) {
   const id = prompt.id
+  const row = prompt.row
+  const strip = useMemo(() => new Set(prompt.strip), [prompt.strip])
   const [qText, setQText] = useState(prompt.q)
   const [find, setFind] = useState('')
   const [tierF, setTierF] = useState(null)
@@ -434,21 +556,14 @@ function Editor({ prompt, fixes, ov, busy, save, pinnedOn }) {
   const [editing, setEditing] = useState(null)
   const [adding, setAdding] = useState(false)
   const [pasting, setPasting] = useState(false)
-  const [picked, setPicked] = useState(() => new Set()) // answer names ticked for a bulk tier change
-  const gone = !!fixes.hide
+  const [picked, setPicked] = useState(() => new Set()) // answer ids ticked for a bulk tier change
+  const gone = row.hidden
   const [tryText, setTryText] = useState('')
   const [limit, setLimit] = useState(PAGE)
 
   const matchIndex = useMemo(() => buildIndex(prompt), [prompt])
   const tried = tryText.trim() ? findAnswer(tryText, matchIndex) : undefined
   const { n: total, dist, factless } = stats(prompt)
-
-  const commit = (mutate, msg) => {
-    const next = clone(ov)
-    next[id] = next[id] || {}
-    mutate(next[id])
-    save(next, msg)
-  }
 
   const f = find.trim().toLowerCase()
   const filtered = prompt.answers.filter((a) => {
@@ -457,27 +572,19 @@ function Editor({ prompt, fixes, ov, busy, save, pinnedOn }) {
     return !f || a.n.toLowerCase().includes(f) || a.k.some((k) => k.includes(f))
   })
   const shown = filtered.slice(0, limit)
-  const pick = (n) => setPicked((s) => { const x = new Set(s); if (x.has(n)) x.delete(n); else x.add(n); return x })
+  const pick = (aid) => setPicked((s) => { const x = new Set(s); if (x.has(aid)) x.delete(aid); else x.add(aid); return x })
 
-  // Bulk tier: each ticked answer gets an edit with this tier, which the build keeps exactly
-  // (hand-set tiers stick; the rest re-spread around them).
-  function setTier(t) {
-    const names = [...picked]
-    commit((p) => {
-      p.edit = p.edit || {}
-      for (const n of names) {
-        const where = locate(p, n)
-        const key = where.kind === 'add' ? n : where.key
-        p.edit[key] = { ...(p.edit[key] || {}), t }
-      }
-    }, `Tahap ${t}: ${names.length} jawapan`)
-    setPicked(new Set())
+  async function setTier(t) {
+    const ids = [...picked]
+    if (await run(id, () => db.setTiers(ids, t), `Tahap ${t}: ${ids.length} jawapan`)) setPicked(new Set())
   }
 
   function toggleGone() {
-    if (!gone && !confirm(`Padam soalan "${prompt.q}"? Ia keluar dari permainan dan jadual${pinnedOn.length ? ` (termasuk ${pinnedOn.length} slot yang kau pin)` : ''}. Boleh pulihkan bila-bila.`)) return
-    commit((p) => { p.hide = !gone }, gone ? `Dipulihkan: ${id}` : `Dipadam: ${id}`)
+    if (!gone && !confirm(`Padam soalan "${prompt.q}"? Ia keluar dari permainan dan jadual${pinnedOn.length ? ` (termasuk ${pinnedOn.length} slot yang di-pin)` : ''}. Boleh pulihkan bila-bila.`)) return
+    run(id, () => db.updatePrompt(id, { hidden: !gone }), gone ? `Dipulihkan: ${id}` : `Dipadam: ${id}`)
   }
+
+  const nameTaken = (n, except) => prompt.answers.some((a) => a.id !== except && a.n.toLowerCase() === n.toLowerCase())
 
   return (
     <section className="adm-edit">
@@ -485,28 +592,36 @@ function Editor({ prompt, fixes, ov, busy, save, pinnedOn }) {
         <div className="adm-mono adm-idrow">
           <span>
             {id}
+            {row.source === 'manual' && <span className="adm-flag fix">buatan sendiri</span>}
             {gone && <span className="adm-flag warn">dipadam · tak keluar dalam permainan</span>}
             {!gone && total < SMALL && <span className="adm-flag warn">tersembunyi · perlu {SMALL - total} lagi jawapan untuk masuk jadual</span>}
+            {!gone && row.since > todayNumber() && <span className="adm-flag fix">masuk jadual hari #{row.since}</span>}
+            {unpublished(row) && <span className="adm-flag warn">belum terbit</span>}
           </span>
           <span className="adm-actions">
             <select
               className="adm-slot adm-cat"
-              value={fixes.cat || ''}
+              value={row.cat || ''}
               disabled={busy}
-              onChange={(e) => commit((p) => { if (e.target.value) p.cat = e.target.value; else delete p.cat }, `Kategori: ${CAT_LABEL[e.target.value] || 'tiada'}`)}
+              onChange={(e) => run(id, () => db.updatePrompt(id, { cat: e.target.value || null }), `Kategori: ${CAT_LABEL[e.target.value] || 'tiada'}`)}
               aria-label="Kategori"
             >
               <option value="">Tiada kategori</option>
               {CATEGORIES.map(([k, label]) => <option key={k} value={k}>{label}</option>)}
             </select>
-          <button className={gone ? 'primary' : 'danger'} disabled={busy} onClick={toggleGone}>{gone ? 'Pulihkan soalan' : 'Padam soalan'}</button>
+            <button className={gone ? 'primary' : 'danger'} disabled={busy || (locked && !gone)} onClick={toggleGone}>{gone ? 'Pulihkan soalan' : 'Padam soalan'}</button>
           </span>
         </div>
+        {locked && (
+          <p className="adm-lock">
+            Soalan hari ni. Pemain dah main, jadi buang jawapan, tukar nama dan tukar tahap dikunci sampai esok. Tambah jawapan, alias dan fakta masih boleh.
+          </p>
+        )}
         <div className="adm-qrow">
-          <input className="adm-title" value={qText} onChange={(e) => setQText(e.target.value)} aria-label="Teks soalan" />
+          <input className="adm-title" value={qText} onChange={(e) => setQText(e.target.value)} aria-label="Teks soalan" disabled={locked} maxLength={200} />
           {qText.trim() !== prompt.q && (
             <>
-              <button className="primary" disabled={busy} onClick={() => commit((p) => { p.q = qText.trim() }, 'Soalan ditukar')}>Simpan</button>
+              <button className="primary" disabled={busy} onClick={() => run(id, () => db.updatePrompt(id, { q: qText.trim() }), 'Soalan ditukar')}>Simpan</button>
               <button onClick={() => setQText(prompt.q)}>Batal</button>
             </>
           )}
@@ -530,7 +645,7 @@ function Editor({ prompt, fixes, ov, busy, save, pinnedOn }) {
         )}
       </div>
 
-      <FixList fixes={fixes} busy={busy} commit={commit} />
+      <History id={id} names={names} busy={busy} run={run} histKey={histKey} />
 
       <div className="adm-toolbar">
         <input className="adm-input" placeholder={`Tapis ${total} jawapan…`} value={find} onChange={(e) => { setFind(e.target.value); setLimit(PAGE) }} />
@@ -544,7 +659,7 @@ function Editor({ prompt, fixes, ov, busy, save, pinnedOn }) {
             Tiada fakta <span>{factless}</span>
           </button>
         </div>
-        <button onClick={() => { setPasting(!pasting); setAdding(false) }}>{pasting ? 'Tutup' : 'Tampal senarai'}</button>
+        <button disabled={locked} onClick={() => { setPasting(!pasting); setAdding(false) }}>{pasting ? 'Tutup' : 'Tampal senarai'}</button>
         <button className="primary" onClick={() => { setAdding(!adding); setPasting(false) }}>{adding ? 'Tutup' : '+ Tambah'}</button>
       </div>
 
@@ -554,20 +669,10 @@ function Editor({ prompt, fixes, ov, busy, save, pinnedOn }) {
           index={matchIndex}
           busy={busy}
           onCancel={() => setPasting(false)}
-          onApply={(names, fresh) => {
-            commit((p) => {
-              // Replace: this list is now the whole answer set, in this order. Tiers set by hand
-              // before are cleared so the paste decides; edits made after it stick.
-              p.order = names
-              const listed = new Set(names)
-              p.add = (p.add || []).filter((a) => listed.has(a.n)).map(({ t: _t, ...a }) => a)
-              for (const n of fresh) p.add.push({ n })
-              for (const [k, e] of Object.entries(p.edit || {})) {
-                delete e.t
-                if (!Object.keys(e).length) delete p.edit[k]
-              }
-            }, `Senarai ditampal: ${names.length} jawapan`)
-            setPasting(false)
+          onApply={async (list) => {
+            const tiers = shape(list.length)
+            const out = list.map((r) => (r.match ? { id: r.match.id } : { name: r.name, keys: keysFor(strip, r.name, r.aliases) }))
+            if (await run(id, () => db.pasteOrder(id, out, tiers), `Senarai ditampal: ${list.length} jawapan`)) setPasting(false)
           }}
         />
       )}
@@ -575,77 +680,64 @@ function Editor({ prompt, fixes, ov, busy, save, pinnedOn }) {
       {adding && (
         <AnswerForm
           busy={busy}
-          init={{ n: '', t: 100, a: '', f: '' }}
+          init={{ n: '', t: null, a: '', f: '' }}
           title="Jawapan baru"
           submitLabel="Tambah"
           onCancel={() => setAdding(false)}
-          onSubmit={(v) => {
-            if (prompt.answers.some((a) => a.n.toLowerCase() === v.n.toLowerCase())) return 'Nama ni dah ada'
-            commit((p) => { p.add = [...(p.add || []), { n: v.n, t: v.t, a: splitAliases(v.a), ...(v.f ? { f: v.f } : {}) }] }, `Ditambah: ${v.n}`)
-            setAdding(false)
+          onSubmit={async (v) => {
+            if (nameTaken(v.n)) return 'Nama ni dah ada'
+            const keys = keysFor(strip, v.n, splitAliases(v.a))
+            if (!keys.length) return 'Nama perlu ada huruf atau nombor'
+            const ok = await run(id, () => db.saveAnswer(id, { name: v.n, keys, tier: v.t ?? AUTO_HINT, pinned: v.t !== null, fact: v.f }), `Ditambah: ${v.n}`)
+            if (ok) setAdding(false)
           }}
         />
       )}
 
       {filtered.length !== total && <p className="adm-muted adm-count">{filtered.length} daripada {total}</p>}
+      {!total && !adding && !pasting && <p className="adm-empty">Belum ada jawapan. Tekan “+ Tambah” atau “Tampal senarai”.</p>}
 
       <ul className="adm-rows">
         {shown.map((a) => {
-          const where = locate(fixes, a.n)
-          const isNew = where.kind === 'add'
-          const isEdited = !isNew && !!fixes.edit?.[where.key]
-          const isOpen = openRow === a.n
-          if (editing === a.n) {
-            const cur = isNew ? fixes.add[where.at] : fixes.edit?.[where.key] || {}
+          const isOpen = openRow === a.id
+          if (editing === a.id) {
             return (
-              <li key={a.n} className="adm-row editing">
+              <li key={a.id} className="adm-row editing">
                 <AnswerForm
                   busy={busy}
+                  locked={locked}
                   title={`Edit ${a.n}`}
-                  init={{ n: a.n, t: a.t, a: (cur.a || []).join(', '), f: a.f || '' }}
+                  init={{ n: a.n, t: a.pinned ? a.t : null, shown: a.t, a: '', f: a.f }}
                   keys={a.k}
                   example={a.e}
                   submitLabel="Simpan"
                   onCancel={() => setEditing(null)}
-                  onSubmit={(v) => {
-                    commit((p) => {
-                      const aliases = splitAliases(v.a)
-                      if (p.order && v.n !== a.n) p.order = p.order.map((x) => (x === a.n ? v.n : x))
-                      if (isNew) {
-                        // a pasted answer has no tier of its own; only pin one if it was changed here
-                        const t = cur.t !== undefined || v.t !== a.t ? { t: v.t } : {}
-                        p.add[where.at] = { n: v.n, ...t, a: aliases, ...(v.f ? { f: v.f } : {}) }
-                        return
-                      }
-                      // keep only what differs from what's on screen now (which already includes older fixes)
-                      const entry = { ...cur }
-                      if (v.n !== where.key) entry.n = v.n
-                      else delete entry.n
-                      if (v.t !== a.t) entry.t = v.t
-                      if (aliases.length) entry.a = aliases
-                      else delete entry.a
-                      if (!a.e && v.f !== (a.f || '')) entry.f = v.f // '' = remove the fact
-                      p.edit = p.edit || {}
-                      if (Object.keys(entry).length) p.edit[where.key] = entry
-                      else delete p.edit[where.key]
-                    }, `Disimpan: ${v.n}`)
-                    setEditing(null)
+                  onSubmit={async (v) => {
+                    if (nameTaken(v.n, a.id)) return 'Nama ni dah ada'
+                    // stored spellings stay as they are; a new name and new aliases are added
+                    const keys = [...new Set([...v.keys, ...keysFor(strip, v.n !== a.n ? [v.n] : [], splitAliases(v.a))])]
+                    if (!keys.length) return 'Perlu sekurang-kurangnya satu ejaan'
+                    // a tier picked: pinned exactly. Auto: worked out from rank (one just unpinned
+                    // starts from the tier it had)
+                    const tier = v.t === null ? (a.pinned ? a.t : a.hint) : v.t
+                    const ok = await run(id, () => db.saveAnswer(id, { id: a.id, name: v.n, keys, tier, pinned: v.t !== null, fact: v.f }), `Disimpan: ${v.n}`)
+                    if (ok) setEditing(null)
                   }}
                 />
               </li>
             )
           }
           return (
-            <li key={a.n} className={`adm-row ${isOpen ? 'open' : ''} ${picked.has(a.n) ? 'picked' : ''}`}>
+            <li key={a.id} className={`adm-row ${isOpen ? 'open' : ''} ${picked.has(a.id) ? 'picked' : ''}`}>
               <label className="adm-pick" title="Pilih untuk tukar tahap sekali gus">
-                <input type="checkbox" checked={picked.has(a.n)} onChange={() => pick(a.n)} aria-label={`Pilih ${a.n}`} />
+                <input type="checkbox" checked={picked.has(a.id)} onChange={() => pick(a.id)} aria-label={`Pilih ${a.n}`} disabled={locked} />
               </label>
-              <button className="adm-row-main" onClick={() => setOpenRow(isOpen ? null : a.n)} aria-expanded={isOpen}>
-                <span className={`adm-tier t${a.t}`}>{a.t}</span>
+              <button className="adm-row-main" onClick={() => setOpenRow(isOpen ? null : a.id)} aria-expanded={isOpen}>
+                <span className={`adm-tier t${a.t}`} title={a.pinned ? 'tahap dikunci' : 'tahap auto'}>{a.t}{a.pinned ? '•' : ''}</span>
                 <span className="adm-row-name">
                   {a.n}
-                  {isNew && <span className="adm-flag fix">baru</span>}
-                  {isEdited && <span className="adm-flag fix">diubah</span>}
+                  {a.source === 'manual' && <span className="adm-flag fix">baru</span>}
+                  {a.source !== 'manual' && a.edited && <span className="adm-flag fix">diubah</span>}
                 </span>
                 <span className="adm-row-fact">
                   {a.f || (a.e ? `Peribahasa: ${a.e}` : <span className="adm-muted">tiada fakta</span>)}
@@ -657,18 +749,10 @@ function Editor({ prompt, fixes, ov, busy, save, pinnedOn }) {
                   <Aliases keys={a.k} />
                   {a.f && <p>{a.f}</p>}
                   {a.e && <p>Peribahasa: {a.e}</p>}
+                  {a.edited && a.by && <p className="adm-muted">Terakhir diubah oleh {names[a.by] || 'admin'} · {ago(a.at)}</p>}
                   <div className="adm-actions">
-                    <button className="primary" disabled={busy} onClick={() => setEditing(a.n)}>Edit</button>
-                    <button
-                      className="danger"
-                      disabled={busy}
-                      onClick={() =>
-                        commit((p) => {
-                          if (isNew) p.add.splice(where.at, 1)
-                          else p.remove = [...new Set([...(p.remove || []), a.n])]
-                        }, `Dibuang: ${a.n}`)
-                      }
-                    >Buang jawapan</button>
+                    <button className="primary" disabled={busy} onClick={() => setEditing(a.id)}>Edit</button>
+                    <button className="danger" disabled={busy || locked} onClick={() => run(id, () => db.removeAnswer(a.id), `Dibuang: ${a.n}`)}>Buang jawapan</button>
                   </div>
                 </div>
               )}
@@ -688,7 +772,7 @@ function Editor({ prompt, fixes, ov, busy, save, pinnedOn }) {
             ))}
           </div>
           {picked.size > 1 && <span className="adm-muted">100 untuk lebih dari satu = lebih dari satu jawapan paling jarang</span>}
-          <button className="adm-link" onClick={() => setPicked(new Set(filtered.map((a) => a.n)))}>pilih semua yang ditapis ({filtered.length})</button>
+          <button className="adm-link" onClick={() => setPicked(new Set(filtered.map((a) => a.id)))}>pilih semua yang ditapis ({filtered.length})</button>
           <button onClick={() => setPicked(new Set())}>Batal</button>
         </div>
       )}
@@ -702,24 +786,71 @@ function Editor({ prompt, fixes, ov, busy, save, pinnedOn }) {
   )
 }
 
-// Same tier shape as retier() in scripts/overrides.py, for the paste preview. n answers, most
-// common first. Python's round() rounds halves to even, so this does too.
-function shape(n) {
-  if (!n) return []
-  const rnd = (x) => {
-    const f = Math.floor(x)
-    const d = x - f
-    return d > 0.5 ? f + 1 : d < 0.5 ? f : f % 2 === 0 ? f : f + 1
+/* ---------- history ---------- */
+
+function describe(r) {
+  const o = r.old || {}
+  const n = r.new || {}
+  if (r.tbl === 'prompts') {
+    if (r.action === 'INSERT') return ['Buat', `Soalan dibuat: ${n.q}`]
+    if (r.action === 'DELETE') return ['Padam', `Soalan dipadam terus: ${o.q}`]
+    const bits = [o.q !== n.q && `soalan → “${n.q}”`, o.cat !== n.cat && `kategori → ${CAT_LABEL[n.cat] || 'tiada'}`, o.hidden !== n.hidden && (n.hidden ? 'dipadam' : 'dipulihkan')].filter(Boolean)
+    return ['Soalan', bits.join(' · ') || 'diubah']
   }
-  const top = Math.min(Math.max(1, Math.min(5, rnd(n * 0.05))), Math.max(n - 1, 0))
-  const mid = n > top ? n - top - 1 : 0
-  const c30 = rnd(mid * 0.15)
-  const c60 = rnd(mid * 0.45)
-  const t = [...Array(top).fill(10), ...Array(c30).fill(30), ...Array(c60).fill(60), ...Array(mid - c30 - c60).fill(85), 100]
-  return n < t.length ? t.slice(-n) : t
+  if (r.action === 'DELETE') return ['Buang', `${o.name} (dipadam terus dari database)`]
+  if (r.action === 'INSERT') return ['Tambah', `${n.name}${n.pinned ? ` (${n.tier})` : ''}`]
+  if (!o.deleted && n.deleted) return ['Buang', o.name]
+  if (o.deleted && !n.deleted) return ['Tambah', `${n.name} (dipulihkan)`]
+  const bits = [
+    o.name !== n.name && `nama → ${n.name}`,
+    (o.tier !== n.tier || o.pinned !== n.pinned) && (n.pinned ? `tahap ${n.tier}` : 'tahap auto'),
+    JSON.stringify(o.keys) !== JSON.stringify(n.keys) && (() => {
+      const plus = (n.keys || []).filter((k) => !(o.keys || []).includes(k))
+      const minus = (o.keys || []).filter((k) => !(n.keys || []).includes(k))
+      return [plus.length && `+${plus.join(', ')}`, minus.length && `−${minus.join(', ')}`].filter(Boolean).join(' ')
+    })(),
+    (o.fact || '') !== (n.fact || '') && (n.fact ? 'fakta baru' : 'fakta dibuang'),
+    o.pos !== n.pos && !(o.tier !== n.tier) && 'susunan',
+  ].filter(Boolean)
+  return ['Ubah', `${n.name}: ${bits.join(' · ') || 'diubah'}`]
 }
 
+function History({ id, names, busy, run, histKey }) {
+  const [open, setOpen] = useState(false)
+  const [list, setList] = useState(null)
+  useEffect(() => {
+    if (!open) return
+    let live = true
+    db.history(id).then((h) => live && setList(h)).catch(() => live && setList([]))
+    return () => { live = false }
+  }, [open, id, histKey])
+
+  return (
+    <details className="adm-fixes" onToggle={(e) => setOpen(e.currentTarget.open)}>
+      <summary>Sejarah perubahan <span className="adm-muted">· siapa ubah apa, boleh undo</span></summary>
+      {!list ? <p className="adm-muted">Loading…</p> : !list.length ? <p className="adm-muted">Tiada perubahan lagi.</p> : (
+        <ul>
+          {list.map((r) => {
+            const [kind, label] = describe(r)
+            const canUndo = r.action === 'UPDATE' || (r.tbl === 'answers' && r.action === 'INSERT')
+            return (
+              <li key={r.id}>
+                <span className={`adm-kind k-${kind}`}>{kind}</span>
+                <span className="label" title={label}>{label} <span className="adm-muted">· {r.by ? names[r.by] || 'admin' : 'skrip'} · {ago(r.at)}</span></span>
+                {canUndo ? <button disabled={busy} onClick={() => run(id, () => db.undo(r), `Undo: ${label}`)}>Undo</button> : <span />}
+              </li>
+            )
+          })}
+        </ul>
+      )}
+    </details>
+  )
+}
+
+/* ---------- paste ---------- */
+
 // "1. Petronas", "- KLCC", "• Mid Valley" -> the name. "1 Utama" stays (no dot after the number).
+// "KLIA | klia1, kuala lumpur airport" -> name KLIA with two extra spellings (new answers only).
 const cleanLine = (l) => l.replace(/^\s*(?:\d+\s*[.):-]\s*|[-*•·]\s+)/, '').replace(/\s+/g, ' ').trim()
 const squash = (s) => s.replace(/ /g, '')
 
@@ -727,7 +858,9 @@ const squash = (s) => s.replace(/ /g, '')
 function matchLines(text, prompt, index, asNew) {
   const byName = new Map(prompt.answers.map((a) => [norm(a.n), a]))
   const seen = new Map()
-  return text.split('\n').map(cleanLine).filter(Boolean).map((line, i) => {
+  return text.split('\n').map(cleanLine).filter(Boolean).map((raw, i) => {
+    const [line, extra = ''] = raw.split('|').map((s) => s.trim())
+    const aliases = splitAliases(extra)
     let match = byName.get(norm(line))
     let how = 'nama'
     if (!match) {
@@ -738,10 +871,10 @@ function matchLines(text, prompt, index, asNew) {
       const f = findAnswer(line, index)
       if (f) { match = f; how = 'hampir' }
     }
-    const key = match ? `a:${match.n}` : `n:${norm(line)}`
+    const key = match ? `a:${match.id}` : `n:${norm(line)}`
     const dup = seen.get(key) ?? null
     if (dup === null) seen.set(key, i + 1)
-    return { no: i + 1, line, match, how, name: match ? match.n : line, dup }
+    return { no: i + 1, line, aliases, match, how, name: match ? match.n : line, dup }
   })
 }
 
@@ -749,10 +882,10 @@ function PasteList({ prompt, index, busy, onApply, onCancel }) {
   const [text, setText] = useState('')
   const [asNew, setAsNew] = useState(() => new Set())
   const rows = useMemo(() => matchLines(text, prompt, index, asNew), [text, prompt, index, asNew])
-  const kept = rows.filter((r) => r.dup === null)
+  const kept = rows.filter((r) => r.dup === null && norm(r.line))
   const tiers = shape(kept.length)
-  const used = new Set(kept.filter((r) => r.match).map((r) => r.match.n))
-  const dropped = prompt.answers.filter((a) => !used.has(a.n))
+  const used = new Set(kept.filter((r) => r.match).map((r) => r.match.id))
+  const dropped = prompt.answers.filter((a) => !used.has(a.id))
   const fresh = kept.filter((r) => !r.match)
   const near = kept.filter((r) => r.how === 'hampir').length
   const toggle = (line) => setAsNew((s) => { const n = new Set(s); if (n.has(line)) n.delete(line); else n.add(line); return n })
@@ -760,7 +893,7 @@ function PasteList({ prompt, index, busy, onApply, onCancel }) {
 
   function apply() {
     if (dropped.length && !confirm(`${dropped.length} jawapan sedia ada akan dibuang sebab tiada dalam senarai. Teruskan?`)) return
-    onApply(kept.map((r) => r.name), fresh.map((r) => r.name))
+    onApply(kept)
   }
 
   return (
@@ -769,9 +902,9 @@ function PasteList({ prompt, index, busy, onApply, onCancel }) {
       <p className="adm-muted adm-hint">
         Satu jawapan satu baris. <b>Paling biasa di atas, paling jarang paling bawah.</b> Atas sekali jadi 10 ({tiers.filter((t) => t === 10).length} jawapan, ~5%, 1–5),
         bawah sekali jadi satu-satunya 100, tengah dibahagi 15% · 45% · 40% ke 30 · 60 · 85. Nombor dan bullet di depan dibuang sendiri.
-        Lepas ni boleh edit macam biasa; tahap yang kau set sendiri kekal.
+        Ejaan lain untuk jawapan baru: <code>Nama | ejaan 1, ejaan 2</code>. Lepas ni boleh edit macam biasa.
       </p>
-      <textarea className="adm-input" rows={10} value={text} onChange={(e) => setText(e.target.value)} placeholder={'Petronas Twin Towers\nKL Tower\n...\nyang paling jarang'} autoFocus />
+      <textarea className="adm-input" rows={10} value={text} onChange={(e) => setText(e.target.value)} placeholder={'Petronas Twin Towers | KLCC, twin towers\nKL Tower\n...\nyang paling jarang'} autoFocus />
       {rows.length > 0 && (
         <>
           <div className="adm-paste-sum">
@@ -788,7 +921,7 @@ function PasteList({ prompt, index, busy, onApply, onCancel }) {
               return (
                 <li key={r.no} className={r.dup !== null ? 'dup' : ''}>
                   {t ? <span className={`adm-tier t${t}`}>{t}</span> : <span className="adm-tier">–</span>}
-                  <span className="name">{r.line}</span>
+                  <span className="name">{r.line}{r.aliases.length > 0 && <span className="adm-muted"> · {r.aliases.join(', ')}</span>}</span>
                   <span className="how">
                     {r.dup !== null ? `sama dengan baris ${r.dup}, diabaikan`
                       : !r.match ? <>
@@ -821,56 +954,67 @@ function PasteList({ prompt, index, busy, onApply, onCancel }) {
   )
 }
 
-function Aliases({ keys }) {
+function Aliases({ keys, onRemove, removed }) {
   const [all, setAll] = useState(false)
-  const shown = all ? keys : keys.slice(0, 4)
+  const shown = all || onRemove ? keys : keys.slice(0, 4)
   return (
     <div className="adm-aliases">
       <span className="adm-label">Diterima sebagai</span>
-      {shown.map((k) => <code key={k}>{k}</code>)}
-      {keys.length > 4 && (
+      {shown.map((k) => (
+        onRemove
+          ? <button type="button" key={k} className={`adm-key ${removed?.has(k) ? 'off' : ''}`} onClick={() => onRemove(k)} title={removed?.has(k) ? 'klik untuk kekalkan' : 'klik untuk buang ejaan ni'}>{k} {removed?.has(k) ? '↺' : '×'}</button>
+          : <code key={k}>{k}</code>
+      ))}
+      {!onRemove && keys.length > 4 && (
         <button className="adm-link" onClick={() => setAll(!all)}>{all ? 'kurangkan' : `+${keys.length - 4} lagi`}</button>
       )}
     </div>
   )
 }
 
-function AnswerForm({ init, keys, example, title, submitLabel, onSubmit, onCancel, busy }) {
+// init.t: the pinned tier, or null = Auto (worked out from the answer's rank).
+function AnswerForm({ init, keys, example, title, submitLabel, onSubmit, onCancel, busy, locked = false }) {
   const [v, setV] = useState(init)
   const [err, setErr] = useState('')
-  const set = (k) => (e) => setV({ ...v, [k]: k === 't' ? Number(e.target.value) : e.target.value })
+  const [removed, setRemoved] = useState(() => new Set())
+  const set = (k) => (e) => setV({ ...v, [k]: e.target.value })
+  const toggleKey = (k) => setRemoved((s) => { const x = new Set(s); if (x.has(k)) x.delete(k); else x.add(k); return x })
   return (
     <form
       className="adm-form"
-      onSubmit={(e) => {
+      onSubmit={async (e) => {
         e.preventDefault()
         if (!v.n.trim()) return setErr('Nama kosong')
-        const r = onSubmit({ ...v, n: v.n.trim(), f: v.f.trim() })
+        const r = await onSubmit({ ...v, n: v.n.trim(), f: v.f.trim(), keys: (keys || []).filter((k) => !removed.has(k)) })
         if (typeof r === 'string') setErr(r)
       }}
       onKeyDown={(e) => e.key === 'Escape' && onCancel()}
     >
       <h4>{title}</h4>
       <label>
-        <span>Nama dipapar</span>
-        <input className="adm-input" value={v.n} onChange={set('n')} autoFocus />
+        <span>Nama dipapar{locked ? ' · dikunci hari ni' : ''}</span>
+        <input className="adm-input" value={v.n} onChange={set('n')} autoFocus maxLength={120} disabled={locked} />
       </label>
       <div className="wide">
-        <span className="adm-label">Tahap</span>
-        <p className="adm-muted adm-hint">Setiap soalan: satu 100 sahaja, 2–3 di 10, yang lain disusun semula ikut kedudukan. Pilih 100 untuk jadikan ini <i>the</i> jawapan paling jarang.</p>
+        <span className="adm-label">Tahap{locked ? ' · dikunci hari ni' : ''}</span>
+        <p className="adm-muted adm-hint">
+          Auto: disusun ikut kedudukan (satu 100 sahaja, ~5% di 10). Pilih tahap untuk kunci tepat-tepat.
+          {init.shown && v.t === null ? ` Sekarang: ${init.shown}.` : ''}
+        </p>
         <div className="adm-chips">
+          <button type="button" className={`adm-chip plain ${v.t === null ? 'on' : ''}`} disabled={locked} onClick={() => setV({ ...v, t: null })}>Auto</button>
           {TIERS.map((t) => (
-            <button type="button" key={t} className={`adm-chip t${t} ${v.t === t ? 'on' : ''}`} onClick={() => setV({ ...v, t })}>
+            <button type="button" key={t} disabled={locked} className={`adm-chip t${t} ${v.t === t ? 'on' : ''}`} onClick={() => setV({ ...v, t })}>
               {t} <span>{tierName(t)}</span>
             </button>
           ))}
         </div>
       </div>
       <label className="wide">
-        <span>Alias tambahan · pisah dengan koma (BM, English, ejaan lain)</span>
+        <span>Ejaan lain · pisah dengan koma (BM, English, singkatan)</span>
         <input className="adm-input" value={v.a} onChange={set('a')} placeholder="cth: Tioman, Tioman Island" />
       </label>
-      {keys && <div className="wide"><Aliases keys={keys} /></div>}
+      {keys && <div className="wide"><Aliases keys={keys} onRemove={locked ? null : toggleKey} removed={removed} /></div>}
       {example ? (
         <p className="wide adm-muted">Peribahasa: {example}</p>
       ) : (
@@ -889,40 +1033,12 @@ function AnswerForm({ init, keys, example, title, submitLabel, onSubmit, onCance
   )
 }
 
-function FixList({ fixes, busy, commit }) {
-  const items = []
-  if (fixes.q) items.push({ kind: 'Soalan', label: `“${fixes.q}”`, undo: (p) => { delete p.q } })
-  if (fixes.hide) items.push({ kind: 'Padam', label: 'Soalan dipadam', undo: (p) => { delete p.hide } })
-  if (fixes.order) items.push({ kind: 'Susun', label: `Senarai ditampal · ${fixes.order.length} jawapan (undo: senarai asal balik, jawapan baru kekal)`, undo: (p) => { delete p.order } })
-  for (const [k, e] of Object.entries(fixes.edit || {})) {
-    const bits = [e.n && `nama → ${e.n}`, e.t && `tahap ${e.t}`, e.a?.length && `alias: ${e.a.join(', ')}`, e.f !== undefined && (e.f ? 'fakta baru' : 'fakta dibuang')].filter(Boolean)
-    items.push({ kind: 'Ubah', label: `${k}: ${bits.join(' · ')}`, undo: (p) => { delete p.edit[k] } })
-  }
-  for (const n of fixes.remove || []) items.push({ kind: 'Buang', label: n, undo: (p) => { p.remove = p.remove.filter((x) => x !== n) } })
-  for (const a of fixes.add || []) items.push({ kind: 'Tambah', label: `${a.n} (${a.t ?? 'ikut susunan'})`, undo: (p) => { p.add = p.add.filter((x) => x.n !== a.n) } })
-  if (!items.length) return null
-  return (
-    <details className="adm-fixes">
-      <summary>{items.length} fix untuk soalan ni <span className="adm-muted">· belum live sampai push</span></summary>
-      <ul>
-        {items.map((it, i) => (
-          <li key={i}>
-            <span className={`adm-kind k-${it.kind}`}>{it.kind}</span>
-            <span className="label">{it.label}</span>
-            <button disabled={busy} onClick={() => commit(it.undo, `Undo: ${it.kind} ${it.label}`)}>Undo</button>
-          </li>
-        ))}
-      </ul>
-    </details>
-  )
-}
-
 /* ---------- AI suggestions ---------- */
 
 async function review(body) {
-  const r = await fetch(`${API}/review`, {
+  const r = await fetch(DEV ? '/__admin/review' : '/api/admin/review', {
     method: 'POST',
-    headers: apiHeaders({ 'Content-Type': 'application/json' }),
+    headers: { 'Content-Type': 'application/json', 'x-tekalahh-admin': '1', Authorization: `Bearer ${await db.token()}` },
     body: JSON.stringify(body),
   })
   const txt = await r.text()
@@ -932,7 +1048,7 @@ async function review(body) {
 
 const CONF = { high: 'yakin', medium: 'agak yakin', low: 'kurang yakin' }
 
-function Suggestions({ all, ov, busy, save, say, onOpen }) {
+function Suggestions({ all, busy, run, say, onOpen }) {
   const [data, setData] = useState(null) // {pending, aiRejected}
   const [err, setErr] = useState('')
   const [running, setRunning] = useState(false)
@@ -966,27 +1082,22 @@ function Suggestions({ all, ov, busy, save, say, onOpen }) {
     }
   }
 
-  // Write the fix first, then mark the suggestion. If marking fails it stays pending,
+  // Write the answer first, then mark the suggestion. If marking fails it stays pending,
   // and the "dah diterima" check below catches it next time.
   const approve = async (s, entry) => {
-    const next = clone(ov)
-    const p = (next[s.prompt_id] = next[s.prompt_id] || {})
-    let msg
+    const p = all[s.prompt_id]
+    const strip = new Set(p.strip)
+    let write, msg
     if (s.verdict === 'alias') {
-      const where = locate(p, s.alias_of)
-      if (where.kind === 'add') p.add[where.at].a = [...new Set([...(p.add[where.at].a || []), s.guess])]
-      else {
-        p.edit = p.edit || {}
-        const e = p.edit[where.key] || {}
-        p.edit[where.key] = { ...e, a: [...new Set([...(e.a || []), s.guess])] }
-      }
+      const a = p.answers.find((x) => x.n === s.alias_of)
+      if (!a) return say(`“${s.alias_of}” tiada lagi dalam soalan ni`, true)
+      write = () => db.saveAnswer(p.id, { id: a.id, name: a.n, keys: [...new Set([...a.k, ...keysFor(strip, s.guess)])], tier: a.hint, pinned: a.pinned, fact: a.f })
       msg = `Alias “${s.guess}” → ${s.alias_of}`
     } else {
-      const a = entry.n.toLowerCase() === s.guess ? entry.a : [...new Set([s.guess, ...entry.a])]
-      p.add = [...(p.add || []), { n: entry.n, t: entry.t, a, ...(entry.f ? { f: entry.f } : {}) }]
+      write = () => db.saveAnswer(p.id, { name: entry.n, keys: keysFor(strip, entry.n, [s.guess], entry.a), tier: entry.t ?? AUTO_HINT, pinned: entry.t != null, fact: entry.f })
       msg = `Ditambah: ${entry.n}`
     }
-    if (await save(next, msg, s.prompt_id)) {
+    if (await run(p.id, write, msg)) {
       setEditing(null)
       await decide(s, 'approved')
     }
@@ -1010,7 +1121,7 @@ function Suggestions({ all, ov, busy, save, say, onOpen }) {
     return (
       <main className="adm-page">
         <p className="adm-bad">Tak dapat sambung ke review-guesses: {err}</p>
-        <p className="adm-muted">Perlu REVIEW_SECRET dalam .env.local dan function dah deploy. Lihat bahagian “AI review” dalam README.</p>
+        <p className="adm-muted">Perlu REVIEW_SECRET (dev: .env.local, live: Vercel) dan function dah deploy. Lihat bahagian “AI review” dalam README.</p>
         <button onClick={load}>Cuba lagi</button>
       </main>
     )
@@ -1110,13 +1221,7 @@ function Suggestions({ all, ov, busy, save, say, onOpen }) {
 
 /* ---------- schedule ---------- */
 
-// days (from today) on which this prompt is pinned
-function pinnedDays(sched, id) {
-  const today = todayNumber()
-  return Object.entries(sched || {}).filter(([d, slots]) => Number(d) >= today && slots.includes(id)).map(([d]) => Number(d))
-}
-
-function Schedule({ all, plan, ov, busy, save, onOpen }) {
+function Schedule({ all, plan, busy, pin, onOpen }) {
   const today = todayNumber()
   const [span, setSpan] = useState(14)
   const days = Array.from({ length: span }, (_, i) => today + i)
@@ -1125,16 +1230,13 @@ function Schedule({ all, plan, ov, busy, save, onOpen }) {
     [plan.playable, all],
   )
 
-  // Pin (or with id = null, unpin) one slot. Stored in overrides.json under _schedule.
-  function pin(day, slot, id) {
-    const next = clone(ov)
-    const sched = (next[SCHEDULE] = next[SCHEDULE] || {})
-    const slots = sched[day] || []
+  // Pin (or with id = null, unpin) one slot.
+  function pinOne(day, slot, id) {
+    const slots = [...(plan.pins[day] || [])]
     while (slots.length <= slot) slots.push(null)
     slots[slot] = id
-    sched[day] = slots
     const name = id ? all[id].q.replace(/^Namakan satu /, '') : 'auto'
-    save(next, `Jadual hari #${day} slot ${slot + 1}: ${name}`, null)
+    pin(day, slots, `Jadual hari #${day} slot ${slot + 1}: ${name}`)
   }
 
   return (
@@ -1162,7 +1264,7 @@ function Schedule({ all, plan, ov, busy, save, onOpen }) {
                         className="adm-slot"
                         value={pinned ? id : ''}
                         disabled={busy}
-                        onChange={(e) => pin(d, i, e.target.value || null)}
+                        onChange={(e) => pinOne(d, i, e.target.value || null)}
                         aria-label={`Hari ${d} slot ${i + 1}`}
                       >
                         <option value="">{pinned ? 'Auto' : `Auto: ${all[id]?.q.replace(/^Namakan satu /, '')}`}</option>

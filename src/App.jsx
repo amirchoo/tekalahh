@@ -14,13 +14,29 @@ import {
 // Shown in the contact panel on the home page.
 const CREATOR_EMAIL = 'amirhazif7711@gmail.com'
 
+// Questions and answers: the files the admin publishes to Supabase Storage (cached ~1 min), or
+// the copy bundled with the site (public/data) if Storage can't be reached.
+const LIVE = import.meta.env.VITE_SUPABASE_URL ? `${import.meta.env.VITE_SUPABASE_URL}/storage/v1/object/public/data` : ''
+async function loadData(file) {
+  if (LIVE) {
+    try {
+      const r = await fetch(`${LIVE}/${file}`)
+      if (r.ok) return await r.json()
+    } catch {
+      /* fall through to the bundled copy */
+    }
+  }
+  const r = await fetch(`/data/${file}`)
+  if (!r.ok) throw new Error(`${file}: ${r.status}`)
+  return r.json()
+}
+
 const cache = new Map()
 function loadPrompt(id) {
   if (!cache.has(id)) {
-    cache.set(id, fetch(`/data/p/${id}.json`).then((r) => {
-      if (!r.ok) throw new Error(`prompt ${id}: ${r.status}`)
-      return r.json()
-    }))
+    const p = loadData(`p/${id}.json`)
+    p.catch(() => cache.delete(id)) // let a retry fetch again
+    cache.set(id, p)
   }
   return cache.get(id)
 }
@@ -39,8 +55,7 @@ export default function App() {
   const [saved, setSaved] = useState(() => ({ naik: loadDay('naik', day), turun: loadDay('turun', day) }))
 
   useEffect(() => {
-    fetch('/data/index.json')
-      .then((r) => r.json())
+    loadData('index.json')
       .then(setIndex)
       .catch(() => setError('Alamak, Data Tekalahh dah habis! Cuba reload page ini'))
   }, [])

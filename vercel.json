@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "python3 scripts/overrides.py && npm run build",
+  "buildCommand": "npm run build",
   "rewrites": [{ "source": "/admin", "destination": "/index.html" }],
   "functions": {
     "api/admin/review.js": { "maxDuration": 180 }

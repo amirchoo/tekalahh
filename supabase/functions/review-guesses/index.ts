@@ -112,10 +112,19 @@ async function askModel(p: Prompt, batch: QueueRow[]) {
   return { rows: [] as Suggestion[], usage, note: `${p.id}: all models failed (${tried.join(', ')})` }
 }
 
-// The live answer list, straight from the deployed game. null if the prompt is gone.
+// The live answer list: the published file in the "data" bucket (what players get), or the
+// deployed site's bundled copy if Storage has no file for it. null if the prompt is gone.
 async function loadPrompt(id: string): Promise<Prompt | null> {
+  for (const url of [`${env('SUPABASE_URL')}/storage/v1/object/public/data/p/${id}.json`, `${SITE}/data/p/${id}.json`]) {
+    const p = await fetchPrompt(url, id)
+    if (p) return p
+  }
+  return null
+}
+
+async function fetchPrompt(url: string, id: string): Promise<Prompt | null> {
   try {
-    const r = await fetch(`${SITE}/data/p/${id}.json`)
+    const r = await fetch(url)
     if (!r.ok) return null
     const p = await r.json()
     return p && p.id === id && Array.isArray(p.answers) ? (p as Prompt) : null

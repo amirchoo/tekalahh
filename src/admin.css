@@ -315,3 +315,12 @@ textarea.adm-input { resize: vertical; line-height: 1.45; }
 .adm-sug-rejected li { grid-template-columns: 150px 1fr 0 !important; }
 .adm-sug-rejected code { color: var(--tx); }
 .adm-hint { margin: 2px 0 6px; font-size: 12px; }
+
+/* Supabase admin: today's lock, removable spellings, new question */
+.adm-lock { margin: 8px 0 0; padding: 8px 12px; border-radius: 8px; background: rgba(232, 178, 58, 0.1); border: 1px solid rgba(232, 178, 58, 0.3); color: var(--warn); font-size: 13px; }
+.adm-key { font: inherit; font-size: 12px; font-family: ui-monospace, monospace; background: var(--bg); border: 1px solid var(--bd); border-radius: 5px; padding: 1px 6px; color: #c3cfc8; cursor: pointer; }
+.adm-key:hover { border-color: var(--bad); }
+.adm-key.off { text-decoration: line-through; color: var(--bad); opacity: 0.7; }
+.adm-new { width: 100%; margin-bottom: 8px; }
+.adm-newq { margin-bottom: 10px; grid-template-columns: 1fr; }
+.adm-top-note .adm-link { font-size: inherit; padding: 0; }
