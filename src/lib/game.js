@@ -1,7 +1,8 @@
 import { MAX_PER_CAT, MIX_FROM } from './categories.js'
 
 export const PER_DAY = 7
-export const SECONDS = 25
+export const SECONDS = 30 // answer time, counted from when the answer box appears
+export const READ_SECONDS = 3 // the question shows alone first (Cho, 2026-12-11)
 export const MAX = PER_DAY * 100
 const LAUNCH_UTC = Date.UTC(2026, 11, 8) // Day 1 = 8 Dec 2026, Malaysia time
 const MYT_OFFSET = 8 * 3600 * 1000

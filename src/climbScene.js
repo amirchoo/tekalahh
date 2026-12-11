@@ -444,7 +444,9 @@ export function makeClimb(W, H) {
     let jump = null
     let slip = 0
     let moving = false
-    const rd = reduce ? null : ride
+    // The ride after an answer always plays, even with reduce-motion on: many phones turn that on in
+    // battery saver, and players then never saw the climb (Cho, 2026-12-11). Only the idle scene calms down.
+    const rd = ride
     if (rd) {
       if (rd.t0 === null) {
         rd.t0 = t
@@ -491,14 +493,14 @@ export function makeClimb(W, H) {
 
     // ---- camera ----
     const camT = Math.max(H * 0.25, fy + H * 0.12)
-    if (cam === null || reduce) cam = camT
+    if (cam === null || (reduce && !rd)) cam = camT
     else cam += (camT - cam) * Math.min(1, step * (rd ? 12 : 4))
     const sy = (y) => Math.round(anchor - (y - cam))
 
     // ---- shake ----
     let ox = 0
     let oy = 0
-    if (shake && !reduce) {
+    if (shake && (rd || !reduce)) {
       const d = 1 - (t - shake.t0) / shake.dur
       if (d > 0) {
         ox = Math.round((Math.random() * 2 - 1) * shake.amp * d)

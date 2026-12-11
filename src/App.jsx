@@ -7,7 +7,7 @@ import { isMuted, onMuteChange, setMuted, sfx } from './lib/sfx'
 import { buildIndex, findAnswer, norm, suggestAnswer } from './lib/match'
 import { logAnswer, playerCount, sendFeedback } from './lib/log'
 import {
-  ACTIVE_MODES, MAX, MODES, PER_DAY, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
+  ACTIVE_MODES, MAX, MODES, PER_DAY, READ_SECONDS, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
   altOf, countExtra, dateOf, extrasLeft, markSeen, markUsedToday, usedToday, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
 } from './lib/game'
 
@@ -341,6 +341,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
   const climbRef = useRef({ timers: [], arrived: true })
   const [last, setLast] = useState(null)
   const [left, setLeft] = useState(SECONDS)
+  const [reading, setReading] = useState(false) // the question shows alone for READ_SECONDS, then the answer box
   const [input, setInput] = useState('')
   const [wrong, setWrong] = useState(null) // last rejected guess
   const [suggest, setSuggest] = useState(null) // near-miss answer offered as a button
@@ -374,15 +375,25 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
       setLeft(SECONDS)
       lastSecond.current = SECONDS
       onProgress([...results, { pending: true }])
-      deadline.current = performance.now() + SECONDS * 1000
+      setReading(true)
       setPhase('asking')
     })
     return () => { live = false }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [idx, ids.join()])
 
+  // Reading window: the question alone, then the answer box appears and the clock starts.
   useEffect(() => {
-    if (phase !== 'asking') return
+    if (phase !== 'asking' || !reading) return
+    const t = setTimeout(() => {
+      deadline.current = performance.now() + SECONDS * 1000
+      setReading(false)
+    }, READ_SECONDS * 1000)
+    return () => clearTimeout(t)
+  }, [phase, reading, idx])
+
+  useEffect(() => {
+    if (phase !== 'asking' || reading) return
     inputRef.current?.focus()
     const t = setInterval(() => {
       const l = Math.max(0, (deadline.current - performance.now()) / 1000)
@@ -396,7 +407,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
     }, 100)
     return () => clearInterval(t)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [phase])
+  }, [phase, reading])
 
   const triedRef = useRef(new Set())
   const log = (kind, extra = {}) => logAnswer({ day: logDay, mode, promptId: ids[idx], kind, ...extra })
@@ -410,10 +421,10 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
     onScore(from + r.s)
     // The climb: the day's total climbs building by building (World draws it), then the result
     // card. A miss just shakes. Tap skips.
-    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches
+    // Plays even with reduce-motion on (see climbScene draw): it is the answer's feedback, not decoration.
     const dur = rideTime(altOf(mode, from), altOf(mode, from + r.s))
-    if (!reduce) onRide({ id: Date.now(), s: r.s, from: altOf(mode, from), to: altOf(mode, from + r.s) })
-    if (!dur || reduce) {
+    onRide({ id: Date.now(), s: r.s, from: altOf(mode, from), to: altOf(mode, from + r.s) })
+    if (!dur) {
       sfx.hit(r.s)
       setPhase(r.s ? 'reveal' : 'climb')
       if (!r.s) climbRef.current = { timers: [setTimeout(showReveal, 1100)], arrived: true }
@@ -461,7 +472,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
 
   function submit(e) {
     e.preventDefault()
-    if (phase !== 'asking' || !input.trim()) return
+    if (phase !== 'asking' || reading || !input.trim()) return
     const a = findAnswer(input, indexRef.current)
     if (!a) {
       const guess = input.trim().toLowerCase()
@@ -483,7 +494,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
   }
 
   function takeSuggestion() {
-    if (phase !== 'asking' || !suggest) return
+    if (phase !== 'asking' || reading || !suggest) return
     const a = suggest
     setSuggest(null)
     finish({ t: a.t, s: M.score(a.t), n: a.n, e: a.e, f: a.f, input: input.trim() })
@@ -552,7 +563,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
 
       {ready && phase === 'asking' && (
         <>
-          <div className="stage">
+          <div className={`stage ${reading ? 'reading' : ''}`}>
             <div className="sign q-sign" key={idx}>
               {CAT_LABEL[prompt.cat] && <span className="sign-cat">{CAT_LABEL[prompt.cat]}</span>}
               <h2>{prompt.q}</h2>
@@ -561,7 +572,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
                 {mode === 'naik' ? 'Cari jawapan paling jarang' : 'Cari jawapan paling awam'}
               </div>
             </div>
-            {suggest ? (
+            {reading ? null : suggest ? (
               <div className="suggest" aria-live="polite">
                 <span>Hampir tepat. Adakah maksud Anda</span>
                 <button type="button" className="suggest-btn" onClick={takeSuggestion}>{suggest.n}</button>
@@ -572,7 +583,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
               </p>
             )}
           </div>
-          <div className="dock">
+          {!reading && <div className="dock dock-in">
             <div className={`timer ${left <= 8 ? 'low' : ''}`}>
               <div className="bar" style={{ transform: `scaleX(${left / SECONDS})` }} />
               <span>{Math.ceil(left)}</span>
@@ -601,7 +612,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
               </div>
               <button className="btn primary" type="submit">Hantar</button>
             </form>
-          </div>
+          </div>}
         </>
       )}
 
