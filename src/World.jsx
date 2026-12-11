@@ -332,10 +332,18 @@ export default function World({ target, burst, alt = null, ride }) {
     const clouds = Array.from({ length: 8 }, (_, i) => ({ x: r() * 200, y: 30 + i * 32 + r() * 14, w: 8 + Math.floor(r() * 12), v: 0.8 + r() * 1.8 }))
 
     function resize() {
-      // ~100 art pixels across a phone: chunky, readable pixel art
-      const s = Math.min(8, Math.max(3, Math.round(Math.min(window.innerWidth, 900) / 100)))
-      W = Math.ceil(window.innerWidth / s)
-      H = Math.ceil(window.innerHeight / s)
+      // Size from the canvas box (100lvh), not innerHeight: on phones the address bar shows/hides while
+      // scrolling and fires resize over and over. Rebuilding then stuttered and cleared the canvas to
+      // black (Cho, 2026-12-11), so only rebuild when the art size really changes, and redraw at once.
+      const vw = cv.clientWidth || window.innerWidth
+      const vh = cv.clientHeight || window.innerHeight
+      const s = Math.min(8, Math.max(3, Math.round(Math.min(vw, 900) / 100)))
+      const nw = Math.ceil(vw / s)
+      const nh = Math.ceil(vh / s)
+      if (nw === W && nh === H) return
+      W = nw
+      H = nh
+      acc = 1 // draw on the next frame, don't leave the cleared canvas up
       cv.width = W
       cv.height = H
       world = buildWorld(W)
