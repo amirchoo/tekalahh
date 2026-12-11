@@ -8,7 +8,7 @@ import { buildIndex, findAnswer, norm, suggestAnswer } from './lib/match'
 import { logAnswer, playerCount, sendFeedback } from './lib/log'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
-  altOf, dateOf, markSeen, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
+  altOf, countExtra, dateOf, extrasLeft, markSeen, markUsedToday, usedToday, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
 } from './lib/game'
 
 // Shown in the contact panel on the home page.
@@ -65,10 +65,13 @@ export default function App() {
 
   const startPractice = (m) => {
     setMode(m)
-    // not today's daily questions, and not anything already played on this device
+    if (!extrasLeft(m, day)) return // 3 plays a day per mode: the daily set + 2 extra
+    // not today's daily questions, not any question already shown today, and unseen ones first
     const today = ACTIVE_MODES.flatMap((x) => saved[x]?.ids?.length ? saved[x].ids : promptsForDay(plan, day, x))
-    const set = practicePrompts(plan, today)
+    const set = practicePrompts(plan, [...today, ...usedToday(day)])
     markSeen(set)
+    markUsedToday(day, set)
+    countExtra(m, day)
     setPractice({ ids: set, results: null })
     setLive(0)
     setScreen('practice')
@@ -78,6 +81,7 @@ export default function App() {
     const s = saved[m]
     const todays = s?.ids?.length ? s.ids : promptsForDay(plan, day, m)
     markSeen(todays)
+    markUsedToday(day, todays)
     setDayIds(todays)
     setLive(s ? total(s.results) : 0)
     setScreen(isDone(s) ? 'result' : 'play')
@@ -700,6 +704,7 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
   }, [ids])
   const text = shareText(mode, day, results)
   const shown = useCountUp(sum)
+  const left = extrasLeft(mode, day)
 
   async function share() {
     if (navigator.share) {
@@ -728,7 +733,9 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
           <button className="btn with-icon" onClick={share}><Share size={18} />{copied ? 'Telah disalin' : 'Kongsi atau salin'}</button>
         </>
       )}
-      <button className="btn" onClick={() => { sfx.tap(); onPractice() }}>Main latihan{ACTIVE_MODES.length > 1 ? ` ${M.name}` : ''}</button>
+      {left > 0
+        ? <button className="btn" onClick={() => { sfx.tap(); onPractice() }}>Main lagi{ACTIVE_MODES.length > 1 ? ` ${M.name}` : ''} · {left} set lagi</button>
+        : <p className="note">Dah habis main untuk hari ini. <Countdown /></p>}
       <button className="btn ghost" onClick={onHome}>Kembali</button>
       </div>
 

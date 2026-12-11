@@ -300,6 +300,28 @@ export function practicePrompts(plan, exclude = []) {
   return out
 }
 
+// ---- daily play limit (Cho, 2026-12-11) ----
+// Per mode, a device gets the daily set plus EXTRA_PER_DAY random sets a day (3 plays in all).
+// A set counts once it starts, like the daily one. Kept in localStorage only, so clearing it resets.
+// Every question shown today (daily sets of both modes + extra sets) is logged, so no extra set repeats one.
+export const EXTRA_PER_DAY = 2
+const extraKey = (mode, day) => `tekalahh:${mode}:extra:${day}`
+const usedKey = (day) => `tekalahh:used:${day}`
+export function extrasLeft(mode, day) {
+  const n = Number(localStorage.getItem(extraKey(mode, day))) || 0
+  return Math.max(0, EXTRA_PER_DAY - n)
+}
+export function countExtra(mode, day) {
+  try { localStorage.setItem(extraKey(mode, day), String(EXTRA_PER_DAY - extrasLeft(mode, day) + 1)) } catch { /* ignore */ }
+}
+export function usedToday(day) {
+  try { return JSON.parse(localStorage.getItem(usedKey(day))) || [] } catch { return [] }
+}
+export function markUsedToday(day, ids) {
+  const all = [...new Set([...usedToday(day), ...ids])]
+  try { localStorage.setItem(usedKey(day), JSON.stringify(all)) } catch { /* ignore */ }
+}
+
 export const total = (rs) => rs.reduce((a, r) => a + (r?.s || 0), 0)
 
 export function shareText(mode, day, results) {
