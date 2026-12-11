@@ -51,7 +51,7 @@
   {
    "id": "artis",
    "q": "Namakan seorang artis Malaysia (penyanyi atau pelakon)",
-   "count": 898,
+   "count": 1008,
    "cat": "hiburan",
    "since": 4
   },
@@ -144,10 +144,38 @@
    "cat": "tempat"
   },
   {
+   "id": "ikan",
+   "q": "Namakan satu jenis ikan yang biasa dimakan di Malaysia",
+   "count": 142,
+   "cat": "makanan",
+   "since": 6
+  },
+  {
    "id": "kartun",
    "q": "Namakan satu siri kartun atau filem animasi terbitan Malaysia",
    "count": 96,
    "cat": "hiburan"
+  },
+  {
+   "id": "kartun-boboiboy",
+   "q": "Namakan satu watak dalam BoBoiBoy (termasuk BoBoiBoy Galaxy dan filemnya)",
+   "count": 130,
+   "cat": "hiburan",
+   "since": 6
+  },
+  {
+   "id": "kartun-ejenali",
+   "q": "Namakan satu watak dalam Ejen Ali (termasuk filemnya)",
+   "count": 67,
+   "cat": "hiburan",
+   "since": 6
+  },
+  {
+   "id": "kartun-upin",
+   "q": "Namakan satu watak dalam Upin & Ipin",
+   "count": 56,
+   "cat": "hiburan",
+   "since": 6
   },
   {
    "id": "kawasan-kl",
@@ -191,7 +219,7 @@
   {
    "id": "kumpulan",
    "q": "Namakan satu kumpulan muzik atau band dari Malaysia",
-   "count": 229,
+   "count": 266,
    "cat": "hiburan",
    "since": 4
   },
@@ -358,8 +386,8 @@
   },
   {
    "id": "penyanyi",
-   "q": "Namakan satu penyanyi pop Malaysia",
-   "count": 267,
+   "q": "Namakan satu penyanyi Malaysia",
+   "count": 377,
    "cat": "hiburan"
   },
   {
@@ -382,6 +410,13 @@
    "count": 67,
    "cat": "hiburan",
    "since": 5
+  },
+  {
+   "id": "pramlee-lagu",
+   "q": "Namakan satu lagu nyanyian atau ciptaan P. Ramlee",
+   "count": 287,
+   "cat": "hiburan",
+   "since": 6
   },
   {
    "id": "pulau",
@@ -446,6 +481,13 @@
    "cat": "pengangkutan"
   },
   {
+   "id": "stesen-ktm",
+   "q": "Namakan satu stesen keretapi KTM (Komuter, ETS atau Tren Timur), termasuk yang sudah ditutup",
+   "count": 156,
+   "cat": "pengangkutan",
+   "since": 6
+  },
+  {
    "id": "sungai",
    "q": "Namakan satu sungai di Malaysia",
    "count": 192,
@@ -498,6 +540,13 @@
    "q": "Namakan satu jambatan di Malaysia",
    "count": 138,
    "cat": "pengangkutan"
+  },
+  {
+   "id": "kartun-watak",
+   "q": "Namakan satu watak dalam siri kartun atau animasi terbitan Malaysia",
+   "count": 123,
+   "cat": "hiburan",
+   "since": 6
   },
   {
    "id": "mall",
