@@ -1,0 +1,709 @@
+{
+ "id": "pakaian",
+ "q": "Namakan satu pakaian tradisional di Malaysia",
+ "strip": [
+  "pakaian",
+  "tradisional",
+  "busana",
+  "traditional",
+  "baju",
+  "kain",
+  "the"
+ ],
+ "answers": [
+  {
+   "n": "Baju Kurung",
+   "a": [
+    "kurung",
+    "baju kurung tradisional"
+   ],
+   "t": 10,
+   "f": "Baju kurung ialah pakaian tradisional Melayu yang longgar pada lengan, perut dan dada. Sejarah Melayu merekodkan Sultan Mansur Shah melarang wanita Melayu memakai kemban sahaja."
+  },
+  {
+   "n": "Baju Melayu",
+   "a": [
+    "melayu",
+    "baju melayu cekak musang",
+    "baju melayu teluk belanga",
+    "baju melayu johor"
+   ],
+   "t": 10,
+   "f": "Baju Melayu ialah pakaian lelaki Melayu yang dipadankan dengan seluar dan kain samping, dan dikatakan berasal dari istana Kesultanan Melaka."
+  },
+  {
+   "n": "Kebaya",
+   "a": [
+    "baju kebaya",
+    "sarong kebaya",
+    "kebaya melayu"
+   ],
+   "t": 10,
+   "f": "Kebaya ialah baju wanita yang ketat dan nipis, selalunya dihias renda atau sulaman, dipakai bersama kain sarung dan kerongsang."
+  },
+  {
+   "n": "Songkok",
+   "a": [
+    "peci",
+    "songkok hitam"
+   ],
+   "t": 30,
+   "f": "Songkok ialah topi tradisional lelaki Melayu yang dikaitkan dengan Islam."
+  },
+  {
+   "n": "Songket",
+   "a": [
+    "kain songket",
+    "tenun songket"
+   ],
+   "t": 30,
+   "f": "Songket ialah kain tenun brokat bersulam benang emas atau perak, dipakai sebagai kain atau samping pada majlis rasmi dan perkahwinan."
+  },
+  {
+   "n": "Batik",
+   "a": [
+    "kain batik",
+    "sarung batik",
+    "batik malaysia"
+   ],
+   "t": 30,
+   "f": "Teknik batik di Malaysia termasuk batik tulis, batik skrin, batik celup dan batik terap."
+  },
+  {
+   "n": "Kain Pelikat",
+   "a": [
+    "pelikat",
+    "pelekat",
+    "kain pelekat",
+    "sarung pelikat"
+   ],
+   "t": 30,
+   "f": "Kain pelikat ialah kain bercorak petak yang lazim dipakai lelaki Melayu dan India; satu kajian UiTM mengaitkannya dengan pemakaian di Melaka sejak abad ke-15."
+  },
+  {
+   "n": "Kain Sarung",
+   "a": [
+    "sarung",
+    "sarong",
+    "kain sarong"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Tudung",
+   "a": [
+    "tudung kepala",
+    "hijab",
+    "tudong"
+   ],
+   "t": 30,
+   "f": "Tudung ialah penutup kepala wanita yang sering dipakai bersama baju kurung."
+  },
+  {
+   "n": "Tanjak",
+   "a": [
+    "tanjak melayu",
+    "bulang hulu",
+    "setangan kepala"
+   ],
+   "t": 30,
+   "f": "Tanjak dikenali juga sebagai destar, tengkolok, bulang hulu dan setangan kepala, dan dipakai bersama samping, bengkung dan baju Melayu."
+  },
+  {
+   "n": "Cheongsam",
+   "a": [
+    "qipao",
+    "chipao",
+    "cheong sam",
+    "cheongsum"
+   ],
+   "t": 30,
+   "f": "Cheongsam ialah gaun sepotong berkolar dengan kancing sisi, kini pakaian tradisional Cina yang paling lazim dipakai wanita, terutama ketika Tahun Baru Cina."
+  },
+  {
+   "n": "Saree",
+   "a": [
+    "sari",
+    "sarree",
+    "saree india"
+   ],
+   "t": 30,
+   "f": "Saree ialah kain yang dililit dan dipakai di atas pakaian dalam sepadan; ia kekal pakaian utama wanita India ketika Deepavali."
+  },
+  {
+   "n": "Kain Samping",
+   "a": [
+    "samping",
+    "sampin",
+    "kain sampin"
+   ],
+   "t": 60,
+   "f": "Samping ialah kain pendek yang dililit di pinggang lelaki dan dipakai bersama baju Melayu."
+  },
+  {
+   "n": "Tengkolok",
+   "a": [
+    "tengkolok diraja"
+   ],
+   "t": 60,
+   "f": "Tengkolok ialah hiasan kepala tradisional lelaki Melayu yang dikaitkan dengan golongan bangsawan dan raja."
+  },
+  {
+   "n": "Destar",
+   "a": [
+    "dastar",
+    "dester"
+   ],
+   "t": 60,
+   "f": "Destar ialah ikatan kain di kepala lelaki Melayu, ikatannya lebih rendah dan berlapis kurang daripada tengkolok."
+  },
+  {
+   "n": "Selendang",
+   "a": [
+    "selendang melayu",
+    "shawl"
+   ],
+   "t": 60,
+   "f": "Selendang ialah kain penutup kepala dan bahu wanita; ia menggantikan kain kelubung yang lebih besar sekitar tahun 1950-an."
+  },
+  {
+   "n": "Kain Lepas",
+   "a": [
+    "lepas",
+    "kain lepas batik"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Baju Kurung Teluk Belanga",
+   "a": [
+    "teluk belanga",
+    "kurung teluk belanga",
+    "baju kurung johor",
+    "kurung johor",
+    "baju teluk belanga"
+   ],
+   "t": 60,
+   "f": "Baju kurung Teluk Belanga diperkenalkan pada zaman Sultan Abu Bakar Johor dan kini dianggap gaya baju kurung yang standard."
+  },
+  {
+   "n": "Baju Kurung Cekak Musang",
+   "a": [
+    "cekak musang",
+    "kurung cekak musang",
+    "baju cekak musang"
+   ],
+   "t": 60,
+   "f": "Cekak musang hampir serupa dengan Teluk Belanga kecuali pada leher, yang berkolar tegak dengan lubang untuk lima butang."
+  },
+  {
+   "n": "Baju Kurung Kedah",
+   "a": [
+    "kurung kedah",
+    "baju kedah"
+   ],
+   "t": 60,
+   "f": "Baju kurung Kedah dipercayai dipengaruhi gaya Thailand; potongannya pendek hingga ke pinggul dan sering dibuat daripada batik."
+  },
+  {
+   "n": "Baju Kurung Pahang",
+   "a": [
+    "kurung pahang",
+    "baju kurung riau pahang",
+    "kurung riau pahang",
+    "baju pahang"
+   ],
+   "t": 60,
+   "f": "Baju kurung Pahang asalnya dipanggil Baju Kurung Riau-Pahang, mencerminkan hubungan sejarah Riau dan Pahang."
+  },
+  {
+   "n": "Baju Kurung Moden",
+   "a": [
+    "kurung moden",
+    "modern baju kurung"
+   ],
+   "t": 60,
+   "f": "Baju kurung moden berpotongan mengikut badan dan popular sejak awal 1980-an."
+  },
+  {
+   "n": "Sinuangga",
+   "a": [
+    "sinuangga kadazan",
+    "baju sinuangga",
+    "sinuangga penampang"
+   ],
+   "t": 60,
+   "f": "Sinuangga ialah pakaian Kadazan Penampang; blaus baldu hitam dengan butang emas, dipadankan dengan tapi."
+  },
+  {
+   "n": "Ngepan",
+   "a": [
+    "ngepan iban",
+    "ngepan indu",
+    "ngepan laki",
+    "ngepan indu iban",
+    "ngepan laki iban"
+   ],
+   "t": 60,
+   "f": "Ngepan ialah pakaian tradisional Iban; ngepan indu untuk wanita dan ngepan laki untuk lelaki."
+  },
+  {
+   "n": "Samfu",
+   "a": [
+    "samfoo",
+    "sam fu",
+    "samfoo cina"
+   ],
+   "t": 60,
+   "f": "Samfu ialah pakaian longgar gaya baju dan seluar yang berasingan, biasa dipakai wanita Cina yang lebih berusia."
+  },
+  {
+   "n": "Kurta",
+   "a": [
+    "kurtha",
+    "baju kurta",
+    "punjabi kurta"
+   ],
+   "t": 60,
+   "f": "Kurta ialah baju longgar paras lutut tanpa kolar yang dipakai lelaki India pada majlis rasmi."
+  },
+  {
+   "n": "Dhoti",
+   "a": [
+    "veshti",
+    "vetti",
+    "dhothi",
+    "veshti india"
+   ],
+   "t": 60,
+   "f": "Dhoti atau veshti ialah kain yang dililit pada pinggang lelaki India, dipadankan dengan jippa atau kurta ketika Deepavali."
+  },
+  {
+   "n": "Salwar Kameez",
+   "a": [
+    "salwar",
+    "shalwar kameez",
+    "punjabi suit",
+    "shalwar",
+    "salwar kameez punjabi"
+   ],
+   "t": 60,
+   "f": "Salwar kameez ialah tunik panjang di atas seluar dengan selendang sepadan, popular dalam kalangan masyarakat Punjabi."
+  },
+  {
+   "n": "Kebaya Nyonya",
+   "a": [
+    "nyonya kebaya",
+    "kebaya sulam",
+    "baju nyonya",
+    "kebaya peranakan"
+   ],
+   "t": 60,
+   "f": "Kebaya nyonya ialah kebaya bersulam dan berenda dengan motif Cina; gaya sulam makin popular bersama kekayaan komuniti Peranakan."
+  },
+  {
+   "n": "Tang Suit",
+   "a": [
+    "tangzhuang",
+    "tang zhuang",
+    "baju tang"
+   ],
+   "t": 85,
+   "f": "Tangzhuang ialah jaket berkolar dengan butang berbelit, biasanya bercorak bunga dan dipakai lelaki Cina."
+  },
+  {
+   "n": "Hanfu",
+   "a": [
+    "han fu",
+    "pakaian han"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Baju Panjang",
+   "a": [
+    "baju panjang nyonya"
+   ],
+   "t": 85,
+   "f": "Baju panjang dianggap pendahulu kepada sarong kebaya dan dipakai wanita Nyonya."
+  },
+  {
+   "n": "Baju Sikap",
+   "a": [
+    "sikap",
+    "baju sikap kedah"
+   ],
+   "t": 85,
+   "f": "Baju sikap ialah pakaian lelaki yang dipakai pembesar dan kerabat diraja Kedah."
+  },
+  {
+   "n": "Baju Kebarung",
+   "a": [
+    "kebarung",
+    "kurung kebarung"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kebaya Labuh",
+   "a": [
+    "kebaya panjang",
+    "baju kebaya labuh"
+   ],
+   "t": 85,
+   "f": "Kebaya labuh ialah versi panjang baju kebaya."
+  },
+  {
+   "n": "Sinipak",
+   "a": [
+    "sinipak dusun tindal",
+    "baju sinipak",
+    "sinipak kota belud"
+   ],
+   "t": 85,
+   "f": "Sinipak ialah baju Dusun Tindal di Kota Belud dengan lengan para-para, renda emas dan manik; antara pakaian Sabah yang paling rumit dijahit."
+  },
+  {
+   "n": "Baju Burung",
+   "a": [
+    "baju burong",
+    "kalambi burung",
+    "baju borung"
+   ],
+   "t": 85,
+   "f": "Baju burung ialah baju lelaki Iban bermotif burung yang dipakai oleh bomoh tilik burung."
+  },
+  {
+   "n": "Pua Kumbu",
+   "a": [
+    "pua",
+    "pua kumbu iban"
+   ],
+   "t": 85,
+   "f": "Pua kumbu ialah tenunan ikat Iban yang digunakan dalam pakaian ngepan."
+  },
+  {
+   "n": "Tempok",
+   "a": [
+    "tempok orang asli",
+    "tempok daun kelapa"
+   ],
+   "t": 85,
+   "f": "Tempok ialah hiasan kepala orang asli daripada daun kelapa, juga dipanggil tanjak, dan menjadi penanda identiti."
+  },
+  {
+   "n": "Lehenga",
+   "a": [
+    "lehenga choli",
+    "lengha",
+    "lehenga india"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pattu Pavadai",
+   "a": [
+    "pavadai",
+    "pattu pavadai india",
+    "paavadai"
+   ],
+   "t": 85,
+   "f": "Pattu pavadai ialah pakaian sutera Selatan India yang lazim dipakai kanak-kanak perempuan ketika Deepavali."
+  },
+  {
+   "n": "Sherwani",
+   "a": [
+    "sherwani india"
+   ],
+   "t": 85,
+   "f": "Sherwani ialah kot panjang formal lelaki India."
+  },
+  {
+   "n": "Anarkali",
+   "a": [
+    "anarkali india",
+    "baju anarkali"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lungi",
+   "a": [
+    "lungi india"
+   ],
+   "t": 85,
+   "f": "Lungi ialah kain lilit yang dipakai lelaki India."
+  },
+  {
+   "n": "Turban",
+   "a": [
+    "serban",
+    "serban sikh"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Baju Lok Chuan",
+   "a": [
+    "lok chuan",
+    "lokchuan"
+   ],
+   "t": 100,
+   "f": "Baju lok chuan ialah pakaian gaya Cina yang dipakai lelaki Baba."
+  },
+  {
+   "n": "Baju Muskat",
+   "a": [
+    "muskat",
+    "baju muscat"
+   ],
+   "t": 100,
+   "f": "Baju muskat ialah baju sikap yang diubah suai dan dipakai pada pertabalan 1960, kini sebahagian pakaian regalia negara."
+  },
+  {
+   "n": "Kebaya Pendek",
+   "a": [
+    "baju kebaya pendek"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kemban",
+   "a": [
+    "kain kemban"
+   ],
+   "t": 100,
+   "f": "Kemban ialah kain sarung yang dililit pada dada, pakaian awal wanita Melayu."
+  },
+  {
+   "n": "Kain Kelubung",
+   "a": [
+    "kelubung"
+   ],
+   "t": 100,
+   "f": "Kain kelubung ialah kain besar penutup kepala, bahu dan lengan daripada panas matahari."
+  },
+  {
+   "n": "Kain Dagang",
+   "a": [
+    "dagang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pending",
+   "a": [
+    "pending diraja",
+    "pending emas"
+   ],
+   "t": 100,
+   "f": "Pending ialah kepala tali pinggang diraja yang dipakai bersama busana Melayu."
+  },
+  {
+   "n": "Baju Puteri Perak",
+   "a": [
+    "puteri perak",
+    "baju kurung puteri perak",
+    "busana puteri perak"
+   ],
+   "t": 100,
+   "f": "Baju Puteri Perak dipakai bersama seluar dan bukan sarung, dan dikatakan dipengaruhi pakaian bangsawan Acheh."
+  },
+  {
+   "n": "Busana Cik Siti Wan Kembang",
+   "a": [
+    "cik siti wan kembang",
+    "baju cik siti wan kembang"
+   ],
+   "t": 100,
+   "f": "Busana ini dinamakan sempena pemerintah Kelantan abad ke-17 dan dibuat daripada kain sutera limar."
+  },
+  {
+   "n": "Baju Kurung Minangkabau",
+   "a": [
+    "kurung minangkabau",
+    "baju minangkabau"
+   ],
+   "t": 100,
+   "f": "Baju kurung Minangkabau di Negeri Sembilan lebih longgar dan labuh, dipakai bersama songket atau kain tenun."
+  },
+  {
+   "n": "Baju Kurung Pesak",
+   "a": [
+    "kurung pesak"
+   ],
+   "t": 100,
+   "f": "Baju kurung pesak lebih labuh, jatuh di bawah lutut."
+  },
+  {
+   "n": "Baju Kurung Ibu Soko",
+   "a": [
+    "kurung ibu soko",
+    "ibu soko"
+   ],
+   "t": 100,
+   "f": "Baju kurung Ibu Soko ialah pakaian Negeri Sembilan yang berkolar Teluk Belanga dan dipakai bersama telepok."
+  },
+  {
+   "n": "Badu Sipak",
+   "a": [
+    "badu sipak bajau",
+    "sipak bajau"
+   ],
+   "t": 100,
+   "f": "Badu sipak ialah pakaian wanita Bajau Pantai Barat."
+  },
+  {
+   "n": "Kinaling",
+   "a": [
+    "kinaling kimaragang",
+    "baju kinaling"
+   ],
+   "t": 100,
+   "f": "Kinaling ialah pakaian etnik Kimaragang di Kota Belud."
+  },
+  {
+   "n": "Siya",
+   "a": [
+    "siya papar"
+   ],
+   "t": 100,
+   "f": "Siya ialah pakaian Kadazan Papar."
+  },
+  {
+   "n": "Rinagang",
+   "a": [
+    "rinagan",
+    "rinagang dusun",
+    "rinagang kota belud"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sukolob",
+   "a": [
+    "sukolob rungus"
+   ],
+   "t": 100,
+   "f": "Sukolob ialah pakaian wanita Rungus di Kudat, Pitas dan Banggi."
+  },
+  {
+   "n": "Badu Masap",
+   "a": [
+    "badu' masap",
+    "badu masap rungus"
+   ],
+   "t": 100,
+   "f": "Badu masap ialah pakaian lelaki Rungus untuk upacara ritual."
+  },
+  {
+   "n": "Mogah",
+   "a": [
+    "mogah rungus",
+    "pakaian mogah"
+   ],
+   "t": 100,
+   "f": "Mogah ialah pakaian penari lelaki Rungus."
+  },
+  {
+   "n": "Ala Bimbang",
+   "a": [
+    "ala bimbang bajau",
+    "baju ala bimbang"
+   ],
+   "t": 100,
+   "f": "Ala bimbang ialah pakaian tradisional Bajau Semporna yang dominan hitam."
+  },
+  {
+   "n": "Sarempak",
+   "a": [
+    "serimpak",
+    "sarimpak"
+   ],
+   "t": 100,
+   "f": "Sarempak ialah hiasan kepala berbentuk kapal yang dipakai wanita Bajau."
+  },
+  {
+   "n": "Sigar",
+   "a": [
+    "siga",
+    "sigar kadazan"
+   ],
+   "t": 100,
+   "f": "Sigar atau siga ialah hiasan kepala lelaki Kadazan yang dibuat daripada kain destar tenunan tangan."
+  },
+  {
+   "n": "Siung",
+   "a": [
+    "siung kadazan",
+    "topi siung"
+   ],
+   "t": 100,
+   "f": "Siung ialah topi kon daripada jalinan buluh yang dipakai wanita Kadazan-Dusun."
+  },
+  {
+   "n": "Baju Buri",
+   "a": [
+    "baju manik iban"
+   ],
+   "t": 100,
+   "f": "Baju buri ialah baju manik lelaki Iban."
+  },
+  {
+   "n": "Sirat",
+   "a": [
+    "sirat iban"
+   ],
+   "t": 100,
+   "f": "Sirat ialah cawat lelaki Iban."
+  },
+  {
+   "n": "Sugu Tinggi",
+   "a": [
+    "sugu tinggi iban"
+   ],
+   "t": 100,
+   "f": "Sugu tinggi ialah hiasan kepala perak sebahagian daripada ngepan indu Iban."
+  },
+  {
+   "n": "Kain Kebat",
+   "a": [
+    "kebat",
+    "kain kebat iban"
+   ],
+   "t": 100,
+   "f": "Kain kebat ialah kain tenun yang dipakai sebagai skirt dalam pakaian wanita Iban."
+  },
+  {
+   "n": "Kulit Kayu",
+   "a": [
+    "kulit kayu terap",
+    "pakaian kulit kayu",
+    "terap",
+    "bark cloth",
+    "kain kulit kayu"
+   ],
+   "t": 100,
+   "f": "Orang Asli dahulu memakai pakaian daripada kulit kayu terap dan daun hutan."
+  },
+  {
+   "n": "Jippa",
+   "a": [
+    "jibba",
+    "jubba"
+   ],
+   "t": 100,
+   "f": "Jippa ialah tunik Selatan India yang pendek dan biasanya tanpa kolar, dipakai bersama veshti."
+  }
+ ]
+}

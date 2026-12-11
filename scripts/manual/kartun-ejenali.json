@@ -1,0 +1,546 @@
+{
+ "id": "kartun-ejenali",
+ "q": "Namakan satu watak dalam Ejen Ali (termasuk filemnya)",
+ "strip": [
+  "ejen",
+  "agent",
+  "si",
+  "dr",
+  "doktor",
+  "doctor",
+  "dato",
+  "datuk",
+  "cikgu",
+  "puan",
+  "the"
+ ],
+ "answers": [
+  {
+   "n": "Ali",
+   "a": [
+    "Ejen Ali",
+    "Agent Ali",
+    "Ali Ghazali",
+    "Ali bin Ghazali"
+   ],
+   "t": 10,
+   "f": "Ali Ghazali budak 12 tahun yang menjadi ejen MATA selepas menggunakan I.R.I.S. secara tidak sengaja."
+  },
+  {
+   "n": "Alicia",
+   "a": [
+    "Alicia Kheng"
+   ],
+   "t": 10,
+   "f": "Alicia Kheng ejen Neuro, rakan sekelas Ali dan anak angkat Jeneral Rama; kemudian menjadi pemakai I.R.I.S."
+  },
+  {
+   "n": "Comot",
+   "a": [
+    "Ejen Comot"
+   ],
+   "t": 10,
+   "f": "Comot kucing Ali yang berbeza warna mata dan boleh menyamar; dulu bekerja dengan Abang Bear."
+  },
+  {
+   "n": "Bakar",
+   "a": [
+    "Ejen Bakar",
+    "Bakar Baharom"
+   ],
+   "t": 30,
+   "f": "Bakar bapa saudara Ali, ejen Kombat yang bertarung dengan sarung tangan perisai plasma."
+  },
+  {
+   "n": "Jeneral Rama",
+   "a": [
+    "General Rama",
+    "Rama"
+   ],
+   "t": 30,
+   "f": "Jeneral MATA yang tegas dan bapa angkat Alicia."
+  },
+  {
+   "n": "Viktor",
+   "a": [
+    "Victor"
+   ],
+   "t": 30,
+   "f": "Viktor kawan baik dan rakan sekelas Ali."
+  },
+  {
+   "n": "Dr Ghazali",
+   "a": [
+    "Doktor Ghazali",
+    "Dr Ghazali Ali"
+   ],
+   "t": 30,
+   "f": "Dr Ghazali bapa Ali, pakar teknologi di Cyberaya."
+  },
+  {
+   "n": "Uno",
+   "a": [
+    "Djin"
+   ],
+   "t": 30,
+   "f": "Uno bekas ketua Inviso dan ketua Numeros, juga dikenali sebagai Djin."
+  },
+  {
+   "n": "Dos",
+   "a": [],
+   "t": 30,
+   "f": "Dos bekas ahli Numeros yang kemudian berpihak kepada Rizwan."
+  },
+  {
+   "n": "Trez",
+   "a": [
+    "Tres",
+    "Trese"
+   ],
+   "t": 30,
+   "f": "Trez bekas ahli Numeros dengan lengan siber; bersama Dos mencuri I.R.I.S. dari ibu pejabat MATA."
+  },
+  {
+   "n": "Rizwan",
+   "a": [
+    "Ejen Rizwan",
+    "Rizwan Maliq"
+   ],
+   "t": 30,
+   "f": "Rizwan ejen teratas Inviso yang pandai menyamar."
+  },
+  {
+   "n": "Aliya",
+   "a": [],
+   "t": 60,
+   "f": "Aliya ibu Ali yang telah meninggal dan pencipta asal I.R.I.S."
+  },
+  {
+   "n": "Niki",
+   "a": [],
+   "t": 60,
+   "f": "Niki ketua kumpulan penduduk di Pinggiran dalam Ejen Ali The Movie."
+  },
+  {
+   "n": "Cinco",
+   "a": [
+    "Jenny",
+    "Jenny Woo"
+   ],
+   "t": 60,
+   "f": "Cinco (Jenny) bekas saintis MATA yang kemudian mengetuai Numeros."
+  },
+  {
+   "n": "Neonimus",
+   "a": [
+    "Mus"
+   ],
+   "t": 60,
+   "f": "Neonimus penggodam bekas pelajar Akademi MATA dalam Ejen Ali The Movie 2."
+  },
+  {
+   "n": "Cero",
+   "a": [],
+   "t": 60,
+   "f": "Cero pengasas Numeros dan penjahat utama Ejen Ali The Movie 2."
+  },
+  {
+   "n": "Zain",
+   "a": [
+    "Ejen Zain"
+   ],
+   "t": 60,
+   "f": "Zain ketua tonggak Neuro dan pengasas bersama MATA."
+  },
+  {
+   "n": "Ganz",
+   "a": [
+    "Ejen Ganz"
+   ],
+   "t": 60,
+   "f": "Ganz ketua tonggak Kombat yang baran dan tegas."
+  },
+  {
+   "n": "Dayang",
+   "a": [
+    "Ejen Dayang"
+   ],
+   "t": 60,
+   "f": "Dayang ketua tonggak Tekno dan pencipta S.A.T.R.I.A."
+  },
+  {
+   "n": "Dato' Othman",
+   "a": [
+    "Othman",
+    "Dato Othman",
+    "Datuk Othman"
+   ],
+   "t": 60,
+   "f": "Dato' Othman datuk bandar dan pengasas Cyberaya."
+  },
+  {
+   "n": "Puan Munah",
+   "a": [
+    "Munah",
+    "Cikgu Munah"
+   ],
+   "t": 60,
+   "f": "Puan Munah guru kelas Ali dan Alicia di Tahun 6."
+  },
+  {
+   "n": "Abang Bear",
+   "a": [
+    "Bear",
+    "Brother Bear"
+   ],
+   "t": 60,
+   "f": "Abang Bear ketua kumpulan penjenayah yang pernah mengupah Comot."
+  },
+  {
+   "n": "Wak Musang",
+   "a": [
+    "Musang"
+   ],
+   "t": 60,
+   "f": "Wak Musang penjual nasi lemak yang rupa-rupanya penjenayah."
+  },
+  {
+   "n": "Komeng",
+   "a": [],
+   "t": 85,
+   "f": "Komeng orang kanan Abang Bear yang mengetuai kumpulan penunggang motosikal."
+  },
+  {
+   "n": "Leon",
+   "a": [
+    "Ejen Leon"
+   ],
+   "t": 85,
+   "f": "Leon mentor Neuro yang paling tegas antara empat mentor."
+  },
+  {
+   "n": "Geetha",
+   "a": [
+    "Ejen Geetha"
+   ],
+   "t": 85,
+   "f": "Geetha mentor Tekno yang paling mesra."
+  },
+  {
+   "n": "Karya",
+   "a": [
+    "Ejen Karya"
+   ],
+   "t": 85,
+   "f": "Karya mentor Inviso yang menyamar sebagai guru, Cikgu Bidin."
+  },
+  {
+   "n": "Khai",
+   "a": [
+    "Ejen Khai"
+   ],
+   "t": 85,
+   "f": "Khai ejen Tekno dengan papan luncur robotik bernama R-O."
+  },
+  {
+   "n": "Dr Aaron",
+   "a": [
+    "Nueve",
+    "Aaron Edison",
+    "Doktor Aaron"
+   ],
+   "t": 85,
+   "f": "Dr Aaron Edison mencipta topi keledar kawalan minda NeuroGear; kemudian dikenali sebagai Nueve."
+  },
+  {
+   "n": "Seis",
+   "a": [
+    "Ejen Seis"
+   ],
+   "t": 85,
+   "f": "Seis kembar Numeros dengan senjata berasaskan bola sepak; kembarnya Siete."
+  },
+  {
+   "n": "Siete",
+   "a": [
+    "Ejen Siete"
+   ],
+   "t": 85,
+   "f": "Siete kembar Numeros dengan senjata berasaskan bola sepak; kembarnya Seis."
+  },
+  {
+   "n": "Ocho",
+   "a": [],
+   "t": 85,
+   "f": "Ocho robot yang menghasilkan kawanan microbug."
+  },
+  {
+   "n": "Cuatro",
+   "a": [
+    "Prof Akram",
+    "Profesor Akram",
+    "Akram"
+   ],
+   "t": 85,
+   "f": "Cuatro (Prof Akram) bekas ahli Numeros yang dipaksa bekerjasama dengan mereka."
+  },
+  {
+   "n": "Analog Man",
+   "a": [
+    "Analogman"
+   ],
+   "t": 85,
+   "f": "Analog Man lelaki tua anti-teknologi yang cuba memusnahkan Cyberaya."
+  },
+  {
+   "n": "Cikgu Bidin",
+   "a": [
+    "Bidin"
+   ],
+   "t": 100,
+   "f": "Cikgu Bidin nama samaran Karya di sekolah Ali."
+  },
+  {
+   "n": "Dr Tong",
+   "a": [
+    "Doktor Tong"
+   ],
+   "t": 100,
+   "f": "Dr Tong bekas majikan Dr Aaron, saintis bioteknologi."
+  },
+  {
+   "n": "Dr Mala",
+   "a": [
+    "Doktor Mala"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Dato' Hisham",
+   "a": [
+    "Hisham",
+    "Dato Hisham"
+   ],
+   "t": 100,
+   "f": "Dato' Hisham pemangku datuk bandar Cyberaya."
+  },
+  {
+   "n": "Julia",
+   "a": [],
+   "t": 100,
+   "f": "Julia pembantu peribadi Dato' Hisham."
+  },
+  {
+   "n": "Andik",
+   "a": [],
+   "t": 100,
+   "f": "Andik orang kanan Niki yang pada mulanya tidak sukakan Ali."
+  },
+  {
+   "n": "Surya",
+   "a": [],
+   "t": 100,
+   "f": "Surya anggota kuat kumpulan Niki dengan sistem gelombang bunyi."
+  },
+  {
+   "n": "Labu",
+   "a": [],
+   "t": 100,
+   "f": "Labu kucing Ali yang lebih awal, lari selepas ibunya meninggal."
+  },
+  {
+   "n": "Aunty Faye",
+   "a": [
+    "Faye"
+   ],
+   "t": 100,
+   "f": "Aunty Faye jiran yang berlatih seni bela diri setiap pagi."
+  },
+  {
+   "n": "Danish",
+   "a": [],
+   "t": 100,
+   "f": "Danish cucu Aunty Faye."
+  },
+  {
+   "n": "Mak Yah",
+   "a": [],
+   "t": 100,
+   "f": "Mak Yah wanita yang diselamatkan Niki dan Aliya dengan jantung buatan dalam Ejen Ali The Movie."
+  },
+  {
+   "n": "Vikram Chandra",
+   "a": [
+    "Vikram"
+   ],
+   "t": 100,
+   "f": "Vikram Chandra ketua Beta Tower, rakan sekutu Dato' Othman dalam Ejen Ali The Movie."
+  },
+  {
+   "n": "Bobby",
+   "a": [
+    "Ejen Bobby"
+   ],
+   "t": 100,
+   "f": "Bobby ejen Inviso yang bertarung dengan bumerang."
+  },
+  {
+   "n": "Fit",
+   "a": [
+    "Ejen Fit"
+   ],
+   "t": 100,
+   "f": "Fit ejen Tekno, rakan tempur Bobby."
+  },
+  {
+   "n": "Amir",
+   "a": [],
+   "t": 100,
+   "f": "Amir ketua keselamatan yang menjadi ketua tonggak Neuro menggantikan Zain."
+  },
+  {
+   "n": "Elle",
+   "a": [],
+   "t": 100,
+   "f": "Elle anak saudara Dato' Othman yang menjadi ketua tonggak Inviso."
+  },
+  {
+   "n": "Razman",
+   "a": [],
+   "t": 100,
+   "f": "Razman ejen penyamar MATA yang mengendalikan restoran Mamak Maju bersama Rajesh."
+  },
+  {
+   "n": "Rajesh",
+   "a": [],
+   "t": 100,
+   "f": "Rajesh ejen penyamar MATA yang mengendalikan restoran Mamak Maju bersama Razman."
+  },
+  {
+   "n": "S.A.T.R.I.A.",
+   "a": [
+    "Satria"
+   ],
+   "t": 100,
+   "f": "S.A.T.R.I.A. perisai tempur berkuasa AI dalam Ejen Ali The Movie 2."
+  },
+  {
+   "n": "Rudy",
+   "a": [
+    "Ejen Rudy"
+   ],
+   "t": 100,
+   "f": "Rudy ejen Inviso yang mengawal sasaran dengan gelang logam."
+  },
+  {
+   "n": "Mika",
+   "a": [
+    "Ejen Mika"
+   ],
+   "t": 100,
+   "f": "Mika ejen Kombat yang menggunakan sut mecha."
+  },
+  {
+   "n": "Roza",
+   "a": [
+    "Ejen Roza"
+   ],
+   "t": 100,
+   "f": "Roza juru tembak Neuro dengan senapang laser."
+  },
+  {
+   "n": "Bulat",
+   "a": [
+    "Ejen Bulat"
+   ],
+   "t": 100,
+   "f": "Bulat ejen Tekno dengan senjata sfera rubix."
+  },
+  {
+   "n": "Jet",
+   "a": [
+    "Ejen Jet"
+   ],
+   "t": 100,
+   "f": "Jet ejen Neuro dengan jetpack."
+  },
+  {
+   "n": "Moon",
+   "a": [
+    "Ejen Moon"
+   ],
+   "t": 100,
+   "f": "Moon ejen Inviso yang boleh mencipta klon holografik."
+  },
+  {
+   "n": "Iman",
+   "a": [
+    "Ejen Iman"
+   ],
+   "t": 100,
+   "f": "Iman ejen Kombat dengan dart bertali."
+  },
+  {
+   "n": "Zass",
+   "a": [
+    "Ejen Zass"
+   ],
+   "t": 100,
+   "f": "Zass ejen Inviso yang bisu dan sangat laju."
+  },
+  {
+   "n": "Chris",
+   "a": [
+    "Ejen Chris"
+   ],
+   "t": 100,
+   "f": "Chris ejen Kombat yang bercakap loghat Kelantan dan menggunakan keris plasma."
+  },
+  {
+   "n": "Aleks",
+   "a": [
+    "Ejen Aleks",
+    "Alex"
+   ],
+   "t": 100,
+   "f": "Aleks ejen Inviso dengan sut manipulasi graviti."
+  },
+  {
+   "n": "Rizka",
+   "a": [
+    "Ejen Rizka",
+    "Rizka Widjaya"
+   ],
+   "t": 100,
+   "f": "Rizka ejen panas baran dengan karambit plasma."
+  },
+  {
+   "n": "Sam Thompson Jr.",
+   "a": [
+    "Sam",
+    "Ejen Sam",
+    "Sam Thompson"
+   ],
+   "t": 100,
+   "f": "Sam Thompson Jr. ejen Neuro dengan jam tangan laser."
+  },
+  {
+   "n": "Kim Song",
+   "a": [
+    "Kim",
+    "Ejen Kim"
+   ],
+   "t": 100,
+   "f": "Kim Song ejen Tekno dengan keytar gelombang bunyi."
+  },
+  {
+   "n": "Lily",
+   "a": [
+    "Ejen Lily"
+   ],
+   "t": 100,
+   "f": "Lily ejen Kombat yang akrobatik dengan nunchaku."
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "id": "gelaran",
+ "q": "Namakan satu gelaran kehormat atau gelaran diraja di Malaysia (contoh: Datuk, Tan Sri)",
+ "strip": [
+  "gelaran"
+ ],
+ "answers": [
+  {
+   "n": "Datuk",
+   "a": [
+    "Datok"
+   ],
+   "t": 10,
+   "f": "Gelaran persekutuan bagi penerima Panglima Jasa Negara (PJN) atau Panglima Setia Diraja (PSD); juga digunakan di Wilayah Persekutuan, Melaka dan Sabah."
+  },
+  {
+   "n": "Tan Sri",
+   "a": [
+    "Tansri"
+   ],
+   "t": 10,
+   "f": "Gelaran persekutuan bagi penerima Panglima Mangku Negara (PMN) atau Panglima Setia Mahkota (PSM). Isteri bergelar Puan Sri."
+  },
+  {
+   "n": "Tun",
+   "a": [],
+   "t": 10,
+   "f": "Gelaran tertinggi persekutuan bagi penerima Seri Maharaja Mangku Negara (SMN) atau Seri Setia Mahkota (SSM). Isteri bergelar Toh Puan."
+  },
+  {
+   "n": "Yang di-Pertuan Agong",
+   "a": [
+    "Agong",
+    "YDPA"
+   ],
+   "t": 10,
+   "f": "Ketua Negara Malaysia, dipilih dalam kalangan sembilan Raja-Raja Melayu."
+  },
+  {
+   "n": "Datin",
+   "a": [],
+   "t": 30,
+   "f": "Gelaran isteri penerima gelaran Datuk; wanita penerima anugerah Datuk juga bergelar Datin."
+  },
+  {
+   "n": "Datuk Seri",
+   "a": [
+    "Datuk Sri"
+   ],
+   "t": 30,
+   "f": "Gelaran bagi penerima anugerah tertentu Wilayah Persekutuan dan Melaka (contoh SMW, DGSM), lebih tinggi daripada Datuk."
+  },
+  {
+   "n": "Dato'",
+   "a": [],
+   "t": 30,
+   "f": "Gelaran negeri yang dikurniakan Sultan (contoh Johor, Selangor, Perak) atau Yang di-Pertua Negeri Pulau Pinang; di Sarawak bagi penerima Panglima Setia Bintang Sarawak (PSBS)."
+  },
+  {
+   "n": "Dato' Seri",
+   "a": [],
+   "t": 30,
+   "f": "Gelaran negeri yang lebih tinggi daripada Dato', dikurniakan oleh Kedah, Negeri Sembilan, Perak, Perlis, Selangor, Terengganu, Pahang dan Pulau Pinang."
+  },
+  {
+   "n": "Puan Sri",
+   "a": [],
+   "t": 30,
+   "f": "Gelaran isteri penerima Tan Sri."
+  },
+  {
+   "n": "Toh Puan",
+   "a": [],
+   "t": 30,
+   "f": "Gelaran isteri penerima Tun."
+  },
+  {
+   "n": "Dato' Sri",
+   "a": [],
+   "t": 30,
+   "f": "Gelaran negeri Pahang (SSAP); di Sarawak (Dato Sri) bagi penerima Panglima Negara Bintang Sarawak (PNBS)."
+  },
+  {
+   "n": "Sultan",
+   "a": [],
+   "t": 30,
+   "f": "Gelaran pemerintah negeri Johor, Kedah, Kelantan, Pahang, Perak, Selangor dan Terengganu."
+  },
+  {
+   "n": "Tengku",
+   "a": [],
+   "t": 30,
+   "f": "Gelaran kerabat diraja Selangor, Pahang, Terengganu, Kelantan dan lain-lain."
+  },
+  {
+   "n": "Tunku",
+   "a": [],
+   "t": 30,
+   "f": "Gelaran kerabat diraja Johor, Kedah dan Negeri Sembilan."
+  },
+  {
+   "n": "Raja",
+   "a": [],
+   "t": 30,
+   "f": "Gelaran kerabat diraja Perak; Perlis menggunakan Raja bagi pemerintahnya."
+  },
+  {
+   "n": "Syed",
+   "a": [
+    "Sayyid",
+    "Sayid"
+   ],
+   "t": 30,
+   "f": "Gelaran keturunan Nabi Muhammad SAW melalui sebelah lelaki; juga digunakan kerabat diraja Perlis."
+  },
+  {
+   "n": "Haji",
+   "a": [
+    "Hj",
+    "Alhaj",
+    "Al-Haj"
+   ],
+   "t": 30,
+   "f": "Gelaran bagi Muslim lelaki yang telah menunaikan haji."
+  },
+  {
+   "n": "Hajah",
+   "a": [
+    "Hjh"
+   ],
+   "t": 30,
+   "f": "Gelaran bagi Muslimah yang telah menunaikan haji."
+  },
+  {
+   "n": "Datuk Seri Panglima",
+   "a": [
+    "Datuk Sri Panglima"
+   ],
+   "t": 60,
+   "f": "Gelaran Sabah bagi penerima Darjah Kinabalu peringkat tertinggi (SPDK)."
+  },
+  {
+   "n": "Datuk Seri Utama",
+   "a": [
+    "Datuk Sri Utama"
+   ],
+   "t": 60,
+   "f": "Gelaran Wilayah Persekutuan bagi penerima SUMW."
+  },
+  {
+   "n": "Datuk Wira",
+   "a": [],
+   "t": 60,
+   "f": "Gelaran Melaka (DCSM) dan Wilayah Persekutuan."
+  },
+  {
+   "n": "Datin Seri",
+   "a": [
+    "Datin Sri"
+   ],
+   "t": 60,
+   "f": "Gelaran isteri bagi penerima Datuk Seri / Dato' Seri."
+  },
+  {
+   "n": "Dato' Seri Utama",
+   "a": [],
+   "t": 60,
+   "f": "Gelaran negeri Kedah (DMK), Terengganu (SUMZ) dan Pulau Pinang (DUPN)."
+  },
+  {
+   "n": "Raja Permaisuri Agong",
+   "a": [
+    "Permaisuri Agong",
+    "Permaisuri"
+   ],
+   "t": 60,
+   "f": "Gelaran permaisuri Yang di-Pertuan Agong."
+  },
+  {
+   "n": "Sultanah",
+   "a": [],
+   "t": 60,
+   "f": "Gelaran permaisuri Sultan di beberapa negeri (contoh Pahang, Kedah, Terengganu)."
+  },
+  {
+   "n": "Tengku Ampuan",
+   "a": [],
+   "t": 60,
+   "f": "Gelaran permaisuri atau kerabat diraja di Selangor, Pahang dan Terengganu."
+  },
+  {
+   "n": "Tuanku",
+   "a": [],
+   "t": 60,
+   "f": "Gelaran diraja Malaysia Barat, juga digunakan bagi Yang di-Pertuan Besar Negeri Sembilan."
+  },
+  {
+   "n": "Yang di-Pertuan Besar",
+   "a": [
+    "Yamtuan Besar",
+    "Yang Dipertuan Besar"
+   ],
+   "t": 60,
+   "f": "Gelaran pemerintah Negeri Sembilan."
+  },
+  {
+   "n": "Raja Muda",
+   "a": [],
+   "t": 60,
+   "f": "Gelaran pewaris takhta di Perak, Selangor, Kedah dan Perlis."
+  },
+  {
+   "n": "Tengku Mahkota",
+   "a": [],
+   "t": 60,
+   "f": "Gelaran pewaris takhta di Kelantan, Pahang dan Johor (Tunku Mahkota)."
+  },
+  {
+   "n": "Yang di-Pertua Negeri",
+   "a": [
+    "Yang Dipertua Negeri",
+    "YDPN"
+   ],
+   "t": 60,
+   "f": "Gelaran ketua negeri Pulau Pinang, Melaka, Sabah dan Sarawak, dilantik oleh Yang di-Pertuan Agong."
+  },
+  {
+   "n": "Sharifah",
+   "a": [
+    "Syarifah"
+   ],
+   "t": 60,
+   "f": "Bentuk wanita bagi Syed."
+  },
+  {
+   "n": "Wan",
+   "a": [],
+   "t": 60,
+   "f": "Gelaran bangsawan lama Kedah, Pahang dan Kelantan; diwarisi anak lelaki Wan."
+  },
+  {
+   "n": "Puteri",
+   "a": [],
+   "t": 60,
+   "f": "Gelaran puteri diraja; di Perak bagi anak perempuan Megat atau anak perempuan Raja perempuan."
+  },
+  {
+   "n": "Nik",
+   "a": [],
+   "t": 60,
+   "f": "Gelaran bangsawan lama Kelantan, diwarisi daripada bapa."
+  },
+  {
+   "n": "Yang Berhormat",
+   "a": [
+    "YB"
+   ],
+   "t": 60,
+   "f": "Bentuk panggilan bagi Ahli Parlimen dan ADUN (YB)."
+  },
+  {
+   "n": "Datuk Patinggi",
+   "a": [
+    "Datuk Patinggi Sarawak"
+   ],
+   "t": 85,
+   "f": "Gelaran Sarawak bagi penerima Datuk Patinggi Bintang Kenyalang (DP), terhad 20 orang pada satu masa."
+  },
+  {
+   "n": "Datuk Amar",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran Sarawak bagi penerima Datuk Amar Bintang Kenyalang (DA), terhad 27 orang pada satu masa."
+  },
+  {
+   "n": "Pehin Sri",
+   "a": [
+    "Pehin Seri"
+   ],
+   "t": 85,
+   "f": "Gelaran Sarawak bagi penerima Satria Bintang Sarawak (SBS), anugerah tertinggi negeri itu."
+  },
+  {
+   "n": "Datu",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran Sarawak bagi penerima Darjah Jasa Bakti Sarawak (DJBS), untuk lelaki dan wanita."
+  },
+  {
+   "n": "Datin Paduka",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran isteri bagi penerima Dato' Paduka, atau wanita penerima gelaran Dato' Paduka."
+  },
+  {
+   "n": "Dato' Seri Diraja",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran negeri Kedah, Perak dan Perlis."
+  },
+  {
+   "n": "Dato' Seri Panglima",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran negeri Perak bagi penerima SPTS."
+  },
+  {
+   "n": "Dato' Paduka",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran negeri Kedah dan Perlis; juga Johor dan Perak."
+  },
+  {
+   "n": "Dato' Indera",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran negeri Pahang bagi penerima SIMP."
+  },
+  {
+   "n": "Dato' Setia",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran negeri Selangor bagi penerima SSIS."
+  },
+  {
+   "n": "Dato' Wira",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran negeri Kedah dan Perlis."
+  },
+  {
+   "n": "Timbalan Yang di-Pertuan Agong",
+   "a": [
+    "Timbalan Agong"
+   ],
+   "t": 85,
+   "f": "Timbalan Agong, dipilih daripada sembilan Raja-Raja Melayu."
+  },
+  {
+   "n": "Che Puan Besar",
+   "a": [
+    "Cik Puan Besar"
+   ],
+   "t": 85,
+   "f": "Gelaran diraja di beberapa negeri seperti Selangor, Pahang, Kedah dan Perak."
+  },
+  {
+   "n": "Ungku",
+   "a": [
+    "Engku"
+   ],
+   "t": 85,
+   "f": "Gelaran kerabat diraja Johor; Engku/Ungku juga digunakan di Terengganu dan Pahang."
+  },
+  {
+   "n": "Megat",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran kerabat diraja Perak, bagi anak lelaki Raja perempuan yang berkahwin dengan orang biasa."
+  },
+  {
+   "n": "Abang",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran Sarawak bagi keturunan lelaki Datu Merpati atau Nakhoda Gudam."
+  },
+  {
+   "n": "Dayang",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran Sarawak bagi keturunan perempuan Datu Merpati atau Nakhoda Gudam."
+  },
+  {
+   "n": "Awang",
+   "a": [
+    "Awangku"
+   ],
+   "t": 85,
+   "f": "Gelaran keturunan lelaki Sultan Brunei dan Sambas di Sarawak (Awangku)."
+  },
+  {
+   "n": "Temenggung",
+   "a": [
+    "Temenggong",
+    "Tumenggung",
+    "Tumanggong"
+   ],
+   "t": 85,
+   "f": "Gelaran pemimpin tertinggi Iban di Sarawak (Temenggong), contoh Tun Jugah."
+  },
+  {
+   "n": "Bendahara",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran pembesar tradisional Melayu; di Perlis ada Dato' Seri DiRaja Bendahara Negara."
+  },
+  {
+   "n": "Laksamana",
+   "a": [],
+   "t": 85,
+   "f": "Gelaran pembesar tradisional Melayu, contoh Laksamana Hang Tuah."
+  },
+  {
+   "n": "Yang Amat Berhormat",
+   "a": [
+    "YAB"
+   ],
+   "t": 85,
+   "f": "Bentuk panggilan bagi Perdana Menteri, Menteri Besar dan Ketua Menteri (YAB)."
+  },
+  {
+   "n": "Datin Patinggi",
+   "a": [],
+   "t": 100,
+   "f": "Gelaran isteri bagi penerima Datuk Patinggi (Sarawak)."
+  },
+  {
+   "n": "Datin Amar",
+   "a": [],
+   "t": 100,
+   "f": "Gelaran isteri bagi penerima Datuk Amar (Sarawak)."
+  },
+  {
+   "n": "Datin Wira",
+   "a": [],
+   "t": 100,
+   "f": "Gelaran isteri bagi penerima Datuk Wira."
+  },
+  {
+   "n": "Datin Seri Panglima",
+   "a": [
+    "Datin Sri Panglima"
+   ],
+   "t": 100,
+   "f": "Gelaran isteri bagi penerima Datuk Seri Panglima (Sabah)."
+  },
+  {
+   "n": "Dato' Seri Wira",
+   "a": [],
+   "t": 100,
+   "f": "Gelaran negeri Kedah."
+  },
+  {
+   "n": "Dato' Seri Setia Diraja",
+   "a": [],
+   "t": 100,
+   "f": "Gelaran negeri Perlis bagi penerima SPSJ."
+  },
+  {
+   "n": "Dato' Seri Diraja Bendahara Negara",
+   "a": [],
+   "t": 100,
+   "f": "Gelaran negeri Perlis bagi penerima DBSJ."
+  },
+  {
+   "n": "Dato' Sri Diraja",
+   "a": [],
+   "t": 100,
+   "f": "Gelaran negeri Pahang bagi penerima SDSA."
+  },
+  {
+   "n": "Dato' Pahlawan",
+   "a": [],
+   "t": 100,
+   "f": "Gelaran negeri Perak bagi penerima DPTS."
+  },
+  {
+   "n": "Undang",
+   "a": [],
+   "t": 100,
+   "f": "Pemegang takhta luak di Negeri Sembilan: Jelebu, Johol, Sungai Ujong dan Rembau."
+  },
+  {
+   "n": "Meor",
+   "a": [],
+   "t": 100,
+   "f": "Gelaran anak lelaki Sharifah yang berkahwin dengan bukan Syed."
+  },
+  {
+   "n": "Dayangku",
+   "a": [],
+   "t": 100,
+   "f": "Gelaran keturunan perempuan diraja Brunei dan Sambas di Sarawak."
+  },
+  {
+   "n": "Orang Kaya",
+   "a": [],
+   "t": 100,
+   "f": "Gelaran pembesar tradisional, contoh Orang Kaya Pemancha di Saribas, Sarawak."
+  },
+  {
+   "n": "Tuan Yang Terutama",
+   "a": [
+    "TYT"
+   ],
+   "t": 100,
+   "f": "Bentuk panggilan bagi Yang di-Pertua Negeri dan duta (TYT)."
+  }
+ ]
+}

@@ -1,0 +1,1153 @@
+{
+ "id": "stesen-ktm",
+ "q": "Namakan satu stesen keretapi KTM (Komuter, ETS atau Tren Timur), termasuk yang sudah ditutup",
+ "strip": [
+  "stesen",
+  "ktm",
+  "keretapi",
+  "station",
+  "halt",
+  "komuter",
+  "ets",
+  "railway"
+ ],
+ "answers": [
+  {
+   "n": "KL Sentral",
+   "a": [
+    "Kuala Lumpur Sentral",
+    "KLS",
+    "Sentral KL",
+    "KL Sentral Station"
+   ],
+   "t": 10,
+   "f": "Stesen pertukaran utama Komuter dan ETS; Putra, Bank Negara dan Kuala Lumpur ialah stesen terdekat di sebelah utara."
+  },
+  {
+   "n": "Butterworth",
+   "a": [
+    "Butterworth Penang"
+   ],
+   "t": 10,
+   "f": "Stesen utama di tanah besar Pulau Pinang, hujung utara laluan Komuter Utara dan titik tukar ETS."
+  },
+  {
+   "n": "Ipoh",
+   "a": [
+    "Stesen Ipoh",
+    "Ipoh Railway Station"
+   ],
+   "t": 10,
+   "f": "Hujung selatan laluan Komuter Utara dan stesen ETS utama di Perak."
+  },
+  {
+   "n": "Kuala Lumpur",
+   "a": [
+    "Stesen Keretapi Kuala Lumpur",
+    "Stesen Kuala Lumpur",
+    "KL lama",
+    "Stesen KL",
+    "KL Railway Station",
+    "Kuala Lumpur Railway Station",
+    "Old KL Station"
+   ],
+   "t": 30,
+   "f": "Stesen Komuter dan ETS di tengah bandar; KA02 dalam laluan Komuter."
+  },
+  {
+   "n": "JB Sentral",
+   "a": [
+    "Johor Bahru Sentral",
+    "Johor Bahru",
+    "JB",
+    "Stesen JB",
+    "Johor Bahru Railway Station",
+    "JB Sentral Station"
+   ],
+   "t": 30,
+   "f": "Stesen ETS hujung selatan di Johor Bahru."
+  },
+  {
+   "n": "Padang Besar",
+   "a": [
+    "Padang Besar Perlis"
+   ],
+   "t": 30,
+   "f": "Hujung utara laluan Komuter Utara dan ETS, di sempadan Thailand."
+  },
+  {
+   "n": "Tanjung Malim",
+   "a": [
+    "Tg Malim"
+   ],
+   "t": 30,
+   "f": "Hujung utara laluan Tanjung Malim-Port Klang."
+  },
+  {
+   "n": "Port Klang",
+   "a": [
+    "Pelabuhan Klang",
+    "Pelabuhan Kelang",
+    "Port Kelang"
+   ],
+   "t": 30,
+   "f": "Hujung barat laluan Tanjung Malim-Port Klang."
+  },
+  {
+   "n": "Batu Caves",
+   "a": [
+    "Gua Batu",
+    "Batu Cave",
+    "Stesen Batu Caves"
+   ],
+   "t": 30,
+   "f": "Hujung utara laluan Batu Caves-Pulau Sebang."
+  },
+  {
+   "n": "Seremban",
+   "a": [],
+   "t": 30,
+   "f": "Stesen Komuter dan ETS di Negeri Sembilan."
+  },
+  {
+   "n": "Kajang",
+   "a": [
+    "Stesen Kajang"
+   ],
+   "t": 30,
+   "f": "Stesen Komuter dan ETS."
+  },
+  {
+   "n": "Sentul",
+   "a": [
+    "Sentul KL"
+   ],
+   "t": 30,
+   "f": "Stesen Komuter di Kuala Lumpur."
+  },
+  {
+   "n": "Klang",
+   "a": [
+    "Kelang"
+   ],
+   "t": 30,
+   "f": "Stesen Komuter di Selangor."
+  },
+  {
+   "n": "Shah Alam",
+   "a": [],
+   "t": 30,
+   "f": "Stesen Komuter di Selangor."
+  },
+  {
+   "n": "Subang Jaya",
+   "a": [],
+   "t": 30,
+   "f": "Stesen Komuter dan hentian di laluan Skypark."
+  },
+  {
+   "n": "Bandar Tasik Selatan",
+   "a": [
+    "BTS",
+    "Tasik Selatan"
+   ],
+   "t": 30,
+   "f": "Stesen Komuter dan ETS."
+  },
+  {
+   "n": "Rawang",
+   "a": [],
+   "t": 30,
+   "f": "Stesen Komuter dan ETS."
+  },
+  {
+   "n": "Sungai Buloh",
+   "a": [
+    "Sg Buloh"
+   ],
+   "t": 30,
+   "f": "Stesen Komuter dan ETS."
+  },
+  {
+   "n": "Kepong Sentral",
+   "a": [
+    "Kepong Central"
+   ],
+   "t": 30,
+   "f": "Stesen Komuter dan ETS."
+  },
+  {
+   "n": "Mid Valley",
+   "a": [
+    "Midvalley",
+    "Mid Valley Megamall",
+    "Mid Valley City"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Alor Setar",
+   "a": [
+    "Alor Star"
+   ],
+   "t": 30,
+   "f": "Stesen ETS dan Komuter Utara di Kedah."
+  },
+  {
+   "n": "Sungai Petani",
+   "a": [
+    "Sg Petani"
+   ],
+   "t": 30,
+   "f": "Stesen ETS dan Komuter Utara di Kedah."
+  },
+  {
+   "n": "Bukit Mertajam",
+   "a": [
+    "BM",
+    "Bukit Mertajam Pulau Pinang"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Taiping",
+   "a": [
+    "Stesen Taiping"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kuala Kangsar",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Gemas",
+   "a": [],
+   "t": 30,
+   "f": "Titik tukar laluan Pantai Barat dan Pantai Timur; dikeluarkan dari perkhidmatan shuttle Seremban-Gemas pada Jun 2016."
+  },
+  {
+   "n": "Tumpat",
+   "a": [],
+   "t": 30,
+   "f": "Hujung utara Laluan Pantai Timur di Kelantan."
+  },
+  {
+   "n": "Pulau Sebang/Tampin",
+   "a": [
+    "Pulau Sebang",
+    "Tampin",
+    "Pulau Sebang Tampin"
+   ],
+   "t": 30,
+   "f": "Hujung selatan laluan Batu Caves-Pulau Sebang."
+  },
+  {
+   "n": "Segamat",
+   "a": [],
+   "t": 30,
+   "f": "Stesen ETS di Johor."
+  },
+  {
+   "n": "Kluang",
+   "a": [],
+   "t": 30,
+   "f": "Stesen ETS di Johor."
+  },
+  {
+   "n": "Tanah Merah",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kuala Krai",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Gua Musang",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kuala Lipis",
+   "a": [
+    "Kuala Lipis Pahang"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Jerantut",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Pasir Mas",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Wakaf Bharu",
+   "a": [
+    "Wakaf Baru",
+    "Wakaf Bahru"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Putra",
+   "a": [
+    "Putra KL",
+    "Stesen Putra"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bank Negara",
+   "a": [
+    "Stesen Bank Negara"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kulai",
+   "a": [],
+   "t": 60,
+   "f": "Stesen ETS di Johor."
+  },
+  {
+   "n": "Dabong",
+   "a": [],
+   "t": 60,
+   "f": "Antara stesen kecil Laluan Pantai Timur di Kelantan."
+  },
+  {
+   "n": "Bahau",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Mentakab",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tapah Road",
+   "a": [
+    "Tapah",
+    "Tapah Road Perak"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kampar",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Batu Gajah",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sungkai",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Slim River",
+   "a": [
+    "Sungai Slim",
+    "Slim"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kuala Kubu Bharu",
+   "a": [
+    "Kuala Kubu Baru",
+    "KKB"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rasa",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Batang Kali",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Serendah",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kuang",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Segambut",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kepong",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Wahyu",
+   "a": [
+    "Wahyu"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kampung Batu",
+   "a": [
+    "Kg Batu"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Batu Kentonmen",
+   "a": [
+    "Kentonmen",
+    "Batu Kentomen"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Seputeh",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Salak Selatan",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Serdang",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kajang 2",
+   "a": [
+    "Kajang Dua"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "UKM",
+   "a": [
+    "Universiti Kebangsaan Malaysia",
+    "Stesen UKM"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bangi",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Nilai",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Senawang",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rembau",
+   "a": [],
+   "t": 60,
+   "f": "Perkhidmatan ETS bermula 1 Januari 2027 menurut Wikipedia."
+  },
+  {
+   "n": "Abdullah Hukum",
+   "a": [
+    "Abdullah Hukum KL"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Angkasapuri",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pantai Dalam",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Petaling",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Templer",
+   "a": [
+    "Templer"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kampung Dato Harun",
+   "a": [
+    "Kg Dato Harun",
+    "Dato Harun"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Seri Setia",
+   "a": [
+    "Sri Setia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Setia Jaya",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Batu Tiga",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Padang Jawa",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bukit Badak",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Teluk Pulai",
+   "a": [
+    "Telok Pulai"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Teluk Gadong",
+   "a": [
+    "Telok Gadong"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kampung Raja Uda",
+   "a": [
+    "Kg Raja Uda",
+    "Raja Uda"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Kastam",
+   "a": [
+    "Jalan Kastam Klang",
+    "Jln Kastam"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Terminal Skypark",
+   "a": [
+    "Skypark",
+    "Subang Skypark",
+    "Terminal Skypark Subang"
+   ],
+   "t": 60,
+   "f": "Perkhidmatan Skypark Link digantung sejak 15 Februari 2023 menurut Wikipedia."
+  },
+  {
+   "n": "Bukit Ketri",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Arau",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Anak Bukit",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gurun",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tasek Gelugor",
+   "a": [
+    "Tasik Gelugor"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bukit Tengah",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Simpang Ampat",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Nibong Tebal",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Parit Buntar",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bagan Serai",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kamunting",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Padang Rengas",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sungai Siput",
+   "a": [
+    "Sg Siput"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Labis",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tanjong Pagar",
+   "a": [
+    "Tanjung Pagar",
+    "Tanjong Pagar Singapore",
+    "Tanjong Pagar Railway Station"
+   ],
+   "t": 60,
+   "f": "Ditutup 30 Jun 2011; hujung KTM dipindahkan ke Woodlands. Bangunannya diwartakan monumen negara pada 9 April 2011."
+  },
+  {
+   "n": "Triang",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Segambut Utara",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Batang Benar",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Labu",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tiroi",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sungai Gadut",
+   "a": [
+    "Sg Gadut"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Batang Melaka",
+   "a": [],
+   "t": 85,
+   "f": "Dikeluarkan dari perkhidmatan shuttle Seremban-Gemas pada Jun 2016 menurut Wikipedia."
+  },
+  {
+   "n": "Kodiang",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kobah",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bekok",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Paloh",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Rengam",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Layang-Layang",
+   "a": [
+    "Layang Layang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kempas Baru",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Woodlands",
+   "a": [
+    "Woodlands Train Checkpoint",
+    "Woodlands Singapore",
+    "Stesen Woodlands",
+    "Woodlands Checkpoint"
+   ],
+   "t": 85,
+   "f": "Hujung KTM di Singapura; Shuttle Tebrau dari JB Sentral berhenti di sini sejak penutupan Tanjong Pagar."
+  },
+  {
+   "n": "Kemayan",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Mengkarak",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kuala Krau",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jenderak",
+   "a": [
+    "Jendarak",
+    "Jenderak Halt"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Padang Tengku",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Merapoh",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Manek Urai",
+   "a": [
+    "Manik Urai"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Temangan",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Mela",
+   "a": [
+    "Mela Halt"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kerambit",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bukit Betong",
+   "a": [
+    "Bukit Betong Halt"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kampung Berkam",
+   "a": [
+    "Kg Berkam",
+    "Berkam"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Aur Gading",
+   "a": [
+    "Aur Gading Halt"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Chegar Perah",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sungai Temau",
+   "a": [
+    "Sg Temau",
+    "Temau"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Telok Gunong",
+   "a": [
+    "Teluk Gunong",
+    "Telok Gunung",
+    "Teluk Gunung"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Mentara Baru",
+   "a": [
+    "Mentara"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lapan Tupai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pan Malayan",
+   "a": [
+    "Pan Malayan Halt"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kampung Sungai Sirian",
+   "a": [
+    "Kg Sungai Sirian",
+    "Kg Sg Sirian"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sungai Sirian",
+   "a": [
+    "Sg Sirian"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Limau Kasturi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bertam Baru",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bertam",
+   "a": [
+    "Bertam Halt"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jerek Baru",
+   "a": [
+    "Jerek"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sungai Tasin",
+   "a": [
+    "Sg Tasin"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sri Bintang",
+   "a": [
+    "Seri Bintang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sri Mahligai",
+   "a": [
+    "Seri Mahligai"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sri Jaya",
+   "a": [
+    "Seri Jaya"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kemubu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kuala Gris",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bukit Abu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kampung Baru Bukit Abu",
+   "a": [
+    "Kg Baru Bukit Abu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ulu Temiang",
+   "a": [
+    "Hulu Temiang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kampung Baru Sungai Mengkuang",
+   "a": [
+    "Kg Baru Sungai Mengkuang",
+    "Sungai Mengkuang",
+    "Sg Mengkuang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pahi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sungai Nal",
+   "a": [
+    "Sg Nal"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bukit Panau",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sungai Keladi",
+   "a": [
+    "Sg Keladi"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "To' Uban",
+   "a": [
+    "Tok Uban",
+    "Toh Uban",
+    "To Uban"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Chica Tinggi",
+   "a": [
+    "Cica Tinggi"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bunut Susu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kampung Kok Pasir",
+   "a": [
+    "Kg Kok Pasir",
+    "Kok Pasir"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

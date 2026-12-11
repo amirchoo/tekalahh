@@ -1,0 +1,1107 @@
+{
+ "id": "ikan",
+ "q": "Namakan satu jenis ikan yang biasa dimakan di Malaysia",
+ "strip": [
+  "ikan"
+ ],
+ "answers": [
+  {
+   "n": "Kembung",
+   "a": [
+    "indian mackerel",
+    "kembung borek",
+    "kembung lelaki",
+    "mackerel"
+   ],
+   "t": 10,
+   "f": "Kembung borek ialah Rastrelliger kanagurta. Dalam senarai harga runcit LKIM Oktober 2021, purata kembung RM13.83 sekilogram."
+  },
+  {
+   "n": "Keli",
+   "a": [
+    "catfish",
+    "keli limbat",
+    "walking catfish",
+    "slender walking catfish"
+   ],
+   "t": 10,
+   "f": "Keli antara ikan paling murah dalam senarai LKIM Oktober 2021, purata RM8.06 sekilogram."
+  },
+  {
+   "n": "Bilis",
+   "a": [
+    "anchovy",
+    "anchovies",
+    "bilis kering"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Tongkol",
+   "a": [
+    "skipjack",
+    "skipjack tuna",
+    "tuna"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Tenggiri",
+   "a": [
+    "batang",
+    "tenggiri batang",
+    "spanish mackerel",
+    "narrow-barred spanish mackerel"
+   ],
+   "t": 30,
+   "f": "Tenggiri batang (Scomberomorus commerson) purata RM28.68 sekilogram dalam senarai LKIM Oktober 2021."
+  },
+  {
+   "n": "Siakap",
+   "a": [
+    "kakap putih",
+    "kakap",
+    "barramundi",
+    "sea bass",
+    "seabass",
+    "asian sea bass",
+    "giant sea perch",
+    "siakap putih"
+   ],
+   "t": 30,
+   "f": "Siakap (Lates calcarifer) sudah diternak dalam sangkar sejak awal 1970-an; larvanya mula dibenihkan di Institut Penyelidikan Perikanan, Glugor, Pulau Pinang pada 1982."
+  },
+  {
+   "n": "Patin",
+   "a": [
+    "silver catfish",
+    "shark catfish",
+    "pangasius",
+    "patin buah",
+    "patin siam"
+   ],
+   "t": 30,
+   "f": "Patin dipanggil shark catfish dalam bahasa Inggeris kerana sirip belakangnya yang tinggi dan bersegi tiga."
+  },
+  {
+   "n": "Talapia",
+   "a": [
+    "tilapia",
+    "talapia merah",
+    "tilapia merah",
+    "red tilapia",
+    "black tilapia",
+    "tilapia hitam",
+    "nila"
+   ],
+   "t": 30,
+   "f": "Tilapia ialah ikan air tawar paling banyak diternak di Malaysia; spesies utamanya tilapia Nil."
+  },
+  {
+   "n": "Bawal",
+   "a": [
+    "pomfret"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Selar",
+   "a": [
+    "one-finlet scad",
+    "yellowtail scad",
+    "scad"
+   ],
+   "t": 30,
+   "f": "Selar purata RM13.69 sekilogram dalam senarai LKIM Oktober 2021."
+  },
+  {
+   "n": "Pari",
+   "a": [
+    "stingray",
+    "ray",
+    "ikan pari"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Selar kuning",
+   "a": [
+    "ikan kuning",
+    "kuning",
+    "yellowstripe scad",
+    "yellow-banded scad",
+    "selaroides"
+   ],
+   "t": 30,
+   "f": "Selar kuning ialah Selaroides leptolepis, dikenali juga sebagai ikan kuning kerana garis kuning di tubuhnya."
+  },
+  {
+   "n": "Bawal putih",
+   "a": [
+    "silver pomfret",
+    "bawal putih"
+   ],
+   "t": 30,
+   "f": "Bawal putih ikan paling mahal dalam senarai LKIM Oktober 2021, RM43.23 sekilogram."
+  },
+  {
+   "n": "Bawal hitam",
+   "a": [
+    "black pomfret"
+   ],
+   "t": 30,
+   "f": "Bawal hitam purata RM25.96 sekilogram dalam senarai LKIM Oktober 2021."
+  },
+  {
+   "n": "Haruan",
+   "a": [
+    "snakehead",
+    "murrel",
+    "snakehead murrel",
+    "channa striata"
+   ],
+   "t": 30,
+   "f": "Haruan boleh bernafas guna insang dan bergerak jarak pendek di darat kerana mempunyai organ suprabranchial."
+  },
+  {
+   "n": "Kerapu",
+   "a": [
+    "grouper",
+    "red grouper",
+    "kerapu batu"
+   ],
+   "t": 30,
+   "f": "Kerapu ialah antara ikan laut ternakan utama di Malaysia, bersama siakap."
+  },
+  {
+   "n": "Kurau",
+   "a": [
+    "indian threadfin",
+    "threadfin kurau",
+    "senohong"
+   ],
+   "t": 30,
+   "f": "Kurau ialah nama Melayu bagi Indian threadfin."
+  },
+  {
+   "n": "Merah",
+   "a": [
+    "ikan merah",
+    "red snapper",
+    "crimson snapper",
+    "snapper",
+    "bara-barahan",
+    "merah barahan"
+   ],
+   "t": 30,
+   "f": "Ikan merah ialah nama umum bagi beberapa spesies snapper; purata RM30.11 sekilogram dalam senarai LKIM Oktober 2021."
+  },
+  {
+   "n": "Jenahak",
+   "a": [
+    "golden snapper",
+    "jenahak emas"
+   ],
+   "t": 30,
+   "f": "Jenahak ialah ikan yang sangat diburu pemancing tempatan kerana isinya sedap dan nilai pasarannya tinggi."
+  },
+  {
+   "n": "Cencaru",
+   "a": [
+    "cincaru"
+   ],
+   "t": 30,
+   "f": "Cencaru purata RM9.77 sekilogram dalam senarai LKIM Oktober 2021."
+  },
+  {
+   "n": "Selayang",
+   "a": [],
+   "t": 30,
+   "f": "Selayang purata RM9.57 sekilogram dalam senarai LKIM Oktober 2021."
+  },
+  {
+   "n": "Pelaling",
+   "a": [
+    "kembung pelaling",
+    "rastrelliger brachysoma",
+    "short mackerel"
+   ],
+   "t": 30,
+   "f": "Pelaling antara ikan paling murah dalam senarai LKIM Oktober 2021, RM10.17 sekilogram. Kembung pelaling ialah Rastrelliger brachysoma."
+  },
+  {
+   "n": "Kerisi",
+   "a": [
+    "kerisi bali"
+   ],
+   "t": 30,
+   "f": "Kerisi purata RM12.41 sekilogram dalam senarai LKIM Oktober 2021."
+  },
+  {
+   "n": "Aya",
+   "a": [
+    "yellowfin tuna",
+    "aya sirip kuning",
+    "aya kuning"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Tamban",
+   "a": [
+    "sardin",
+    "sardine",
+    "sardines"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Lampam",
+   "a": [
+    "lampam sungai",
+    "lampam jawa",
+    "kepiat",
+    "javanese carp",
+    "silver barb"
+   ],
+   "t": 30,
+   "f": "Lampam sungai ialah Barbonymus schwanefeldii; ia juga dikenali sebagai kepiat."
+  },
+  {
+   "n": "Sepat",
+   "a": [
+    "sepat siam",
+    "snakeskin gourami",
+    "snakeskin gouramy",
+    "sepat padi",
+    "gourami"
+   ],
+   "t": 30,
+   "f": "Sepat digoreng atau dijadikan pekasam bersama keli, puyu dan haruan."
+  },
+  {
+   "n": "Puyu",
+   "a": [
+    "climbing perch",
+    "ikan puyu"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Bawal tambak",
+   "a": [
+    "chinese silver pomfret",
+    "bawal tambak"
+   ],
+   "t": 60,
+   "f": "Bawal tambak ialah nama Melayu bagi Chinese silver pomfret."
+  },
+  {
+   "n": "Bawal emas",
+   "a": [
+    "golden pomfret"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Toman",
+   "a": [
+    "giant snakehead",
+    "channa micropeltes",
+    "snakehead toman"
+   ],
+   "t": 60,
+   "f": "Toman ialah Channa micropeltes."
+  },
+  {
+   "n": "Senangin",
+   "a": [
+    "fourfinger threadfin",
+    "east asian fourfinger threadfin",
+    "senangin rambu empat"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Aya kurik",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tenggiri papan",
+   "a": [
+    "spotted spanish mackerel"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Delah",
+   "a": [
+    "redbelly yellowtail fusilier",
+    "fusilier",
+    "delah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gelama",
+   "a": [
+    "croaker"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Talang",
+   "a": [
+    "talang talang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Terubuk",
+   "a": [
+    "terubuk sungai",
+    "tenualosa toli",
+    "shad",
+    "terubok"
+   ],
+   "t": 60,
+   "f": "Terubuk (Tenualosa toli) dihargai kerana isi dan telurnya; pantai Sarawak dikatakan habitat terakhirnya dan IUCN menyenaraikannya sebagai Vulnerable."
+  },
+  {
+   "n": "Belanak",
+   "a": [
+    "mullet",
+    "grey mullet"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yu",
+   "a": [
+    "jerung",
+    "shark",
+    "ikan yu"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Belut",
+   "a": [
+    "eel",
+    "belut sawah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Salmon",
+   "a": [
+    "atlantic salmon"
+   ],
+   "t": 60,
+   "f": "Salmon dimakan di Malaysia tetapi kebanyakannya diimport."
+  },
+  {
+   "n": "Dori",
+   "a": [
+    "dory",
+    "basa",
+    "ikan dory",
+    "cream dory"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Baung",
+   "a": [
+    "baung ekor merah",
+    "baung kenerak",
+    "baung askar",
+    "kenerak"
+   ],
+   "t": 60,
+   "f": "Baung kenerak dimasak gulai asam rong, hidangan tradisi di hulu Sungai Pahang."
+  },
+  {
+   "n": "Jelawat",
+   "a": [
+    "ikan sultan",
+    "sultan fish",
+    "leptobarbus hoevenii"
+   ],
+   "t": 60,
+   "f": "Jelawat ialah ikan sultan, spesies asli yang berjaya dibiakkan dalam kurungan pada 1980-an."
+  },
+  {
+   "n": "Kelah",
+   "a": [
+    "semah",
+    "punguk",
+    "mahseer",
+    "malaysian mahseer",
+    "tor tambroides"
+   ],
+   "t": 60,
+   "f": "Kelah (Tor tambroides) juga dipanggil semah atau punguk, ikan sungai bernilai tinggi."
+  },
+  {
+   "n": "Sebarau",
+   "a": [
+    "hampala",
+    "hampala barb",
+    "sebarau"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tapah",
+   "a": [
+    "wallagonia leerii",
+    "wallago leerii",
+    "tapah sungai"
+   ],
+   "t": 60,
+   "f": "Tapah ialah ikan air tawar gergasi; harganya pernah dilaporkan sehingga kira-kira RM70 sekilogram."
+  },
+  {
+   "n": "Merah coreng",
+   "a": [
+    "merah boring",
+    "red emperor",
+    "lion head red snapper"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tenggiri wahoo",
+   "a": [
+    "tenggiri wahu",
+    "wahoo"
+   ],
+   "t": 85,
+   "f": "Tenggiri wahu ialah Acanthocybium solandri."
+  },
+  {
+   "n": "Kembung lampai",
+   "a": [
+    "rastrelliger faughni"
+   ],
+   "t": 85,
+   "f": "Kembung lampai ialah Rastrelliger faughni."
+  },
+  {
+   "n": "Ikan susu",
+   "a": [
+    "milkfish",
+    "bandeng"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Todak",
+   "a": [
+    "swordfish",
+    "needlefish"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Buntal",
+   "a": [
+    "pufferfish",
+    "puffer fish"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lidah",
+   "a": [
+    "sole",
+    "ikan lidah",
+    "tongue sole"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kod",
+   "a": [
+    "cod",
+    "ikan kod"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Saba",
+   "a": [
+    "tenggiri jepun",
+    "japanese mackerel",
+    "mackerel jepun"
+   ],
+   "t": 85,
+   "f": "Tenggiri jepun ialah Scomber japonicus."
+  },
+  {
+   "n": "Terbul",
+   "a": [
+    "terubul",
+    "osteochilus hasselti",
+    "osteochilus vittatus"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ketutu",
+   "a": [
+    "oxyeleotris marmorata",
+    "marble goby",
+    "sand goby"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kalui",
+   "a": [
+    "giant gourami",
+    "giant gouramy"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Belida",
+   "a": [
+    "ikan belida",
+    "featherback",
+    "feather back"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lais",
+   "a": [
+    "ikan lais"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Seluang",
+   "a": [
+    "ikan seluang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kap",
+   "a": [
+    "common carp",
+    "ikan kap"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bawal selatan",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bulan-bulan",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ikan baja",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kaci",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kerepoh",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Layaran",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pelata",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Puyu laut",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sebelah",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Selangat",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tanda",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tongkol jalur",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tongkol hitam",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tengas",
+   "a": [
+    "neolissochilus soroides"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Temoleh",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kerai",
+   "a": [
+    "carp barb kerai"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tenggalan",
+   "a": [
+    "carp barb tenggalan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Aji-aji",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Alu-alu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Barat-barat",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bawal bujang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Beliak mata",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Belitong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Biji nangka",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bulu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bulu ayam",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Cermin",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Chaping",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Daun baharu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Debam",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Demuduk",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Dengkis",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Duri",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gerong-gerong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Geronggong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gerut",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Impirang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jahan",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jamah",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jebong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kapak",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kapas laut",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kebasi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kedera",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kerong-kerong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ketang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kikek",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kilat",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kunyit-kunyit",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Landok",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Loban",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lolong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lumi-lumi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lundu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Malong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Mengkerong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Mersuji",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Panjang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Parang-parang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pasir-pasir",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pedukang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pelanduk",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pelayak",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Perencong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pinang-pinang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pisang-pisang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Puntung damar",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Puput",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Rambai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Remong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Selampai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Semilang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Senolong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Shrumbu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Temenggong",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Timah",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tongkol selasih",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tongkol peluru",
+   "a": [],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

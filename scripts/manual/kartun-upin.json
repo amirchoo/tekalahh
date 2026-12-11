@@ -1,0 +1,465 @@
+{
+ "id": "kartun-upin",
+ "q": "Namakan satu watak dalam Upin & Ipin",
+ "strip": [
+  "si",
+  "the",
+  "watak",
+  "uncle",
+  "abang",
+  "kak",
+  "cikgu",
+  "ustaz",
+  "ustad",
+  "tok"
+ ],
+ "answers": [
+  {
+   "n": "Upin",
+   "a": [
+    "Aruffin"
+   ],
+   "t": 10,
+   "f": "Upin ialah kembar yang lebih tua lima minit daripada Ipin; nama penuhnya Aruffin bin Abdul Salam."
+  },
+  {
+   "n": "Ipin",
+   "a": [
+    "Ariffin"
+   ],
+   "t": 10,
+   "f": "Ipin kembar yang lebih muda, terkenal dengan kegemarannya pada ayam goreng."
+  },
+  {
+   "n": "Kak Ros",
+   "a": [
+    "Ros",
+    "Rose",
+    "Nur Roselia"
+   ],
+   "t": 10,
+   "f": "Kak Ros kakak Upin dan Ipin; nampak tegas tetapi sangat sayangkan adik-adiknya."
+  },
+  {
+   "n": "Opah",
+   "a": [
+    "Mak Uda",
+    "Uda"
+   ],
+   "t": 30,
+   "f": "Opah ialah nenek Upin, Ipin dan Kak Ros, juga dikenali sebagai Mak Uda."
+  },
+  {
+   "n": "Mail",
+   "a": [
+    "Ismail",
+    "Mail bin Mail",
+    "Ismail bin Mail"
+   ],
+   "t": 30,
+   "f": "Mail rajin membantu ibunya menjual ayam goreng, terkenal dengan slogan \"dua ringgit\"."
+  },
+  {
+   "n": "Jarjit Singh",
+   "a": [
+    "Jarjit"
+   ],
+   "t": 30,
+   "f": "Jarjit budak Punjabi bersuara garau yang pandai berpantun."
+  },
+  {
+   "n": "Ehsan",
+   "a": [
+    "Ehsan bin Azzarudin"
+   ],
+   "t": 30,
+   "f": "Ehsan ketua kelas Tadika Mesra yang berkaca mata dan manja."
+  },
+  {
+   "n": "Fizi",
+   "a": [
+    "Muhammad Al-Hafezzy",
+    "Hafezzy"
+   ],
+   "t": 30,
+   "f": "Fizi sepupu Ehsan yang suka mengusik tetapi baik hati."
+  },
+  {
+   "n": "Mei Mei",
+   "a": [
+    "Meimei",
+    "Xiao Mei Mei"
+   ],
+   "t": 30,
+   "f": "Mei Mei rakan sekelas berketurunan Cina yang bercita-cita menjadi guru."
+  },
+  {
+   "n": "Tok Dalang",
+   "a": [
+    "Dalang",
+    "Tok Dalang Ranggi",
+    "Isnin bin Khamis"
+   ],
+   "t": 30,
+   "f": "Tok Dalang ketua kampung dan dalang wayang kulit; suaranya diberikan oleh pencipta siri ini, Burhanuddin Md Radzi."
+  },
+  {
+   "n": "Susanti",
+   "a": [
+    "Nur Susanti"
+   ],
+   "t": 30,
+   "f": "Susanti gadis dari keluarga Jakarta yang berpindah ke Kampung Durian Runtuh pada musim ke-3."
+  },
+  {
+   "n": "Uncle Muthu",
+   "a": [
+    "Muthu",
+    "Pak Muthu",
+    "Muthu Samusary"
+   ],
+   "t": 30,
+   "f": "Uncle Muthu pemilik satu-satunya gerai makan di kampung dan bapa Rajoo."
+  },
+  {
+   "n": "Rajoo",
+   "a": [
+    "Raju",
+    "Rajoo a/l Muthu"
+   ],
+   "t": 30,
+   "f": "Rajoo anak Uncle Muthu yang boleh memahami bahasa haiwan."
+  },
+  {
+   "n": "Abang Salleh",
+   "a": [
+    "Salleh",
+    "Sally",
+    "Sal"
+   ],
+   "t": 30,
+   "f": "Abang Salleh (Sally) jiran yang kerap bertukar kerja, antaranya pustakawan bergerak dan peniaga dalam talian."
+  },
+  {
+   "n": "Ah Tong",
+   "a": [
+    "Uncle Ah Tong"
+   ],
+   "t": 30,
+   "f": "Ah Tong peniaga berpakaian merah berloghat Cina pekat dengan pelbagai kerja."
+  },
+  {
+   "n": "Cikgu Jasmin",
+   "a": [
+    "Jasmin",
+    "Nik Nur Jasmina"
+   ],
+   "t": 60,
+   "f": "Cikgu Jasmin guru kelas Tadika Mesra yang berhenti kerana menyambung belajar di Kuala Lumpur."
+  },
+  {
+   "n": "Cikgu Melati",
+   "a": [
+    "Melati"
+   ],
+   "t": 60,
+   "f": "Cikgu Melati menggantikan Cikgu Jasmin di Tadika Mesra."
+  },
+  {
+   "n": "Cikgu Besar",
+   "a": [
+    "Cikgu Nurul"
+   ],
+   "t": 60,
+   "f": "Cikgu Besar guru besar Tadika Mesra yang nampak garang tetapi penyayang."
+  },
+  {
+   "n": "Cikgu Tiger",
+   "a": [
+    "Abang Tiger",
+    "Tiger"
+   ],
+   "t": 60,
+   "f": "Cikgu Tiger satu-satunya guru lelaki Tadika Mesra, mengajar kelas Bakti."
+  },
+  {
+   "n": "Ustaz Hamzah",
+   "a": [
+    "Ustad Hamzah",
+    "Hamzah"
+   ],
+   "t": 60,
+   "f": "Ustaz Hamzah guru mengaji Upin, Ipin dan kawan-kawan."
+  },
+  {
+   "n": "Ijat",
+   "a": [
+    "Muhammad Izzat",
+    "Izzat"
+   ],
+   "t": 60,
+   "f": "Ijat budak yang sukar bercakap; Dzul menjadi penterjemahnya."
+  },
+  {
+   "n": "Dzul",
+   "a": [
+    "Dzulkifli"
+   ],
+   "t": 60,
+   "f": "Dzul rakan sekelas yang menterjemah kata-kata Ijat."
+  },
+  {
+   "n": "Devi",
+   "a": [
+    "Devi Maheswaran"
+   ],
+   "t": 60,
+   "f": "Devi murid perempuan berketurunan India yang rapat dengan Mei Mei dan Susanti."
+  },
+  {
+   "n": "Badrol",
+   "a": [
+    "Abang Badrol"
+   ],
+   "t": 60,
+   "f": "Badrol cucu Tok Dalang dan watak utama filem Geng: Pengembaraan Bermula."
+  },
+  {
+   "n": "Rembo",
+   "a": [
+    "Rambo"
+   ],
+   "t": 60,
+   "f": "Rembo ayam jantan peliharaan Tok Dalang."
+  },
+  {
+   "n": "Sapy",
+   "a": [
+    "Sepi"
+   ],
+   "t": 60,
+   "f": "Sapy lembu peliharaan Uncle Muthu dan Rajoo."
+  },
+  {
+   "n": "Raja Bersiong",
+   "a": [],
+   "t": 60,
+   "f": "Raja Bersiong penjahat dalam filem Upin & Ipin: Keris Siamang Tunggal yang mahu memusnahkan kerajaan Inderaloka."
+  },
+  {
+   "n": "Mat Jenin",
+   "a": [],
+   "t": 60,
+   "f": "Mat Jenin watak utama dalam filem Keris Siamang Tunggal."
+  },
+  {
+   "n": "Abang Iz",
+   "a": [
+    "Izham",
+    "Abang Izham",
+    "Iz"
+   ],
+   "t": 85,
+   "f": "Abang Iz abang Mail; muncul mulai musim ke-14 sebagai usahawan muda."
+  },
+  {
+   "n": "Cik Bidadari",
+   "a": [
+    "Bidadari"
+   ],
+   "t": 85,
+   "f": "Cik Bidadari kakak Ehsan, diperkenalkan pada musim ke-18."
+  },
+  {
+   "n": "Abang Roy",
+   "a": [
+    "Roy"
+   ],
+   "t": 85,
+   "f": "Abang Roy penduduk kampung yang sering menimbulkan masalah."
+  },
+  {
+   "n": "Apin",
+   "a": [
+    "Alfin"
+   ],
+   "t": 85,
+   "f": "Apin kucing peliharaan Upin dan Ipin dalam episod \"Upin, Ipin dan Apin\"."
+  },
+  {
+   "n": "Opet",
+   "a": [
+    "Oopet"
+   ],
+   "t": 85,
+   "f": "Oopet makhluk ajaib dalam filem Geng: Pengembaraan Bermula yang Rajoo faham bahasanya."
+  },
+  {
+   "n": "Pak Mail",
+   "a": [],
+   "t": 85,
+   "f": "Pak Mail ketua pemburu haram dan penjahat utama dalam Geng: Pengembaraan Bermula."
+  },
+  {
+   "n": "Uncle Singh",
+   "a": [
+    "Mr Singh"
+   ],
+   "t": 85,
+   "f": "Uncle Singh pemandu lori yang rupa-rupanya pemburu dalam Geng: Pengembaraan Bermula."
+  },
+  {
+   "n": "Belalang",
+   "a": [],
+   "t": 85,
+   "f": "Belalang watak dalam filem Keris Siamang Tunggal."
+  },
+  {
+   "n": "Pak Belalang",
+   "a": [],
+   "t": 85,
+   "f": "Pak Belalang watak dalam filem Keris Siamang Tunggal."
+  },
+  {
+   "n": "Nakhoda Ragam",
+   "a": [
+    "Nahkoda Ragam"
+   ],
+   "t": 85,
+   "f": "Nakhoda Ragam watak yang melindungi Mat Jenin daripada Raja Bersiong dalam Keris Siamang Tunggal."
+  },
+  {
+   "n": "Bawang Putih",
+   "a": [],
+   "t": 85,
+   "f": "Bawang Putih watak dongeng dalam filem Keris Siamang Tunggal."
+  },
+  {
+   "n": "Bawang Merah",
+   "a": [],
+   "t": 85,
+   "f": "Bawang Merah watak dongeng dalam filem Keris Siamang Tunggal."
+  },
+  {
+   "n": "Mak Deruma",
+   "a": [
+    "Deruma"
+   ],
+   "t": 85,
+   "f": "Mak Deruma bekas dayang istana dalam filem Keris Siamang Tunggal."
+  },
+  {
+   "n": "Azzarudin",
+   "a": [
+    "Azharuddin",
+    "Ayah Ehsan"
+   ],
+   "t": 85,
+   "f": "Azzarudin bapa Ehsan."
+  },
+  {
+   "n": "Tajol",
+   "a": [],
+   "t": 100,
+   "f": "Tajol anak Tok Dalang yang tinggal di luar kampung."
+  },
+  {
+   "n": "Hideko",
+   "a": [],
+   "t": 100,
+   "f": "Hideko kawan pena Kak Ros dari Jepun, dalam episod \"Sahabat Pena\"."
+  },
+  {
+   "n": "Neo Santara",
+   "a": [],
+   "t": 100,
+   "f": "Neo Santara robot wira dalam beberapa episod seperti \"Selamatkan Neo Santara\"."
+  },
+  {
+   "n": "Ultraman Ribut",
+   "a": [],
+   "t": 100,
+   "f": "Ultraman Ribut muncul dalam episod \"Upin, Ipin dan Ultraman Ribut\"."
+  },
+  {
+   "n": "Abang Zayn",
+   "a": [
+    "Zayn"
+   ],
+   "t": 100,
+   "f": "Abang Zayn muncul antara lain dalam episod \"Esok Raya\"."
+  },
+  {
+   "n": "Abdul Salam",
+   "a": [
+    "Abdul Salam bin Abdul Ghani",
+    "Ayah Upin"
+   ],
+   "t": 100,
+   "f": "Abdul Salam bapa Upin, Ipin dan Kak Ros; namanya disebut pada musim ke-19."
+  },
+  {
+   "n": "Latipah",
+   "a": [
+    "Latipah binti Omar",
+    "Ibu Upin"
+   ],
+   "t": 100,
+   "f": "Latipah ibu Upin, Ipin dan Kak Ros; namanya disebut pada musim ke-19."
+  },
+  {
+   "n": "Fathiah",
+   "a": [],
+   "t": 100,
+   "f": "Fathiah bekas murid Tadika Mesra yang jarang bercakap dan kemudian tidak muncul lagi."
+  },
+  {
+   "n": "Omen",
+   "a": [],
+   "t": 100,
+   "f": "Omen katak dalam siri ini yang membuat bot daripada sabut kelapa ketika hujan."
+  },
+  {
+   "n": "Nenek Kebayan",
+   "a": [
+    "Nenek Kabayan",
+    "Kebayan"
+   ],
+   "t": 100,
+   "f": "Nenek Kebayan penjahat dalam muzikal pentas Pin Pin Pom!."
+  },
+  {
+   "n": "Si Tanggang",
+   "a": [
+    "Tanggang"
+   ],
+   "t": 100,
+   "f": "Si Tanggang watak dongeng dalam senarai watak filem Keris Siamang Tunggal."
+  },
+  {
+   "n": "Sheikh Abdulkarim",
+   "a": [
+    "Abdulkarim",
+    "Sheikh Abdulkarim Omar Al-Makki"
+   ],
+   "t": 100,
+   "f": "Sheikh Abdulkarim guru mengaji dalam Upin & Ipin Iqra', seorang imam sebenar di Shah Alam."
+  },
+  {
+   "n": "Pak Dollah",
+   "a": [
+    "Dollah"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pak Selamat",
+   "a": [
+    "Selamat"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

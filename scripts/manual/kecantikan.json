@@ -1,0 +1,567 @@
+{
+ "id": "kecantikan",
+ "q": "Namakan satu jenama kecantikan atau penjagaan diri yang berasal dari Malaysia",
+ "strip": [
+  "jenama",
+  "cosmetics",
+  "cosmetic",
+  "kosmetik",
+  "beauty",
+  "skincare",
+  "by"
+ ],
+ "answers": [
+  {
+   "n": "Safi",
+   "a": [
+    "Safi Skincare",
+    "Safi Malaysia",
+    "Safi Research Institute"
+   ],
+   "t": 10,
+   "f": "Safi mula dipasarkan di Malaysia pada 1987 dan dimiliki Wipro Unza (Malaysia); produknya bertauliah halal JAKIM."
+  },
+  {
+   "n": "SimplySiti",
+   "a": [
+    "Simply Siti",
+    "Simply Siti Cosmetics",
+    "SimplySiti Sdn Bhd"
+   ],
+   "t": 10,
+   "f": "SimplySiti diasaskan penyanyi Dato' Sri Siti Nurhaliza di Kuala Lumpur pada Mac 2010."
+  },
+  {
+   "n": "Silkygirl",
+   "a": [
+    "Silky Girl",
+    "Silkygirl Cosmetics",
+    "Alliance Cosmetics",
+    "Alliance Cosmetic Group",
+    "ACG"
+   ],
+   "t": 10,
+   "f": "Silkygirl dilancarkan pada 2005 oleh Alliance Cosmetic Group, diasaskan Tan Thiam Hock."
+  },
+  {
+   "n": "dUCk Cosmetics",
+   "a": [
+    "Duck",
+    "Duck Cosmetics"
+   ],
+   "t": 30,
+   "f": "dUCk Cosmetics dilancarkan pada 2017 oleh Vivy Yusof, pengasas Duck Group, dan produknya bertauliah halal."
+  },
+  {
+   "n": "Elianto",
+   "a": [
+    "Elianto Make Up",
+    "Elianto Cosmetics",
+    "Elianto Makeup"
+   ],
+   "t": 30,
+   "f": "Elianto jenama kosmetik dan penjagaan kulit Malaysia (Elianto Make Up Sdn Bhd); pada 2018 ia mengeluarkan solekan perisa Durian Musang King."
+  },
+  {
+   "n": "Qu Puteh",
+   "a": [
+    "Qu Puteh Vida",
+    "Vida Beauty",
+    "Vida",
+    "Quputeh"
+   ],
+   "t": 30,
+   "f": "Qu Puteh dikaitkan dengan Vida Beauty Sdn Bhd milik Datuk Seri Dr Hasmiza Othman (Dr Vida) dari Machang, Kelantan."
+  },
+  {
+   "n": "Sendayu Tinggi",
+   "a": [
+    "Sendayu",
+    "Sendayu Tinggi Beauty",
+    "Sendayu Tinggi Beauty and Health"
+   ],
+   "t": 30,
+   "f": "Sendayu Tinggi jenama kecantikan dan penjagaan diri herba Malaysia dengan rangkaian ejen seluruh negara; sebuah direktori menyenaraikannya sejak 1999."
+  },
+  {
+   "n": "Nurraysa",
+   "a": [
+    "Nurraysa Beauty",
+    "Nurraysa Global",
+    "Nurayysa",
+    "Nurayysa Beauty",
+    "Nur Raysa"
+   ],
+   "t": 30,
+   "f": "Nurraysa Global ditubuhkan pada 2014 oleh Hajah Nur Aini Zolkepeli di Kuantan, Pahang, bermula dengan sabun kolagen halal."
+  },
+  {
+   "n": "Cosmoderm",
+   "a": [
+    "Cosmo Derm",
+    "Vanity Cosmeceutical"
+   ],
+   "t": 30,
+   "f": "Cosmoderm dikeluarkan oleh Vanity Cosmeceutical Sdn Bhd di Pandamaran, Selangor; jenama ini dikatakan bermula pada 2002."
+  },
+  {
+   "n": "Tanamera",
+   "a": [
+    "Tanamera Tropical Spa",
+    "Tanamera Spa",
+    "F.A. Herbs",
+    "FA Herbs"
+   ],
+   "t": 30,
+   "f": "Tanamera diasaskan tiga beradik Fadzil, antaranya Faisal dan Faridah, melalui F.A. Herbs; syarikat ini dilaporkan bermula pada 1995."
+  },
+  {
+   "n": "Fame Cosmetics",
+   "a": [
+    "Fame",
+    "Fame Cosmetic"
+   ],
+   "t": 30,
+   "f": "Fame Cosmetics ditubuhkan pada Disember 2015 oleh dua blogger Malaysia dan produknya bertauliah halal JAKIM."
+  },
+  {
+   "n": "Orkid Cosmetics",
+   "a": [
+    "Orkid",
+    "Orkid Lipstick",
+    "Orkid Cosmetic"
+   ],
+   "t": 60,
+   "f": "Orkid diasaskan Raeesa Sya dan Fatin Johanna, mula mencuri perhatian pasaran pada 2017."
+  },
+  {
+   "n": "Nona Roguy",
+   "a": [
+    "Nona Roguy Herbal",
+    "Mustajab Industries",
+    "MISB",
+    "Nona Roguy NR"
+   ],
+   "t": 60,
+   "f": "Nona Roguy diasaskan Datin Hajjah Sharifah Anisah apabila beliau menubuhkan Mustajab Industries pada 1991."
+  },
+  {
+   "n": "Velvet Vanity",
+   "a": [
+    "Velvet Vanity Beauty"
+   ],
+   "t": 60,
+   "f": "Velvet Vanity diasaskan Adlina Nadirah pada 2016, bermula dengan gincu cecair matte vegan."
+  },
+  {
+   "n": "Lumi Beauty",
+   "a": [
+    "Lumi",
+    "Lumi Skincare"
+   ],
+   "t": 60,
+   "f": "Lumi Beauty diasaskan Chryseis Tan; serum Vitamin Glow Super Serum habis dalam 10 hari pra-tempahan pada September 2020."
+  },
+  {
+   "n": "Sugarbelle",
+   "a": [
+    "Sugarbelle Cosmetics",
+    "Sugar Belle"
+   ],
+   "t": 60,
+   "f": "Sugarbelle dari Shah Alam diasaskan Sharifah Nabilla (Belle Al-Yahya) dan Eyqa Sulaiman, bermula dengan gincu cecair."
+  },
+  {
+   "n": "Breena Beauty",
+   "a": [
+    "Breena",
+    "Breena Cosmetics"
+   ],
+   "t": 60,
+   "f": "Breena Beauty diasaskan blogger Sabrina Tajuddin pada 2014, antara jenama solekan bebas Malaysia terawal."
+  },
+  {
+   "n": "Olumes",
+   "a": [
+    "Olumes Skincare"
+   ],
+   "t": 60,
+   "f": "Olumes diasaskan bersama Aerin Gabor pada hujung 2019, menggunakan air Kalalit dari hutan hujan Sabah."
+  },
+  {
+   "n": "Dnars",
+   "a": [
+    "Dnars Skincare",
+    "Dnars Malaysia"
+   ],
+   "t": 60,
+   "f": "Dnars dibina Faziani; jenama ini dilaporkan beroperasi 10 tahun di Malaysia sebelum masuk Indonesia pada Februari 2019."
+  },
+  {
+   "n": "Chuck's",
+   "a": [
+    "Chucks"
+   ],
+   "t": 60,
+   "f": "Chuck's diasaskan influencer Jane Chuck pada 2019; krim Self Love For All Honey Cream ialah produk terlarisnya."
+  },
+  {
+   "n": "Syedewa",
+   "a": [
+    "Syedewa Cosmetics"
+   ],
+   "t": 60,
+   "f": "Syedewa Cosmetics diasaskan Syed Mohamed Fahmi Syed Shabthar dan terkenal dengan produk bibir seperti Matte Lip Lacquer."
+  },
+  {
+   "n": "Madu Cosmetics",
+   "a": [],
+   "t": 60,
+   "f": "Madu Cosmetics dilancarkan pada 2016 oleh penyanyi dan pengacara Hunnymadu."
+  },
+  {
+   "n": "OhMostWanted",
+   "a": [
+    "Oh Most Wanted",
+    "OMW Cosmeceuticals",
+    "OhMostWanted Cosmeceuticals"
+   ],
+   "t": 60,
+   "f": "OhMostWanted Cosmeceuticals dilancarkan awal 2018 oleh pelakon Nora Danish."
+  },
+  {
+   "n": "Stage Cosmetics",
+   "a": [],
+   "t": 85,
+   "f": "Stage Cosmetics dikatakan bermula pada 2008 dan digemari jurusolek profesional."
+  },
+  {
+   "n": "Jeanie Botanicals",
+   "a": [
+    "Jeanie"
+   ],
+   "t": 85,
+   "f": "Jeanie Botanicals diasaskan Jeanie Ho pada 2015."
+  },
+  {
+   "n": "NP Skincare",
+   "a": [
+    "Reyoung Beaute",
+    "Reyoung"
+   ],
+   "t": 85,
+   "f": "NP Skincare dimiliki Reyoung Beaute, ditubuhkan Belle Lim pada 2016."
+  },
+  {
+   "n": "Kittie Yiyi Beauty",
+   "a": [
+    "Kittie Yiyi",
+    "Kittie Yiyi Cosmetics"
+   ],
+   "t": 85,
+   "f": "Kittie Yiyi Beauty dilancarkan pada 2021; produk pertamanya ialah Cross The Line Eyeliner."
+  },
+  {
+   "n": "Tatagaltier",
+   "a": [
+    "Tata Galtier"
+   ],
+   "t": 85,
+   "f": "Tatagaltier diasaskan Aush Milby pada 2020; produk pertamanya Bulaney Treatment Essence."
+  },
+  {
+   "n": "Cuura",
+   "a": [
+    "Cuura Skincare"
+   ],
+   "t": 85,
+   "f": "Cuura diasaskan Sarah Shah Nor selepas beliau didiagnosis ekzema selepas bersalin pada 2017."
+  },
+  {
+   "n": "B&B Labs",
+   "a": [
+    "BB Labs",
+    "B and B Labs"
+   ],
+   "t": 85,
+   "f": "B&B Labs diasaskan Julius Lim yang memasuki industri penjagaan kulit pada 2014."
+  },
+  {
+   "n": "Putryana",
+   "a": [
+    "Putryana Skincare"
+   ],
+   "t": 85,
+   "f": "Putryana diasaskan Honzie (Khong Tak Hon) dan Mei (Loong Mei Lin)."
+  },
+  {
+   "n": "Claire Organics",
+   "a": [],
+   "t": 85,
+   "f": "Claire Organics diasaskan Louise Chu."
+  },
+  {
+   "n": "Chandra Skin",
+   "a": [],
+   "t": 85,
+   "f": "Chandra Skin diasaskan kreator kandungan Gajen Chandra."
+  },
+  {
+   "n": "Paloma",
+   "a": [
+    "Paloma Skincare"
+   ],
+   "t": 85,
+   "f": "Paloma ialah jenama penjagaan kulit Malaysia berakar warisan dan biodiversiti Asia Tenggara, ditubuhkan bersama Koh Li Tim."
+  },
+  {
+   "n": "ai Beauty",
+   "a": [
+    "ài Beauty",
+    "Ai Skincare"
+   ],
+   "t": 85,
+   "f": "ài Beauty diasaskan pencipta kandungan Alicia Tan."
+  },
+  {
+   "n": "Raiya",
+   "a": [
+    "Raiya Revive",
+    "Fulian",
+    "Raiya and Revive"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Legendary",
+   "a": [
+    "Legendary Perfume",
+    "Legendary Parfum"
+   ],
+   "t": 85,
+   "f": "Legendary ditubuhkan pada 2015 dan terkenal dengan wangian Orchid."
+  },
+  {
+   "n": "Rirana Parfume",
+   "a": [
+    "Rirana",
+    "Rirana Perfume"
+   ],
+   "t": 85,
+   "f": "Rirana Parfume diasaskan pada 2017 sebagai rumah wangian niche buatan tangan pertama di Malaysia."
+  },
+  {
+   "n": "Sukka",
+   "a": [
+    "Sukka Perfume",
+    "Sukka Parfum"
+   ],
+   "t": 85,
+   "f": "Sukka bermula daripada ritual mengadun wangian semasa pandemik."
+  },
+  {
+   "n": "Malaya Perfumery",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "OLFAC3",
+   "a": [
+    "Olfac",
+    "Olfac 3"
+   ],
+   "t": 100,
+   "f": "OLFAC3 diasaskan penghasil wangian Malaysia Aien Mokhtar."
+  },
+  {
+   "n": "Scents of Memento",
+   "a": [],
+   "t": 100,
+   "f": "Bermula dengan lilin wangi, kemudian menambah semburan bilik dan minyak wangi."
+  },
+  {
+   "n": "Love, Maya",
+   "a": [
+    "Love Maya"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Yugen Parfums",
+   "a": [
+    "Yugen",
+    "Yūgen"
+   ],
+   "t": 100,
+   "f": "Label wangian perlahan dari Johor Bahru oleh Call Design Lab."
+  },
+  {
+   "n": "Ning Salmah",
+   "a": [
+    "Ning Salmah Jamu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jamu Mak Dara",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Merolz",
+   "a": [
+    "Merolz Skincare"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bougas Beauty",
+   "a": [
+    "Bougas",
+    "Bougas Skincare"
+   ],
+   "t": 100,
+   "f": "Jenama penjagaan kulit tempatan bertauliah halal JAKIM."
+  },
+  {
+   "n": "Miss Elwani",
+   "a": [
+    "Elwani"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Myywayy",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Petua Bonda",
+   "a": [
+    "Ancient Secrets",
+    "Ancient Secrets Cosmetic",
+    "Ancient Secrets by Petua Bonda"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pipi by Syedskillereyes",
+   "a": [],
+   "t": 100,
+   "f": "Syedskillereyes diasaskan jurusolek selebriti Syed Faizal Syed Noh; palet pipi Pipi dilancar Disember 2017."
+  },
+  {
+   "n": "DIDA",
+   "a": [
+    "DIDA For Women",
+    "Dida Cosmetics"
+   ],
+   "t": 100,
+   "f": "DIDA For Women dikatakan bermula pada 2016 dengan krim bibir matte."
+  },
+  {
+   "n": "Zhuco Cosmetics",
+   "a": [
+    "Zhuco"
+   ],
+   "t": 100,
+   "f": "Jenama dari Sabah yang terkenal dengan penyerlah warna pelangi."
+  },
+  {
+   "n": "Can Can's Beauty",
+   "a": [
+    "Can Cans",
+    "Cancans Beauty",
+    "Can Can"
+   ],
+   "t": 100,
+   "f": "Bermula 2015, terkenal dengan gincu untuk kulit gelap."
+  },
+  {
+   "n": "Chique Cosmetics",
+   "a": [
+    "Chique"
+   ],
+   "t": 100,
+   "f": "Dikatakan bermula 2016, terkenal dengan pembungkusan menarik."
+  },
+  {
+   "n": "So.Lek",
+   "a": [
+    "So Lek Cosmetics",
+    "SO.LEK Cosmetics"
+   ],
+   "t": 100,
+   "f": "Jenama berunsur Melayu dengan barisan gincu Gincu dan foundation kusyen."
+  },
+  {
+   "n": "Zawara",
+   "a": [
+    "Zawara Cosmetics"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ronasutra",
+   "a": [
+    "Rona Sutra"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Nita Cosmetics",
+   "a": [
+    "Nita"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Joa Lab",
+   "a": [],
+   "t": 100,
+   "f": "Joa Lab diasaskan Joannie Chin."
+  },
+  {
+   "n": "Dododots",
+   "a": [
+    "Dodo Dots"
+   ],
+   "t": 100,
+   "f": "Dododots diasaskan Esther Erin dan Ethan Wong."
+  },
+  {
+   "n": "Handmade Heroes",
+   "a": [],
+   "t": 100,
+   "f": "Diasaskan Lynsey Lim."
+  },
+  {
+   "n": "The Bare Skin",
+   "a": [
+    "Bare Skin"
+   ],
+   "t": 100,
+   "f": "Bermula sebagai butik dalam talian, menjual penjagaan kulit bebas kekejaman haiwan."
+  },
+  {
+   "n": "Jolicare",
+   "a": [
+    "Joli Care"
+   ],
+   "t": 100,
+   "f": "Jolicare dikatakan ditubuhkan pada 2020 sebagai jenama penjagaan kulit herba."
+  }
+ ]
+}

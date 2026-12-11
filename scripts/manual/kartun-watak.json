@@ -1,0 +1,998 @@
+{
+ "id": "kartun-watak",
+ "q": "Namakan satu watak dalam siri kartun atau animasi terbitan Malaysia",
+ "strip": [
+  "si",
+  "watak",
+  "kartun",
+  "the"
+ ],
+ "answers": [
+  {
+   "n": "Upin",
+   "a": [
+    "Aruffin"
+   ],
+   "t": 10,
+   "f": "Upin ialah kembar yang lebih tua lima minit daripada Ipin dalam siri Upin & Ipin."
+  },
+  {
+   "n": "Ipin",
+   "a": [
+    "Ariffin"
+   ],
+   "t": 10,
+   "f": "Ipin kembar yang lebih muda, terkenal dengan kegemarannya pada ayam goreng."
+  },
+  {
+   "n": "Kak Ros",
+   "a": [
+    "Ros",
+    "Nur Roselia"
+   ],
+   "t": 10,
+   "f": "Kak Ros kakak Upin dan Ipin; nampak tegas tetapi sangat sayangkan adik-adiknya."
+  },
+  {
+   "n": "Opah",
+   "a": [
+    "Mak Uda",
+    "Uda",
+    "Nenek Upin"
+   ],
+   "t": 30,
+   "f": "Opah ialah nenek Upin, Ipin dan Kak Ros, juga dikenali sebagai Mak Uda."
+  },
+  {
+   "n": "Mail",
+   "a": [
+    "Ismail",
+    "Mail bin Mail",
+    "Ismail bin Mail"
+   ],
+   "t": 30,
+   "f": "Mail rakan sekelas yang pandai berniaga; terkenal dengan ayat \"Dua ringgit\"."
+  },
+  {
+   "n": "Jarjit",
+   "a": [
+    "Jarjit Singh"
+   ],
+   "t": 30,
+   "f": "Jarjit Singh rakan berbangsa Punjabi yang gemar berpantun."
+  },
+  {
+   "n": "Ehsan",
+   "a": [
+    "Ehsan bin Azharuddin"
+   ],
+   "t": 30,
+   "f": "Ehsan ketua kelas Tadika Mesra yang berkaca mata dan berada."
+  },
+  {
+   "n": "Fizi",
+   "a": [
+    "Muhammad Al-Hafizi",
+    "Hafizi",
+    "Fizi Upin Ipin"
+   ],
+   "t": 30,
+   "f": "Fizi rakan Ehsan yang suka mengusik tetapi baik hati."
+  },
+  {
+   "n": "Mei Mei",
+   "a": [
+    "Meimei",
+    "Xiao Mei Mei"
+   ],
+   "t": 30,
+   "f": "Mei Mei rakan sekelas berbangsa Cina yang bercita-cita menjadi guru."
+  },
+  {
+   "n": "Tok Dalang",
+   "a": [
+    "Dalang",
+    "Isnin bin Khamis",
+    "Ranggi"
+   ],
+   "t": 30,
+   "f": "Tok Dalang tok dalang wayang kulit dan penanam rambutan yang memberi nasihat kepada kanak-kanak."
+  },
+  {
+   "n": "BoBoiBoy",
+   "a": [
+    "Boboi Boy",
+    "Boboiboy Asal"
+   ],
+   "t": 30,
+   "f": "BoBoiBoy budak berkuasa unsur yang boleh berpecah kepada tiga, dicipta oleh Nizam Razak (Animonsta)."
+  },
+  {
+   "n": "Gopal",
+   "a": [],
+   "t": 30,
+   "f": "Gopal kawan baik BoBoiBoy yang boleh mengubah objek menjadi benda lain."
+  },
+  {
+   "n": "Yaya",
+   "a": [
+    "Hanna"
+   ],
+   "t": 30,
+   "f": "Yaya jiran BoBoiBoy yang bijak; kuasa graviti dalam radius 25 meter dan biskutnya terkenal tidak sedap."
+  },
+  {
+   "n": "Ying",
+   "a": [],
+   "t": 30,
+   "f": "Ying pemilik kuasa manipulasi masa, mula-mula pemalu."
+  },
+  {
+   "n": "Fang",
+   "a": [],
+   "t": 30,
+   "f": "Fang pada mulanya saingan BoBoiBoy, kemudian menjadi kawan."
+  },
+  {
+   "n": "Tok Aba",
+   "a": [
+    "Atok Aba",
+    "Tok Aba Bin Abah Kau"
+   ],
+   "t": 30,
+   "f": "Tok Aba datuk BoBoiBoy yang menjalankan kedai koko."
+  },
+  {
+   "n": "Ochobot",
+   "a": [
+    "Ocho Bot",
+    "Ochobot Galaxy"
+   ],
+   "t": 30,
+   "f": "Ochobot bola kuasa (robot) yang memberi kuasa kepada BoBoiBoy."
+  },
+  {
+   "n": "Adu Du",
+   "a": [
+    "Aduduu",
+    "Adudu"
+   ],
+   "t": 30,
+   "f": "Adu Du alien dari Ata Ta Tiga yang mahukan koko untuk menakluk Bumi; musuh ketat BoBoiBoy."
+  },
+  {
+   "n": "Probe",
+   "a": [],
+   "t": 30,
+   "f": "Probe robot pembantu Adu Du yang kurang bijak."
+  },
+  {
+   "n": "Halilintar",
+   "a": [
+    "BoBoiBoy Halilintar",
+    "Lightning"
+   ],
+   "t": 30,
+   "f": "Halilintar ialah bentuk unsur petir BoBoiBoy."
+  },
+  {
+   "n": "Taufan",
+   "a": [
+    "BoBoiBoy Taufan",
+    "Wind",
+    "Angin"
+   ],
+   "t": 30,
+   "f": "Taufan ialah bentuk unsur angin BoBoiBoy."
+  },
+  {
+   "n": "Gempa",
+   "a": [
+    "BoBoiBoy Gempa",
+    "Earth",
+    "Tanah"
+   ],
+   "t": 30,
+   "f": "Gempa ialah bentuk unsur tanah BoBoiBoy."
+  },
+  {
+   "n": "Ali",
+   "a": [
+    "Ejen Ali",
+    "Ali Ghazali",
+    "Ali bin Ghazali"
+   ],
+   "t": 30,
+   "f": "Ali Ghazali budak 12 tahun yang secara tidak sengaja menjadi ejen MATA selepas menggunakan I.R.I.S."
+  },
+  {
+   "n": "Amato",
+   "a": [
+    "Mechamato"
+   ],
+   "t": 30,
+   "f": "Amato budak kreatif yang menjadi tuan MechaBot."
+  },
+  {
+   "n": "MechaBot",
+   "a": [
+    "Mecha Bot"
+   ],
+   "t": 30,
+   "f": "MechaBot robot kuat yang boleh bergabung dengan objek biasa."
+  },
+  {
+   "n": "Susanti",
+   "a": [
+    "Santi"
+   ],
+   "t": 60,
+   "f": "Susanti gadis dari keluarga Indonesia yang berpindah ke Malaysia dan minat badminton."
+  },
+  {
+   "n": "Devi",
+   "a": [],
+   "t": 60,
+   "f": "Devi kawan rapat Susanti dan Mei Mei."
+  },
+  {
+   "n": "Ijat",
+   "a": [],
+   "t": 60,
+   "f": "Ijat rakan sekelas yang sering pengsan apabila terkejut."
+  },
+  {
+   "n": "Dzul",
+   "a": [
+    "Zul"
+   ],
+   "t": 60,
+   "f": "Dzul rakan Ijat yang sering menterjemah percakapan Ijat."
+  },
+  {
+   "n": "Muthu",
+   "a": [
+    "Uncle Muthu",
+    "Pakcik Muthu"
+   ],
+   "t": 60,
+   "f": "Muthu penjual makanan di kampung dan bapa kepada Rajoo."
+  },
+  {
+   "n": "Ah Tong",
+   "a": [
+    "Uncle Ah Tong",
+    "Atong"
+   ],
+   "t": 60,
+   "f": "Ah Tong peniaga dan petani berbangsa Cina yang bercakap dengan loghat kuat."
+  },
+  {
+   "n": "Salleh",
+   "a": [
+    "Abang Salleh",
+    "Sally",
+    "Abang Sally"
+   ],
+   "t": 60,
+   "f": "Abang Salleh jiran di kampung; mula muncul dalam filem Geng: Pengembaraan Bermula."
+  },
+  {
+   "n": "Rajoo",
+   "a": [
+    "Raju"
+   ],
+   "t": 60,
+   "f": "Rajoo anak Muthu dan kawan kembar Upin dan Ipin."
+  },
+  {
+   "n": "Cikgu Besar",
+   "a": [
+    "Nurul binti Ahmad"
+   ],
+   "t": 60,
+   "f": "Cikgu Besar guru besar Tadika Mesra."
+  },
+  {
+   "n": "Cikgu Jasmin",
+   "a": [
+    "Jasmin"
+   ],
+   "t": 60,
+   "f": "Cikgu Jasmin guru Tadika Mesra yang berpindah ke Kuala Lumpur untuk belajar, digantikan Cikgu Melati."
+  },
+  {
+   "n": "Cikgu Melati",
+   "a": [
+    "Melati"
+   ],
+   "t": 60,
+   "f": "Cikgu Melati menggantikan Cikgu Jasmin di Tadika Mesra."
+  },
+  {
+   "n": "Badrol",
+   "a": [
+    "Abang Badrol"
+   ],
+   "t": 60,
+   "f": "Badrol cucu Tok Dalang yang tinggal di Kuala Lumpur."
+  },
+  {
+   "n": "Rembo",
+   "a": [],
+   "t": 60,
+   "f": "Rembo ayam jantan kesayangan Tok Dalang."
+  },
+  {
+   "n": "Sapy",
+   "a": [
+    "Sepi"
+   ],
+   "t": 60,
+   "f": "Sapy lembu milik Muthu dan Rajoo."
+  },
+  {
+   "n": "Papa Zola",
+   "a": [
+    "Zola"
+   ],
+   "t": 60,
+   "f": "Papa Zola wira dari permainan yang menjadi guru di sekolah Pulau Rintis."
+  },
+  {
+   "n": "Ejo Jo",
+   "a": [
+    "Ejojo"
+   ],
+   "t": 60,
+   "f": "Ejo Jo alien sombong, bekas rakan sekelas Adu Du, yang datang ke Bumi mencari kuasa."
+  },
+  {
+   "n": "Kapten Kaizo",
+   "a": [
+    "Captain Kaizo",
+    "Kaizo"
+   ],
+   "t": 60,
+   "f": "Kapten Kaizo kapten TAPOPS yang mengajak BoBoiBoy menyertai pasukannya."
+  },
+  {
+   "n": "Blaze",
+   "a": [
+    "BoBoiBoy Blaze",
+    "Api",
+    "BoBoiBoy Api",
+    "Fire"
+   ],
+   "t": 60,
+   "f": "Blaze ialah bentuk peringkat kedua unsur api BoBoiBoy."
+  },
+  {
+   "n": "Ais",
+   "a": [
+    "BoBoiBoy Ais",
+    "Ice",
+    "BoBoiBoy Ice"
+   ],
+   "t": 60,
+   "f": "Ais ialah bentuk peringkat kedua unsur air BoBoiBoy."
+  },
+  {
+   "n": "Solar",
+   "a": [
+    "BoBoiBoy Solar"
+   ],
+   "t": 60,
+   "f": "Solar bentuk berkembang bagi unsur cahaya BoBoiBoy."
+  },
+  {
+   "n": "Thorn",
+   "a": [
+    "BoBoiBoy Thorn",
+    "Duri"
+   ],
+   "t": 60,
+   "f": "Thorn bentuk berkembang bagi unsur daun BoBoiBoy."
+  },
+  {
+   "n": "Comot",
+   "a": [],
+   "t": 60,
+   "f": "Comot kucing Ali yang berbeza warna mata dan boleh menyamar."
+  },
+  {
+   "n": "Alicia",
+   "a": [
+    "Alicia Kheng"
+   ],
+   "t": 60,
+   "f": "Alicia Kheng anak angkat Jeneral Rama, pesaing yang menjadi kawan Ali."
+  },
+  {
+   "n": "Bakar",
+   "a": [
+    "Ejen Bakar"
+   ],
+   "t": 60,
+   "f": "Bakar bapa saudara Ali dan ejen tempur MATA."
+  },
+  {
+   "n": "Jeneral Rama",
+   "a": [
+    "Rama",
+    "General Rama"
+   ],
+   "t": 60,
+   "f": "Jeneral Rama jeneral MATA dan bapa angkat Alicia."
+  },
+  {
+   "n": "Viktor",
+   "a": [
+    "Victor"
+   ],
+   "t": 60,
+   "f": "Viktor kawan rapat dan rakan sekelas Ali."
+  },
+  {
+   "n": "Pian",
+   "a": [],
+   "t": 60,
+   "f": "Pian kawan kaya Amato yang bijak mencipta."
+  },
+  {
+   "n": "Mara",
+   "a": [
+    "Tamara",
+    "Maskmara"
+   ],
+   "t": 60,
+   "f": "Mara kawan Amato yang menggunakan kerusi roda; pada musim 3 dia menjadi Maskmana baharu."
+  },
+  {
+   "n": "Deep",
+   "a": [],
+   "t": 60,
+   "f": "Deep kawan Amato yang suka permainan."
+  },
+  {
+   "n": "Keluang Man",
+   "a": [
+    "Borhan"
+   ],
+   "t": 60,
+   "f": "Keluang Man wira yang pesakit Hospital Sakit Jiwa Tampoi dan hanya beraksi pada waktu malam; kostumnya berasaskan Batman."
+  },
+  {
+   "n": "Usop",
+   "a": [
+    "Usop Sontorian"
+   ],
+   "t": 60,
+   "f": "Usop budak dari Kampung Parit Sonto, anak bongsu dalam keluarganya."
+  },
+  {
+   "n": "Didi",
+   "a": [
+    "Didi & Friends"
+   ],
+   "t": 60,
+   "f": "Didi satu daripada tiga ayam serama dalam Didi & Friends."
+  },
+  {
+   "n": "Omar",
+   "a": [],
+   "t": 60,
+   "f": "Omar dan Hana adik-beradik dalam siri Omar & Hana."
+  },
+  {
+   "n": "Hana",
+   "a": [],
+   "t": 60,
+   "f": "Hana adik Omar dalam siri Omar & Hana."
+  },
+  {
+   "n": "Sang Kancil",
+   "a": [
+    "Kancil"
+   ],
+   "t": 60,
+   "f": "Sang Kancil watak utama dalam Pada Zaman Dahulu, pintar dan cekap melepaskan diri."
+  },
+  {
+   "n": "Ustaz Hamzah",
+   "a": [
+    "Hamzah",
+    "Ustad Hamzah"
+   ],
+   "t": 85,
+   "f": "Ustaz Hamzah mengajar kanak-kanak mengaji Al-Quran."
+  },
+  {
+   "n": "Cikgu Tiger",
+   "a": [
+    "Tiger"
+   ],
+   "t": 85,
+   "f": "Cikgu Tiger guru kelas Kelas Bakti yang bergaya tegas seperti tentera."
+  },
+  {
+   "n": "Abang Izham",
+   "a": [
+    "Izham",
+    "Iz",
+    "Abang Iz"
+   ],
+   "t": 85,
+   "f": "Abang Izham abang kepada Mail."
+  },
+  {
+   "n": "Abang Roy",
+   "a": [
+    "Roy"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Azharuddin",
+   "a": [
+    "Azzarudin",
+    "Ayah Ehsan"
+   ],
+   "t": 85,
+   "f": "Azharuddin bapa kepada Ehsan."
+  },
+  {
+   "n": "Opet",
+   "a": [
+    "Oopet"
+   ],
+   "t": 85,
+   "f": "Opet monyet yang mencuri durian dan kawan Rajoo."
+  },
+  {
+   "n": "Apin",
+   "a": [
+    "Kucing Upin Ipin"
+   ],
+   "t": 85,
+   "f": "Apin kucing peliharaan Upin dan Ipin."
+  },
+  {
+   "n": "Mat Jenin",
+   "a": [],
+   "t": 85,
+   "f": "Mat Jenin watak utama filem Upin & Ipin: Keris Siamang Tunggal."
+  },
+  {
+   "n": "Raja Bersiong",
+   "a": [
+    "Bersiong"
+   ],
+   "t": 85,
+   "f": "Raja Bersiong antagonis filem Keris Siamang Tunggal."
+  },
+  {
+   "n": "Supra",
+   "a": [
+    "BoBoiBoy Supra"
+   ],
+   "t": 85,
+   "f": "Supra gabungan Halilintar dan Solar."
+  },
+  {
+   "n": "FrostFire",
+   "a": [
+    "BoBoiBoy FrostFire",
+    "Frost Fire"
+   ],
+   "t": 85,
+   "f": "FrostFire gabungan Blaze dan Ais."
+  },
+  {
+   "n": "Bago Go",
+   "a": [
+    "Bagogo"
+   ],
+   "t": 85,
+   "f": "Bago Go penjual penipu dari Ata Ta Tiga, ahli Five Scammer Commanders."
+  },
+  {
+   "n": "Bora Ra",
+   "a": [
+    "Borara"
+   ],
+   "t": 85,
+   "f": "Bora Ra ketua Tengkotak, musuh dalam BoBoiBoy: The Movie."
+  },
+  {
+   "n": "Retak'ka",
+   "a": [
+    "Retakka",
+    "Retak Ka"
+   ],
+   "t": 85,
+   "f": "Retak'ka Elemental Master pertama, antagonis BoBoiBoy Movie 2."
+  },
+  {
+   "n": "Hang Kasa",
+   "a": [],
+   "t": 85,
+   "f": "Hang Kasa penguasa unsur kristal yang melatih BoBoiBoy dalam Movie 2."
+  },
+  {
+   "n": "Pipi Zola",
+   "a": [
+    "Pipi"
+   ],
+   "t": 85,
+   "f": "Pipi Zola anak perempuan Papa Zola, diperkenalkan dalam BoBoiBoy Movie 2."
+  },
+  {
+   "n": "Mama Zila",
+   "a": [
+    "Zila"
+   ],
+   "t": 85,
+   "f": "Mama Zila isteri Papa Zola, daripada permainan Mama Zila."
+  },
+  {
+   "n": "Koko Ci",
+   "a": [
+    "Kokoci",
+    "Komander Koko Ci"
+   ],
+   "t": 85,
+   "f": "Koko Ci komander dalam BoBoiBoy Galaxy."
+  },
+  {
+   "n": "Captain Vargoba",
+   "a": [
+    "Kapten Vargoba",
+    "Vargoba"
+   ],
+   "t": 85,
+   "f": "Vargoba lanun angkasa seperti walrus, antagonis utama musim pertama BoBoiBoy Galaxy."
+  },
+  {
+   "n": "Dr Aaron",
+   "a": [
+    "Nueve",
+    "Doktor Aaron",
+    "Aaron Edison"
+   ],
+   "t": 85,
+   "f": "Dr Aaron Edison mencipta topi keledar kawalan minda NeuroGear."
+  },
+  {
+   "n": "Bula",
+   "a": [],
+   "t": 85,
+   "f": "Bula pembuli di sekolah Amato."
+  },
+  {
+   "n": "Bili",
+   "a": [
+    "Bill"
+   ],
+   "t": 85,
+   "f": "Bili orang suruhan Bula."
+  },
+  {
+   "n": "Inspektor Shahab",
+   "a": [
+    "Shahab",
+    "Inspector Shahab"
+   ],
+   "t": 85,
+   "f": "Inspektor Shahab ketua polis Tampoi yang menganggap Keluang Man menyusahkan."
+  },
+  {
+   "n": "Tiong Man",
+   "a": [],
+   "t": 85,
+   "f": "Tiong Man rakan Keluang Man, seperti Robin dalam Batman."
+  },
+  {
+   "n": "Ah Kim",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Abang Budin",
+   "a": [
+    "Budin"
+   ],
+   "t": 85,
+   "f": "Abang Budin abang Usop yang menganggur."
+  },
+  {
+   "n": "Abang Lim",
+   "a": [
+    "Lim"
+   ],
+   "t": 100,
+   "f": "Abang Lim watak utama filem Geng: Pengembaraan Bermula."
+  },
+  {
+   "n": "Pak Mail",
+   "a": [],
+   "t": 100,
+   "f": "Pak Mail antagonis utama filem Geng: Pengembaraan Bermula, bos kumpulan pemburu haram."
+  },
+  {
+   "n": "Mak Deruma",
+   "a": [
+    "Deruma"
+   ],
+   "t": 100,
+   "f": "Mak Deruma bekas dayang istana dalam Keris Siamang Tunggal."
+  },
+  {
+   "n": "Nakhoda Ragam",
+   "a": [
+    "Ragam"
+   ],
+   "t": 100,
+   "f": "Nakhoda Ragam melindungi Mat Jenin daripada Raja Bersiong."
+  },
+  {
+   "n": "Nenek Kebayan",
+   "a": [
+    "Grandma Kabayan",
+    "Kebayan"
+   ],
+   "t": 100,
+   "f": "Nenek Kebayan antagonis dalam muzikal pentas Pin Pin Pom!."
+  },
+  {
+   "n": "Glasier",
+   "a": [
+    "BoBoiBoy Glasier",
+    "Glacier"
+   ],
+   "t": 100,
+   "f": "Glasier gabungan Gempa dan Ais menurut Wikipedia Melayu."
+  },
+  {
+   "n": "Kira'na",
+   "a": [
+    "Kirana"
+   ],
+   "t": 100,
+   "f": "Kira'na boss akhir musim kedua BoBoiBoy Galaxy."
+  },
+  {
+   "n": "Reramos",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Captain Separo",
+   "a": [
+    "Kapten Separo",
+    "Separo"
+   ],
+   "t": 100,
+   "f": "Separo lanun angkasa yang memburu Power Sphera dengan Hookabot."
+  },
+  {
+   "n": "Jokertu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Yoyo Oo",
+   "a": [
+    "Yoyo"
+   ],
+   "t": 100,
+   "f": "Yoyo Oo diperkenalkan dalam filem BoBoiBoy."
+  },
+  {
+   "n": "Admiral Tarung",
+   "a": [
+    "Tarung",
+    "Laksamana Tarung"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Qually",
+   "a": [
+    "Kuali"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "MotoBot",
+   "a": [
+    "Moto Bot"
+   ],
+   "t": 100,
+   "f": "MotoBot robot dalam BoBoiBoy Galaxy."
+  },
+  {
+   "n": "Multi Monster",
+   "a": [
+    "Multi-Monster"
+   ],
+   "t": 100,
+   "f": "Multi-Monster raksasa yang berpecah dua setiap kali dikalahkan."
+  },
+  {
+   "n": "Raksasa Tidur",
+   "a": [
+    "Sleep Monster"
+   ],
+   "t": 100,
+   "f": "Raksasa Tidur musuh Papa Zola yang membuat lawan tertidur."
+  },
+  {
+   "n": "PETAI",
+   "a": [
+    "Petai"
+   ],
+   "t": 100,
+   "f": "PETAI (Perisai Tempur Angkasa-I) robot tempur Ejo Jo."
+  },
+  {
+   "n": "Encik Kumar",
+   "a": [
+    "Pakcik Kumar",
+    "Uncle Kumar",
+    "Mr Kumar",
+    "Kumar"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ayu Yu",
+   "a": [
+    "Ayuyu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "EggaBot",
+   "a": [
+    "Egga Bot"
+   ],
+   "t": 100,
+   "f": "EggaBot muncul dalam BoBoiBoy Movie 2."
+  },
+  {
+   "n": "ArmoBot",
+   "a": [
+    "Armo Bot"
+   ],
+   "t": 100,
+   "f": "ArmoBot diberikan kepada Amato dalam BoBoiBoy Movie 2."
+  },
+  {
+   "n": "Maskmana",
+   "a": [],
+   "t": 100,
+   "f": "Maskmana muncul dalam BoBoiBoy Movie 2 dan dikaitkan dengan Mechamato."
+  },
+  {
+   "n": "Dr Ghazali",
+   "a": [
+    "Doktor Ghazali"
+   ],
+   "t": 100,
+   "f": "Dr Ghazali bapa Ali, jenius teknologi."
+  },
+  {
+   "n": "Wak Musang",
+   "a": [],
+   "t": 100,
+   "f": "Wak Musang penjual nasi lemak."
+  },
+  {
+   "n": "Abang Bear",
+   "a": [
+    "Bear"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Komeng",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Analog Man",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Puan Munah",
+   "a": [
+    "Munah"
+   ],
+   "t": 100,
+   "f": "Puan Munah guru kelas Ali yang membawa rotan."
+  },
+  {
+   "n": "Dr Tong",
+   "a": [
+    "Doktor Tong"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Dr Mala",
+   "a": [
+    "Doktor Mala"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Dato' Hisham",
+   "a": [
+    "Dato Hisham",
+    "Hisham"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Mr Jamie",
+   "a": [
+    "Cikgu Jamie",
+    "Jamie"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Mata Batu Johan Hitam",
+   "a": [
+    "Johan Hitam"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Samsir",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Majid Kilat",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sashi Veloo",
+   "a": [
+    "Sashi"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Mrs Hew",
+   "a": [
+    "Cikgu Hew"
+   ],
+   "t": 100,
+   "f": "Mrs Hew guru Mat."
+  }
+ ]
+}

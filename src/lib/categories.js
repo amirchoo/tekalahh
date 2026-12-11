@@ -3,6 +3,7 @@
 export const CATEGORIES = [
   ['makanan', 'Makanan'],
   ['geografi', 'Geografi'],
+  ['alam', 'Alam & Haiwan'],
   ['tempat', 'Tempat'],
   ['pengangkutan', 'Jalan & Pengangkutan'],
   ['hiburan', 'Hiburan'],

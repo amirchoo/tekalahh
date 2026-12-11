@@ -1,0 +1,386 @@
+{
+ "id": "kicap-sos",
+ "q": "Namakan satu jenama kicap, sos, sambal atau rempah yang berasal dari Malaysia",
+ "strip": [
+  "kicap",
+  "sos",
+  "sambal",
+  "rempah",
+  "cap",
+  "jenama",
+  "brand",
+  "perencah",
+  "pes"
+ ],
+ "answers": [
+  {
+   "n": "Adabi",
+   "a": [
+    "Adabi Consumer Industries"
+   ],
+   "t": 10,
+   "f": "Adabi ditubuhkan pada 1984 oleh Dato' Syed Manshor Syed Mahmood sebagai kilang kecil di Batu Caves yang membuat perencah kari."
+  },
+  {
+   "n": "Kipas Udang",
+   "a": [
+    "Kicap Cap Kipas Udang",
+    "Habhal",
+    "Habhal's",
+    "Habhals",
+    "Kipas",
+    "Cap Kipas"
+   ],
+   "t": 10,
+   "f": "Kicap Cap Kipas Udang jenama HABHAL (singkatan nama Haji Ahmad Haji Abdul Latif) kini dikeluarkan oleh Zara Foodstuff Industries di Johor; jenama ini masuk pasaran pada 1987."
+  },
+  {
+   "n": "Baba's",
+   "a": [
+    "Baba",
+    "Babas",
+    "Baba Products"
+   ],
+   "t": 10,
+   "f": "Baba's bermula pada lewat 1970-an sebagai van runcit yang menjual rempah di Lembah Klang, dan kini ada lebih 30 jenis produk bertauliah halal."
+  },
+  {
+   "n": "Life",
+   "a": [
+    "Life Sauce",
+    "Life Sauces",
+    "Sos Life",
+    "Region Food Industries"
+   ],
+   "t": 30,
+   "f": "Life ialah jenama sos Malaysia yang dikeluarkan oleh Region Food Industries (ditubuhkan 1978), dan membekalkan sos kepada KFC dan Pizza Hut."
+  },
+  {
+   "n": "Lingham's",
+   "a": [
+    "Lingham",
+    "Linghams",
+    "Mr Lingham"
+   ],
+   "t": 30,
+   "f": "Sos cili Lingham's bermula di Butterworth, Pulau Pinang pada 1908 dan dijual di lebih 20 negara."
+  },
+  {
+   "n": "Brahim's",
+   "a": [
+    "Brahim",
+    "Brahims",
+    "Dewina Food"
+   ],
+   "t": 30,
+   "f": "Brahim's diasaskan pada 1986 oleh Dato' Seri Ibrahim Haji Ahmad; pengeluarnya Dewina Food Industries."
+  },
+  {
+   "n": "Jalen",
+   "a": [
+    "Kicap Jalen",
+    "Jalil Enterprise",
+    "Jalen Kicap"
+   ],
+   "t": 30,
+   "f": "Kicap Jalen bermula pada 1981 di sebuah rumah kedai di Kampung Melayu Majidee, Johor Bahru."
+  },
+  {
+   "n": "Tamin",
+   "a": [
+    "Kicap Tamin",
+    "Kicap Cap Tamin"
+   ],
+   "t": 30,
+   "f": "Kicap Tamin bermula pada 1951 di Batu Gajah, Perak oleh Tuan Haji Mohd Tamin dengan modal RM10."
+  },
+  {
+   "n": "Mahsuri",
+   "a": [
+    "Kicap Mahsuri"
+   ],
+   "t": 30,
+   "f": "Kicap Mahsuri mempunyai varian Kicap Manis, Kicap Lemak Manis dan Kicap Manis Pedas, serta sijil halal JAKIM."
+  },
+  {
+   "n": "Kimball",
+   "a": [
+    "Kimball Ketchup",
+    "Kimball Tomato Ketchup"
+   ],
+   "t": 30,
+   "f": "Sos tomato Kimball dikeluarkan oleh Campbell Cheong Chan Sdn Bhd dan disenaraikan sebagai buatan Malaysia."
+  },
+  {
+   "n": "Alagappa's",
+   "a": [
+    "Alagappa",
+    "Alagappas"
+   ],
+   "t": 30,
+   "f": "JAKIM mengesahkan serbuk kari Baba's dan Alagappa's mempunyai sijil halal Malaysia yang sah."
+  },
+  {
+   "n": "Faiza",
+   "a": [
+    "Faiza Marketing",
+    "Rempah Faiza"
+   ],
+   "t": 30,
+   "f": "Faiza Marketing diasaskan oleh Hajah Faiza Bawumi Sayed Ahmad pada 1968 dan mengeluarkan lebih 20 produk rempah."
+  },
+  {
+   "n": "Tean's Gourmet",
+   "a": [
+    "Tean's",
+    "Teans",
+    "Tean",
+    "Teans Gourmet"
+   ],
+   "t": 60,
+   "f": "Tean's Gourmet ialah jenama pes kari dan sambal yang dimulakan oleh James Tean dari Klang pada 1996."
+  },
+  {
+   "n": "Santha's",
+   "a": [
+    "Santha",
+    "Santhas",
+    "Santha Store Flour Mill"
+   ],
+   "t": 60,
+   "f": "Santha's bermula sebagai kedai bergerak yang menjual serbuk rempah dan kini antara kilang serbuk rempah terbesar di Malaysia."
+  },
+  {
+   "n": "Rose Brand",
+   "a": [
+    "Rose",
+    "Heng Lee",
+    "Heng Lee Sauce",
+    "Cap Mawar"
+   ],
+   "t": 60,
+   "f": "Rose Brand berkembang daripada Heng Lee Sauce di Pulau Pinang, yang diasaskan Boey Lee Weng yang dahulu menjual kicap dengan basikal."
+  },
+  {
+   "n": "Po-Po",
+   "a": [
+    "Po Po",
+    "Popo",
+    "Hung Chun",
+    "Po-Po Light Soy Sauce"
+   ],
+   "t": 60,
+   "f": "Kicap PO-PO dibuat oleh Hung Chun, pengeluar sos Ipoh yang beroperasi sejak 1946."
+  },
+  {
+   "n": "Apple Brand",
+   "a": [
+    "Apple",
+    "Sin Heng Lee",
+    "Cap Epal"
+   ],
+   "t": 60,
+   "f": "Apple Brand dikeluarkan oleh Sin Heng Lee Food Industries di Simpang Ampat, Pulau Pinang."
+  },
+  {
+   "n": "Orkid",
+   "a": [
+    "Orkid Brand",
+    "Sun Thew Chun Hup Kee",
+    "Cap Orkid"
+   ],
+   "t": 60,
+   "f": "Orkid Brand dibuat oleh Sun Thew Chun Hup Kee, pengeluar sos di Ipoh yang ditubuhkan pada 1930."
+  },
+  {
+   "n": "Bentong Cap Tangan",
+   "a": [
+    "Bentong",
+    "Tangan",
+    "Cap Tangan",
+    "Bentong Soy Sauce",
+    "Kicap Tangan"
+   ],
+   "t": 60,
+   "f": "Kicap Bentong Cap Tangan berasal dari Bentong, Pahang."
+  },
+  {
+   "n": "Cap Gajah",
+   "a": [
+    "Gajah",
+    "Kicap Gajah",
+    "Poh Yuen Chan",
+    "Kicap Cap Gajah"
+   ],
+   "t": 60,
+   "f": "Kicap Cap Gajah dari Kuala Krai, Kelantan; tanda dagangnya didaftarkan pada 1935 oleh syarikat Poh Yuen Chan."
+  },
+  {
+   "n": "Mudim",
+   "a": [
+    "Kicap Mudim",
+    "Tok Mudim"
+   ],
+   "t": 60,
+   "f": "Kicap Mudim bermula pada 1987 di Mukim Tobiar, Pendang, Kedah oleh Haji Zakaria Arshad (Tok Mudim)."
+  },
+  {
+   "n": "Aminah Hassan",
+   "a": [
+    "Sos Aminah Hassan",
+    "Aminah",
+    "Sos Kacang Aminah Hassan"
+   ],
+   "t": 60,
+   "f": "Sos Aminah Hassan dari Klang terkenal dengan sos kacangnya."
+  },
+  {
+   "n": "Ikan Brand",
+   "a": [
+    "Ikan",
+    "Cap Ikan",
+    "Sri Lazat",
+    "Sri Lazat Food"
+   ],
+   "t": 85,
+   "f": "Ikan Brand dikeluarkan oleh Sri Lazat Food Industrial di Johor Bahru, ditubuhkan pada 1999."
+  },
+  {
+   "n": "Ketereh",
+   "a": [
+    "Cap Ketereh",
+    "Sos Ikan Cap Ketereh",
+    "Budu Cap Ketereh",
+    "Perusahaan Warisan Ketereh"
+   ],
+   "t": 85,
+   "f": "Sos ikan Cap Ketereh dibuat di Tumpat, Kelantan."
+  },
+  {
+   "n": "Kwong Bee Chun",
+   "a": [
+    "Kilang Kicap Kwong Bee Chun"
+   ],
+   "t": 100,
+   "f": "Kilang kicap Kwong Bee Chun di Kamunting, Perak beroperasi sejak 1926."
+  },
+  {
+   "n": "San Kwan Loong",
+   "a": [
+    "Kilang Kicap San Kwan Loong"
+   ],
+   "t": 100,
+   "f": "Kilang Kicap San Kwan Loong di George Town, Pulau Pinang ditubuhkan pada 1955."
+  },
+  {
+   "n": "Bintang Flavours",
+   "a": [
+    "Bintang",
+    "Kantan Chilli Sauce",
+    "Bintang Kantan"
+   ],
+   "t": 100,
+   "f": "Bintang Flavours dari Sitiawan terkenal dengan sos cili bunga kantan resipi keluarga."
+  },
+  {
+   "n": "Fawz Sambals",
+   "a": [
+    "Fawz",
+    "Fawz Sambal",
+    "Fawz Sambals"
+   ],
+   "t": 100,
+   "f": "Fawz Sambals bermula dengan resipi keluarga, antaranya Sambal Kurau."
+  },
+  {
+   "n": "Sambal Nyet",
+   "a": [
+    "Nyet",
+    "Sambal Nyet Berapi",
+    "Sambal Nyet Bilis",
+    "KA Sambal Nyet"
+   ],
+   "t": 100,
+   "f": "Sambal Nyet dijalankan oleh Khairul Amin Kamaruzaman, dengan produk Sambal Nyet Berapi dan Sambal Nyet Bilis."
+  },
+  {
+   "n": "Shimaz Tumisan Bonda",
+   "a": [
+    "Shimaz",
+    "Tumisan Bonda",
+    "Shimaz Tumisan"
+   ],
+   "t": 100,
+   "f": "Pes masakan serbaguna berasaskan resipi tradisional."
+  },
+  {
+   "n": "Ratu Tumis",
+   "a": [
+    "Rasa Rosz",
+    "Ratu Tumis Rasa Rosz"
+   ],
+   "t": 100,
+   "f": "Pes sambal, gulai, sup dan asam pedas jenama Rasa Rosz."
+  },
+  {
+   "n": "Yoss",
+   "a": [
+    "Perencah Ibu Sambal",
+    "Yoss Perencah"
+   ],
+   "t": 100,
+   "f": "Syarikat kecil di Kuala Lumpur yang membuat perencah sambal tumis ikan bilis."
+  },
+  {
+   "n": "Jasmani",
+   "a": [
+    "Jasmani Melaka"
+   ],
+   "t": 100,
+   "f": "Jenama Melaka yang menawarkan pes sambal tumis."
+  },
+  {
+   "n": "Tajria",
+   "a": [
+    "Tajria Melaka"
+   ],
+   "t": 100,
+   "f": "Jenama Melaka yang menawarkan pes sambal tumis."
+  },
+  {
+   "n": "AMS",
+   "a": [
+    "AMS Rempah",
+    "Rempah AMS"
+   ],
+   "t": 100,
+   "f": "Perniagaan rempah yang bermula dengan membuat rempah secara manual di rumah."
+  },
+  {
+   "n": "Chitthi",
+   "a": [
+    "Chitthi Spice",
+    "Chitthi Spices"
+   ],
+   "t": 100,
+   "f": "Jenama rempah yang kini menawarkan hampir 60 jenis rempah dan serbuk rempah."
+  },
+  {
+   "n": "Jaya Sakti",
+   "a": [
+    "Rempah Jaya Sakti",
+    "Kilang Rempa Jaya Sakti"
+   ],
+   "t": 100,
+   "f": "Syarikat Kilang Rempa Jaya Sakti di Simpang Empat, Pulau Pinang ditubuhkan pada 1985, kilang rempah pertama yang mendapat pensijilan halal."
+  },
+  {
+   "n": "Chef Ustazah",
+   "a": [
+    "Chef Ustazah Nampla"
+   ],
+   "t": 100,
+   "f": "Sos ikan (nampla) jenama tempatan Chef Ustazah."
+  }
+ ]
+}

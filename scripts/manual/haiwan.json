@@ -1,0 +1,1711 @@
+{
+ "id": "haiwan",
+ "q": "Namakan satu haiwan liar yang terdapat di Malaysia",
+ "strip": [
+  "haiwan",
+  "binatang",
+  "malaya",
+  "malaysia"
+ ],
+ "answers": [
+  {
+   "n": "Harimau Malaya",
+   "a": [
+    "harimau",
+    "malayan tiger",
+    "tiger",
+    "harimau belang",
+    "rimau",
+    "harimau jacksoni"
+   ],
+   "t": 10,
+   "f": "Haiwan kebangsaan Malaysia. Anggaran April 2014 hanya 80 hingga 120 ekor dewasa di Semenanjung, dan bilangannya terus menurun."
+  },
+  {
+   "n": "Gajah",
+   "a": [
+    "elephant",
+    "gajah asia",
+    "gajah malaysia",
+    "asian elephant",
+    "gajah borneo",
+    "pygmy elephant",
+    "gajah kerdil",
+    "bornean elephant"
+   ],
+   "t": 10,
+   "f": "Gajah di Malaysia ialah subspesies Elephas maximus hirsutus. Gajah Asia disenaraikan IUCN sebagai Terancam."
+  },
+  {
+   "n": "Orang Utan",
+   "a": [
+    "orang hutan",
+    "maias",
+    "mawas",
+    "bornean orangutan"
+   ],
+   "t": 10,
+   "f": "Namanya dipercayai datang daripada frasa lama 'orang hutan'. Di Malaysia ia ada di Sabah dan Sarawak, antaranya di Sepilok, Semenggoh dan Matang."
+  },
+  {
+   "n": "Kancil",
+   "a": [
+    "sang kancil",
+    "mouse deer",
+    "lesser mouse deer"
+   ],
+   "t": 30,
+   "f": "Kira-kira 45 cm panjang dan 2 kg, ungulat paling kecil. Dalam cerita rakyat, Sang Kancil memperdaya buaya untuk menyeberangi sungai."
+  },
+  {
+   "n": "Beruang Matahari",
+   "a": [
+    "beruang",
+    "beruang madu",
+    "sun bear",
+    "honey bear",
+    "malayan sun bear"
+   ],
+   "t": 30,
+   "f": "Beruang paling kecil di dunia. Di Sabah dipanggil beruang madu kerana gemar madu."
+  },
+  {
+   "n": "Tapir",
+   "a": [
+    "tapir malaya",
+    "malayan tapir",
+    "cipan",
+    "tapir belang"
+   ],
+   "t": 30,
+   "f": "Tapir Malaya berwarna hitam putih dan makan tumbuhan di lantai hutan."
+  },
+  {
+   "n": "Seladang",
+   "a": [
+    "gaur",
+    "seladang liar"
+   ],
+   "t": 30,
+   "f": "Lembu liar terbesar di dunia. Jantan dewasa boleh mencapai kira-kira 2 m tinggi dan 900 kg."
+  },
+  {
+   "n": "Badak Sumbu",
+   "a": [
+    "badak",
+    "rhino",
+    "rhinoceros",
+    "sumatran rhino",
+    "badak sumbu sumatera",
+    "badak sumbu kerbau",
+    "badak sumatera",
+    "badak berendam"
+   ],
+   "t": 30,
+   "f": "Badak sumbu Sumatera diisytiharkan pupus di hutan Malaysia pada 2019 apabila Iman, badak terakhir, mati."
+  },
+  {
+   "n": "Kera",
+   "a": [
+    "monyet",
+    "long-tailed macaque",
+    "macaque",
+    "crab-eating macaque",
+    "kera ekor panjang",
+    "monkey"
+   ],
+   "t": 30,
+   "f": "Kera (Macaca fascicularis) ialah salah satu haiwan yang biasa dijumpai di Malaysia."
+  },
+  {
+   "n": "Rusa",
+   "a": [
+    "rusa sambar",
+    "sambar",
+    "sambar deer",
+    "deer",
+    "rusa ubi"
+   ],
+   "t": 30,
+   "f": "Rusa sambar dipanggil juga rusa ubi. Hanya jantan bertanduk, sehingga kira-kira 1 m."
+  },
+  {
+   "n": "Babi Hutan",
+   "a": [
+    "wild boar",
+    "babi",
+    "pig",
+    "babi liar",
+    "boar"
+   ],
+   "t": 30,
+   "f": "Babi hutan (Sus scrofa) ialah nenek moyang liar babi ternakan."
+  },
+  {
+   "n": "Tenggiling",
+   "a": [
+    "pangolin",
+    "pengguling",
+    "senggiling",
+    "sunda pangolin",
+    "manis javanica"
+   ],
+   "t": 30,
+   "f": "Namanya daripada 'guling' atau 'giling' kerana ia menggulung badan. Lidahnya boleh sampai kira-kira 40 cm."
+  },
+  {
+   "n": "Pelanduk",
+   "a": [
+    "tragulus"
+   ],
+   "t": 30,
+   "f": "Pelanduk ialah nama genus Tragulus dalam bahasa Melayu."
+  },
+  {
+   "n": "Harimau Kumbang",
+   "a": [
+    "harimau bintang",
+    "black panther",
+    "panther",
+    "leopard",
+    "black leopard"
+   ],
+   "t": 30,
+   "f": "Harimau kumbang ialah harimau bintang (Panthera pardus) berwarna hitam."
+  },
+  {
+   "n": "Kelawar",
+   "a": [
+    "bat",
+    "kelawar buah",
+    "kelelawar",
+    "bats",
+    "kelawar gua"
+   ],
+   "t": 30,
+   "f": "Malaysia mencatat 143 spesies kelawar, kira-kira 10% daripada kelawar dunia (panduan MyBIS)."
+  },
+  {
+   "n": "Tupai",
+   "a": [
+    "squirrel",
+    "tupai kelapa",
+    "tupai pinang",
+    "tupai pokok",
+    "plantain squirrel"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Musang",
+   "a": [
+    "civet",
+    "musang pulut",
+    "palm civet",
+    "common palm civet",
+    "asian palm civet",
+    "musang akar",
+    "musang pandan"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Landak",
+   "a": [
+    "porcupine",
+    "landak raya",
+    "malayan porcupine",
+    "landak pisang",
+    "brush-tailed porcupine"
+   ],
+   "t": 30,
+   "f": "Landak melindungi diri dengan duri tajam dan lari ke lubang apabila terancam."
+  },
+  {
+   "n": "Buaya",
+   "a": [
+    "crocodile",
+    "buaya tembaga",
+    "buaya muara",
+    "saltwater crocodile",
+    "estuarine crocodile",
+    "buaya katak",
+    "buaya air masin"
+   ],
+   "t": 30,
+   "f": "Buaya tembaga (Crocodylus porosus) ialah reptilia terbesar di dunia; ada yang dilaporkan sehingga lebih 8 m."
+  },
+  {
+   "n": "Biawak",
+   "a": [
+    "monitor lizard",
+    "biawak air",
+    "water monitor",
+    "malay water monitor",
+    "biawak gergasi",
+    "monitor",
+    "varanus salvator"
+   ],
+   "t": 30,
+   "f": "Biawak air (Varanus salvator) purata kira-kira 2.5 m panjang dan boleh melebihi 3 m."
+  },
+  {
+   "n": "Cicak",
+   "a": [
+    "cecak",
+    "gecko",
+    "house gecko",
+    "cicak dinding",
+    "hemidactylus"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Penyu",
+   "a": [
+    "sea turtle",
+    "penyu laut",
+    "turtle",
+    "marine turtle"
+   ],
+   "t": 30,
+   "f": "Terdapat lima spesies penyu di kawasan Laut Sulu."
+  },
+  {
+   "n": "Penyu Hijau",
+   "a": [
+    "green turtle",
+    "green sea turtle",
+    "chelonia mydas"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Ular Tedung Selar",
+   "a": [
+    "ular tedung",
+    "tedung",
+    "tedung selar",
+    "king cobra",
+    "hamadryad",
+    "ophiophagus hannah"
+   ],
+   "t": 30,
+   "f": "Ular berbisa terbesar di dunia; panjang biasa kira-kira 2.5 m dan maksimum kira-kira 5.58 m. Ia kebanyakannya makan ular lain."
+  },
+  {
+   "n": "Ular Sawa",
+   "a": [
+    "sawa",
+    "python",
+    "ular sawa batik",
+    "reticulated python",
+    "sawa batik",
+    "ular sawa rendam",
+    "malayopython"
+   ],
+   "t": 30,
+   "f": "Ular sawa batik boleh sampai 6.95 m (kebanyakan 3 hingga 6 m), ular dan reptilia paling panjang di dunia."
+  },
+  {
+   "n": "Ular Senduk",
+   "a": [
+    "senduk",
+    "cobra",
+    "ular sendok",
+    "monocled cobra",
+    "spitting cobra",
+    "ular kobra",
+    "kobra",
+    "sumatran spitting cobra",
+    "naja",
+    "ular tedung senduk"
+   ],
+   "t": 30,
+   "f": "Ular senduk makan cicak, tikus dan haiwan kecil. Kobra ludah Sumatera antara ular yang mudah masuk rumah."
+  },
+  {
+   "n": "Kenyalang",
+   "a": [
+    "enggang badak",
+    "rhinoceros hornbill",
+    "burung kenyalang",
+    "buceros rhinoceros"
+   ],
+   "t": 30,
+   "f": "Burung kebangsaan Malaysia dan burung negeri Sarawak. Sarawak digelar Bumi Kenyalang."
+  },
+  {
+   "n": "Enggang",
+   "a": [
+    "hornbill",
+    "enggang gading",
+    "helmeted hornbill",
+    "enggang papan",
+    "great hornbill",
+    "oriental pied hornbill",
+    "enggang belang",
+    "burung enggang",
+    "enggang jambul",
+    "enggang bulu"
+   ],
+   "t": 30,
+   "f": "Malaysia ada sepuluh spesies enggang. Enggang gading paling besar dan paling jarang, kira-kira 1.6 m panjang."
+  },
+  {
+   "n": "Murai Batu",
+   "a": [
+    "murai",
+    "white-rumped shama",
+    "shama",
+    "burung murai batu",
+    "murai batu malaysia",
+    "kittacincla malabarica"
+   ],
+   "t": 30,
+   "f": "Suaranya merdu dan berubah-ubah, ekornya jauh lebih panjang daripada badan."
+  },
+  {
+   "n": "Burung Hantu",
+   "a": [
+    "owl",
+    "barn owl",
+    "burung hantu belukar",
+    "pungguk",
+    "burung pungguk"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Helang",
+   "a": [
+    "eagle",
+    "helang laut",
+    "white-bellied sea eagle",
+    "sea eagle",
+    "helang perut putih",
+    "burung helang"
+   ],
+   "t": 30,
+   "f": "Helang kepala kelabu dan lang merah antara burung pemangsa paling biasa di Malaysia."
+  },
+  {
+   "n": "Helang Bondol",
+   "a": [
+    "brahminy kite",
+    "lang merah",
+    "lang bondol",
+    "helang merah",
+    "kite"
+   ],
+   "t": 30,
+   "f": "Helang bondol ialah salah satu burung pemangsa paling biasa di Malaysia."
+  },
+  {
+   "n": "Merbah",
+   "a": [
+    "bulbul",
+    "red-whiskered bulbul",
+    "merbah telinga merah",
+    "merbah kapur",
+    "merbah luris leher",
+    "merbah mata merah",
+    "merbah belukar"
+   ],
+   "t": 30,
+   "f": "Merbah sering dilihat berpasangan dan jantan mempertahankan wilayahnya."
+  },
+  {
+   "n": "Cerucuk",
+   "a": [
+    "yellow-vented bulbul",
+    "merbah cerucuk",
+    "burung cerucuk",
+    "cerukcuk"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Tekukur",
+   "a": [
+    "spotted dove",
+    "burung tekukur",
+    "terkukur",
+    "turtle dove"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Tiong Emas",
+   "a": [
+    "tiong",
+    "tiung",
+    "hill myna",
+    "tiong mas",
+    "burung tiong",
+    "burung tiung"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Gagak",
+   "a": [
+    "crow",
+    "burung gagak",
+    "large-billed crow",
+    "raven",
+    "gagak hitam"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Layang-layang",
+   "a": [
+    "swallow",
+    "burung layang-layang",
+    "barn swallow",
+    "swiftlet",
+    "swift",
+    "house swift"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Raja Udang",
+   "a": [
+    "kingfisher",
+    "burung raja udang",
+    "kingfishers"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Bayan",
+   "a": [
+    "parrot",
+    "burung bayan",
+    "parakeet",
+    "bayan puling",
+    "long-tailed parakeet",
+    "puling"
+   ],
+   "t": 30,
+   "f": "Bayan puling liar dan pemalu, selalu merayau di ladang kelapa sawit."
+  },
+  {
+   "n": "Ayam Hutan",
+   "a": [
+    "red junglefowl",
+    "jungle fowl",
+    "ayam hutan merah",
+    "ayam liar"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Pipit",
+   "a": [
+    "munia",
+    "sparrow",
+    "tree sparrow",
+    "burung pipit",
+    "pipit uban",
+    "pipit rumah"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Bangau",
+   "a": [
+    "egret",
+    "heron",
+    "burung bangau",
+    "bangau putih",
+    "grey heron",
+    "purple heron",
+    "little egret",
+    "cattle egret"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Katak",
+   "a": [
+    "frog",
+    "katak pisang",
+    "katak hijau",
+    "frogs",
+    "katak kecil"
+   ],
+   "t": 30,
+   "f": "MyBIS merekodkan 267 spesies amfibia di Malaysia, termasuk 13 sesilia."
+  },
+  {
+   "n": "Kodok",
+   "a": [
+    "toad",
+    "katak puru",
+    "puru",
+    "asian common toad",
+    "common sunda toad",
+    "asian toad",
+    "kodok puru",
+    "duttaphrynus melanostictus"
+   ],
+   "t": 30,
+   "f": "Katak puru (Duttaphrynus melanostictus) ialah salah satu kodok yang direkodkan di Pulau Pinang."
+  },
+  {
+   "n": "Rama-rama",
+   "a": [
+    "butterfly",
+    "kupu-kupu",
+    "rerama",
+    "butterflies",
+    "kupu"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kelip-kelip",
+   "a": [
+    "kunang-kunang",
+    "firefly",
+    "fireflies",
+    "kunang"
+   ],
+   "t": 30,
+   "f": "Kelip-kelip turut dipanggil kunang-kunang; sejenis kumbang daripada famili Lampyridae yang mengeluarkan cahaya."
+  },
+  {
+   "n": "Belalang",
+   "a": [
+    "grasshopper",
+    "locust",
+    "belalang kunyit",
+    "belalang daun",
+    "belalang ketam"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Lebah",
+   "a": [
+    "bee",
+    "lebah madu",
+    "honey bee",
+    "giant honey bee",
+    "lebah gergasi",
+    "lebah kelulut",
+    "stingless bee",
+    "kelulut",
+    "tualang",
+    "lebah tualang"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Harimau Dahan",
+   "a": [
+    "clouded leopard",
+    "harimau akar",
+    "sunda clouded leopard",
+    "neofelis"
+   ],
+   "t": 60,
+   "f": "Harimau dahan (Neofelis nebulosa) turut dipanggil harimau akar. Dikategorikan Terjejas oleh IUCN dan disenaraikan CITES Lampiran I."
+  },
+  {
+   "n": "Memerang",
+   "a": [
+    "otter",
+    "berang-berang",
+    "memberang",
+    "memerang kecil",
+    "small-clawed otter",
+    "memerang licin",
+    "smooth-coated otter",
+    "memerang kumis",
+    "hairy-nosed otter",
+    "asian small-clawed otter"
+   ],
+   "t": 60,
+   "f": "Nama 'memerang' lebih lazim di Kedah dan Singapura, manakala 'memberang' di Indonesia."
+  },
+  {
+   "n": "Binturong",
+   "a": [
+    "binturung",
+    "jugam",
+    "musang turun",
+    "menturun",
+    "bearcat"
+   ],
+   "t": 60,
+   "f": "Nama lama termasuk musang turun, kerana ia turun dari satu pokok lalu berjalan di tanah ke pokok lain. Dalam tawanan boleh hidup lebih 25 tahun."
+  },
+  {
+   "n": "Napuh",
+   "a": [
+    "napu",
+    "greater mouse deer",
+    "tragulus napu"
+   ],
+   "t": 60,
+   "f": "Napuh ialah Tragulus napu, lebih besar daripada kancil."
+  },
+  {
+   "n": "Kijang",
+   "a": [
+    "muntjac",
+    "barking deer",
+    "kidang",
+    "kijang india",
+    "rusa menyalak",
+    "indian muntjac"
+   ],
+   "t": 60,
+   "f": "Digelar rusa menyalak kerana menyalak apabila nampak pemangsa. Jantan ada tanduk kecil sehingga kira-kira 15 cm."
+  },
+  {
+   "n": "Beruk",
+   "a": [
+    "pig-tailed macaque",
+    "southern pig-tailed macaque",
+    "kera beruk",
+    "pigtail macaque"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Lotong",
+   "a": [
+    "langur",
+    "lutung",
+    "dusky leaf monkey",
+    "spectacled langur",
+    "leaf monkey",
+    "surili",
+    "kera lotong",
+    "banded langur"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Siamang",
+   "a": [
+    "siamang gibbon",
+    "symphalangus"
+   ],
+   "t": 60,
+   "f": "Gibbon terbesar, boleh mencecah kira-kira 14 kg. Ia ada kantung kerongkong yang mengembang untuk membuat bunyi kuat."
+  },
+  {
+   "n": "Ungka",
+   "a": [
+    "gibbon",
+    "lar gibbon",
+    "white-handed gibbon",
+    "ungka tangan putih",
+    "ungka lar"
+   ],
+   "t": 60,
+   "f": "Siamang ialah sejenis ungka."
+  },
+  {
+   "n": "Bekantan",
+   "a": [
+    "monyet belanda",
+    "proboscis monkey",
+    "bangkatan",
+    "bayau",
+    "orang belanda",
+    "kera bekantan",
+    "kera belanda"
+   ],
+   "t": 60,
+   "f": "Hanya ada di Borneo. Jantan lebih besar dan berhidung jauh lebih besar; tinggal di bakau dan tepi sungai. Dikategorikan Terancam oleh IUCN."
+  },
+  {
+   "n": "Kongkang",
+   "a": [
+    "kukang",
+    "slow loris",
+    "sunda slow loris",
+    "malayan slow loris",
+    "loris"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tupai Terbang",
+   "a": [
+    "flying squirrel",
+    "bajing terbang",
+    "tupai terbang gergasi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kucing Hutan",
+   "a": [
+    "leopard cat",
+    "kucing liar",
+    "wild cat"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tembadau",
+   "a": [
+    "banteng",
+    "bos javanicus",
+    "lembu banteng"
+   ],
+   "t": 60,
+   "f": "Tembadau (Bos javanicus) ialah lembu liar yang terdapat di Sabah."
+  },
+  {
+   "n": "Dugong",
+   "a": [
+    "duyung",
+    "sea cow",
+    "dugong dugon"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Lumba-lumba",
+   "a": [
+    "dolphin",
+    "irrawaddy dolphin",
+    "lumba-lumba irrawaddy",
+    "pesut",
+    "humpback dolphin",
+    "lumba-lumba putih"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tokek",
+   "a": [
+    "tokay",
+    "tokay gecko",
+    "gekko gecko"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Mengkarung",
+   "a": [
+    "skink",
+    "kadal",
+    "common sun skink",
+    "mengkarung kecil",
+    "bengkarung"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bunglon",
+   "a": [
+    "kameleon",
+    "chameleon",
+    "green crested lizard",
+    "bunglon hijau"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Penyu Belimbing",
+   "a": [
+    "leatherback",
+    "leatherback turtle",
+    "leatherback sea turtle"
+   ],
+   "t": 60,
+   "f": "Penyu terbesar. Di Malaysia ia mendarat hanya di pantai Terengganu (terutama Rantau Abang) dan Pahang, musim Mei hingga Ogos."
+  },
+  {
+   "n": "Penyu Karah",
+   "a": [
+    "hawksbill",
+    "hawksbill turtle",
+    "hawksbill sea turtle",
+    "penyu sisik"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kura-kura",
+   "a": [
+    "tortoise",
+    "terrapin",
+    "asian giant tortoise",
+    "kura-kura gajah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ular Kapak",
+   "a": [
+    "pit viper",
+    "viper",
+    "ular kapak tanah",
+    "malayan pit viper",
+    "wagler's pit viper",
+    "temple pit viper",
+    "ular kapak bodoh",
+    "ular kapak daun"
+   ],
+   "t": 60,
+   "f": "Ular kapak daripada famili Viperidae; kebanyakan kes gigitan dikaitkan dengan ular kapak Malaya yang menyamar di celah daun kering."
+  },
+  {
+   "n": "Ular Katam Tebu",
+   "a": [
+    "katam tebu",
+    "ular katam",
+    "krait",
+    "malayan krait",
+    "banded krait",
+    "blue krait",
+    "ular katang",
+    "katam",
+    "ular katam belang",
+    "bungarus"
+   ],
+   "t": 60,
+   "f": "Ular katam tebu ialah Bungarus candidus dalam famili Elapidae."
+  },
+  {
+   "n": "Murai Kampung",
+   "a": [
+    "magpie robin",
+    "oriental magpie robin",
+    "murai kampong"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Merbok",
+   "a": [
+    "zebra dove",
+    "merbuk",
+    "burung merbok",
+    "perkutut",
+    "ketitir"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Punai",
+   "a": [
+    "green pigeon",
+    "punai tanah",
+    "punai gading",
+    "burung punai",
+    "thick-billed green pigeon"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pergam",
+   "a": [
+    "imperial pigeon",
+    "green imperial pigeon",
+    "pergam hijau",
+    "pied imperial pigeon",
+    "burung pergam"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gembala Kerbau",
+   "a": [
+    "jalak",
+    "javan myna",
+    "common myna",
+    "myna",
+    "mynah",
+    "burung gembala kerbau",
+    "gembala kerbau jawa"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Walet",
+   "a": [
+    "edible-nest swiftlet",
+    "burung walet",
+    "sriti",
+    "walet sarang putih"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pelatuk",
+   "a": [
+    "belatuk",
+    "woodpecker",
+    "burung pelatuk",
+    "burung belatuk"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Serindit",
+   "a": [
+    "bayan serindit",
+    "blue-crowned hanging parrot",
+    "hanging parrot",
+    "burung serindit"
+   ],
+   "t": 60,
+   "f": "Burung serindit boleh tidur terbalik, bergantung pada dahan."
+  },
+  {
+   "n": "Kelicap",
+   "a": [
+    "kelicap kunyit",
+    "white-eye",
+    "oriental white-eye",
+    "flowerpecker",
+    "sunbird",
+    "burung kelicap",
+    "kelicap kecil"
+   ],
+   "t": 60,
+   "f": "Kelicap kunyit bersaiz kecil dengan paruh melengkung dan lidah panjang untuk menghisap nektar."
+  },
+  {
+   "n": "Kuang",
+   "a": [
+    "great argus",
+    "kuang raya",
+    "argus pheasant",
+    "burung kuang",
+    "argus",
+    "kuang bintang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sempidan",
+   "a": [
+    "fireback",
+    "crested fireback",
+    "ayam pegar",
+    "pheasant",
+    "sempidan biru",
+    "sempidan merah",
+    "lophura"
+   ],
+   "t": 60,
+   "f": "MyBIS menyenaraikan crested fireback (Lophura ignita) dengan nama ayam pegar."
+  },
+  {
+   "n": "Kepudang",
+   "a": [
+    "black-naped oriole",
+    "oriole",
+    "burung kepudang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Takur",
+   "a": [
+    "barbet",
+    "burung takur",
+    "golden-naped barbet",
+    "takur ampis",
+    "takur gedang"
+   ],
+   "t": 60,
+   "f": "Takur leher emas terpencil di gunung (golden-naped barbet)."
+  },
+  {
+   "n": "Bubut",
+   "a": [
+    "coucal",
+    "burung bubut",
+    "greater coucal",
+    "bubut besar"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Camar",
+   "a": [
+    "gull",
+    "seagull",
+    "tern",
+    "burung camar",
+    "camar laut",
+    "camar putih"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Belibis",
+   "a": [
+    "whistling duck",
+    "lesser whistling duck",
+    "belibis kembang",
+    "itik liar",
+    "wild duck",
+    "burung belibis"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Katak Pokok",
+   "a": [
+    "tree frog",
+    "katak pokok bergaris",
+    "polypedates",
+    "katak hijau pokok",
+    "white-lipped tree frog"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Katak Rumput",
+   "a": [
+    "fejevarya limnocharis",
+    "grass frog",
+    "paddy frog",
+    "katak sawah",
+    "katak padi"
+   ],
+   "t": 60,
+   "f": "Katak rumput ialah nama bagi Fejevarya limnocharis."
+  },
+  {
+   "n": "Rama-rama Raja Brooke",
+   "a": [
+    "rajah brooke's birdwing",
+    "raja brooke",
+    "rajah brooke",
+    "raja brooke birdwing",
+    "rama-rama sayap burung",
+    "birdwing",
+    "trogonoptera brookiana"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kumbang Badak",
+   "a": [
+    "rhinoceros beetle",
+    "rhino beetle",
+    "kumbang tanduk",
+    "oryctes"
+   ],
+   "t": 60,
+   "f": "Kumbang badak ialah kumbang terbesar di Malaysia."
+  },
+  {
+   "n": "Kumbang",
+   "a": [
+    "beetle",
+    "kumbang kelapa",
+    "kumbang tanduk panjang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Belalang Sembah",
+   "a": [
+    "mantis",
+    "praying mantis",
+    "belalang tuah",
+    "mantis sembah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Cengkerik",
+   "a": [
+    "cricket",
+    "jangkrik",
+    "cengkerik hutan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pepatung",
+   "a": [
+    "dragonfly",
+    "pepatung sayap",
+    "damselfly"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Riang-riang",
+   "a": [
+    "cicada",
+    "reriang",
+    "empress cicada"
+   ],
+   "t": 60,
+   "f": "Cicada empress dilaporkan berentang sayap kira-kira 30 cm."
+  },
+  {
+   "n": "Tebuan",
+   "a": [
+    "hornet",
+    "wasp",
+    "tebuan tanah",
+    "tebuan madu",
+    "lebah tebuan",
+    "greater banded hornet"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kerengga",
+   "a": [
+    "weaver ant",
+    "semut kerengga",
+    "kerengga merah",
+    "kerengga pokok"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Anai-anai",
+   "a": [
+    "termite",
+    "rayap",
+    "white ant",
+    "semut putih"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Puyuh",
+   "a": [
+    "quail",
+    "burung puyuh",
+    "blue-breasted quail",
+    "puyuh hutan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Wak-wak",
+   "a": [
+    "agile gibbon",
+    "ungka wak-wak"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Mentilin",
+   "a": [
+    "tarsier",
+    "tarsius",
+    "horsfield's tarsier",
+    "western tarsier"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kubung",
+   "a": [
+    "flying lemur",
+    "colugo",
+    "sunda flying lemur",
+    "kobok",
+    "lemur terbang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tupai Tanah",
+   "a": [
+    "ground squirrel",
+    "tufted ground squirrel"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tupai Belang",
+   "a": [
+    "striped squirrel",
+    "tupai berjalur",
+    "himalayan striped squirrel"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tupai Gergasi",
+   "a": [
+    "giant squirrel",
+    "black giant squirrel",
+    "cream-coloured giant squirrel",
+    "tupai raksasa"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Cecadu",
+   "a": [
+    "fruit bat",
+    "flying fox",
+    "kalong",
+    "kelawar buah besar",
+    "large flying fox",
+    "kelawar kalong"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Garangan",
+   "a": [
+    "mongoose",
+    "garangan jawa",
+    "javan mongoose",
+    "crab-eating mongoose"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Linsang",
+   "a": [
+    "banded linsang",
+    "linsang belang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Cerpelai",
+   "a": [
+    "weasel",
+    "malayan weasel"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Anjing Hutan",
+   "a": [
+    "dhole",
+    "ajag",
+    "asian wild dog",
+    "wild dog",
+    "anjing liar"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kucing Emas",
+   "a": [
+    "asian golden cat",
+    "golden cat"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kambing Gurun",
+   "a": [
+    "serow",
+    "mainland serow",
+    "sumatran serow",
+    "kambing gunung",
+    "kambing hutan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Babi Berjanggut",
+   "a": [
+    "bearded pig",
+    "bornean bearded pig",
+    "babi hutan berjanggut",
+    "babi janggut"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Paus",
+   "a": [
+    "whale",
+    "ikan paus",
+    "bryde's whale",
+    "paus bryde"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Buaya Julung-julung",
+   "a": [
+    "senyulong",
+    "false gharial",
+    "malayan false gharial",
+    "tomistoma",
+    "gavial",
+    "buaya julong-julong"
+   ],
+   "t": 85,
+   "f": "Buaya julung-julung ialah saudara buaya tembaga yang lebih kecil."
+  },
+  {
+   "n": "Sumpah-sumpah",
+   "a": [
+    "flying lizard",
+    "draco",
+    "cicak terbang",
+    "draco volans"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Penyu Lipas",
+   "a": [
+    "olive ridley",
+    "olive ridley turtle"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Labi-labi",
+   "a": [
+    "softshell turtle",
+    "soft shelled turtle",
+    "asiatic softshell turtle"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tuntung",
+   "a": [
+    "river terrapin",
+    "tuntung sungai",
+    "batagur",
+    "painted terrapin",
+    "tuntung laut",
+    "northern river terrapin"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ular Karang",
+   "a": [
+    "coral snake",
+    "ular karang biru",
+    "malayan coral snake",
+    "blue coral snake",
+    "ular karang gadis"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ular Tikus",
+   "a": [
+    "rat snake",
+    "ular tikus kelapa",
+    "keeled rat snake",
+    "ular lidi tikus"
+   ],
+   "t": 85,
+   "f": "Ular tikus bersirip (Ptyas carinata) banyak di ladang dan membantu mengawal tikus."
+  },
+  {
+   "n": "Ular Pucuk",
+   "a": [
+    "green vine snake",
+    "vine snake",
+    "ular pucuk hijau",
+    "ular hijau",
+    "green tree snake"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ular Cincin Emas",
+   "a": [
+    "mangrove snake",
+    "gold-ringed cat snake",
+    "ular bakau"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ular Laut",
+   "a": [
+    "sea snake",
+    "sea krait",
+    "ular laut belang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ular Terbang",
+   "a": [
+    "flying snake",
+    "paradise tree snake",
+    "chrysopelea",
+    "ular terbang syurga"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Murai Gila",
+   "a": [
+    "pied fantail",
+    "malaysian pied fantail",
+    "murai gila kipas"
+   ],
+   "t": 85,
+   "f": "Murai gila ialah nama tempatan bagi Malaysian pied fantail."
+  },
+  {
+   "n": "Botak",
+   "a": [
+    "stork",
+    "storm's stork",
+    "burung botak",
+    "lesser adjutant",
+    "bangau tongtong"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pecuk",
+   "a": [
+    "cormorant",
+    "pecuk ular",
+    "oriental darter",
+    "darter",
+    "burung pecuk",
+    "burung pecuk ular"
+   ],
+   "t": 85,
+   "f": "Oriental darter (pecuk ular) ditemui di kawasan tanah lembap Malaysia."
+  },
+  {
+   "n": "Kedidi",
+   "a": [
+    "sandpiper",
+    "plover",
+    "burung kedidi",
+    "shorebird",
+    "wader",
+    "kedidi pantai"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pitta",
+   "a": [
+    "burung pitta",
+    "mangrove pitta",
+    "pita"
+   ],
+   "t": 85,
+   "f": "Mangrove pitta ialah salah satu spesies pitta di Malaysia."
+  },
+  {
+   "n": "Katak Bakau",
+   "a": [
+    "fejevarya cancrivora",
+    "mangrove frog",
+    "crab-eating frog",
+    "katak air masin"
+   ],
+   "t": 85,
+   "f": "Katak bakau ialah nama bagi Fejevarya cancrivora."
+  },
+  {
+   "n": "Katak Terbang",
+   "a": [
+    "flying frog",
+    "harlequin flying frog",
+    "rhacophorus",
+    "katak terbang belang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Katak Lembu",
+   "a": [
+    "bullfrog",
+    "asian bullfrog",
+    "katak lembu asia",
+    "kaloula"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Gegat Atlas",
+   "a": [
+    "atlas moth",
+    "gegat",
+    "moth",
+    "rama-rama atlas",
+    "gegat gergasi",
+    "kupu-kupu atlas"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Serangga Ranting",
+   "a": [
+    "stick insect",
+    "giant stick insect",
+    "belalang lidi",
+    "belalang ranting",
+    "serangga kayu"
+   ],
+   "t": 85,
+   "f": "Serangga ranting gergasi (Eurycnema versirubra) boleh sepanjang lengan bawah manusia."
+  },
+  {
+   "n": "Kala Jengking",
+   "a": [
+    "scorpion",
+    "kala",
+    "kala hitam",
+    "giant forest scorpion",
+    "kala jengking hutan"
+   ],
+   "t": 85,
+   "f": "Banyak kala jengking dijumpai di Malaysia."
+  },
+  {
+   "n": "Lipan",
+   "a": [
+    "centipede",
+    "lipan bara",
+    "giant centipede",
+    "lipan gergasi",
+    "lipan hitam"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ular Cacing",
+   "a": [
+    "blind snake",
+    "ular cacing tanah",
+    "worm snake",
+    "brahminy blind snake"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kucing Batu",
+   "a": [
+    "marbled cat"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Cerurut",
+   "a": [
+    "cecurut",
+    "shrew",
+    "moonrat",
+    "cerurut besar"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Biawak Dumeril",
+   "a": [
+    "dumeril's monitor",
+    "dumeril monitor",
+    "biawak dumeril's"
+   ],
+   "t": 100,
+   "f": "Biawak Dumeril disebut antara biawak yang terdapat di Malaysia."
+  }
+ ]
+}

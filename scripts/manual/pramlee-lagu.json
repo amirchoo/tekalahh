@@ -1,0 +1,1848 @@
+{
+ "id": "pramlee-lagu",
+ "q": "Namakan satu lagu nyanyian atau ciptaan P. Ramlee",
+ "strip": [
+  "lagu",
+  "filem"
+ ],
+ "answers": [
+  {
+   "n": "Getaran Jiwa",
+   "a": [
+    "Getaran Jewa"
+   ],
+   "t": 10,
+   "f": "Dari filem Antara Dua Darjat (1960), dicipta dan dinyanyikan P. Ramlee; lagu paling terkenal beliau."
+  },
+  {
+   "n": "Engkau Laksana Bulan",
+   "a": [
+    "Laksana Bulan",
+    "Engkau Seperti Bulan"
+   ],
+   "t": 10,
+   "f": "Lagu dari filem Penarek Becha (1955), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Azizah",
+   "a": [],
+   "t": 10,
+   "f": "Lagu dari filem Penarek Becha (1955), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Tiada Kata Secantik Bahasa",
+   "a": [
+    "Tiada Kata Sechantek Bahasa",
+    "Tiada Kata Secantik Bahasa Itu"
+   ],
+   "t": 30,
+   "f": "Lagu dari filem Anak-ku Sazali (1957), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Di Mana Kan Ku Cari Ganti",
+   "a": [
+    "Mana Kan Ku Cari Ganti",
+    "Dimanakah Ku Cari Ganti"
+   ],
+   "t": 30,
+   "f": "Lagu dari filem Ibu Mertuaku (1961), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Dendang Perantau",
+   "a": [],
+   "t": 30,
+   "f": "Lagu tahun 1956, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Bunyi Gitar",
+   "a": [
+    "Bunyi Guitar",
+    "Bunyi Guitar Twist"
+   ],
+   "t": 30,
+   "f": "Lagu dari filem Tiga Abdul (1964), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Joget Malaysia",
+   "a": [],
+   "t": 30,
+   "f": "Lagu dari filem Ragam P. Ramlee (1964), dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Jangan Tinggal Daku",
+   "a": [
+    "Jangan Tinggalkan Daku"
+   ],
+   "t": 30,
+   "f": "Lagu dari filem Ibu Mertuaku (1962), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Madu Tiga",
+   "a": [],
+   "t": 30,
+   "f": "Lagu bertajuk Madu Tiga wujud (1964), dinyanyikan P. Ramlee; tajuk sama dengan filem Madu Tiga (1964)."
+  },
+  {
+   "n": "Keluarga 69",
+   "a": [],
+   "t": 30,
+   "f": "Lagu Keluarga 69 dari filem berjudul sama (1967), nyanyian P. Ramlee."
+  },
+  {
+   "n": "Ibu",
+   "a": [],
+   "t": 30,
+   "f": "Lagu Ibu dari filem Ibu (1953), nyanyian P. Ramlee; tajuk sama dengan filemnya."
+  },
+  {
+   "n": "Sesudah Subuh",
+   "a": [
+    "Sesudah Suboh"
+   ],
+   "t": 30,
+   "f": "Lagu Sesudah Suboh dari filem berjudul sama (1968); P. Ramlee nyanyi dalam filem, Saloma rakam piring hitam 1974."
+  },
+  {
+   "n": "Semerah Padi",
+   "a": [],
+   "t": 30,
+   "f": "Lagu dari filem Semerah Padi (1956), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Tolong Lah Kami",
+   "a": [
+    "Tolong Kami"
+   ],
+   "t": 30,
+   "f": "Lagu dari filem Tiga Abdul (1964), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Do Re Mi",
+   "a": [],
+   "t": 30,
+   "f": "Lagu dari filem Do Re Mi (1966), dinyanyikan oleh P. Ramlee, Ibrahim Din dan A. R. Tompel. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Sabarudin Tukang Kasut",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Sabarudin Tukang Kasut (1966), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Nasi Goreng Bubur Kacang",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Chemburu (1953), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Kalau Kacha Menjadi Intan",
+   "a": [
+    "Kalau Kaca Menjadi Intan"
+   ],
+   "t": 60,
+   "f": "Lagu dari filem Nujum Pa' Blalang (1959), dinyanyikan oleh P. Ramlee & Hashimah Yon. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Nujum Pak Belalang",
+   "a": [
+    "Nujum Pa Blalang",
+    "Nujum Pa' Belalang"
+   ],
+   "t": 60,
+   "f": "Lagu dari filem Nujum Pa' Blalang (1959), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Sedangkan Lidah Lagi Tergigit",
+   "a": [
+    "Sedang Lidah Lagi Tergigit"
+   ],
+   "t": 60,
+   "f": "Lagu dari filem Tiga Abdul (1965), dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Ya Habibi Ali Baba",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Ali Baba Bujang Lapok (1961), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Bila Mama Pakai Chelana",
+   "a": [
+    "Mama Pakai Chelana"
+   ],
+   "t": 60,
+   "f": "Lagu dari filem Saudagar Minyak Urat (1959), dinyanyikan oleh Aziz Sattar (filem), P. Ramlee (piring hitam). Gubahan P. Ramlee."
+  },
+  {
+   "n": "Pok Pok Bujang Lapok",
+   "a": [],
+   "t": 60,
+   "f": "Lagu tahun 1961, dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Mencheche Bujang Lapok",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Seniman Bujang Lapok (1961), dinyanyikan oleh P. Ramlee, Aziz Sattar dan S. Shamsuddin. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Senandong Kasih",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Seniman Bujang Lapok (1961), dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Gelora",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Seniman Bujang Lapok (1961), dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Beginilah Nasib",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Ali Baba Bujang Lapok (1961), dinyanyikan oleh Ahmad C (filem), P. Ramlee (piring hitam). Gubahan P. Ramlee."
+  },
+  {
+   "n": "Hoi Hoi Ya Hoi",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Ali Baba Bujang Lapok (1961), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Apek dan Marjina",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Ali Baba Bujang Lapok (1960), dinyanyikan oleh P. Ramlee & Normadiah. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Malam Bulan di Pagar Bintang",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Pendekar Bujang Lapok (1959), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Maafkan Kami",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Pendekar Bujang Lapok (1959), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Nak Dara Rindu",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Bujang Lapok (1957), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Alunan Biola",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Antara Dua Darjat (1960), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Selamat Panjang Umur",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Antara Dua Darjat (1960), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Hujan di Tengah Hari",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Perjodohan (1954), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Bila Larut Malam",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Labu dan Labi (1962), dinyanyikan oleh Saloma & Pancha Sitara. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Yang Mana Satu Idaman Kalbu",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Labu dan Labi (1962), dinyanyikan oleh P. Ramlee & M. Zain. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Achi-Achi Buka Pintu",
+   "a": [
+    "Aci Aci Buka Pintu"
+   ],
+   "t": 60,
+   "f": "Lagu dari filem Nasib Si Labu Labi (1963), dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Barang Yang Lepas Jangan Dikenang",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Nasib Si Labu Labi (1963), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Putus Sudah Kaseh Sayang",
+   "a": [
+    "Putus Sudah Kasih Sayang"
+   ],
+   "t": 60,
+   "f": "Lagu dari filem Putus Sudah Kaseh Sayang (1963), dinyanyikan oleh P. Ramlee (piring hitam), Saloma (filem). Gubahan P. Ramlee."
+  },
+  {
+   "n": "Tidurlah Permaisuri",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Putus Harapan (1953), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Berkorban Apa Saja",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Hang Tuah (1956), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Negeri Melaka",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Hang Tuah (1956), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Sekapur Sireh Seulas Pinang",
+   "a": [],
+   "t": 60,
+   "f": "Lagu dari filem Semerah Padi (1956), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Ali Baba Rock",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Ali Baba Bujang Lapok (1961), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Kampung Nelayan",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Bujang Lapok (1957), dinyanyikan oleh Nona Asiah. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Sayu Pilu Kalbu Merana",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Nasib Si Labu Labi (1963), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Tari Silat Melayu",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Nasib Si Labu Labi (1963), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Jangan Masam Muka",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Jangan Tinggal Daku (1971), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Jeritan Batinku",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Ibu Mertuaku (1961), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Jangan Adek Angan Angan",
+   "a": [
+    "Jangan Adik Angan Angan",
+    "Jangan Adek Angan2"
+   ],
+   "t": 85,
+   "f": "Lagu dari filem Musang Berjanggut (1959), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Joget Pura Cendana",
+   "a": [
+    "Joget Pura Chendana"
+   ],
+   "t": 85,
+   "f": "Lagu dari filem Musang Berjanggut (1959), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Inang Baru",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Penarek Becha (1956), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Dengarlah Sang Ombak Berdesir",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Penarek Becha (1955), dinyanyikan oleh P. Ramlee & Momo."
+  },
+  {
+   "n": "Anak-ku Sazali",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Anak-ku Sazali (1956), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Istana Cinta",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Anak-ku Sazali (1956), dinyanyikan oleh P. Ramlee (piring hitam), Saloma (filem). Gubahan P. Ramlee."
+  },
+  {
+   "n": "Itulah Sayang",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Anak-ku Sazali (1956), dinyanyikan oleh P. Ramlee & Normadiah."
+  },
+  {
+   "n": "Joget Si Pinang Muda",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Anak-ku Sazali (1956), dinyanyikan oleh P. Ramlee & Normadiah."
+  },
+  {
+   "n": "Dengar Ini Cherita",
+   "a": [
+    "Dengar Ini Cerita"
+   ],
+   "t": 85,
+   "f": "Lagu dari filem Hujan Panas (1953), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Aduhai Sayang",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Hujan Panas (1953), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Derita",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Hujan Panas (1953), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Merak Kayangan",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Hujan Panas (1953), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Aduh Sayang",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Ragam P. Ramlee (1964), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Di Pinggiran",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Ragam P. Ramlee (1964), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Hancur Badan Dikandung Tanah",
+   "a": [
+    "Hanchur Badan Dikandong Tanah",
+    "Hancur Badan Dikandung Tanah Twist"
+   ],
+   "t": 85,
+   "f": "Lagu dari filem Ragam P. Ramlee (1964), dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Zapin Malaysia",
+   "a": [],
+   "t": 85,
+   "f": "Lagu tahun 1964, dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Twist Malaysia",
+   "a": [],
+   "t": 85,
+   "f": "Lagu tahun 1964, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Kesah Rumah Tangga",
+   "a": [
+    "Kisah Rumah Tangga"
+   ],
+   "t": 85,
+   "f": "Lagu tahun 1964, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Rindu Hatiku Rindu",
+   "a": [
+    "Rindu Hatiku Rindu Beguine"
+   ],
+   "t": 85,
+   "f": "Lagu tahun 1964, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Pukul Tiga Pagi",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Madu Tiga (1964), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Gambus Jodoh",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Madu Tiga (1964), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Selamat Pengantin Baru",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Madu Tiga (1964), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Ai Ai Ai Twist",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Masam-Masam Manis (1965), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Dalam Ayer Terbayang Wajah",
+   "a": [
+    "Dalam Air Terbayang Wajah"
+   ],
+   "t": 85,
+   "f": "Lagu dari filem Masam-Masam Manis (1965), dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Saat Yang Bahagia",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Masam-Masam Manis (1965), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Madahku",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Dajal Suchi (1965), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Aku Tak Berdaya",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Dajal Suchi (1965), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Jikalau Ku Tahu",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Sitora Harimau Jadian (1965), dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Mengapa Tak Berkawan",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Sitora Harimau Jadian (1965), dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Tiga Abdul",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Tiga Abdul (1965), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Bahagia",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Sabarudin Tukang Kasut (1966), dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Sabar",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Sabarudin Tukang Kasut (1966), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Sri Bulan",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Sabarudin Tukang Kasut (1966), dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Rantai Terlepas",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Do Re Mi (1966), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Bintang Hati",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Do Re Mi (1966), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Guitar Berbunyi",
+   "a": [
+    "Gitar Berbunyi"
+   ],
+   "t": 85,
+   "f": "Lagu dari filem Do Re Mi (1966), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Hati Muda",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Nasib Do Re Mi (1966), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Obat",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Nasib Do Re Mi (1966), dinyanyikan oleh P. Ramlee, Ibrahim Din dan A. R. Tompel. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Pesta Muda Mudi",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Nasib Do Re Mi (1966), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Entah Dimana",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Keluarga 69 (1967), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Mengapa Derita",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Keluarga 69 (1968), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Sepanjang Riwayatku",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Sesudah Suboh (1968), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Terbang Burung Terbang",
+   "a": [
+    "Terbang Burong Terbang"
+   ],
+   "t": 85,
+   "f": "Lagu dari filem Anak Bapak (1967), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Kalau Jodoh Tak Ke Mana",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Anak Bapak, dinyanyikan oleh P. Ramlee & Saloma."
+  },
+  {
+   "n": "Dewi Ilhamku",
+   "a": [],
+   "t": 85,
+   "f": "Lagu tahun 1967, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Senjakala",
+   "a": [],
+   "t": 85,
+   "f": "Lagu tahun 1967, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Semenjak Mata Bertentang",
+   "a": [],
+   "t": 85,
+   "f": "Lagu tahun 1968, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Ahmad Albab",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Ahmad Albab (1968), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Mastura",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Ahmad Albab (1968), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Keroncong Kuala Lumpur",
+   "a": [],
+   "t": 85,
+   "f": "Lagu tahun 1968, dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Sam Pek Eng Tai",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Dr. Rushdi (1969), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Berhutang Jiwa Dibayar Jiwa",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Dr. Rushdi (1970), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Malam Ini Kita Berpisah",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem 6 Jahanam (1969), dinyanyikan oleh Habibah Yaakob. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Kembara",
+   "a": [],
+   "t": 85,
+   "f": "Lagu tahun 1969, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Selamat Hari Raya",
+   "a": [],
+   "t": 85,
+   "f": "Lagu tahun 1969, dinyanyikan oleh Ahmad Jais. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Air Mata di Kuala Lumpur",
+   "a": [],
+   "t": 85,
+   "f": "Lagu tahun 1972, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Jangan Cemburu",
+   "a": [
+    "Jangan Chemburu"
+   ],
+   "t": 85,
+   "f": "Lagu tahun 1971, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Tiga Sahabat",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Laksamana Do Re Mi (1972), dinyanyikan oleh P. Ramlee, Ibrahim Din dan A. R. Tompel."
+  },
+  {
+   "n": "Uda dan Dara",
+   "a": [],
+   "t": 85,
+   "f": "Lagu tahun 1974, dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee (lirik Usman Awang)."
+  },
+  {
+   "n": "Gerimis",
+   "a": [],
+   "t": 85,
+   "f": "Lagu tahun 1975, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Chinta Abadi",
+   "a": [
+    "Cinta Abadi"
+   ],
+   "t": 85,
+   "f": "Lagu dari filem Abu Hassan Penchuri (1955), dinyanyikan oleh P. Ramlee & Salbiah Harun."
+  },
+  {
+   "n": "Chik Chik Ke Boom",
+   "a": [
+    "Cik Cik Ke Boom"
+   ],
+   "t": 85,
+   "f": "Lagu dari filem Saudagar Minyak Urat (1959), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Dari Masa Hingga Masa",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Pancha Delima (1957), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Kasihnya Ibu",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Pancha Delima (1957), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Taksa Seindah Bunga",
+   "a": [
+    "Tak Seindah Bunga",
+    "Ta Seindah Bunga"
+   ],
+   "t": 85,
+   "f": "Lagu dari filem Pancha Delima (1957), dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Kwek Mambo",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Belantara (1957), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Aneka Ragam",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Belantara (1956), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Patah Tumbuh Hilang Berganti",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Empat Isteri (1958), dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Sejak Ku Bertemu Padamu",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Empat Isteri (1955), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Lenggang Kangkung Baru",
+   "a": [
+    "Lenggang Kankong Baru"
+   ],
+   "t": 85,
+   "f": "Lagu tahun 1958, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Tudung Periuk",
+   "a": [
+    "Tudong Periok"
+   ],
+   "t": 85,
+   "f": "Lagu dari filem Sumpah Orang Minyak (1958), dinyanyikan oleh P. Ramlee & Saloma."
+  },
+  {
+   "n": "Gunung Payong",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Batu Belah Batu Bertangkup (1960), dinyanyikan oleh P. Ramlee & Saloma. Gubahan Osman Ahmad."
+  },
+  {
+   "n": "Nasib Si Miskin",
+   "a": [],
+   "t": 85,
+   "f": "Lagu dari filem Antara Senyum dan Tangis (1952), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Chemburu",
+   "a": [
+    "Cemburu"
+   ],
+   "t": 85,
+   "f": "Lagu dari filem Chemburu (1953), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Bunga Melor",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dalam senarai karya P. Ramlee, dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Ingin Tahu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Hujan Panas (1953), dinyanyikan oleh P. Ramlee & Nona Asiah."
+  },
+  {
+   "n": "Bila",
+   "a": [
+    "Bila Rock N Blues"
+   ],
+   "t": 100,
+   "f": "Lagu tahun 1964, dinyanyikan oleh P. Ramlee & Pancha Sitara. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Ku Rindu Padamu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Masam-Masam Manis (1965), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Kesah Mahjong",
+   "a": [
+    "Kisah Mahjong"
+   ],
+   "t": 100,
+   "f": "Lagu dari filem Dajal Suchi (1965), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Berpedati",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Bumiputra (1965), dinyanyikan oleh Saiful Bahri (filem), P. Ramlee (piring hitam). Gubahan P. Ramlee."
+  },
+  {
+   "n": "Gelang Suasa",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Sabarudin Tukang Kasut (1966), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Ilham Tiba",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Nasib Do Re Mi (1966), dinyanyikan oleh P. Ramlee & Saloma. Gubahan Ahmad Nawab."
+  },
+  {
+   "n": "Sua Sue Kemuning",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Nasib Do Re Mi (1966), dinyanyikan oleh P. Ramlee, Ibrahim Din dan A. R. Tompel."
+  },
+  {
+   "n": "Taman Ferdausi",
+   "a": [
+    "Taman Firdausi",
+    "Taman Firdaus"
+   ],
+   "t": 100,
+   "f": "Lagu tahun 1966, dinyanyikan oleh P. Ramlee & Saloma. Gubahan Ahmad Nawab."
+  },
+  {
+   "n": "Qadzaan Tuhan",
+   "a": [
+    "Qadar Tuhan"
+   ],
+   "t": 100,
+   "f": "Lagu dari filem Sesudah Suboh (1967), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Bulan Mengambang",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1967, dinyanyikan oleh P. Ramlee. Gubahan Ahmad C.B.."
+  },
+  {
+   "n": "Suria",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Ahmad Albab (1968), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Malang Nasibku",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Ahmad Albab (1968), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Kujejak Bekas Kakimu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Gerimis (1968), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Pujaanku",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Gerimis (1968), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Lanang Tunang Tak Jadi",
+   "a": [
+    "Lanang Tunang Ta Jadi"
+   ],
+   "t": 100,
+   "f": "Lagu tahun 1968, dinyanyikan oleh P. Ramlee. Gubahan Kassim Masdor."
+  },
+  {
+   "n": "Kurela Ampun",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Kanchan Tirana (1969), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Rela Hamba Rela",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem 6 Jahanam (1969), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Siapa Kanda",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1969, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Apa Guna Bersuami Muda",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Gelora (1970), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Mengapa Membisu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1971, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Malam Tak Bergema",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Laksamana Do Re Mi (1971), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Assalamualaikum",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Putus Sudah Kaseh Sayang (1971), dinyanyikan oleh P. Ramlee & Saloma."
+  },
+  {
+   "n": "Bujang Merempat",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Laksamana Do Re Mi (1973), dinyanyikan oleh P. Ramlee, Ibrahim Din dan A. R. Tompel."
+  },
+  {
+   "n": "Rantau Selamat",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1972, dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Bawah Rumpun Bambu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1973, dinyanyikan oleh Mimi Loma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Bulan Jatuh Kariba",
+   "a": [
+    "Bulan Jatoh Kariba"
+   ],
+   "t": 100,
+   "f": "Lagu tahun 1973, dinyanyikan oleh Mimi Loma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Indahnya Sang Suria",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1973, dinyanyikan oleh Mimi Loma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Mengapa Abang Merajuk",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1973, dinyanyikan oleh Mimi Loma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Terima Kasih Banyak Banyak",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1973, dinyanyikan oleh Mimi Loma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Rembang Petang",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1973, dinyanyikan oleh Suhaily Shamsuddin. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Surat Cinta",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1973, dinyanyikan oleh Suhaily Shamsuddin. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Zapin Budaya",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1974, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Kenangan Abadi",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1975, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Merana",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1975, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Bumiku Ini",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1981, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Ku Kejar Bayangan",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1981, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Jikalau Abang Merindu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Saudagar Minyak Urat (1959), dinyanyikan oleh Nona Asiah. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Mengapakah Laguku",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Saudagar Minyak Urat (1959), dinyanyikan oleh Nona Asiah. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Kenek Kenek Udang",
+   "a": [
+    "Kenek2 Udang"
+   ],
+   "t": 100,
+   "f": "Lagu dari filem Gergasi (1959), dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Hanya Dikau",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1959, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Inikah Suratan Hidup",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1959, dinyanyikan oleh Aziz Jaafar (filem), P. Ramlee (piring hitam). Gubahan Osman Ahmad."
+  },
+  {
+   "n": "Nasib Diriku",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1959, dinyanyikan oleh P. Ramlee & Saloma."
+  },
+  {
+   "n": "Pancha Delima Hilang",
+   "a": [
+    "Panca Delima Hilang"
+   ],
+   "t": 100,
+   "f": "Lagu dari filem Pancha Delima (1957), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Tunggu Sekejap",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Sarjan Hassan (1958), dinyanyikan oleh Sureini Sani, Saloma dan P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Manusia Miskin Kaya",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Siapa Salah (1958), dinyanyikan oleh Nona Asiah. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Puteri Bersiram",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Batu Belah Batu Bertangkup (1959), dinyanyikan oleh P. Ramlee & Saloma. Gubahan Osman Ahmad."
+  },
+  {
+   "n": "Rintihan di Jiwaku",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Batu Belah Batu Bertangkup (1960), dinyanyikan oleh P. Ramlee. Gubahan Osman Ahmad."
+  },
+  {
+   "n": "Betapa Riangnya",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Puteri Gunong Banang (1960), dinyanyikan oleh P. Ramlee. Gubahan Osman Ahmad."
+  },
+  {
+   "n": "Dengarlah Rayuanku",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1963, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Lama Sudah Ku Tunggu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1963, dinyanyikan oleh Saloma & Pancha Sitara. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Harapan Bonda",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1964, dinyanyikan oleh Saloma & Pancha Sitara. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Rukun Islam",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1962, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Sukma Rindu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1962, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Si Burung Punggok",
+   "a": [
+    "Si Burong Punggok"
+   ],
+   "t": 100,
+   "f": "Lagu tahun 1962, dinyanyikan oleh Saloma & P. Ramlee. Gubahan Yusoff B.."
+  },
+  {
+   "n": "Pabila Malam Tiba",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1961, dinyanyikan oleh Aziz Jaafar & Pancha Sitara. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Tidurlah Wahai Sayang",
+   "a": [
+    "Tidorlah Wahai Sayang"
+   ],
+   "t": 100,
+   "f": "Lagu tahun 1961, dinyanyikan oleh Aziz Jaafar & Pancha Sitara. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Aku Bermimpi",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1961, dinyanyikan oleh Aziz Jaafar. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Aku Debuk",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1961, dinyanyikan oleh Aziz Jaafar & P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Apabila Kau Tersenyum",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1955, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Suara Takbir",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1955, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Selamat Berbahagia Wahai Kekasih",
+   "a": [
+    "Selamat Berbahagia Wahai K'kasih"
+   ],
+   "t": 100,
+   "f": "Lagu tahun 1957, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Gara Asmara",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1955, dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Hamidah",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1955, dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Zoraidah",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1955, dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Senandong Malam",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1955, dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Bintang Sore",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1956, dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Bulan dan Juga Angin",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Panggilan Pulau (1954), dinyanyikan oleh P. Ramlee & Normadiah. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Dengarlah Gemala Hati",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Panggilan Pulau (1954), dinyanyikan oleh P. Ramlee & Normadiah. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Mengapa Pilu Saja",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Panggilan Pulau (1954), dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Simpulan Kaseh",
+   "a": [
+    "Simpulan Kasih"
+   ],
+   "t": 100,
+   "f": "Lagu dari filem Panggilan Pulau (1954), dinyanyikan oleh P. Ramlee & Normadiah."
+  },
+  {
+   "n": "Mengapa Riang Ria",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Perjodohan (1954), dinyanyikan oleh P. Ramlee & Normadiah."
+  },
+  {
+   "n": "Sungguh Malangnya Nasibku",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Perjodohan (1954), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Bila Tiba Masa",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Merana (1954), dinyanyikan oleh P. Ramlee & Normadiah. Gubahan Osman Ahmad."
+  },
+  {
+   "n": "Rahsia Suka Duka",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Merana (1954), dinyanyikan oleh P. Ramlee & Normadiah. Gubahan Osman Ahmad."
+  },
+  {
+   "n": "Kata Dari Kalbu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Merana (1954), dinyanyikan oleh P. Ramlee. Gubahan L. Ventura."
+  },
+  {
+   "n": "Kembalilah Dewi",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Merana (1954), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Masa Yang Bahagia",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Merana (1954), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Timang Timang Anak",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Antara Senyum dan Tangis (1952), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Merayu Asmara",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Antara Senyum dan Tangis (1952), dinyanyikan oleh P. Ramlee. Gubahan Yusuf B.."
+  },
+  {
+   "n": "Bertemasha",
+   "a": [
+    "Bertemasa"
+   ],
+   "t": 100,
+   "f": "Lagu dari filem Antara Senyum dan Tangis (1952), dinyanyikan oleh P. Ramlee & Momo."
+  },
+  {
+   "n": "Alam Maya",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Miskin (1952), dinyanyikan oleh P. Ramlee & Lena. Gubahan Yusof B."
+  },
+  {
+   "n": "Dunia Hanya Pinjaman",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Miskin (1952), dinyanyikan oleh P. Ramlee & Lena."
+  },
+  {
+   "n": "Kejamnya Manusia",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Miskin (1952), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Kasih Ibu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Sedarah (1952), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Mesra Ibu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Sedarah (1952), dinyanyikan oleh P. Ramlee. Gubahan Ahmad Jaafar."
+  },
+  {
+   "n": "Kelasi",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Sedarah (1952), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Dari Hati ke Hati",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Sedarah (1952), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Saling Kaseh",
+   "a": [
+    "Saling Kasih"
+   ],
+   "t": 100,
+   "f": "Lagu dari filem Sedarah (1952), dinyanyikan oleh P. Ramlee, Lena dan R. Azmi."
+  },
+  {
+   "n": "Seribu Satu Malam",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Ibu (1953), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Sampah Terbuang",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Putus Harapan (1953), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Nasibnya Manusia",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Putus Harapan (1953), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Seksa",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Siapa Salah (1953), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Senyap dan Sunyi",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Siapa Salah (1953), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Sunyi dan Senyap",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Siapa Salah (1953), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Tidurku di Rumput yang Basah",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1953, dinyanyikan oleh P. Ramlee & Normadiah (filem), Kamariah Noor (piring hitam). Gubahan P. Ramlee."
+  },
+  {
+   "n": "Kachang Goreng",
+   "a": [
+    "Kacang Goreng"
+   ],
+   "t": 100,
+   "f": "Lagu dari filem Rayuan Sukma (1951), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Gelora Jiwa",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Anjoran Nasib (1952), dinyanyikan oleh P. Ramlee & Lena."
+  },
+  {
+   "n": "Asmara Murni",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Anjoran Nasib (1952), dinyanyikan oleh P. Ramlee & Lena."
+  },
+  {
+   "n": "Nyanyian Asmara",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Anjoran Nasib (1952), dinyanyikan oleh P. Ramlee & Lena. Gubahan Yusuf B.."
+  },
+  {
+   "n": "Berdendang Ria",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Anjoran Nasib (1952), dinyanyikan oleh P. Ramlee, Lena dan Momo Latif."
+  },
+  {
+   "n": "Kau Turun dari Kayangan",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Patah Hati (1952), dinyanyikan oleh P. Ramlee & Momo Latiff."
+  },
+  {
+   "n": "Merayu Hati",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Juwita (1952), dinyanyikan oleh P. Ramlee & Lena."
+  },
+  {
+   "n": "Raga Musnah",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Juwita (1951), dinyanyikan oleh P. Ramlee & Rubiah."
+  },
+  {
+   "n": "Semarak Hati",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Juwita (1951), dinyanyikan oleh P. Ramlee & Rubiah."
+  },
+  {
+   "n": "Resam Dunia",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Juwita (1957), dinyanyikan oleh P. Ramlee & Normadiah."
+  },
+  {
+   "n": "Dewi Ku",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Sejoli (1951), dinyanyikan oleh P. Ramlee & Rubiah."
+  },
+  {
+   "n": "Dewi Puspitaku",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Sejoli (1951), dinyanyikan oleh P. Ramlee & Rubiah."
+  },
+  {
+   "n": "Bayangan Wajahmu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Pulau Mutiara (1951), dinyanyikan oleh P. Ramlee & Rubiah."
+  },
+  {
+   "n": "Di Pulau",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Pulau Mutiara (1951), dinyanyikan oleh P. Ramlee & Momo."
+  },
+  {
+   "n": "Kita Bergayong",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Pulau Mutiara (1951), dinyanyikan oleh P. Ramlee & Momo."
+  },
+  {
+   "n": "Mabok Kepayang",
+   "a": [
+    "Mabuk Kepayang"
+   ],
+   "t": 100,
+   "f": "Lagu dari filem Pulau Mutiara (1951), dinyanyikan oleh P. Ramlee & Momo Latiff."
+  },
+  {
+   "n": "Memikat Hati",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Pulau Mutiara (1951), dinyanyikan oleh Lena & P. Ramlee."
+  },
+  {
+   "n": "Budi Dibawa Mati",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Derita (1951), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Di Renjis Renjis",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Takdir Ilahi (1951), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Oh Manisku",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Takdir Ilahi (1951), dinyanyikan oleh Momo Latiff & P. Ramlee."
+  },
+  {
+   "n": "Mari Menari",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Takdir Ilahi (1950), dinyanyikan oleh P. Ramlee & Momo Latiff."
+  },
+  {
+   "n": "Kerana Budi",
+   "a": [
+    "Karena Budi"
+   ],
+   "t": 100,
+   "f": "Lagu dari filem Bapa Saya (1951), dinyanyikan oleh P. Ramlee & Nona Asiah (piring hitam)."
+  },
+  {
+   "n": "Bubur Sagu",
+   "a": [
+    "Bubor Sagu"
+   ],
+   "t": 100,
+   "f": "Lagu dari filem Bapa Saya (1951), dinyanyikan oleh Asiah & P. Ramlee (piring hitam)."
+  },
+  {
+   "n": "Ba'idah",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1951, dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Pantai Gurauan",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1951, dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Tinggal Impian",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1951, dinyanyikan oleh P. Ramlee & Momo Latiff (piring hitam)."
+  },
+  {
+   "n": "Penghidupan Baru",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Penghidupan (1951), dinyanyikan oleh P. Ramlee & Rubiah (filem)."
+  },
+  {
+   "n": "Hidup Berdua",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Bakti (1950), dinyanyikan oleh P. Ramlee & Asiah."
+  },
+  {
+   "n": "Hidup Melarat",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Bakti (1950), dinyanyikan oleh P. Ramlee & Asiah."
+  },
+  {
+   "n": "Merpati Dua Sejoli",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Bakti (1950), dinyanyikan oleh P. Ramlee & Momo Latiff."
+  },
+  {
+   "n": "Taman Puspawarna",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Bakti (1950), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Berhati Lara",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Aloha (1950), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Gadis dan Terona",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Aloha (1950), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Hati Gelisah",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Aloha (1950), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Penawar Hati",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Aloha (1950), dinyanyikan oleh P. Ramlee, Lena dan R. Azmi."
+  },
+  {
+   "n": "Kolam Mandi",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Rachun Dunia (1950), dinyanyikan oleh P. Ramlee & Nona Asiah."
+  },
+  {
+   "n": "Melodi Asmara",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Rachun Dunia (1950), dinyanyikan oleh P. Ramlee & Nona Asiah."
+  },
+  {
+   "n": "Sang Rembulan",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Rachun Dunia (1950), dinyanyikan oleh P. Ramlee. Gubahan Zubir Said."
+  },
+  {
+   "n": "Dia dan Aku",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Berdosa (1950), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Tak Guna",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Pembalasan (1950), dinyanyikan oleh P. Ramlee & Momo Latiff."
+  },
+  {
+   "n": "Oh Bulan",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Nasib (1950), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Tangkap Ikan",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Nasib (1950), dinyanyikan oleh P. Ramlee. Gubahan Osman Ahmad."
+  },
+  {
+   "n": "Awas Jangan Tertawan",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Nasib (1949), dinyanyikan oleh P. Ramlee & Daeng Harris."
+  },
+  {
+   "n": "Alam Ditiup Bayu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Nilam (1949), dinyanyikan oleh P. Ramlee & Nona Asiah."
+  },
+  {
+   "n": "Udara Nyaman",
+   "a": [],
+   "t": 100,
+   "f": "Lagu tahun 1949, dinyanyikan oleh P. Ramlee & Daeng Harris (filem). Gubahan Osman Ahmad."
+  },
+  {
+   "n": "Gelora Asmara",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Chinta (1948), dinyanyikan oleh P. Ramlee & Momo."
+  },
+  {
+   "n": "Kumbang dan Rama",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Chinta (1948), dinyanyikan oleh P. Ramlee & Nona Asiah."
+  },
+  {
+   "n": "Selamat Berjumpa Lagi",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Chinta (1948), dinyanyikan oleh P. Ramlee & Daeng Harris."
+  },
+  {
+   "n": "Kumbang dan Bunga",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Siapa Salah (1953), dinyanyikan oleh P. Ramlee & Normadiah."
+  },
+  {
+   "n": "Angin Malam",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Siapa Salah (1953), dinyanyikan oleh Lena. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Alam",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Kipas Hikmat (1956), dinyanyikan oleh P. Ramlee. Gubahan Osman Ahmad."
+  },
+  {
+   "n": "Bersama",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Kipas Hikmat (1955), dinyanyikan oleh P. Ramlee & Normadiah."
+  },
+  {
+   "n": "Terbuku di Kalbu",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Kipas Hikmat (1956), dinyanyikan oleh P. Ramlee & Normadiah. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Makan Sireh di Semerah Padi",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dari filem Semerah Padi (1956), dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Satay",
+   "a": [
+    "Sate"
+   ],
+   "t": 100,
+   "f": "Lagu dalam senarai karya P. Ramlee, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Ting Tara Tilalla",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dalam senarai karya P. Ramlee, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Hanya Angan Angan",
+   "a": [
+    "Hanya Angan2"
+   ],
+   "t": 100,
+   "f": "Lagu dalam senarai karya P. Ramlee, dinyanyikan oleh P. Ramlee. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Di Mana Suara Burung Kenari",
+   "a": [
+    "Di Mana Suara Burong Kenari"
+   ],
+   "t": 100,
+   "f": "Lagu dalam senarai karya P. Ramlee, dinyanyikan oleh P. Ramlee & Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Mengapa",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dalam senarai karya P. Ramlee, dinyanyikan oleh P. Ramlee."
+  },
+  {
+   "n": "Joget Tari Lenggang",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dalam senarai karya P. Ramlee, dinyanyikan oleh Saloma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Epok Epok",
+   "a": [
+    "Epok2"
+   ],
+   "t": 100,
+   "f": "Lagu dalam senarai karya P. Ramlee, dinyanyikan oleh Mimi Loma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Siapa Nama Anda",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dalam senarai karya P. Ramlee, dinyanyikan oleh Mimi Loma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Kekasih di Perbatasan",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dalam senarai karya P. Ramlee, dinyanyikan oleh Mimi Loma. Gubahan P. Ramlee."
+  },
+  {
+   "n": "Henjit Henjit Semut",
+   "a": [
+    "Henjit2 Semut",
+    "Henjut Henjut Semut"
+   ],
+   "t": 100,
+   "f": "Lagu tahun 1966, dinyanyikan oleh P. Ramlee & Saloma."
+  },
+  {
+   "n": "Malam Ku Bermimpi",
+   "a": [],
+   "t": 100,
+   "f": "Lagu dalam senarai karya P. Ramlee, dinyanyikan oleh P. Ramlee & Saloma. Gubahan Osman Ahmad."
+  }
+ ]
+}

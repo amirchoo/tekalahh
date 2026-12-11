@@ -1,0 +1,2304 @@
+{
+ "id": "peristiwa",
+ "q": "Namakan satu peristiwa penting dalam sejarah Malaysia",
+ "strip": [
+  "peristiwa",
+  "tragedi",
+  "insiden",
+  "pengisytiharan",
+  "serangan",
+  "krisis",
+  "perang",
+  "perjanjian",
+  "tahun"
+ ],
+ "answers": [
+  {
+   "n": "Kemerdekaan 1957",
+   "a": [
+    "merdeka",
+    "kemerdekaan",
+    "hari merdeka",
+    "31 august 1957",
+    "kemerdekaan malaysia",
+    "independence",
+    "independence day",
+    "merdeka 1957",
+    "hari kebangsaan",
+    "31 ogos",
+    "ogos 1957",
+    "laungan merdeka",
+    "hari kemerdekaan"
+   ],
+   "t": 10,
+   "f": "Persekutuan Tanah Melayu mencapai kemerdekaan daripada British pada 31 Ogos 1957."
+  },
+  {
+   "n": "13 Mei 1969",
+   "a": [
+    "13 mei",
+    "13 may",
+    "may 13",
+    "rusuhan kaum",
+    "rusuhan 1969",
+    "rusuhan etnik 1969",
+    "kerusuhan kaum 1969",
+    "13/5",
+    "tiga belas mei",
+    "1969 riots"
+   ],
+   "t": 10,
+   "f": "Rusuhan etnik tercetus di Kuala Lumpur pada 13 Mei 1969, tiga hari selepas pilihan raya umum 10 Mei 1969."
+  },
+  {
+   "n": "Pembentukan Malaysia 1963",
+   "a": [
+    "pembentukan malaysia",
+    "penubuhan malaysia",
+    "hari malaysia",
+    "malaysia day",
+    "16 september",
+    "16 sept",
+    "malaysia 1963",
+    "perjanjian malaysia",
+    "malaysia agreement",
+    "ma63",
+    "persekutuan malaysia",
+    "gagasan malaysia",
+    "cadangan malaysia",
+    "penggabungan sabah sarawak singapura"
+   ],
+   "t": 10,
+   "f": "Malaysia dibentuk pada 16 September 1963 daripada Tanah Melayu, Singapura, Sabah dan Sarawak."
+  },
+  {
+   "n": "Darurat Malaya",
+   "a": [
+    "darurat",
+    "emergency",
+    "malayan emergency",
+    "darurat 1948",
+    "zaman darurat",
+    "darurat komunis",
+    "pemberontakan komunis",
+    "ancaman komunis",
+    "perang komunis",
+    "insurgensi komunis",
+    "perang dengan komunis",
+    "cpm"
+   ],
+   "t": 30,
+   "f": "Darurat Malaya bermula 16 Jun 1948 selepas pembunuhan pengurus ladang di Sungai Siput, dan tamat 31 Julai 1960."
+  },
+  {
+   "n": "Konfrontasi",
+   "a": [
+    "konfrontasi 1963",
+    "ganyang malaysia",
+    "confrontation",
+    "konfrantasi",
+    "konfrontasi indonesia",
+    "perang dengan indonesia",
+    "dwikora",
+    "konfrontasi 1966"
+   ],
+   "t": 30,
+   "f": "Perjanjian damai dengan Indonesia pada 11 Ogos 1966 menamatkan Konfrontasi."
+  },
+  {
+   "n": "Kejatuhan Melaka 1511",
+   "a": [
+    "kejatuhan melaka",
+    "melaka jatuh",
+    "portugis tawan melaka",
+    "portugis menawan melaka",
+    "penaklukan melaka",
+    "1511",
+    "kejatuhan kota melaka",
+    "fall of malacca",
+    "fall of melaka",
+    "kejatuhan kesultanan melayu melaka",
+    "albuquerque tawan melaka",
+    "serangan portugis ke atas melaka",
+    "penawanan melaka oleh portugis"
+   ],
+   "t": 30,
+   "f": "Portugis menawan Melaka di bawah Alfonso de Albuquerque pada 24 Ogos 1511."
+  },
+  {
+   "n": "Pendudukan Jepun",
+   "a": [
+    "jepun",
+    "japan menduduki tanah melayu",
+    "japanese occupation",
+    "zaman jepun",
+    "pendaratan jepun",
+    "1941",
+    "jepun serang",
+    "perang dunia kedua",
+    "perang dunia 2",
+    "ww2",
+    "world war 2",
+    "world war ii",
+    "kempen tanah melayu",
+    "malayan campaign",
+    "japanese invasion"
+   ],
+   "t": 30,
+   "f": "Jepun menyerang Tanah Melayu pada 8 Disember 1941 dan menyerah kalah pada 14 Ogos 1945."
+  },
+  {
+   "n": "Bukit Kepong",
+   "a": [
+    "23 februari 1950"
+   ],
+   "t": 30,
+   "f": "Insiden Bukit Kepong berlaku pada 23 Februari 1950."
+  },
+  {
+   "n": "Pemisahan Singapura 1965",
+   "a": [
+    "pemisahan singapura",
+    "singapura keluar dari malaysia",
+    "singapura dikeluarkan",
+    "singapura keluar malaysia",
+    "singapura berpisah",
+    "separation of singapore",
+    "singapore expulsion",
+    "9 ogos 1965",
+    "9 august 1965",
+    "singapura dipecat",
+    "singapura dipisahkan dari malaysia",
+    "pengusiran singapura",
+    "singapura disingkir",
+    "singapura keluar daripada malaysia",
+    "singapore separation",
+    "singapura 1965",
+    "tunku usir singapura",
+    "lee kuan yew"
+   ],
+   "t": 30,
+   "f": "Singapura dikeluarkan daripada Malaysia pada 9 Ogos 1965."
+  },
+  {
+   "n": "Malayan Union",
+   "a": [
+    "kesatuan malaya",
+    "kesatuan tanah melayu",
+    "1 april 1946"
+   ],
+   "t": 30,
+   "f": "Malayan Union dibentuk pada 1 April 1946 dan digantikan Persekutuan Tanah Melayu pada 31 Januari 1948."
+  },
+  {
+   "n": "Perjanjian Pangkor 1874",
+   "a": [
+    "pangkor",
+    "pangkor treaty",
+    "perjanjian pangkor engagement",
+    "british campur tangan perak",
+    "sistem residen",
+    "residen british",
+    "1874",
+    "andrew clarke",
+    "raja abdullah"
+   ],
+   "t": 30,
+   "f": "Perjanjian Pangkor ditandatangani pada 20 Januari 1874."
+  },
+  {
+   "n": "Perang Perak",
+   "a": [
+    "perak war",
+    "perang perak 1875",
+    "pembunuhan birch",
+    "birch dibunuh",
+    "j w w birch",
+    "jww birch",
+    "maharaja lela",
+    "penentangan perak",
+    "2 november 1875",
+    "birch killed",
+    "pasir salak"
+   ],
+   "t": 30,
+   "f": "J. W. W. Birch, Residen British pertama di Perak, dibunuh pada 2 November 1875, dan Dato' Maharaja Lela dihukum mati di Taiping pada 20 Januari 1877."
+  },
+  {
+   "n": "Perjanjian Persekutuan Tanah Melayu 1948",
+   "a": [
+    "perjanjian persekutuan 1948",
+    "perjanjian persekutuan",
+    "federation of malaya",
+    "persekutuan malaya",
+    "1948"
+   ],
+   "t": 30,
+   "f": "Persekutuan Tanah Melayu menggantikan Malayan Union pada 31 Januari 1948."
+  },
+  {
+   "n": "Memali",
+   "a": [
+    "memali baling",
+    "memali 1985",
+    "memali incident",
+    "ibrahim libya",
+    "ibrahim mahmud",
+    "kampung memali",
+    "memali kedah",
+    "19 november 1985",
+    "kejadian memali",
+    "pertempuran memali",
+    "serbuan memali",
+    "pembunuhan memali"
+   ],
+   "t": 30,
+   "f": "Insiden Memali berlaku pada 19 November 1985."
+  },
+  {
+   "n": "Krisis Kewangan Asia 1997",
+   "a": [
+    "krisis kewangan asia",
+    "krisis kewangan 1997",
+    "krisis ekonomi 1997",
+    "krisis ekonomi 1998",
+    "krisis ekonomi asia",
+    "krisis kewangan",
+    "krisis matawang 1997",
+    "asian financial crisis",
+    "krisis 1997",
+    "krisis 97",
+    "krisis ekonomi",
+    "krisis asia",
+    "krisis ringgit",
+    "ringgit jatuh",
+    "kejatuhan ringgit",
+    "soros",
+    "george soros",
+    "penyangkaan",
+    "spekulator mata wang",
+    "kawalan modal",
+    "tambatan ringgit",
+    "ringgit ditambat",
+    "kemelesetan 1998",
+    "asian crisis"
+   ],
+   "t": 30,
+   "f": "Ringgit diserang spekulator pada 7 Julai 1997, dan kawalan modal serta tambatan RM3.80 dikenakan pada 1 September 1998."
+  },
+  {
+   "n": "Reformasi 1998",
+   "a": [
+    "reformasi",
+    "gerakan reformasi",
+    "pemecatan anwar",
+    "anwar dipecat",
+    "anwar ibrahim dipecat",
+    "penahanan anwar",
+    "anwar ditangkap",
+    "penangkapan anwar",
+    "anwar ibrahim 1998",
+    "anwar 1998",
+    "reformasi anwar",
+    "reformasi malaysia",
+    "reformasi 98",
+    "2 september 1998",
+    "2 sept 1998",
+    "perhimpunan reformasi",
+    "mata lebam",
+    "black eye anwar",
+    "reformasi keadilan",
+    "keadilan 1999",
+    "pkr ditubuhkan",
+    "penubuhan pkr",
+    "kes liwat",
+    "liwat anwar",
+    "dipecat dari kabinet",
+    "1998 reformasi",
+    "sebutan reformasi",
+    "penubuhan parti keadilan",
+    "reformasi indonesia"
+   ],
+   "t": 30,
+   "f": "Anwar Ibrahim dipecat pada 2 September 1998 dan gerakan Reformasi bermula; beliau ditangkap pada 20 September 1998."
+  },
+  {
+   "n": "PRU14 2018",
+   "a": [
+    "pru14",
+    "pilihan raya umum ke 14",
+    "pilihan raya umum 2018",
+    "pru 2018",
+    "ge14",
+    "ge 14",
+    "general election 2018",
+    "9 mei 2018",
+    "9 may 2018",
+    "malaysia baharu",
+    "malaysia baru",
+    "kerajaan bertukar 2018",
+    "bn tumbang",
+    "kejatuhan bn",
+    "kejatuhan barisan nasional",
+    "tumbang bn",
+    "pakatan harapan menang",
+    "ph menang",
+    "kemenangan pakatan harapan",
+    "kemenangan harapan",
+    "kemenangan ph",
+    "pilihan raya 2018",
+    "pilihan raya ke 14",
+    "pilihan raya umum ke14",
+    "pilihanraya 2018",
+    "pilihan raya umum keempat belas",
+    "mahathir menang 2018",
+    "mahathir pm 2018",
+    "mahathir pm ketujuh",
+    "mahathir perdana menteri ketujuh",
+    "mahathir kembali jadi perdana menteri",
+    "tsunami 2018",
+    "tsunami rakyat",
+    "tsunami politik 2018",
+    "bn kalah",
+    "pertukaran kerajaan",
+    "tukar kerajaan 2018",
+    "61 tahun bn",
+    "bn 61 tahun"
+   ],
+   "t": 30,
+   "f": "Pakatan Harapan menang PRU14 pada 9 Mei 2018, menamatkan pemerintahan Barisan Nasional selama 61 tahun; Mahathir mengangkat sumpah sebagai Perdana Menteri pada 10 Mei 2018."
+  },
+  {
+   "n": "MH370",
+   "a": [
+    "mh 370",
+    "penerbangan mh370",
+    "kehilangan mh370",
+    "pesawat mh370",
+    "kehilangan pesawat malaysia airlines",
+    "pesawat hilang",
+    "pesawat malaysia hilang",
+    "kapal terbang hilang",
+    "pesawat mas hilang",
+    "mas mh370",
+    "malaysia airlines hilang",
+    "flight 370",
+    "mh370 hilang",
+    "8 march 2014",
+    "8 mac",
+    "mh370 2014",
+    "hilangnya mh370",
+    "penerbangan 370",
+    "lautan hindi",
+    "kapal terbang malaysia hilang",
+    "kehilangan kapal terbang",
+    "kehilangan pesawat 2014",
+    "malaysian airline 370",
+    "malaysian airlines 370",
+    "flight mh370",
+    "mh370 missing",
+    "missing mh370",
+    "pencarian mh370",
+    "carian mh370",
+    "mh370 search"
+   ],
+   "t": 30,
+   "f": "Penerbangan MH370 hilang pada 8 Mac 2014, dan pada 24 Mac 2014 Najib mengumumkan ia berakhir di selatan Lautan Hindi."
+  },
+  {
+   "n": "COVID-19 dan PKP",
+   "a": [
+    "covid",
+    "covid19",
+    "covid 19",
+    "pkp",
+    "pkp 2020",
+    "pkp1",
+    "pkpb",
+    "pkpd",
+    "pkpp",
+    "pandemik",
+    "pandemik covid",
+    "pandemik covid19",
+    "pandemik 2020",
+    "wabak covid",
+    "wabak covid19",
+    "wabak",
+    "wabak 2020",
+    "coronavirus",
+    "virus corona",
+    "korona",
+    "koronavirus",
+    "movement control order",
+    "mco",
+    "mco 2020",
+    "lockdown",
+    "lockdown 2020",
+    "18 mac 2020",
+    "18 march 2020",
+    "kuarantin",
+    "norma baharu",
+    "norma baru",
+    "new normal",
+    "pelaksanaan pkp",
+    "kawalan pergerakan",
+    "perintah kawalan",
+    "wuhan",
+    "kluster tabligh",
+    "sri petaling",
+    "vaksinasi covid",
+    "vaksinasi covid19",
+    "pico",
+    "dua tahun pandemik",
+    "duduk rumah",
+    "kekal di rumah",
+    "stay at home",
+    "stay home",
+    "pkp muhyiddin",
+    "muhyiddin pkp",
+    "covid 2020"
+   ],
+   "t": 30,
+   "f": "Kes COVID-19 pertama di Malaysia disahkan pada 4 Februari 2020, dan PKP dikuatkuasakan pada 18 Mac 2020."
+  },
+  {
+   "n": "Highland Towers",
+   "a": [
+    "highland tower",
+    "bangunan runtuh 1993",
+    "kondominium runtuh",
+    "bangunan runtuh hulu kelang",
+    "runtuhan kondominium",
+    "11 disember 1993",
+    "11 december 1993",
+    "hulu klang 1993",
+    "hulu kelang 1993"
+   ],
+   "t": 30,
+   "f": "Blok A Highland Towers di Hulu Klang runtuh pada 11 Disember 1993; 48 orang maut."
+  },
+  {
+   "n": "Pencerobohan Lahad Datu 2013",
+   "a": [
+    "lahad datu",
+    "pencerobohan sulu",
+    "tentera sulu",
+    "pengganas sulu",
+    "ops daulat",
+    "operasi daulat",
+    "tanduo",
+    "kampung tanduo",
+    "semporna 2013",
+    "serangan sulu",
+    "serangan sulu 2013",
+    "jamalul kiram",
+    "ancaman sulu",
+    "pencerobohan sabah",
+    "tuntutan sulu",
+    "militan sulu",
+    "sulu invasion",
+    "sulu intrusion",
+    "sulu incursion",
+    "sabah invasion",
+    "sabah standoff",
+    "sabah incursion",
+    "11 februari 2013",
+    "11 feb 2013"
+   ],
+   "t": 30,
+   "f": "Kebuntuan Lahad Datu bermula pada 11 Februari 2013, dan Ops Daulat bermula pada 5 Mac 2013."
+  },
+  {
+   "n": "Tsunami Politik 2008",
+   "a": [
+    "pru12",
+    "pru 12",
+    "pru12 2008",
+    "pru 2008",
+    "pilihan raya umum 2008",
+    "pilihan raya umum ke 12",
+    "pilihan raya umum ke12",
+    "pilihan raya 2008",
+    "pilihan raya ke 12",
+    "pilihan raya ke12",
+    "ge12",
+    "ge 12",
+    "ge12 2008",
+    "general election 2008",
+    "8 mac 2008",
+    "8 march 2008",
+    "tsunami politik",
+    "tsunami 2008",
+    "tsunami pru12",
+    "bn hilang majoriti dua pertiga",
+    "bn hilang dua pertiga",
+    "bn hilang majoriti 2008",
+    "bn hilang 2/3",
+    "pembangkang menang lima negeri",
+    "pembangkang menang 5 negeri",
+    "pembangkang kuasai lima negeri",
+    "pembangkang kuasai 5 negeri",
+    "pakatan rakyat"
+   ],
+   "t": 30,
+   "f": "Pada pilihan raya umum 8 Mac 2008, BN kehilangan majoriti dua pertiga dan pembangkang menguasai Kedah, Pulau Pinang, Perak dan Selangor."
+  },
+  {
+   "n": "Langkah Sheraton",
+   "a": [
+    "sheraton move",
+    "sheraton",
+    "krisis politik 2020",
+    "krisis politik februari 2020",
+    "mahathir letak jawatan",
+    "mahathir meletak jawatan",
+    "mahathir berhenti",
+    "kejatuhan kerajaan ph",
+    "kejatuhan kerajaan pakatan harapan",
+    "kerajaan pakatan harapan jatuh",
+    "ph jatuh",
+    "ph tumbang",
+    "pakatan harapan tumbang",
+    "muhyiddin jadi perdana menteri",
+    "muhyiddin dilantik perdana menteri",
+    "muhyiddin dilantik pm",
+    "muhyiddin pm kelapan",
+    "muhyiddin perdana menteri kelapan",
+    "24 februari 2020",
+    "24 feb 2020",
+    "23 februari 2020",
+    "23 feb 2020",
+    "pintu belakang",
+    "kerajaan pn",
+    "pembentukan kerajaan perikatan nasional"
+   ],
+   "t": 30,
+   "f": "Langkah Sheraton bermula pada 23 Februari 2020; Mahathir meletak jawatan pada 24 Februari dan Muhyiddin dilantik Perdana Menteri pada 1 Mac 2020."
+  },
+  {
+   "n": "Skandal 1MDB",
+   "a": [
+    "1mdb",
+    "kes 1mdb",
+    "1mdb najib",
+    "najib 1mdb",
+    "1malaysia development berhad",
+    "skandal kewangan najib",
+    "skandal najib",
+    "kes najib",
+    "jho low",
+    "najib dipenjara",
+    "najib masuk penjara",
+    "najib dihukum penjara",
+    "najib disabitkan",
+    "najib sabit",
+    "wsj 1mdb",
+    "wall street journal najib",
+    "dedahan wsj",
+    "2 julai 2015",
+    "2 jul 2015"
+   ],
+   "t": 30,
+   "f": "Laporan Wall Street Journal mengenai deposit berkaitan 1MDB dalam akaun Najib terbit pada 2 Julai 2015; Najib disabitkan bersalah atas tujuh pertuduhan pada 28 Julai 2020."
+  },
+  {
+   "n": "Perang Naning",
+   "a": [
+    "naning war",
+    "perang naning 1831",
+    "dol said",
+    "naning melaka",
+    "penentangan naning",
+    "1831 1832",
+    "naning rebellion"
+   ],
+   "t": 60,
+   "f": "Perang Naning berlaku pada 1831 hingga 1832 apabila pemimpin Naning, Dol Said, menentang cukai dan kawalan British."
+  },
+  {
+   "n": "Perang Pahang",
+   "a": [
+    "pahang uprising",
+    "pemberontakan pahang",
+    "perang pahang 1891",
+    "penentangan pahang",
+    "pahang rebellion",
+    "1891 1895",
+    "pahang war",
+    "perang saudara pahang",
+    "tok gajah",
+    "dato bahaman",
+    "bahaman"
+   ],
+   "t": 60,
+   "f": "Pemberontakan Pahang berlangsung dari 1891 hingga 1895."
+  },
+  {
+   "n": "Mat Kilau",
+   "a": [
+    "serangan kuala lipis"
+   ],
+   "t": 60,
+   "f": "Mat Kilau muncul sebagai pemimpin pemberontak dalam Pemberontakan Pahang sekitar April hingga Jun 1892."
+  },
+  {
+   "n": "Tok Janggut",
+   "a": [
+    "kelantan rebellion",
+    "pasir puteh 1915",
+    "penentangan kelantan 1915",
+    "kebangkitan kelantan 1915",
+    "kebangkitan pasir puteh",
+    "pemberontakan kelantan 1915",
+    "penentangan pasir puteh",
+    "kampung dalam pupuh",
+    "hj mohd hassan",
+    "haji mohd hassan bin munas",
+    "mohd hassan munas",
+    "kebangkitan petani kelantan"
+   ],
+   "t": 60,
+   "f": "Pemberontakan Tok Janggut di Kelantan berlaku dari 29 April hingga 24 Mei 1915."
+  },
+  {
+   "n": "Mat Salleh",
+   "a": [
+    "pulau gaya",
+    "pemberontakan sabah",
+    "tambunan",
+    "kubu tambunan",
+    "penentangan sabah 1897",
+    "penentangan borneo utara",
+    "sbub",
+    "syarikat borneo utara british",
+    "menentang syarikat borneo utara",
+    "penentangan terhadap syarikat borneo utara"
+   ],
+   "t": 60,
+   "f": "Pengikut Mat Salleh memusnahkan pusat pentadbiran British di Pulau Gaya pada 1897."
+  },
+  {
+   "n": "Rosli Dhoby",
+   "a": [
+    "rosli dhobi",
+    "duncan stewart",
+    "sibu 1949",
+    "pembunuhan gabenor",
+    "anti cession",
+    "penentangan penyerahan sarawak",
+    "gerakan anti penyerahan",
+    "rosli dobi",
+    "rosli dobby",
+    "3 disember 1949",
+    "gabenor sarawak ditikam",
+    "gabenor sarawak dibunuh"
+   ],
+   "t": 60,
+   "f": "Rosli Dhobi menikam Gabenor Sarawak Duncan Stewart di Sibu pada 3 Disember 1949; Stewart meninggal 10 Disember 1949 dan Rosli dihukum gantung pada 2 Mac 1950."
+  },
+  {
+   "n": "Rundingan Baling",
+   "a": [
+    "baling",
+    "baling talks",
+    "pertemuan baling",
+    "perundingan baling",
+    "baling kedah",
+    "28 disember 1955",
+    "baling 1955",
+    "chin peng"
+   ],
+   "t": 60,
+   "f": "Rundingan Baling berlangsung pada 28 hingga 29 Disember 1955."
+  },
+  {
+   "n": "Perjanjian London 1956",
+   "a": [
+    "perjanjian london",
+    "rundingan london",
+    "london agreement",
+    "8 februari 1956",
+    "rombongan merdeka",
+    "rombongan kemerdekaan"
+   ],
+   "t": 60,
+   "f": "Perjanjian London ditandatangani pada 8 Februari 1956."
+  },
+  {
+   "n": "Perlembagaan Persekutuan 1957",
+   "a": [
+    "suruhanjaya reid",
+    "reid commission",
+    "perlembagaan merdeka",
+    "lord reid",
+    "suruhanjaya perlembagaan",
+    "perlembagaan persekutuan",
+    "penggubalan perlembagaan",
+    "perlembagaan 1957",
+    "kontrak sosial",
+    "15 ogos 1957"
+   ],
+   "t": 60,
+   "f": "Perlembagaan Persekutuan diluluskan pada 15 Ogos 1957, sebelum kemerdekaan."
+  },
+  {
+   "n": "Rusuhan Kaum Singapura 1964",
+   "a": [
+    "rusuhan kaum singapura",
+    "singapore race riots",
+    "rusuhan singapura",
+    "rusuhan maulidur rasul",
+    "rusuhan maulud nabi singapura",
+    "rusuhan kaum 1964",
+    "21 julai 1964",
+    "singapura 1964",
+    "rusuhan 1964",
+    "1964 singapore riots",
+    "race riots singapore",
+    "rusuhan 21 julai",
+    "rusuhan kaum di singapura",
+    "1964 race riots"
+   ],
+   "t": 60,
+   "f": "Rusuhan kaum di Singapura tercetus pada 21 Julai 1964, dan rusuhan kedua pada 2 September 1964."
+  },
+  {
+   "n": "Krisis Perlembagaan 1993",
+   "a": [
+    "krisis perlembagaan",
+    "raja raja melayu hilang kekebalan",
+    "sultan iskandar",
+    "douglas gomez",
+    "insiden gomez",
+    "gomez incident",
+    "kes gomez",
+    "1993 constitutional crisis",
+    "constitutional crisis 1993",
+    "krisis kekebalan raja",
+    "tunku abdul majid",
+    "insiden hoki",
+    "krisis perlembagaan 1992",
+    "kekebalan undang undang raja"
+   ],
+   "t": 60,
+   "f": "Insiden Douglas Gomez pada 30 November 1992 mencetuskan krisis, dan Parlimen meminda Perlembagaan untuk menghapuskan kekebalan undang-undang raja pada 31 Mac 1993."
+  },
+  {
+   "n": "Krisis Kehakiman 1988",
+   "a": [
+    "krisis kehakiman",
+    "krisis kehakiman malaysia",
+    "salleh abbas",
+    "lord president dipecat",
+    "ketua hakim negara dipecat",
+    "pemecatan ketua hakim negara",
+    "pemecatan hakim",
+    "judicial crisis",
+    "krisis perlembagaan 1988",
+    "pemecatan lord president",
+    "umno diharamkan",
+    "umno diisytihar haram",
+    "umno baru",
+    "umno haram",
+    "umno 1988",
+    "pindaan perkara 121"
+   ],
+   "t": 60,
+   "f": "Salleh Abbas digantung jawatan pada 4 Julai 1988; Mahkamah Tinggi mengisytiharkan UMNO tidak sah pada 4 Februari 1988."
+  },
+  {
+   "n": "Operasi Lalang",
+   "a": [
+    "ops lalang",
+    "operation lalang",
+    "lalang",
+    "tangkapan isa",
+    "lalang 1987",
+    "akta keselamatan dalam negeri 1987",
+    "isa 1987",
+    "penutupan akhbar 1987",
+    "the star digantung",
+    "sin chew digantung",
+    "penggantungan permit akhbar 1987",
+    "tangkapan besar besaran 1987",
+    "tahan isa",
+    "penahanan isa",
+    "27 oktober 1987"
+   ],
+   "t": 60,
+   "f": "Operasi Lalang berlangsung dari 27 Oktober hingga 20 November 1987, dengan 119 orang ditahan di bawah ISA."
+  },
+  {
+   "n": "MH17",
+   "a": [
+    "mh 17",
+    "penerbangan mh17",
+    "pesawat mh17",
+    "ditembak jatuh ukraine",
+    "pesawat ditembak jatuh",
+    "pesawat ditembak di ukraine",
+    "pesawat mas ditembak jatuh",
+    "mas mh17",
+    "flight 17",
+    "17 julai 2014",
+    "17 july 2014",
+    "mh17 ukraine",
+    "pesawat ukraine",
+    "penembakan mh17",
+    "mh17 2014",
+    "kapal terbang ditembak jatuh",
+    "malaysian airlines 17",
+    "mh17 donetsk",
+    "kemalangan mh17"
+   ],
+   "t": 60,
+   "f": "Penerbangan MH17 ditembak jatuh di Ukraine pada 17 Julai 2014; kesemua 298 orang di dalamnya maut, termasuk 43 rakyat Malaysia."
+  },
+  {
+   "n": "Banjir Besar Disember 2021",
+   "a": [
+    "banjir 2021",
+    "banjir besar",
+    "banjir",
+    "banjir selangor",
+    "taman sri muda",
+    "banjir klang",
+    "banjir kl",
+    "floods 2021",
+    "2021 floods",
+    "2021 malaysian floods",
+    "2021 22 malaysian floods",
+    "2021 2022 malaysian floods",
+    "flood 2021",
+    "banjir bandar",
+    "banjir lumpur"
+   ],
+   "t": 60,
+   "f": "Banjir besar Disember 2021 berlaku dari 16 Disember 2021 hingga 19 Januari 2022; pada 22 Disember media negara melaporkan 27 maut, 20 daripadanya di Selangor."
+  },
+  {
+   "n": "Sungai Siput",
+   "a": [
+    "16 jun 1948",
+    "pembunuhan tiga pengurus ladang",
+    "pengurus ladang dibunuh"
+   ],
+   "t": 60,
+   "f": "Pada 16 Jun 1948 dua pengurus ladang getah Eropah dibunuh di Sungai Siput, Perak, dan Darurat diisytiharkan pada hari itu."
+  },
+  {
+   "n": "Batang Kali 1948",
+   "a": [
+    "batang kali",
+    "12 disember 1948"
+   ],
+   "t": 60,
+   "f": "Pembunuhan Batang Kali berlaku pada 12 Disember 1948."
+  },
+  {
+   "n": "Pembunuhan Henry Gurney",
+   "a": [
+    "henry gurney",
+    "gurney",
+    "gurney dibunuh",
+    "pembunuhan gurney",
+    "pembunuhan pesuruhjaya tinggi british",
+    "bukit fraser 1951",
+    "6 oktober 1951",
+    "pesuruhjaya tinggi dibunuh"
+   ],
+   "t": 60,
+   "f": "Pesuruhjaya Tinggi British Sir Henry Gurney terbunuh pada 6 Oktober 1951."
+  },
+  {
+   "n": "Perang Larut",
+   "a": [
+    "larut war",
+    "perang larut 1861",
+    "perang larut 1865",
+    "perang larut pertama",
+    "perang larut kedua",
+    "perang larut taiping",
+    "ghee hin",
+    "hai san",
+    "perang saudara larut"
+   ],
+   "t": 60,
+   "f": "Perang Larut berlaku dua kali, pada 1861 dan 1865."
+  },
+  {
+   "n": "Perang Klang",
+   "a": [
+    "klang war",
+    "perang saudara selangor",
+    "perang selangor",
+    "perang kelang",
+    "perang saudara klang",
+    "perang klang 1867",
+    "raja mahadi",
+    "tengku kudin",
+    "kelang war",
+    "perang kelang 1867"
+   ],
+   "t": 60,
+   "f": "Perang Klang berlaku dari 1867 hingga awal 1870-an."
+  },
+  {
+   "n": "Perjanjian Bangkok 1909",
+   "a": [
+    "bangkok treaty",
+    "anglo siamese treaty",
+    "perjanjian anglo siam",
+    "perjanjian inggeris siam",
+    "10 mac 1909",
+    "perjanjian bangkok",
+    "penyerahan negeri utara kepada british",
+    "negeri utara diserah kepada british"
+   ],
+   "t": 60,
+   "f": "Perjanjian Anglo-Siam ditandatangani pada 10 Mac 1909."
+  },
+  {
+   "n": "Perjanjian Anglo-Belanda 1824",
+   "a": [
+    "anglo dutch treaty",
+    "perjanjian inggeris belanda",
+    "perjanjian london 1824",
+    "perjanjian anglo belanda",
+    "pembahagian alam melayu",
+    "perjanjian 1824"
+   ],
+   "t": 60,
+   "f": "Perjanjian Anglo-Belanda 1824 membahagikan Kepulauan Melayu antara British dan Belanda; ia ditandatangani pada 17 Mac 1824."
+  },
+  {
+   "n": "Pembukaan Pulau Pinang",
+   "a": [
+    "francis light",
+    "pulau pinang dibuka",
+    "penubuhan pulau pinang",
+    "pulau pinang 1786",
+    "11 ogos 1786",
+    "penang 1786",
+    "founding of penang",
+    "british dapat pulau pinang",
+    "pulau pinang diserahkan kepada british",
+    "sewa pulau pinang",
+    "sultan kedah serah pulau pinang",
+    "george town 1786"
+   ],
+   "t": 60,
+   "f": "Francis Light membuka Pulau Pinang pada 11 Ogos 1786."
+  },
+  {
+   "n": "Penjajahan Belanda ke atas Melaka 1641",
+   "a": [
+    "belanda tawan melaka",
+    "belanda menawan melaka",
+    "belanda rampas melaka",
+    "penawanan melaka oleh belanda",
+    "melaka jatuh kepada belanda",
+    "dutch conquest of malacca",
+    "1641",
+    "melaka belanda",
+    "belanda ambil melaka",
+    "belanda merampas melaka",
+    "penguasaan belanda",
+    "penaklukan belanda",
+    "voc tawan melaka",
+    "voc menawan melaka",
+    "perang melaka 1641"
+   ],
+   "t": 60,
+   "f": "Belanda menawan Melaka daripada Portugis pada 1641."
+  },
+  {
+   "n": "Sandakan Death March",
+   "a": [
+    "perarakan maut",
+    "tawanan perang sandakan",
+    "tahanan perang sandakan",
+    "sandakan pow",
+    "sandakan 1945",
+    "kem sandakan",
+    "perjalanan maut ranau",
+    "ranau death march",
+    "tragedi sandakan",
+    "pow sandakan"
+   ],
+   "t": 60,
+   "f": "Perarakan Maut Sandakan berlaku dari 1945 dan tamat pada Jun tahun itu."
+  },
+  {
+   "n": "Pertempuran Pulau Pinang 1914",
+   "a": [
+    "battle of penang",
+    "pertempuran pulau pinang",
+    "kapal emden",
+    "sms emden",
+    "emden",
+    "28 oktober 1914",
+    "pulau pinang 1914",
+    "penang 1914",
+    "kapal perang jerman pulau pinang",
+    "jerman serang pulau pinang",
+    "german attack on penang",
+    "perang dunia pertama pulau pinang",
+    "perang dunia 1 pulau pinang",
+    "ww1 penang",
+    "ww1 pulau pinang"
+   ],
+   "t": 60,
+   "f": "Pertempuran Pulau Pinang berlaku pada 28 Oktober 1914."
+  },
+  {
+   "n": "Krisis Perak 2009",
+   "a": [
+    "krisis perlembagaan perak",
+    "krisis politik perak",
+    "kemelut perak",
+    "perak crisis",
+    "nizar jamaluddin",
+    "nizar",
+    "zambry",
+    "sidang di bawah pokok",
+    "sidang bawah pokok",
+    "sidang dewan di bawah pokok",
+    "sidang dewan bawah pokok",
+    "persidangan di bawah pokok",
+    "persidangan bawah pokok",
+    "dun bawah pokok",
+    "dun di bawah pokok",
+    "adun lompat parti",
+    "31 januari 2009",
+    "31 january 2009",
+    "dua menteri besar",
+    "dua mb"
+   ],
+   "t": 60,
+   "f": "Krisis politik Perak bermula pada 31 Januari 2009 apabila beberapa ahli dewan negeri hilang, dan Mahkamah Persekutuan mengesahkan Zambry pada 9 Februari 2010."
+  },
+  {
+   "n": "Pilihan Raya Umum 2013",
+   "a": [
+    "pru13",
+    "pru 13",
+    "pru13 2013",
+    "pru 2013",
+    "pilihan raya umum ke 13",
+    "pilihan raya umum ke13",
+    "pilihan raya 2013",
+    "pilihan raya ke 13",
+    "pilihan raya ke13",
+    "ge13",
+    "ge 13",
+    "ge13 2013",
+    "general election 2013",
+    "5 mei 2013",
+    "5 may 2013",
+    "tsunami cina",
+    "undi popular pembangkang",
+    "pembangkang menang undi popular",
+    "bn menang undi popular",
+    "bn kalah undi popular",
+    "dakwat kekal",
+    "dakwat tak kekal"
+   ],
+   "t": 60,
+   "f": "Pada pilihan raya umum 5 Mei 2013, BN menang tetapi pembangkang memenangi undi popular."
+  },
+  {
+   "n": "PRU15 2022",
+   "a": [
+    "pru15",
+    "pru 15",
+    "pru 2022",
+    "pilihan raya umum 2022",
+    "pilihan raya umum ke 15",
+    "pilihan raya umum ke15",
+    "pilihan raya 2022",
+    "pilihan raya ke 15",
+    "pilihan raya ke15",
+    "ge15",
+    "ge 15",
+    "ge15 2022",
+    "general election 2022",
+    "19 november 2022",
+    "19 nov 2022",
+    "parlimen tergantung",
+    "hung parliament",
+    "anwar jadi perdana menteri",
+    "anwar perdana menteri kesepuluh",
+    "anwar pm ke 10",
+    "anwar pm kesepuluh",
+    "anwar dilantik perdana menteri",
+    "anwar dilantik pm",
+    "kerajaan perpaduan"
+   ],
+   "t": 60,
+   "f": "PRU15 pada 19 November 2022 menghasilkan parlimen tergantung (PH 82, PN 74, BN 30), dan Anwar Ibrahim dilantik Perdana Menteri ke-10 pada 24 November 2022."
+  },
+  {
+   "n": "Al-Ma'unah",
+   "a": [
+    "al maunah",
+    "almaunah",
+    "rompakan senjata kem tentera",
+    "bukit jenalik",
+    "sauk 2000",
+    "kem tentera sauk",
+    "rompakan kem sauk",
+    "jenalik",
+    "amin razali"
+   ],
+   "t": 60,
+   "f": "Rompakan senjata Al-Ma'unah dan pertempuran di Bukit Jenalik berlaku pada 2 hingga 6 Julai 2000; dua anggota keselamatan terbunuh."
+  },
+  {
+   "n": "Pengepungan AIA 1975",
+   "a": [
+    "aia hostage",
+    "krisis tebusan aia",
+    "bangunan aia",
+    "pengganas jepun aia",
+    "tentera merah jepun",
+    "japanese red army",
+    "5 ogos 1975",
+    "aia 1975",
+    "krisis tebusan 1975",
+    "krisis tebusan kedutaan amerika",
+    "kedutaan amerika 1975"
+   ],
+   "t": 60,
+   "f": "Krisis tebusan di bangunan AIA, Kuala Lumpur, berlaku pada 5 Ogos 1975."
+  },
+  {
+   "n": "Kebakaran Darul Quran Ittifaqiyah",
+   "a": [
+    "darul quran ittifaqiyah",
+    "kebakaran darul quran",
+    "kebakaran tahfiz",
+    "tragedi tahfiz",
+    "tragedi tahfiz 2017",
+    "14 september 2017",
+    "tahfiz kebakaran",
+    "tahfiz fire",
+    "darul quran fire"
+   ],
+   "t": 60,
+   "f": "Kebakaran madrasah Darul Quran Ittifaqiyah pada 14 September 2017 meragut 23 nyawa."
+  },
+  {
+   "n": "Bukit Antarabangsa",
+   "a": [
+    "6 disember 2008",
+    "tanah runtuh 2008",
+    "tanah runtuh ampang",
+    "tanah runtuh hulu kelang 2008",
+    "tanah runtuh hulu klang"
+   ],
+   "t": 60,
+   "f": "Tanah runtuh Bukit Antarabangsa berlaku pada 6 Disember 2008 sekitar 3.50 pagi; 4 orang maut."
+  },
+  {
+   "n": "Banjir Kuning 2014",
+   "a": [
+    "banjir 2014",
+    "banjir besar 2014",
+    "banjir kuning",
+    "banjir kelantan",
+    "banjir besar kelantan",
+    "banjir pantai timur",
+    "banjir besar pantai timur",
+    "banjir disember 2014",
+    "banjir besar disember 2014",
+    "banjir akhir 2014",
+    "banjir hujung tahun",
+    "banjir besar hujung tahun",
+    "banjir 15 disember",
+    "2014 malaysian floods",
+    "2014 floods",
+    "floods 2014",
+    "flood 2014",
+    "2014 2015 malaysian floods",
+    "2014 2015 floods",
+    "2014 2015 flood",
+    "2014 2015 malaysia floods",
+    "2014 2015 malaysian flood"
+   ],
+   "t": 60,
+   "f": "Banjir 15 Disember 2014 hingga 3 Januari 2015 melanda 11 negeri dan meragut 21 nyawa."
+  },
+  {
+   "n": "Tsunami 2004",
+   "a": [
+    "tsunami",
+    "tsunami aceh",
+    "26 disember 2004",
+    "2004 tsunami",
+    "tsunami malaysia",
+    "tsunami kedah",
+    "tsunami langkawi"
+   ],
+   "t": 60,
+   "f": "Tsunami Lautan Hindi pada 26 Disember 2004 meragut 67 nyawa di Malaysia."
+  },
+  {
+   "n": "Gempa Bumi Sabah 2015",
+   "a": [
+    "gempa bumi sabah",
+    "gempa bumi kundasang",
+    "gempa bumi ranau",
+    "gempa bumi kinabalu",
+    "gempa bumi gunung kinabalu",
+    "gempa kinabalu",
+    "gempa sabah",
+    "gempa ranau",
+    "gempa kundasang",
+    "5 jun 2015",
+    "sabah earthquake",
+    "ranau earthquake",
+    "kinabalu earthquake",
+    "pendaki asing kinabalu bogel",
+    "pendaki bogel"
+   ],
+   "t": 60,
+   "f": "Gempa bumi Sabah pada 5 Jun 2015 meragut 18 pendaki di Gunung Kinabalu."
+  },
+  {
+   "n": "Pembunuhan Kim Jong-nam",
+   "a": [
+    "kim jong nam",
+    "abang tiri kim jong un",
+    "abang kim jong un",
+    "vx nerve agent",
+    "racun vx",
+    "13 februari 2017"
+   ],
+   "t": 60,
+   "f": "Kim Jong-nam dibunuh di KLIA pada 13 Februari 2017 menggunakan agen saraf VX."
+  },
+  {
+   "n": "Bersih",
+   "a": [
+    "perhimpunan bersih",
+    "himpunan bersih",
+    "bersih 2007",
+    "bersih 2011",
+    "bersih 2012",
+    "bersih 2015",
+    "bersih 2016",
+    "bersih rally",
+    "walk for democracy"
+   ],
+   "t": 60,
+   "f": "Perhimpunan Bersih pertama diadakan di Kuala Lumpur pada 10 November 2007; Bersih 2.0 pada 9 Julai 2011."
+  },
+  {
+   "n": "Perhimpunan HINDRAF",
+   "a": [
+    "hindraf",
+    "hindraf 2007",
+    "himpunan hindraf",
+    "hindraf rally",
+    "25 november 2007",
+    "rally hindraf"
+   ],
+   "t": 60,
+   "f": "Perhimpunan HINDRAF pada 25 November 2007 dihadiri lebih 30,000 orang."
+  },
+  {
+   "n": "Rusuhan Kuil Sri Maha Mariamman",
+   "a": [
+    "kuil seafield",
+    "rusuhan kuil subang jaya",
+    "rusuhan kuil usj",
+    "seafield temple",
+    "kuil sri maha mariamman",
+    "rusuhan seafield",
+    "kes adib",
+    "adib bomba",
+    "muhammad adib",
+    "kematian adib",
+    "kematian bomba adib",
+    "usj 25"
+   ],
+   "t": 60,
+   "f": "Rusuhan di Kuil Sri Maha Mariamman, Subang Jaya, berlaku pada 26 hingga 27 November 2018; seorang anggota bomba meninggal kemudian."
+  },
+  {
+   "n": "Rusuhan Kampung Medan",
+   "a": [
+    "kampung medan",
+    "kg medan",
+    "rusuhan kaum 2001",
+    "rusuhan petaling jaya 2001",
+    "rusuhan 2001",
+    "4 mac 2001"
+   ],
+   "t": 60,
+   "f": "Pertempuran di Kampung Medan, Petaling Jaya, berlangsung dari 4 hingga 13 Mac 2001."
+  },
+  {
+   "n": "Wabak Nipah",
+   "a": [
+    "nipah",
+    "virus nipah",
+    "nipah 1998",
+    "nipah 1999",
+    "nipah virus",
+    "nipah outbreak",
+    "nipah babi",
+    "babi nipah"
+   ],
+   "t": 60,
+   "f": "Wabak virus Nipah berlaku pada 1998 hingga 1999."
+  },
+  {
+   "n": "Darurat 2021",
+   "a": [
+    "darurat covid",
+    "darurat covid19",
+    "12 januari 2021",
+    "darurat muhyiddin",
+    "ordinan darurat",
+    "darurat nasional",
+    "emergency 2021",
+    "darurat 1 ogos 2021"
+   ],
+   "t": 60,
+   "f": "Darurat diisytiharkan pada 12 Januari 2021 sehingga 1 Ogos 2021."
+  },
+  {
+   "n": "Kejatuhan Kerajaan Muhyiddin 2021",
+   "a": [
+    "muhyiddin letak jawatan",
+    "muhyiddin meletak jawatan",
+    "muhyiddin berhenti",
+    "muhyiddin berundur",
+    "16 ogos 2021",
+    "ismail sabri jadi perdana menteri",
+    "ismail sabri dilantik perdana menteri",
+    "ismail sabri dilantik pm",
+    "ismail sabri pm kesembilan",
+    "ismail sabri perdana menteri kesembilan",
+    "ismail sabri 2021",
+    "21 ogos 2021",
+    "krisis politik 2021",
+    "krisis politik ogos 2021",
+    "umno tarik sokongan",
+    "kejatuhan kerajaan pn",
+    "pn jatuh",
+    "pn tumbang"
+   ],
+   "t": 60,
+   "f": "Muhyiddin meletak jawatan sebagai Perdana Menteri pada 16 Ogos 2021 dan Ismail Sabri mengangkat sumpah pada 21 Ogos 2021."
+  },
+  {
+   "n": "Deklarasi ASEAN 1967",
+   "a": [
+    "asean ditubuhkan",
+    "penubuhan asean",
+    "pengisytiharan asean",
+    "pengisytiharan bangkok 1967",
+    "deklarasi bangkok",
+    "bangkok declaration",
+    "asean declaration",
+    "8 ogos 1967",
+    "asean 1967",
+    "pembentukan asean",
+    "asean founding"
+   ],
+   "t": 60,
+   "f": "Deklarasi ASEAN (Deklarasi Bangkok) ditandatangani pada 8 Ogos 1967."
+  },
+  {
+   "n": "Rukun Negara",
+   "a": [
+    "31 ogos 1970",
+    "majlis gerakan negara",
+    "mageran",
+    "mageran 1969"
+   ],
+   "t": 60,
+   "f": "Rukun Negara dilaksanakan pada 31 Ogos 1970."
+  },
+  {
+   "n": "Dasar Ekonomi Baru",
+   "a": [
+    "deb",
+    "deb 1971",
+    "pelancaran deb",
+    "new economic policy",
+    "nep",
+    "nep 1971",
+    "11 julai 1971",
+    "deb diperkenalkan",
+    "pengenalan deb",
+    "pelaksanaan deb"
+   ],
+   "t": 60,
+   "f": "Dasar Ekonomi Baru dilancarkan pada 11 Julai 1971."
+  },
+  {
+   "n": "Pembentukan Negeri-Negeri Melayu Bersekutu",
+   "a": [
+    "nmb",
+    "nmb 1896",
+    "negeri negeri melayu bersekutu",
+    "pembentukan nmb",
+    "penubuhan nmb",
+    "federated malay states",
+    "fms",
+    "fms 1896",
+    "pembentukan fms"
+   ],
+   "t": 60,
+   "f": "Negeri-Negeri Melayu Bersekutu dibentuk pada 1896."
+  },
+  {
+   "n": "Negeri-Negeri Selat Jadi Tanah Jajahan Mahkota",
+   "a": [
+    "negeri negeri selat",
+    "straits settlements",
+    "1 april 1867"
+   ],
+   "t": 60,
+   "f": "Negeri-Negeri Selat menjadi tanah jajahan Mahkota pada 1 April 1867."
+  },
+  {
+   "n": "Jawatankuasa Cobbold",
+   "a": [
+    "suruhanjaya cobbold",
+    "cobbold commission",
+    "cobbold 1962",
+    "misi cobbold",
+    "lord cobbold",
+    "cobbold",
+    "jawatankuasa antara kerajaan",
+    "igc",
+    "20 perkara",
+    "18 perkara",
+    "perkara 20",
+    "perkara 18"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Perisytiharan Malaysia oleh Tunku",
+   "a": [
+    "tunku cadang malaysia di singapura",
+    "27 mei 1961",
+    "tunku abdul rahman cadang malaysia",
+    "tunku umum malaysia",
+    "cadangan penubuhan malaysia",
+    "cadangan malaysia 1961",
+    "tunku 1961",
+    "gagasan malaysia 1961",
+    "rancangan malaysia",
+    "rancangan penubuhan malaysia",
+    "gagasan persekutuan malaysia",
+    "cadangan tunku",
+    "ucapan tunku di singapura",
+    "ucapan malaysia tunku",
+    "tunku umumkan malaysia"
+   ],
+   "t": 85,
+   "f": "Tunku Abdul Rahman mencadangkan Malaysia pada 27 Mei 1961."
+  },
+  {
+   "n": "Pemberontakan Brunei 1962",
+   "a": [
+    "pemberontakan brunei",
+    "brunei revolt",
+    "azahari",
+    "tnku",
+    "brunei rebellion",
+    "8 disember 1962",
+    "pemberontakan tnku",
+    "pemberontakan azahari",
+    "kalimantan utara",
+    "parti rakyat brunei",
+    "azahari brunei",
+    "pemberontakan rakyat brunei",
+    "brunei 1962"
+   ],
+   "t": 85,
+   "f": "Pemberontakan Brunei berlangsung dari 8 hingga 17 Disember 1962."
+  },
+  {
+   "n": "Rusuhan Sabah 1986",
+   "a": [
+    "rusuhan sabah",
+    "sabah riots",
+    "silent riot",
+    "letupan kota kinabalu 1986",
+    "1986 sabah",
+    "sabah 1986",
+    "pbs 1986",
+    "pbs menang 1986",
+    "kemelut sabah",
+    "krisis sabah",
+    "12 mac 1986",
+    "sabah emergency",
+    "harris salleh pbs",
+    "pairin"
+   ],
+   "t": 85,
+   "f": "Letupan di Kota Kinabalu, Sandakan dan Tawau pada 12 Mac 1986 disusuli perintah berkurung 39 hari."
+  },
+  {
+   "n": "Hartal 1947",
+   "a": [
+    "hartal",
+    "putera amcja",
+    "amcja",
+    "perlembagaan rakyat",
+    "pemogokan 1947",
+    "20 oktober 1947"
+   ],
+   "t": 85,
+   "f": "PUTERA-AMCJA menganjurkan Hartal 1947 sebagai bantahan terhadap cadangan Persekutuan."
+  },
+  {
+   "n": "Perjanjian Burney 1826",
+   "a": [
+    "burney treaty",
+    "burney",
+    "henry burney",
+    "perjanjian british siam",
+    "1826"
+   ],
+   "t": 85,
+   "f": "Perjanjian Burney 1826 membahagikan negeri-negeri Melayu utara; pada tahun itu juga Negeri-Negeri Selat ditubuhkan."
+  },
+  {
+   "n": "Pembunuhan Sook Ching",
+   "a": [
+    "sook ching",
+    "pembunuhan beramai ramai cina",
+    "pembunuhan orang cina oleh jepun",
+    "pembunuhan orang cina zaman jepun"
+   ],
+   "t": 85,
+   "f": "Pembunuhan Sook Ching berlaku pada 1942."
+  },
+  {
+   "n": "Parit Sulong",
+   "a": [
+    "23 januari 1942",
+    "pertempuran muar",
+    "muar 1942",
+    "perang muar"
+   ],
+   "t": 85,
+   "f": "Pertempuran Muar berlaku pada 14 Januari 1942 dan pembunuhan Parit Sulong pada 23 Januari 1942."
+  },
+  {
+   "n": "Kebangkitan Haji Abdul Rahman Limbong",
+   "a": [
+    "abdul rahman limbong",
+    "tok limbong",
+    "penentangan limbong",
+    "pemberontakan terengganu",
+    "kebangkitan terengganu",
+    "kebangkitan petani terengganu",
+    "kuala berang",
+    "penentangan terengganu",
+    "penentangan hj abd rahman limbong",
+    "haji abd rahman limbong",
+    "pemberontakan limbong",
+    "kebangkitan limbong"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pencerobohan Siam ke atas Kedah 1821",
+   "a": [
+    "siam serang kedah",
+    "siam menyerang kedah",
+    "kedah diserang siam",
+    "kedah ditawan siam",
+    "siam taklukkan kedah",
+    "siam tawan kedah",
+    "1821",
+    "kedah 1821",
+    "serangan siam kedah",
+    "serangan siam ke atas kedah",
+    "siam invasion kedah",
+    "invasion of kedah",
+    "penaklukan kedah",
+    "kedah jatuh ke tangan siam",
+    "kedah jatuh kepada siam",
+    "kedah jatuh siam"
+   ],
+   "t": 85,
+   "f": "Siam menyerang Kedah pada November 1821."
+  },
+  {
+   "n": "Kelantan Emergency 1977",
+   "a": [
+    "darurat kelantan",
+    "kelantan emergency",
+    "krisis kelantan 1977",
+    "kemelut kelantan",
+    "8 november 1977",
+    "pas disingkir dari bn",
+    "pas keluar bn",
+    "pas dipecat dari bn",
+    "pas dipecat bn",
+    "pas dipecat dari barisan nasional",
+    "pas keluar barisan nasional",
+    "mohamed nasir"
+   ],
+   "t": 85,
+   "f": "Darurat Kelantan diisytiharkan pada 8 November 1977."
+  },
+  {
+   "n": "Langkah Kajang",
+   "a": [
+    "kajang move",
+    "kajang",
+    "prk kajang",
+    "azmin ali menteri besar",
+    "azmin ali dilantik menteri besar",
+    "azmin dilantik menteri besar",
+    "krisis selangor 2014",
+    "kemelut selangor",
+    "khalid ibrahim",
+    "27 januari 2014",
+    "27 jan 2014"
+   ],
+   "t": 85,
+   "f": "Krisis Langkah Kajang bermula pada 27 Januari 2014 dan berakhir pada 23 September 2014 dengan Azmin Ali dilantik Menteri Besar Selangor."
+  },
+  {
+   "n": "Pengganas Sipadan",
+   "a": [
+    "penculikan sipadan",
+    "sipadan kidnapping",
+    "penculikan pulau sipadan",
+    "sipadan 2000",
+    "abu sayyaf sipadan",
+    "penculikan pelancong sipadan",
+    "23 april 2000"
+   ],
+   "t": 85,
+   "f": "Penculikan Sipadan berlaku pada 23 April 2000; 21 tebusan ditawan oleh militan Abu Sayyaf."
+  },
+  {
+   "n": "Kebakaran Sekolah Agama Guar Chempedak",
+   "a": [
+    "kebakaran madrasah",
+    "kebakaran sekolah agama kedah",
+    "madrasah terbakar",
+    "guar chempedak",
+    "kebakaran asrama agama kedah",
+    "kebakaran asrama kedah",
+    "22 september 1989",
+    "tragedi madrasah kedah",
+    "madrasah fire"
+   ],
+   "t": 85,
+   "f": "Kebakaran madrasah di Guar Chempedak, Kedah, pada 22 September 1989 meragut kira-kira 27 pelajar."
+  },
+  {
+   "n": "Tanah Runtuh Genting Highlands 1995",
+   "a": [
+    "tanah runtuh genting",
+    "tanah runtuh jalan genting",
+    "genting highlands landslide",
+    "genting landslide",
+    "genting 1995",
+    "29 jun 1995",
+    "genting sempah 1995"
+   ],
+   "t": 85,
+   "f": "Tanah runtuh di jalan Genting Highlands pada 29 Jun 1995 meragut 20 nyawa."
+  },
+  {
+   "n": "Tragedi Double Six",
+   "a": [
+    "kemalangan helikopter sabah 1976",
+    "nahas helikopter sabah 1976",
+    "fuad stephens",
+    "donald stephens",
+    "nahas kapal terbang sabah 1976",
+    "nahas udara sabah 1976",
+    "6 jun 1976",
+    "nahas pesawat sabah 1976",
+    "kemalangan pesawat sabah 1976"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Nahas MH653",
+   "a": [
+    "mh653",
+    "mas 653",
+    "flight 653",
+    "malaysian airline system 653",
+    "penerbangan 653",
+    "penerbangan mh653",
+    "tanjung kupang",
+    "kemalangan mh653",
+    "4 disember 1977",
+    "4 december 1977",
+    "nahas pesawat mas 1977",
+    "nahas pesawat mas johor",
+    "nahas pesawat johor",
+    "nahas kapal terbang johor",
+    "nahas kapal terbang mas",
+    "pembajakan mh653",
+    "pembajakan pesawat mas",
+    "pembajakan kapal terbang mas",
+    "pembajakan pesawat 1977",
+    "pembajakan kapal terbang 1977"
+   ],
+   "t": 85,
+   "f": "Penerbangan Malaysian Airline System 653 terhempas di Tanjung Kupang pada 4 Disember 1977."
+  },
+  {
+   "n": "Nahas MH2133",
+   "a": [
+    "mh2133",
+    "mas 2133",
+    "flight 2133",
+    "malaysia airlines 2133",
+    "penerbangan 2133",
+    "penerbangan mh2133",
+    "nahas tawau",
+    "nahas pesawat tawau",
+    "nahas kapal terbang tawau",
+    "nahas fokker tawau",
+    "nahas fokker 50",
+    "fokker 50 tawau",
+    "fokker 50 1995",
+    "15 september 1995",
+    "nahas pesawat mas tawau",
+    "nahas pesawat mas sabah 1995",
+    "nahas pesawat sabah 1995",
+    "nahas kapal terbang sabah 1995",
+    "nahas udara tawau",
+    "nahas udara sabah 1995"
+   ],
+   "t": 85,
+   "f": "Penerbangan Malaysia Airlines 2133 terhempas berhampiran Tawau pada 15 September 1995; 34 maut."
+  },
+  {
+   "n": "Runtuhan Terminal Feri Sultan Abdul Halim",
+   "a": [
+    "terminal feri sultan abdul halim",
+    "terminal feri butterworth",
+    "tragedi terminal feri pulau pinang",
+    "tragedi jejantas feri",
+    "tragedi jambatan feri",
+    "ferry terminal collapse",
+    "penang ferry terminal",
+    "31 julai 1988",
+    "terminal feri runtuh",
+    "jambatan jeti feri runtuh"
+   ],
+   "t": 85,
+   "f": "Jambatan terminal feri Sultan Abdul Halim di Pulau Pinang runtuh pada 31 Julai 1988; 32 maut."
+  },
+  {
+   "n": "Letupan Kilang Bright Sparklers",
+   "a": [
+    "bright sparklers",
+    "tragedi kilang bunga api",
+    "letupan sungai buloh",
+    "7 mei 1991",
+    "sungai buloh explosion",
+    "sungai buloh fireworks factory explosion"
+   ],
+   "t": 85,
+   "f": "Kilang bunga api Bright Sparklers di Sungai Buloh meletup pada 7 Mei 1991; 26 maut."
+  },
+  {
+   "n": "Banjir Besar 1971",
+   "a": [
+    "banjir kilat kuala lumpur 1971",
+    "banjir kuala lumpur 1971",
+    "banjir kilat 1971",
+    "banjir 1971",
+    "banjir besar kuala lumpur",
+    "banjir kl 1971",
+    "banjir besar kl",
+    "banjir sungai klang 1971",
+    "banjir klang 1971",
+    "banjir besar klang 1971",
+    "5 januari 1971",
+    "kuala lumpur flash flood",
+    "kl flash flood",
+    "kuala lumpur flood",
+    "kl flood"
+   ],
+   "t": 85,
+   "f": "Banjir kilat Kuala Lumpur pada 5 Januari 1971 meragut 32 nyawa."
+  },
+  {
+   "n": "Taufan Greg 1996",
+   "a": [
+    "taufan greg",
+    "greg",
+    "ribut greg",
+    "greg 1996",
+    "keningau 1996",
+    "banjir keningau",
+    "greg keningau",
+    "bencana greg",
+    "26 disember 1996",
+    "26 december 1996",
+    "greg sabah",
+    "greg storm",
+    "typhoon greg"
+   ],
+   "t": 85,
+   "f": "Tekanan rendah tropika Greg melanda Sabah pada 26 Disember 1996 dan meragut 238 nyawa."
+  },
+  {
+   "n": "Nahas LRT Kelana Jaya",
+   "a": [
+    "lrt kelana jaya",
+    "pelanggaran lrt",
+    "kemalangan lrt",
+    "nahas lrt",
+    "lrt bertembung",
+    "lrt berlanggar",
+    "lrt collision",
+    "28 mei 2021",
+    "kelana jaya lrt"
+   ],
+   "t": 85,
+   "f": "Dua tren LRT berlanggar berhampiran KLCC pada 28 Mei 2021; 213 cedera."
+  },
+  {
+   "n": "Tanah Runtuh Batang Kali 2022",
+   "a": [
+    "tragedi father's day",
+    "tragedi fathers day",
+    "tanah runtuh tapak perkhemahan",
+    "tanah runtuh perkhemahan",
+    "tanah runtuh ladang organik",
+    "16 disember 2022",
+    "16 december 2022"
+   ],
+   "t": 85,
+   "f": "Tanah runtuh Batang Kali pada 16 Disember 2022 meragut 31 nyawa."
+  },
+  {
+   "n": "Perhimpunan Anti-ICERD",
+   "a": [
+    "anti icerd",
+    "icerd",
+    "icerd rally",
+    "8 disember 2018",
+    "himpunan icerd",
+    "bantahan icerd",
+    "bantah icerd",
+    "icerd 2018"
+   ],
+   "t": 85,
+   "f": "Perhimpunan Anti-ICERD diadakan pada 8 Disember 2018."
+  },
+  {
+   "n": "Peletakan Jawatan Agong 2019",
+   "a": [
+    "agong letak jawatan",
+    "agong meletak jawatan",
+    "sultan muhammad v letak jawatan",
+    "sultan muhammad v meletak jawatan",
+    "sultan muhammad v berhenti",
+    "sultan muhammad v turun takhta",
+    "agong turun takhta",
+    "agong pertama letak jawatan",
+    "agong pertama meletak jawatan",
+    "6 januari 2019",
+    "6 jan 2019",
+    "king resigns",
+    "king resign",
+    "agong resign",
+    "agong resigns"
+   ],
+   "t": 85,
+   "f": "Sultan Muhammad V menjadi Agong pertama yang meletak jawatan pada 6 Januari 2019."
+  },
+  {
+   "n": "Mahathir Letak Jawatan 2003",
+   "a": [
+    "mahathir bersara",
+    "mahathir meletak jawatan 2003",
+    "mahathir serah kuasa abdullah badawi",
+    "abdullah badawi jadi perdana menteri",
+    "abdullah badawi dilantik perdana menteri",
+    "abdullah badawi dilantik pm",
+    "abdullah badawi pm kelima",
+    "abdullah badawi perdana menteri kelima",
+    "pak lah jadi perdana menteri",
+    "pak lah dilantik perdana menteri",
+    "pak lah dilantik pm",
+    "pak lah pm kelima",
+    "pak lah perdana menteri kelima",
+    "31 oktober 2003",
+    "1 november 2003",
+    "peralihan kuasa 2003",
+    "peralihan kuasa mahathir abdullah",
+    "22 jun 2002",
+    "mahathir umum letak jawatan",
+    "mahathir umum peletakan jawatan"
+   ],
+   "t": 85,
+   "f": "Mahathir meletak jawatan pada 31 Oktober 2003 dan Abdullah Ahmad Badawi mengangkat sumpah keesokan harinya."
+  },
+  {
+   "n": "Sukan Komanwel 1998",
+   "a": [
+    "komanwel 1998",
+    "sukan komanwel",
+    "commonwealth games 1998",
+    "commonwealth games kuala lumpur",
+    "komanwel kl",
+    "komanwel 98",
+    "commonwealth games 98",
+    "commonwealth games kl"
+   ],
+   "t": 85,
+   "f": "Sukan Komanwel 1998 diadakan di Kuala Lumpur pada 11 hingga 21 September 1998."
+  },
+  {
+   "n": "Penubuhan Barisan Nasional",
+   "a": [
+    "barisan nasional ditubuhkan",
+    "penubuhan bn",
+    "pembentukan bn",
+    "pembentukan barisan nasional",
+    "barisan nasional 1974",
+    "bn 1974",
+    "perikatan jadi bn",
+    "perikatan jadi barisan nasional",
+    "perikatan bertukar bn",
+    "perikatan bertukar barisan nasional",
+    "1 jun 1974",
+    "bn didaftarkan",
+    "barisan nasional didaftarkan",
+    "bn ditubuhkan"
+   ],
+   "t": 85,
+   "f": "Barisan Nasional didaftarkan pada 1 Jun 1974 bagi menggantikan Perikatan."
+  },
+  {
+   "n": "Penyerahan Sarawak kepada British 1946",
+   "a": [
+    "sarawak jadi tanah jajahan mahkota",
+    "sarawak tanah jajahan mahkota",
+    "sarawak crown colony",
+    "sarawak jadi crown colony",
+    "sarawak diserahkan kepada british",
+    "penyerahan sarawak",
+    "cession of sarawak",
+    "vyner brooke",
+    "1 julai 1946",
+    "anti cession sarawak"
+   ],
+   "t": 85,
+   "f": "Sarawak diisytiharkan Tanah Jajahan Mahkota pada 1 Julai 1946."
+  },
+  {
+   "n": "Serangan Balai Polis Ulu Tiram",
+   "a": [
+    "ulu tiram",
+    "17 mei 2024",
+    "17 may 2024"
+   ],
+   "t": 85,
+   "f": "Balai polis Ulu Tiram diserang pada 17 Mei 2024; dua anggota polis terbunuh."
+  },
+  {
+   "n": "Nahas Pesawat Elmina",
+   "a": [
+    "nahas elmina",
+    "nahas pesawat sungai buloh",
+    "kemalangan elmina",
+    "kemalangan pesawat elmina",
+    "pesawat terhempas elmina",
+    "pesawat terhempas sungai buloh",
+    "kapal terbang terhempas elmina",
+    "kapal terbang terhempas sungai buloh",
+    "elmina crash",
+    "elmina plane crash",
+    "17 ogos 2023",
+    "17 august 2023",
+    "beechcraft premier i",
+    "beechcraft premier 2023"
+   ],
+   "t": 85,
+   "f": "Pesawat Beechcraft Premier I terhempas di Sungai Buloh pada 17 Ogos 2023; 10 maut."
+  },
+  {
+   "n": "Nahas Helikopter TLDM Lumut",
+   "a": [
+    "nahas helikopter lumut",
+    "nahas helikopter tldm",
+    "helikopter tldm berlanggar",
+    "helikopter berlanggar lumut",
+    "dua helikopter berlanggar",
+    "lumut helicopter crash",
+    "tldm helicopter crash",
+    "rmn helicopter crash",
+    "23 april"
+   ],
+   "t": 85,
+   "f": "Dua helikopter TLDM berlanggar di Lumut pada 23 April 2024; 10 maut."
+  },
+  {
+   "n": "Letupan Paip Gas Putra Heights",
+   "a": [
+    "putra heights",
+    "letupan paip gas",
+    "kebakaran paip gas"
+   ],
+   "t": 85,
+   "f": "Letupan paip gas di Putra Heights pada 1 April 2025 mencederakan kira-kira 150 orang; tiada kematian."
+  },
+  {
+   "n": "Nahas Bas Gerik",
+   "a": [
+    "nahas bas pelajar upsi",
+    "kemalangan bas pelajar upsi",
+    "upsi bus crash",
+    "upsi bus accident",
+    "tragedi gerik",
+    "tragedi gerik 2025",
+    "tragedi bas gerik",
+    "tragedi bas upsi"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pemberontakan Jesselton",
+   "a": [
+    "jesselton revolt",
+    "jesselton uprising",
+    "pemberontakan kinabalu",
+    "gerila kinabalu",
+    "albert kwok",
+    "pemberontakan kota kinabalu",
+    "double tenth",
+    "pemberontakan 10 oktober 1943",
+    "pemberontakan kwok",
+    "jesselton 1943",
+    "kinabalu guerrillas",
+    "kinabalu guerrilla movement",
+    "pemberontakan tentera jepun jesselton"
+   ],
+   "t": 100,
+   "f": "Pemberontakan Jesselton berlaku pada 1943 hingga 1944."
+  },
+  {
+   "n": "Pengepungan Penjara Pudu 1986",
+   "a": [
+    "pudu prison siege",
+    "kepungan pudu",
+    "pengepungan pudu",
+    "pudu 1986",
+    "tebusan pudu",
+    "rusuhan pudu",
+    "17 oktober 1986",
+    "pudu prison 1986",
+    "krisis penjara pudu"
+   ],
+   "t": 100,
+   "f": "Pengepungan Penjara Pudu berlangsung dari 17 hingga 22 Oktober 1986; tebusan diselamatkan selepas enam hari."
+  },
+  {
+   "n": "Insiden Dawn Raid",
+   "a": [
+    "serbuan subuh",
+    "serbuan guthrie",
+    "pengambilalihan guthrie",
+    "pnb guthrie",
+    "7 september 1981",
+    "pembelian guthrie",
+    "guthrie 1981",
+    "guthrie"
+   ],
+   "t": 100,
+   "f": "Dawn Raid ke atas Guthrie berlaku pada 7 September 1981."
+  },
+  {
+   "n": "Tanah Runtuh Kampar 1996",
+   "a": [
+    "kampar landslide",
+    "kampar mudslide",
+    "kampar 1996",
+    "tragedi kampar",
+    "29 ogos 1996",
+    "lumpur kampar"
+   ],
+   "t": 100,
+   "f": "Aliran lumpur di Kampar, Perak, pada 29 Ogos 1996 meragut 44 nyawa."
+  },
+  {
+   "n": "Campbell Complex",
+   "a": [
+    "kebakaran campbell",
+    "kebakaran kompleks campbell"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Letupan Tugu Negara",
+   "a": [
+    "tugu negara dibom",
+    "tugu negara meletup",
+    "pengeboman tugu negara",
+    "bom tugu negara",
+    "tugu negara 1975",
+    "tugu negara explosion",
+    "tugu negara bombing",
+    "tugu negara bomb",
+    "tugu negara bom",
+    "tugu negara diletupkan",
+    "tugu negara rosak",
+    "tugu negara dirosakkan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Perjanjian Manila 1963",
+   "a": [
+    "manila accord",
+    "persetujuan manila",
+    "perjanjian manila",
+    "31 julai 1963",
+    "un survey",
+    "tinjauan pbb",
+    "misi pbb",
+    "un mission 1963"
+   ],
+   "t": 100,
+   "f": "Manila Accord ditandatangani pada 31 Julai 1963."
+  },
+  {
+   "n": "Pilihan Raya Umum 1959",
+   "a": [
+    "pru 1959",
+    "pru1959",
+    "pilihan raya 1959",
+    "pilihan raya pertama selepas merdeka",
+    "pilihan raya umum pertama merdeka",
+    "pilihan raya pertama merdeka",
+    "19 ogos 1959",
+    "19 august 1959",
+    "general election 1959",
+    "1959 general election"
+   ],
+   "t": 100,
+   "f": "Pilihan raya umum pertama selepas merdeka diadakan pada 19 Ogos 1959."
+  },
+  {
+   "n": "Mogok Am 1946",
+   "a": [
+    "mogok am",
+    "pemogokan am",
+    "general strike",
+    "29 januari 1946"
+   ],
+   "t": 100,
+   "f": "Mogok am 24 jam berlaku di seluruh Tanah Melayu pada 29 Januari 1946."
+  },
+  {
+   "n": "Rusuhan Pulau Pinang 1967",
+   "a": [
+    "hartal pulau pinang",
+    "hartal 1967",
+    "rusuhan pulau pinang",
+    "rusuhan penang 1967",
+    "penang riots",
+    "penang hartal",
+    "rusuhan ringgit pulau pinang",
+    "rusuhan devaluasi pound",
+    "pulau pinang 1967"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Krisis Perlembagaan Sarawak 1966",
+   "a": [
+    "krisis sarawak 1966",
+    "krisis perlembagaan sarawak",
+    "krisis politik sarawak",
+    "ningkan",
+    "kalong ningkan",
+    "pemecatan ningkan",
+    "ketua menteri sarawak dipecat",
+    "pemecatan ketua menteri sarawak",
+    "sarawak constitutional crisis",
+    "sarawak crisis"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Penyerahan Labuan kepada British 1846",
+   "a": [
+    "labuan diserahkan kepada british",
+    "penyerahan labuan",
+    "labuan dijajah british",
+    "cession of labuan",
+    "brunei serah labuan",
+    "brunei serahkan labuan",
+    "18 disember 1846",
+    "18 december 1846",
+    "labuan 1846",
+    "british tawan brunei 1846",
+    "british menawan brunei 1846",
+    "british serang brunei"
+   ],
+   "t": 100,
+   "f": "Brunei menyerahkan Labuan kepada British pada 18 Disember 1846."
+  },
+  {
+   "n": "Pembinaan Landasan Kereta Api Pertama",
+   "a": [
+    "kereta api pertama",
+    "port weld",
+    "pelabuhan weld",
+    "first railway",
+    "1885 kereta api",
+    "1885 landasan kereta api",
+    "kereta api 1885"
+   ],
+   "t": 100,
+   "f": "Landasan kereta api pertama dari Taiping ke Port Weld dibina pada 1885."
+  },
+  {
+   "n": "Serangan Bom Tangan Movida",
+   "a": [
+    "movida",
+    "movida bar",
+    "serangan movida 2016",
+    "bom tangan puchong",
+    "serangan bom puchong",
+    "puchong grenade attack",
+    "puchong bar grenade attack",
+    "puchong bar attack",
+    "puchong bomb attack",
+    "puchong terrorist attack",
+    "serangan pengganas puchong",
+    "serangan pengganas movida",
+    "serangan pengganas bar puchong"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

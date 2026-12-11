@@ -1,0 +1,478 @@
+{
+ "id": "senjata",
+ "q": "Namakan satu senjata tradisional di Malaysia",
+ "strip": [
+  "senjata",
+  "tradisional"
+ ],
+ "answers": [
+  {
+   "n": "Keris",
+   "a": [
+    "kris",
+    "keris melayu",
+    "keris taming sari",
+    "taming sari",
+    "keris panjang",
+    "keris sundang"
+   ],
+   "t": 10,
+   "f": "Keris ialah tikam bilah bergelombang yang jadi lambang status, dan muncul pada beberapa lambang serta bendera negeri di Malaysia."
+  },
+  {
+   "n": "Parang",
+   "a": [
+    "parang melayu",
+    "parang panjang"
+   ],
+   "t": 10,
+   "f": "Parang ialah senjata dan alat memotong yang digunakan di seluruh alam Melayu."
+  },
+  {
+   "n": "Sumpit",
+   "a": [
+    "sumpitan",
+    "blowpipe",
+    "blowgun",
+    "sumpit dayak",
+    "sumpit orang asli"
+   ],
+   "t": 10,
+   "f": "Sumpit atau sumpitan ialah senjata tiup anak panah beracun, dan Orang Asli dianggap antara pakar terbaiknya."
+  },
+  {
+   "n": "Lembing",
+   "a": [
+    "javelin",
+    "lembing melayu"
+   ],
+   "t": 30,
+   "f": "Lembing ialah sejenis tombak lontar yang digunakan untuk berburu dan berperang."
+  },
+  {
+   "n": "Pedang",
+   "a": [
+    "sword",
+    "pedang melayu"
+   ],
+   "t": 30,
+   "f": "Pedang di Semenanjung Tanah Melayu biasanya bermata satu dan sedikit melengkung."
+  },
+  {
+   "n": "Tombak",
+   "a": [
+    "spear",
+    "tombak melayu"
+   ],
+   "t": 30,
+   "f": "Tombak ialah senjata panjang bermata besi yang disebut dalam Sulalatus Salatin."
+  },
+  {
+   "n": "Golok",
+   "a": [
+    "golok melayu",
+    "golok kedah",
+    "golok perak",
+    "golok rembau"
+   ],
+   "t": 30,
+   "f": "Golok Kedah, Golok Perak dan Golok Rembau antara jenis golok yang dikaitkan dengan silat Malaysia."
+  },
+  {
+   "n": "Kelewang",
+   "a": [
+    "klewang",
+    "kelewang kelantan",
+    "kelantanese klewang",
+    "kelewang pucuk berkait",
+    "kelewang jambul"
+   ],
+   "t": 30,
+   "f": "Kelewang Kelantan ialah pedang melengkung bermata satu, popular juga di Kedah dan Perlis."
+  },
+  {
+   "n": "Badik",
+   "a": [
+    "badik bugis"
+   ],
+   "t": 30,
+   "f": "Badik ialah pisau pendek yang berasal daripada masyarakat Bugis dan Makassar, dan disenaraikan antara senjata silat Malaysia."
+  },
+  {
+   "n": "Kerambit",
+   "a": [
+    "karambit",
+    "kurambik",
+    "kuku macan",
+    "kerambit melayu"
+   ],
+   "t": 30,
+   "f": "Kerambit ialah pisau kecil melengkung seperti kuku harimau, tersebar ke Malaysia melalui rangkaian perdagangan Asia Tenggara."
+  },
+  {
+   "n": "Tekpi",
+   "a": [
+    "cabang",
+    "chabang",
+    "tekpi melayu",
+    "trisula kecil"
+   ],
+   "t": 30,
+   "f": "Tekpi atau cabang ialah belantan besi tiga cabang, biasanya digunakan berpasangan dalam silat."
+  },
+  {
+   "n": "Mandau",
+   "a": [
+    "parang ilang",
+    "malat",
+    "bandau",
+    "baieng",
+    "pelepet",
+    "felepet",
+    "mandau dayak"
+   ],
+   "t": 30,
+   "f": "Mandau, juga dipanggil parang ilang oleh Iban, Bidayuh dan Penan, ialah senjata tradisional Dayak di Borneo."
+  },
+  {
+   "n": "Panah",
+   "a": [
+    "busur",
+    "bow",
+    "gandewa",
+    "busar",
+    "busur dan panah"
+   ],
+   "t": 30,
+   "f": "Panah disebut antara senjata tradisional dalam Sulalatus Salatin."
+  },
+  {
+   "n": "Meriam",
+   "a": [
+    "cannon",
+    "meriam melayu"
+   ],
+   "t": 30,
+   "f": "Meriam ialah perkataan Melayu umum untuk cannon."
+  },
+  {
+   "n": "Kapak",
+   "a": [
+    "axe",
+    "kapak kecil",
+    "chipan",
+    "jipan"
+   ],
+   "t": 60,
+   "f": "Kapak disebut antara senjata tradisional dalam Sulalatus Salatin."
+  },
+  {
+   "n": "Perisai",
+   "a": [
+    "shield",
+    "jebang",
+    "perisai melayu"
+   ],
+   "t": 60,
+   "f": "Perisai ialah pelindung, antaranya perisai rotan bulat dan jebang panjang bersegi enam yang digunakan puak peribumi."
+  },
+  {
+   "n": "Terabai",
+   "a": [
+    "terbai",
+    "talawang",
+    "kliau",
+    "klebit bok",
+    "kelempit",
+    "kelebit",
+    "perisai iban",
+    "perisai dayak"
+   ],
+   "t": 60,
+   "f": "Terabai ialah perisai kayu lonjong orang Iban Sarawak, kini digunakan dalam tarian ngajat dan upacara sambutan."
+  },
+  {
+   "n": "Lela",
+   "a": [
+    "lela rentaka",
+    "lila",
+    "rentaka"
+   ],
+   "t": 60,
+   "f": "Lela ialah meriam Melayu daripada gangsa atau loyang, dan Terengganu terkenal sebagai pengecor lela pada kurun ke-17."
+  },
+  {
+   "n": "Lantaka",
+   "a": [
+    "lantak",
+    "lantaka melayu"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Istinggar",
+   "a": [
+    "senapang istinggar",
+    "matchlock",
+    "senapang sumbu"
+   ],
+   "t": 60,
+   "f": "Istinggar ialah senapang sumbu Alam Melayu; contoh abad ke-18 di Royal Armouries dikaitkan dengan Malaysia."
+  },
+  {
+   "n": "Tumbuk Lada",
+   "a": [
+    "tumbok lada",
+    "tumbuk lada melayu"
+   ],
+   "t": 60,
+   "f": "Tumbuk lada ialah pisau tebal bermata dua berpemegang kepala burung kakak tua, dan disenaraikan antara senjata silat Malaysia."
+  },
+  {
+   "n": "Pemuras",
+   "a": [
+    "blunderbuss",
+    "bedil pemuras"
+   ],
+   "t": 85,
+   "f": "Pemuras ialah nama asli untuk blunderbuss."
+  },
+  {
+   "n": "Sundang",
+   "a": [
+    "sundang melayu"
+   ],
+   "t": 85,
+   "f": "Sundang disenaraikan antara pedang silat dalam senarai senjata tradisional Malaysia."
+  },
+  {
+   "n": "Pisau Raut",
+   "a": [
+    "pisau raut melayu"
+   ],
+   "t": 85,
+   "f": "Pisau raut disenaraikan antara senjata silat Malaysia."
+  },
+  {
+   "n": "Lading",
+   "a": [
+    "parang lading",
+    "lading melayu"
+   ],
+   "t": 85,
+   "f": "Parang lading disenaraikan antara senjata silat Malaysia."
+  },
+  {
+   "n": "Beladau",
+   "a": [
+    "belati",
+    "terakol",
+    "tarkul",
+    "beladau melayu"
+   ],
+   "t": 85,
+   "f": "Beladau ialah pisau kecil melengkung yang dibawa di pinggang untuk perlindungan diri."
+  },
+  {
+   "n": "Tongkat",
+   "a": [
+    "belantan",
+    "tongkat silat"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Toya",
+   "a": [
+    "toya silat",
+    "tongkat panjang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Trisula",
+   "a": [
+    "trident",
+    "serampang"
+   ],
+   "t": 85,
+   "f": "Trisula ialah tombak bercabang tiga, dan Orang Asli juga disebut menggunakannya."
+  },
+  {
+   "n": "Seligi",
+   "a": [
+    "geranggang",
+    "bamboo spear"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kapak Siam",
+   "a": [
+    "kapak lontar"
+   ],
+   "t": 100,
+   "f": "Kapak Siam ialah kapak kecil yang kebanyakannya dilontar, digunakan di kawasan Pattani-Kelantan."
+  },
+  {
+   "n": "Cambuk",
+   "a": [
+    "pecut",
+    "cemeti",
+    "whip"
+   ],
+   "t": 100,
+   "f": "Cambuk ialah cemeti daripada rotan, buluh atau kulit."
+  },
+  {
+   "n": "Tembung",
+   "a": [
+    "tembiang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Dohong",
+   "a": [
+    "dohong dayak"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Wali",
+   "a": [
+    "pisau wali"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sonak Udang",
+   "a": [
+    "sonak udang melayu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Buaya Berenang",
+   "a": [
+    "buaya berenang melayu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Cenangkas",
+   "a": [
+    "cenangkas melayu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Langgai Tinggang",
+   "a": [
+    "langgai tinggang iban"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Nyabor",
+   "a": [
+    "niabor",
+    "nyabor iban"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pandat",
+   "a": [
+    "pandat dayak"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Parang Bongkok",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Parang Chandong",
+   "a": [
+    "parang candung",
+    "parang chandung"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Parang Ginah",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Parang Jengok",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Parang Latok",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jimpul",
+   "a": [
+    "jimpul melayu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tangkin",
+   "a": [
+    "tangkin melayu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Buko",
+   "a": [
+    "buko cleaver"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bakakuk",
+   "a": [
+    "bakakuk sabah"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Keris Bahari",
+   "a": [
+    "keris bahari melayu"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

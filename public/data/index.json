@@ -146,6 +146,13 @@
    "cat": "geografi"
   },
   {
+   "id": "haiwan",
+   "q": "Namakan satu haiwan liar yang terdapat di Malaysia",
+   "count": 144,
+   "cat": "alam",
+   "since": 6
+  },
+  {
    "id": "hantu",
    "q": "Namakan satu hantu atau makhluk mistik Melayu",
    "count": 82,
@@ -199,10 +206,24 @@
    "since": 5
   },
   {
+   "id": "kecantikan",
+   "q": "Namakan satu jenama kecantikan atau penjagaan diri yang berasal dari Malaysia",
+   "count": 65,
+   "cat": "syarikat",
+   "since": 6
+  },
+  {
    "id": "kelabbola",
    "q": "Namakan satu kelab bola sepak dari Malaysia",
    "count": 187,
    "cat": "sukan"
+  },
+  {
+   "id": "kementerian",
+   "q": "Namakan satu kementerian Kerajaan Malaysia (sekarang atau dahulu)",
+   "count": 38,
+   "cat": "kerajaan",
+   "since": 6
   },
   {
    "id": "kerajaan-lama",
@@ -359,6 +380,13 @@
    "since": 5
   },
   {
+   "id": "pakaian",
+   "q": "Namakan satu pakaian tradisional di Malaysia",
+   "count": 74,
+   "cat": "budaya",
+   "since": 6
+  },
+  {
    "id": "panggilan",
    "q": "Namakan satu panggilan untuk ahli keluarga yang digunakan di Malaysia (dalam apa-apa bahasa)",
    "count": 191,
@@ -419,6 +447,13 @@
    "since": 5
   },
   {
+   "id": "peristiwa",
+   "q": "Namakan satu peristiwa penting dalam sejarah Malaysia",
+   "count": 122,
+   "cat": "sejarah",
+   "since": 6
+  },
+  {
    "id": "permainan",
    "q": "Namakan satu permainan tradisional di Malaysia",
    "count": 53,
@@ -469,6 +504,13 @@
    "q": "Namakan satu kawasan rehat dan rawat (R&R) atau hentian sebelah di lebuh raya Malaysia",
    "count": 64,
    "cat": "pengangkutan"
+  },
+  {
+   "id": "senjata",
+   "q": "Namakan satu senjata tradisional di Malaysia",
+   "count": 51,
+   "cat": "budaya",
+   "since": 6
   },
   {
    "id": "seram",

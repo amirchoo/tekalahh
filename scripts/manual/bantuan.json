@@ -1,0 +1,598 @@
+{
+ "id": "bantuan",
+ "q": "Namakan satu bantuan, subsidi atau program kerajaan Malaysia untuk rakyat, termasuk yang sudah tamat (contoh: BR1M, PTPTN)",
+ "strip": [
+  "skim",
+  "program",
+  "the",
+  "kerajaan"
+ ],
+ "answers": [
+  {
+   "n": "BR1M",
+   "a": [
+    "Bantuan Rakyat 1Malaysia",
+    "Bantuan Rakyat 1 Malaysia",
+    "BRIM",
+    "BR 1M"
+   ],
+   "t": 10,
+   "f": "BR1M diumumkan dalam Belanjawan 2012 dengan RM500 untuk isi rumah berpendapatan RM3,000 ke bawah. Ia kemudian ditukar nama kepada BSH pada Belanjawan 2019."
+  },
+  {
+   "n": "PTPTN",
+   "a": [
+    "Perbadanan Tabung Pendidikan Tinggi Nasional",
+    "Pinjaman PTPTN",
+    "Tabung Pendidikan Tinggi Nasional"
+   ],
+   "t": 10,
+   "f": "PTPTN mula beroperasi pada 1 November 1997 untuk membiayai pengajian pelajar di IPT awam dan swasta."
+  },
+  {
+   "n": "Sumbangan Tunai Rahmah",
+   "a": [
+    "STR",
+    "Rahmah Cash Contribution",
+    "Sumbangan Tunai Rahmah STR"
+   ],
+   "t": 10,
+   "f": "Nama STR berkuat kuasa pada 17 Januari 2023, menggantikan nama Bantuan Keluarga Malaysia bagi bantuan tunai kepada golongan berpendapatan rendah."
+  },
+  {
+   "n": "Bantuan Sara Hidup",
+   "a": [
+    "BSH",
+    "Sara Hidup"
+   ],
+   "t": 30,
+   "f": "BSH menggantikan BR1M dalam Belanjawan 2019, dengan kadar RM750 bagi isi rumah berpendapatan bawah RM3,000."
+  },
+  {
+   "n": "Sumbangan Asas Rahmah",
+   "a": [
+    "SARA",
+    "Sumbangan Asas Rahmah SARA",
+    "Sumbangan Asas Rahmah (SARA)"
+   ],
+   "t": 30,
+   "f": "SARA ialah lanjutan STR yang dikreditkan ke MyKad melalui Yayasan MyKasih dan digunakan di kedai runcit yang menyertai. Pada 1 April 2025 ia diperluas kepada 5.4 juta penerima."
+  },
+  {
+   "n": "Bantuan Prihatin Nasional",
+   "a": [
+    "BPN",
+    "Prihatin Nasional",
+    "Bantuan Prihatin Nasional BPN"
+   ],
+   "t": 30,
+   "f": "BPN diperkenalkan pada Mac 2020 semasa COVID-19, dengan bayaran pada April dan Mei 2020. BPN 2.0 dibayar secara berperingkat mulai 26 Oktober 2020."
+  },
+  {
+   "n": "Bantuan Prihatin Rakyat",
+   "a": [
+    "BPR",
+    "Prihatin Rakyat"
+   ],
+   "t": 30,
+   "f": "BPR ialah nama BSH di bawah kerajaan Perikatan Nasional. Pemerkasa+ memperuntukkan RM2.1 bilion dan PEMULIH RM10 bilion untuk BPR."
+  },
+  {
+   "n": "PRIHATIN",
+   "a": [
+    "Pakej Prihatin",
+    "Pakej Rangsangan Ekonomi Prihatin",
+    "Prihatin Economic Stimulus Package",
+    "PRE"
+   ],
+   "t": 30,
+   "f": "Pakej Rangsangan Ekonomi PRIHATIN bernilai RM250 bilion diumumkan pada 27 Mac 2020, pakej COVID-19 pertama kerajaan Perikatan Nasional."
+  },
+  {
+   "n": "PENJANA",
+   "a": [
+    "Pelan Jana Semula Ekonomi Negara",
+    "Pakej Penjana",
+    "Penjana"
+   ],
+   "t": 30,
+   "f": "PENJANA bernilai RM35 bilion diumumkan pada 5 Jun 2020, dengan 40 inisiatif termasuk subsidi pengambilan pekerja dan pas pengangkutan awam RM30 sebulan."
+  },
+  {
+   "n": "i-Sinar",
+   "a": [
+    "isinar",
+    "Pengeluaran i-Sinar",
+    "KWSP i-Sinar"
+   ],
+   "t": 30,
+   "f": "i-Sinar membenarkan ahli KWSP mengeluarkan dari Akaun 1; permohonan dibuka pertengahan Disember 2020 dan syarat kelayakan dibuang pada Februari 2021."
+  },
+  {
+   "n": "i-Lestari",
+   "a": [
+    "ilestari",
+    "Pengeluaran i-Lestari",
+    "KWSP i-Lestari"
+   ],
+   "t": 30,
+   "f": "i-Lestari membenarkan ahli KWSP mengeluarkan RM500 sebulan selama 12 bulan dari Akaun 2; bayaran pertama dikreditkan mulai 4 Mei 2020."
+  },
+  {
+   "n": "i-Citra",
+   "a": [
+    "icitra",
+    "Pengeluaran i-Citra",
+    "KWSP i-Citra"
+   ],
+   "t": 30,
+   "f": "i-Citra diumumkan pada 28 Jun 2021 dengan had pengeluaran RM5,000 dari Akaun 1 KWSP. Permohonan dibuka 12 Julai 2021, tiga hari lebih awal."
+  },
+  {
+   "n": "PR1MA",
+   "a": [
+    "Perumahan Rakyat 1Malaysia",
+    "PRIMA",
+    "Perbadanan PR1MA Malaysia"
+   ],
+   "t": 30,
+   "f": "PR1MA ditubuhkan di bawah Akta Perbadanan Perumahan Rakyat 1Malaysia 2012 dan menyasarkan golongan M40."
+  },
+  {
+   "n": "Menu Rahmah",
+   "a": [
+    "Inisiatif Menu Rahmah",
+    "Menu Rahmah RM5"
+   ],
+   "t": 30,
+   "f": "Menu Rahmah mula dilancarkan pada awal 2023 dengan set makanan sekitar RM5, dan hampir 15,000 premis menyertainya."
+  },
+  {
+   "n": "e-Tunai Rakyat",
+   "a": [
+    "eTunai Rakyat",
+    "e-Tunai Rakyat RM30",
+    "eTunai RM30"
+   ],
+   "t": 30,
+   "f": "e-Tunai Rakyat memberi kredit e-dompet RM30 melalui Boost, Touch 'n Go eWallet dan GrabPay; tuntutan dibuka 15 Januari hingga 14 Mac 2020."
+  },
+  {
+   "n": "eBelia",
+   "a": [
+    "e-Belia",
+    "eBelia RM150"
+   ],
+   "t": 30,
+   "f": "eBelia ialah kredit e-tunai bernilai RM300 juta untuk kira-kira dua juta belia dan pelajar, dibuka mulai 1 Jun 2021."
+  },
+  {
+   "n": "ePemula",
+   "a": [
+    "e-Pemula",
+    "ePemula RM150"
+   ],
+   "t": 30,
+   "f": "ePemula memberi kredit e-tunai RM150 kepada belia 18 hingga 20 tahun dan pelajar IPT tempatan; pendaftaran 11 April hingga 1 Jun 2022."
+  },
+  {
+   "n": "eBeliaRahmah",
+   "a": [
+    "e-Belia Rahmah",
+    "eTunai Belia Rahmah",
+    "e-Tunai Belia Rahmah",
+    "eBelia Rahmah"
+   ],
+   "t": 30,
+   "f": "eBeliaRahmah diperuntukkan RM400 juta dalam Belanjawan 2023 untuk dua juta belia; pendaftaran 26 Jun hingga 22 Ogos 2023."
+  },
+  {
+   "n": "BUDI95",
+   "a": [
+    "BUDI MADANI RON95",
+    "Budi Madani RON95",
+    "Subsidi RON95",
+    "RON95 RM1.99",
+    "Subsidi Petrol"
+   ],
+   "t": 30,
+   "f": "BUDI95 bermula 30 September 2025: rakyat Malaysia beli RON95 pada RM1.99 seliter dengan had 300 liter sebulan melalui MyKad."
+  },
+  {
+   "n": "Subsidi Upah",
+   "a": [
+    "Program Subsidi Upah",
+    "PSU",
+    "Wage Subsidy Programme",
+    "Wage Subsidy"
+   ],
+   "t": 30,
+   "f": "Program Subsidi Upah di bawah PRIHATIN memberi majikan RM600 sebulan bagi setiap pekerja selama tiga bulan pada 2020, melalui PERKESO."
+  },
+  {
+   "n": "PeKa B40",
+   "a": [
+    "Skim Peduli Kesihatan",
+    "Peduli Kesihatan untuk Kumpulan B40",
+    "Skim Peduli Kesihatan untuk Kumpulan B40",
+    "Peka B40"
+   ],
+   "t": 30,
+   "f": "PeKa B40 diumumkan dalam Belanjawan 2019 dengan RM100 juta; saringan penyakit tidak berjangkit bermula 15 April 2019."
+  },
+  {
+   "n": "Bantuan Wang Ihsan",
+   "a": [
+    "BWI",
+    "Wang Ihsan",
+    "Bantuan Wang Ihsan Banjir"
+   ],
+   "t": 30,
+   "f": "Pada Disember 2021 kadar BWI untuk mangsa banjir dinaikkan daripada RM500 kepada RM1,000 bagi setiap ketua isi rumah."
+  },
+  {
+   "n": "Kedai Rakyat 1Malaysia",
+   "a": [
+    "KR1M",
+    "Kedai Rakyat 1 Malaysia",
+    "KR 1M"
+   ],
+   "t": 30,
+   "f": "KR1M pertama dibuka di stesen LRT Kelana Jaya pada Jun 2011 untuk menjual barangan keperluan pada harga lebih murah."
+  },
+  {
+   "n": "Baucar Buku 1Malaysia",
+   "a": [
+    "BB1M",
+    "Baucar Buku 1 Malaysia",
+    "Baucar Buku"
+   ],
+   "t": 30,
+   "f": "BB1M bernilai RM200 untuk pelajar IPT, matrikulasi dan Tingkatan 6 diumumkan dalam Belanjawan 2012; kemudian dinaikkan kepada RM250."
+  },
+  {
+   "n": "Klinik 1Malaysia",
+   "a": [
+    "K1M",
+    "Klinik 1 Malaysia",
+    "Klinik Satu Malaysia"
+   ],
+   "t": 30,
+   "f": "Klinik 1Malaysia dilancarkan pada 2010 untuk rawatan asas kepada golongan miskin bandar, kemudian dinamakan semula sebagai Klinik Komuniti."
+  },
+  {
+   "n": "Program Perumahan Rakyat",
+   "a": [
+    "PPR",
+    "Projek Perumahan Rakyat",
+    "Program Perumahan Rakyat PPR"
+   ],
+   "t": 30,
+   "f": "PPR dilaksanakan oleh KPKT untuk golongan berpendapatan rendah; unit sewa dikenakan RM124 sebulan."
+  },
+  {
+   "n": "Skim Rumah Pertamaku",
+   "a": [
+    "SRP",
+    "Rumah Pertamaku",
+    "My First Home Scheme",
+    "MyFirst Home"
+   ],
+   "t": 30,
+   "f": "Skim Rumah Pertamaku diumumkan dalam Belanjawan 2011 dengan jaminan Cagamas untuk deposit 10% bagi rumah bawah RM220,000, dan dilancarkan Mac 2011."
+  },
+  {
+   "n": "Bantuan Awal Persekolahan",
+   "a": [
+    "BAP",
+    "Bantuan Awal Persekolahan RM150",
+    "Bantuan Persekolahan"
+   ],
+   "t": 30,
+   "f": "BAP ialah bantuan sekali setahun RM150 setiap murid, dan akan dinaikkan kepada RM200 bagi sesi persekolahan 2027."
+  },
+  {
+   "n": "PERMAI",
+   "a": [
+    "Perlindungan Ekonomi dan Rakyat Malaysia",
+    "Pakej Permai"
+   ],
+   "t": 60,
+   "f": "PERMAI bernilai RM15 bilion dengan 22 inisiatif diumumkan pada 18 Januari 2021."
+  },
+  {
+   "n": "PEMERKASA",
+   "a": [
+    "Pakej Pemerkasa",
+    "Pakej Perlindungan Rakyat dan Pemulihan Ekonomi"
+   ],
+   "t": 60,
+   "f": "PEMERKASA bernilai RM20 bilion dengan 20 inisiatif diumumkan pada 17 Mac 2021."
+  },
+  {
+   "n": "PEMULIH",
+   "a": [
+    "Pakej Pemulih",
+    "Pakej Perlindungan Rakyat dan Pemulihan Ekonomi Pemulih"
+   ],
+   "t": 60,
+   "f": "PEMULIH bernilai RM150 bilion diumumkan pada 28 Jun 2021, pakej terbesar sejak PKP pertama."
+  },
+  {
+   "n": "Kita Prihatin",
+   "a": [
+    "KITA PRIHATIN",
+    "Pakej Kita Prihatin",
+    "Pakej Inisiatif Tambahan Prihatin"
+   ],
+   "t": 60,
+   "f": "Kita Prihatin bernilai RM10 bilion diumumkan pada 23 September 2020 sebagai pakej tambahan PRIHATIN."
+  },
+  {
+   "n": "Bantuan Keluarga Malaysia",
+   "a": [
+    "BKM",
+    "Keluarga Malaysia"
+   ],
+   "t": 60,
+   "f": "Bantuan Keluarga Malaysia ialah nama bantuan tunai B40/M40 di bawah kerajaan Ismail Sabri, sebelum bertukar menjadi STR."
+  },
+  {
+   "n": "Rumah Mesra Rakyat",
+   "a": [
+    "RMR",
+    "Program Rumah Mesra Rakyat"
+   ],
+   "t": 60,
+   "f": "RMR dilaksanakan melalui SPNB untuk membantu keluarga berpendapatan rendah membina rumah di atas tanah sendiri."
+  },
+  {
+   "n": "mySalam",
+   "a": [
+    "my Salam",
+    "MySalam",
+    "Skim mySalam",
+    "Skim Perlindungan Takaful mySalam"
+   ],
+   "t": 60,
+   "f": "mySalam memberi RM8,000 sekali bayar untuk 36 penyakit kritikal bermula 2019; pada 2020 liputan diperluas kepada 45 penyakit."
+  },
+  {
+   "n": "JaminKerja",
+   "a": [
+    "Jamin Kerja",
+    "Insentif Penggajian JaminKerja"
+   ],
+   "t": 60,
+   "f": "JaminKerja dalam Belanjawan 2022 bernilai RM4.8 bilion untuk mencipta 600,000 pekerjaan; majikan dapat subsidi 20% gaji enam bulan pertama dan 30% enam bulan berikutnya."
+  },
+  {
+   "n": "MySTEP",
+   "a": [
+    "My STEP",
+    "Program MySTEP",
+    "MyStep"
+   ],
+   "t": 60,
+   "f": "MySTEP ialah program pekerjaan kontrak jangka pendek di sektor awam dan GLC; RM1.7 bilion diperuntukkan untuk 80,000 pekerjaan pada 2022."
+  },
+  {
+   "n": "Bantuan Kanak-Kanak",
+   "a": [
+    "BKK",
+    "Bantuan Kanak Kanak JKM",
+    "Bantuan Kanak-Kanak JKM"
+   ],
+   "t": 60,
+   "f": "Bantuan Kanak-Kanak JKM diberi kepada keluarga berpendapatan rendah; portal rasmi menyenaraikan sekurang-kurangnya RM200 sebulan seorang kanak-kanak."
+  },
+  {
+   "n": "Bantuan Orang Tua",
+   "a": [
+    "BOT",
+    "Bantuan Warga Emas JKM",
+    "Bantuan Orang Tua JKM"
+   ],
+   "t": 60,
+   "f": "Bantuan Orang Tua JKM diberi kepada warga emas yang tidak berkemampuan."
+  },
+  {
+   "n": "Elaun Pekerja OKU",
+   "a": [
+    "EPOKU",
+    "Elaun Pekerja Cacat",
+    "Elaun OKU",
+    "Elaun Orang Kurang Upaya",
+    "Elaun Pekerja Orang Kurang Upaya"
+   ],
+   "t": 60,
+   "f": "Elaun Pekerja OKU (EPOKU) JKM diberi kepada OKU yang bekerja dengan pendapatan rendah; had pendapatan bulanan RM1,500 ke bawah dalam senarai JKM."
+  },
+  {
+   "n": "Rancangan Makanan Tambahan",
+   "a": [
+    "RMT",
+    "Rancangan Makanan Tambahan Sekolah",
+    "Program Makanan Tambahan"
+   ],
+   "t": 60,
+   "f": "RMT menyediakan makanan di sekolah untuk murid miskin; peruntukan RM870 juta pada 2026."
+  },
+  {
+   "n": "Skim Pinjaman Buku Teks",
+   "a": [
+    "SPBT",
+    "Pinjaman Buku Teks"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kumpulan Wang Amanah Pelajar Miskin",
+   "a": [
+    "KWAPM",
+    "Amanah Pelajar Miskin"
+   ],
+   "t": 60,
+   "f": "KWAPM ialah dana amanah untuk membantu pelajar miskin tidak keciciran daripada persekolahan."
+  },
+  {
+   "n": "Biasiswa Kecil Persekutuan",
+   "a": [
+    "Biasiswa Kecil"
+   ],
+   "t": 60,
+   "f": "Biasiswa Kecil Persekutuan untuk anak keluarga kurang berkemampuan; RM150 juta diperuntukkan dalam Belanjawan 2026."
+  },
+  {
+   "n": "BUDI Diesel",
+   "a": [
+    "Budi Madani Diesel",
+    "Subsidi Diesel",
+    "Subsidi Diesel Bersasar",
+    "Program Subsidi Diesel",
+    "Program Subsidi Diesel Madani",
+    "Bantuan Subsidi Madani"
+   ],
+   "t": 60,
+   "f": "Penyasaran subsidi diesel bermula 10 Jun 2024 dengan bantuan tunai RM200 sebulan kepada pemilik kenderaan diesel persendirian yang layak; BUDI Diesel di pam bermula 1 Julai 2026."
+  },
+  {
+   "n": "Pas My30",
+   "a": [
+    "My30",
+    "Pas Penjana RM30",
+    "Pas Pengangkutan Awam Penjana"
+   ],
+   "t": 60,
+   "f": "Di bawah PENJANA, pas pengangkutan awam RM30 sebulan dengan perjalanan tanpa had dari 15 Jun hingga 31 Disember 2020."
+  },
+  {
+   "n": "Bantuan Khas COVID",
+   "a": [
+    "BKC",
+    "Bantuan Khas Covid-19",
+    "Bantuan Kecemasan COVID",
+    "Bantuan Khas Covid"
+   ],
+   "t": 60,
+   "f": "Bantuan Khas COVID dalam PEMULIH bernilai RM4.6 bilion untuk kira-kira 11 juta isi rumah dan individu."
+  },
+  {
+   "n": "Pinjaman MARA",
+   "a": [
+    "Pinjaman Pelajaran MARA",
+    "Pinjaman Pendidikan MARA",
+    "Skim Pinjaman MARA"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bantuan Kehilangan Pendapatan",
+   "a": [
+    "Income Loss Aid"
+   ],
+   "t": 85,
+   "f": "Bantuan Kehilangan Pendapatan dalam PEMULIH bernilai RM500 juta untuk kira-kira satu juta individu."
+  },
+  {
+   "n": "i-Saraan",
+   "a": [
+    "isaraan",
+    "Insentif i-Saraan",
+    "Caruman Sukarela i-Saraan"
+   ],
+   "t": 85,
+   "f": "i-Saraan ialah insentif kerajaan untuk caruman sukarela KWSP bagi pekerja sendiri; had insentif dinaikkan kepada RM500 setahun mulai 1 Januari 2024."
+  },
+  {
+   "n": "PENJANA Kerjaya",
+   "a": [
+    "Penjana Kerjaya",
+    "Insentif Pengambilan Pekerja Penjana",
+    "Subsidi Pengambilan Pekerja"
+   ],
+   "t": 85,
+   "f": "Di bawah PENJANA, insentif pengambilan pekerja RM800 atau RM1,000 sebulan selama enam bulan bagi setiap pekerja yang diambil."
+  },
+  {
+   "n": "Bantuan Wang Ihsan Kematian",
+   "a": [
+    "BWI Kematian"
+   ],
+   "t": 85,
+   "f": "Bantuan Wang Ihsan Kematian memberi RM10,000 kepada waris mangsa bencana yang meninggal dunia."
+  },
+  {
+   "n": "Bantuan OKU Tidak Berupaya Bekerja",
+   "a": [
+    "BTB",
+    "Bantuan Orang Kelainan Upaya Tidak Berupaya Bekerja",
+    "Elaun OKU Tidak Berupaya Bekerja"
+   ],
+   "t": 85,
+   "f": "Bantuan BTB dinaikkan daripada RM250 kepada RM300 sebulan dalam Belanjawan 2021."
+  },
+  {
+   "n": "Bantuan Am Persekutuan",
+   "a": [
+    "Bantuan Am JKM",
+    "Bantuan Am"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kita Selangor Voucher",
+   "a": [
+    "Baucar Kita Selangor",
+    "Kita Selangor"
+   ],
+   "t": 85,
+   "f": "Kita Selangor Voucher memberi RM100 sebulan selama enam bulan kepada 50,000 keluarga berpendapatan rendah di Selangor."
+  },
+  {
+   "n": "Sentuhan Kasih Rakyat",
+   "a": [
+    "SYUKUR",
+    "Sentuhan Kasih Rakyat 2025",
+    "Sentuhan Kasih Rakyat SYUKUR"
+   ],
+   "t": 85,
+   "f": "SYUKUR 2025 memberi RM300 sebulan kepada kira-kira 100,000 rakyat miskin dan miskin tegar di Sabah."
+  },
+  {
+   "n": "Pakej Rangsangan Ekonomi 2009",
+   "a": [
+    "Pakej Rangsangan Ekonomi RM60 bilion",
+    "Pakej Rangsangan Kedua",
+    "Pakej Rangsangan Ekonomi Kedua",
+    "Stimulus 2009",
+    "Mini Bajet 2009"
+   ],
+   "t": 85,
+   "f": "Pakej rangsangan kedua bernilai RM60 bilion diumumkan pada 10 Mac 2009; pakej pertama RM7 bilion diumumkan pada November 2008."
+  },
+  {
+   "n": "Rebat Telefon Pintar Belia",
+   "a": [
+    "Rebat Telefon Pintar",
+    "Rebat Smartphone RM200",
+    "Smartphone Rebate",
+    "Rebat Telefon Pintar RM200"
+   ],
+   "t": 85,
+   "f": "Rebat telefon pintar RM200 untuk belia umur 21 hingga 30 tahun ditawarkan pada penghujung 2012."
+  },
+  {
+   "n": "Skim Latihan 1Malaysia",
+   "a": [
+    "SL1M",
+    "Skim Latihan 1 Malaysia"
+   ],
+   "t": 85,
+   "f": ""
+  }
+ ]
+}

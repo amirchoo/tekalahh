@@ -1,0 +1,1005 @@
+{
+ "id": "kartun-boboiboy",
+ "q": "Namakan satu watak dalam BoBoiBoy (termasuk BoBoiBoy Galaxy dan filemnya)",
+ "strip": [
+  "si",
+  "watak",
+  "the"
+ ],
+ "answers": [
+  {
+   "n": "BoBoiBoy",
+   "a": [
+    "Boboi Boy",
+    "Boboiboy Asal"
+   ],
+   "t": 10,
+   "f": "BoBoiBoy watak utama yang boleh mengawal unsur melalui Jam Kuasa dan berpecah kepada beberapa bentuk."
+  },
+  {
+   "n": "Ochobot",
+   "a": [
+    "Ocho Bot",
+    "Ochobot Galaxy"
+   ],
+   "t": 10,
+   "f": "Ochobot ialah Power Sphera generasi kesembilan yang memberi Jam Kuasa kepada BoBoiBoy."
+  },
+  {
+   "n": "Adu Du",
+   "a": [
+    "Aduduu",
+    "Adudu"
+   ],
+   "t": 10,
+   "f": "Adu Du alien yang mahukan koko Tok Aba; musuh ketat BoBoiBoy yang kadang-kadang jadi sekutu."
+  },
+  {
+   "n": "Gopal",
+   "a": [],
+   "t": 30,
+   "f": "Gopal kawan baik BoBoiBoy; Jam Kuasanya mengubah satu objek menjadi objek lain."
+  },
+  {
+   "n": "Yaya",
+   "a": [
+    "Hanna"
+   ],
+   "t": 30,
+   "f": "Yaya bijak dan berdisiplin; Jam Kuasanya mengawal graviti dalam radius 25 meter."
+  },
+  {
+   "n": "Ying",
+   "a": [],
+   "t": 30,
+   "f": "Ying pada mulanya pemalu; Jam Kuasanya memanipulasi masa dalam radius 25 meter."
+  },
+  {
+   "n": "Fang",
+   "a": [],
+   "t": 30,
+   "f": "Fang pada mulanya saingan BoBoiBoy kerana cemburu, kemudian menjadi kawan mulai musim ketiga."
+  },
+  {
+   "n": "Tok Aba",
+   "a": [
+    "Atok Aba",
+    "Mr Aba"
+   ],
+   "t": 30,
+   "f": "Tok Aba datuk BoBoiBoy yang menjalankan kedai koko."
+  },
+  {
+   "n": "Probe",
+   "a": [],
+   "t": 30,
+   "f": "Probe robot prototaip Adu Du yang kurang bijak tetapi setia."
+  },
+  {
+   "n": "Papa Zola",
+   "a": [
+    "Zola"
+   ],
+   "t": 30,
+   "f": "Papa Zola wira dalam permainan yang kemudian menjadi guru di Sekolah Rendah Pulau Rintis."
+  },
+  {
+   "n": "Halilintar",
+   "a": [
+    "BoBoiBoy Halilintar",
+    "BoBoiBoy Petir",
+    "Thunderstorm",
+    "BoBoiBoy Thunderstorm",
+    "Petir",
+    "Lightning",
+    "BoBoiBoy Lightning"
+   ],
+   "t": 30,
+   "f": "Halilintar ialah bentuk unsur petir BoBoiBoy; dalam BoBoiBoy Supra ia bergabung dengan Solar."
+  },
+  {
+   "n": "Taufan",
+   "a": [
+    "BoBoiBoy Taufan",
+    "BoBoiBoy Angin",
+    "Cyclone",
+    "BoBoiBoy Cyclone",
+    "Topan"
+   ],
+   "t": 30,
+   "f": "Taufan ialah bentuk unsur angin BoBoiBoy."
+  },
+  {
+   "n": "Gempa",
+   "a": [
+    "BoBoiBoy Gempa",
+    "BoBoiBoy Tanah",
+    "Quake",
+    "BoBoiBoy Quake",
+    "Earthquake"
+   ],
+   "t": 30,
+   "f": "Gempa ialah bentuk unsur tanah BoBoiBoy."
+  },
+  {
+   "n": "Blaze",
+   "a": [
+    "BoBoiBoy Blaze",
+    "BoBoiBoy Api",
+    "BoBoiBoy Fire",
+    "Api"
+   ],
+   "t": 60,
+   "f": "Blaze ialah bentuk unsur api BoBoiBoy, diperoleh dalam musim ketiga."
+  },
+  {
+   "n": "Ais",
+   "a": [
+    "BoBoiBoy Ais",
+    "BoBoiBoy Ice",
+    "Ice",
+    "BoBoiBoy Air"
+   ],
+   "t": 60,
+   "f": "Ais ialah bentuk unsur air BoBoiBoy, diperoleh dalam musim ketiga."
+  },
+  {
+   "n": "Duri",
+   "a": [
+    "BoBoiBoy Duri",
+    "Thorn",
+    "BoBoiBoy Thorn",
+    "BoBoiBoy Daun"
+   ],
+   "t": 60,
+   "f": "Duri (Thorn) ialah bentuk unsur daun BoBoiBoy dalam BoBoiBoy Galaxy."
+  },
+  {
+   "n": "Solar",
+   "a": [
+    "BoBoiBoy Solar",
+    "BoBoiBoy Cahaya"
+   ],
+   "t": 60,
+   "f": "Solar ialah bentuk unsur cahaya BoBoiBoy dalam BoBoiBoy Galaxy."
+  },
+  {
+   "n": "Ejo Jo",
+   "a": [
+    "Ejojo"
+   ],
+   "t": 60,
+   "f": "Ejo Jo bekas rakan sekelas Adu Du yang datang ke Bumi untuk merebut kuasa."
+  },
+  {
+   "n": "Kapten Kaizo",
+   "a": [
+    "Captain Kaizo",
+    "Kaizo"
+   ],
+   "t": 60,
+   "f": "Kaizo kapten TAPOPS yang muncul dalam filem kedua; abang kepada Fang."
+  },
+  {
+   "n": "Koko Ci",
+   "a": [
+    "Kokoci",
+    "Komander Koko Ci",
+    "Cici Ko",
+    "Cici Ko Koko Ci"
+   ],
+   "t": 60,
+   "f": "Koko Ci (Cici Ko) ahli TAPOPS bergelar komander; menghantar mesej kecemasan dalam Movie 2."
+  },
+  {
+   "n": "Bora Ra",
+   "a": [
+    "Borara"
+   ],
+   "t": 60,
+   "f": "Bora Ra ketua Tengkotak dalam BoBoiBoy: The Movie; mati dalam lubang hitam."
+  },
+  {
+   "n": "Retak'ka",
+   "a": [
+    "Retakka",
+    "Retak Ka"
+   ],
+   "t": 60,
+   "f": "Retak'ka Elemental Master pertama yang dimeterai dalam asteroid 100 tahun dan antagonis utama BoBoiBoy Movie 2."
+  },
+  {
+   "n": "Hang Kasa",
+   "a": [],
+   "t": 60,
+   "f": "Hang Kasa bekas mentor Retak'ka dan penguasa unsur kristal yang akhirnya mengakui BoBoiBoy."
+  },
+  {
+   "n": "Pipi Zola",
+   "a": [
+    "Pipi"
+   ],
+   "t": 60,
+   "f": "Pipi Zola anak perempuan Papa Zola; mengaktifkan EggaBot dalam Movie 2."
+  },
+  {
+   "n": "Kapten Vargoba",
+   "a": [
+    "Captain Vargoba",
+    "Vargoba"
+   ],
+   "t": 60,
+   "f": "Kapten Vargoba penjahat dalam BoBoiBoy Galaxy."
+  },
+  {
+   "n": "Laksamana Tarung",
+   "a": [
+    "Admiral Tarung",
+    "Tarung"
+   ],
+   "t": 60,
+   "f": "Laksamana Tarung pegawai atasan TAPOPS."
+  },
+  {
+   "n": "Bago Go",
+   "a": [
+    "Bagogo"
+   ],
+   "t": 60,
+   "f": "Bago Go jurujual dari Ata Ta Tiga, ahli Lima Panglima Scammer; tidak sekejam adik-beradiknya."
+  },
+  {
+   "n": "Supra",
+   "a": [
+    "BoBoiBoy Supra"
+   ],
+   "t": 85,
+   "f": "BoBoiBoy Supra gabungan Halilintar dan Solar; digunakan untuk melancarkan Retak'ka ke angkasa dalam Movie 2."
+  },
+  {
+   "n": "FrostFire",
+   "a": [
+    "BoBoiBoy FrostFire",
+    "Frost Fire"
+   ],
+   "t": 85,
+   "f": "FrostFire gabungan Blaze dan Ais."
+  },
+  {
+   "n": "Sori",
+   "a": [
+    "SoRi",
+    "BoBoiBoy Sori"
+   ],
+   "t": 85,
+   "f": "Sori ialah gabungan Solar dan Duri, juga nama siri pendek BoBoiBoy Galaxy Sori."
+  },
+  {
+   "n": "Gentar",
+   "a": [
+    "BoBoiBoy Gentar"
+   ],
+   "t": 85,
+   "f": "Gentar ialah nama bentuk gabungan dan siri pendek BoBoiBoy Galaxy Gentar."
+  },
+  {
+   "n": "Pakcik Kumar",
+   "a": [
+    "Encik Kumar",
+    "Uncle Kumar",
+    "Mr Kumar",
+    "Kumar"
+   ],
+   "t": 85,
+   "f": "Pakcik Kumar penduduk Pulau Rintis; disuarakan oleh Anas Abdul Aziz."
+  },
+  {
+   "n": "Mama Zila",
+   "a": [
+    "Zila"
+   ],
+   "t": 85,
+   "f": "Mama Zila penduduk Pulau Rintis."
+  },
+  {
+   "n": "Kapten Separo",
+   "a": [
+    "Captain Separo",
+    "Separo"
+   ],
+   "t": 85,
+   "f": "Kapten Separo ketua Lanun Angkasa."
+  },
+  {
+   "n": "Qually",
+   "a": [
+    "Kuali"
+   ],
+   "t": 85,
+   "f": "Qually jurumasak TAPOPS."
+  },
+  {
+   "n": "Amato",
+   "a": [
+    "Ayah BoBoiBoy"
+   ],
+   "t": 85,
+   "f": "Amato bapa BoBoiBoy yang menerima ArmoBot untuk diagnostik dalam Movie 2."
+  },
+  {
+   "n": "Yoyo Oo",
+   "a": [
+    "Yoyo"
+   ],
+   "t": 85,
+   "f": "Yoyo Oo ahli Tengkotak yang menemui Ochobot dalam BoBoiBoy: The Movie."
+  },
+  {
+   "n": "Gaga Naz",
+   "a": [
+    "Gaganaz"
+   ],
+   "t": 85,
+   "f": "Gaga Naz ahli Tengkotak yang menangkap Ochobot."
+  },
+  {
+   "n": "Kiki Ta",
+   "a": [
+    "Kikita"
+   ],
+   "t": 85,
+   "f": "Kiki Ta ahli Tengkotak yang menangkap Adu Du dan Probe."
+  },
+  {
+   "n": "Klamkabot",
+   "a": [
+    "Klamka Bot",
+    "Klamka"
+   ],
+   "t": 85,
+   "f": "Klamkabot Power Sphera generasi pertama yang boleh berteleportasi dan mengorbankan dirinya dalam BoBoiBoy: The Movie."
+  },
+  {
+   "n": "MotoBot",
+   "a": [
+    "Moto Bot"
+   ],
+   "t": 85,
+   "f": "MotoBot Power Sphera dalam BoBoiBoy Galaxy."
+  },
+  {
+   "n": "EggaBot",
+   "a": [
+    "Egga Bot"
+   ],
+   "t": 85,
+   "f": "EggaBot Power Sphera yang diambil dari sarang raksasa penguin dalam Movie 2."
+  },
+  {
+   "n": "ArmoBot",
+   "a": [
+    "Armo Bot"
+   ],
+   "t": 85,
+   "f": "ArmoBot dikerah Maskmana untuk membantu Fang, Yaya dan Ying dalam Movie 2."
+  },
+  {
+   "n": "Maskmana",
+   "a": [],
+   "t": 85,
+   "f": "Maskmana ahli TAPOPS yang mengerah ArmoBot dalam Movie 2."
+  },
+  {
+   "n": "ToToiToy",
+   "a": [
+    "Toto Toy",
+    "Tototoy"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Multi-Monster",
+   "a": [
+    "Multi Monster"
+   ],
+   "t": 85,
+   "f": "Multi-Monster raksasa yang berpecah dua setiap kali dikalahkan; salinannya kemudian berpihak kepada BoBoiBoy."
+  },
+  {
+   "n": "Raksasa Tidur",
+   "a": [
+    "Sleep Monster"
+   ],
+   "t": 85,
+   "f": "Raksasa Tidur musuh Papa Zola yang menyerang dengan menidurkan lawan."
+  },
+  {
+   "n": "PETAI",
+   "a": [
+    "Petai"
+   ],
+   "t": 85,
+   "f": "PETAI (Perisai Tempur Angkasa-I) robot Ejo Jo, versi lebih canggih daripada Probe; musnah pada akhir musim kedua."
+  },
+  {
+   "n": "Tiga Rob",
+   "a": [
+    "Rob Robert Roberto",
+    "Three Rob"
+   ],
+   "t": 85,
+   "f": "Tiga Rob (Rob, Robert dan Roberto) perompak tak cekap yang mencuri barang tak berguna."
+  },
+  {
+   "n": "Kira'na",
+   "a": [
+    "Kirana"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Maharaja Reramos",
+   "a": [
+    "Reramos"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Glasier",
+   "a": [
+    "BoBoiBoy Glasier",
+    "Glacier",
+    "BoBoiBoy Glacier"
+   ],
+   "t": 100,
+   "f": "Glasier gabungan Gempa dan Ais menurut Wikipedia Melayu."
+  },
+  {
+   "n": "Wak Baga Ga",
+   "a": [
+    "Baga Ga"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bagi Gi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bagu Gu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ayu Yu",
+   "a": [
+    "Ayuyu"
+   ],
+   "t": 100,
+   "f": "Ayu Yu salah seorang Penggali Kristal."
+  },
+  {
+   "n": "Gogobi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Cakada",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "BellBot",
+   "a": [
+    "Bell Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "HookaBot",
+   "a": [
+    "Hooka Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "CardBot",
+   "a": [
+    "Card Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "ApiBot",
+   "a": [
+    "Api Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "MelonBot",
+   "a": [
+    "Melon Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "GigiBot",
+   "a": [
+    "Gigi Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "BebelonBot",
+   "a": [
+    "Bebelon Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "SimenBot",
+   "a": [
+    "Simen Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "InviBot",
+   "a": [
+    "Invi Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "TargetBot",
+   "a": [
+    "Target Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "HidungBot",
+   "a": [
+    "Hidung Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "TrophyBot",
+   "a": [
+    "Trophy Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "DashBot",
+   "a": [
+    "Dash Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "LoopBot",
+   "a": [
+    "Loop Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "CetakBot",
+   "a": [
+    "Cetak Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "RompakBot",
+   "a": [
+    "Rompak Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "EmotiBot",
+   "a": [
+    "Emoti Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "DataBot",
+   "a": [
+    "Data Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "StealthBot",
+   "a": [
+    "Stealth Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "MagnetBot",
+   "a": [
+    "Magnet Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "KristalBot",
+   "a": [
+    "Kristal Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "PasuBot",
+   "a": [
+    "Pasu Bot"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sai",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Shielda",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lahap",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Cattus",
+   "a": [],
+   "t": 100,
+   "f": "Cattus kucing dalam TAPOPS yang mempunyai keluarganya sendiri."
+  },
+  {
+   "n": "Ramenman",
+   "a": [
+    "Ramen Man"
+   ],
+   "t": 100,
+   "f": "Ramenman ahli TEMPUR-A."
+  },
+  {
+   "n": "Alien Mop",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pakcik Mat",
+   "a": [
+    "Uncle Mat"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Cikgu Timi",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Cikgu Warni",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Doktor Dahlia",
+   "a": [
+    "Dr Dahlia"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Nenek Ying",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Azroy",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Uncle Yim",
+   "a": [
+    "Pakcik Yim"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Makcik Wawa",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Aunty Yang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ravi J. Jambul",
+   "a": [
+    "Ravi Jambul"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Detektif Konon",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kucing Sewel",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Raksasa Gurunda",
+   "a": [
+    "Gurunda"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Koko Jumbo",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ibu Bu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Robot Pango",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Raksasa Bawang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Robot Hamba",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "A.B.A.M",
+   "a": [
+    "ABAM"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gijimo",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pak Pato",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jokertu",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jugglenaut",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Panto",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Terra",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Coral",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Oake",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Uncle Burger",
+   "a": [
+    "Pakcik Burger"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "J-Rex",
+   "a": [
+    "JRex",
+    "J Rex"
+   ],
+   "t": 100,
+   "f": "J-Rex makhluk jerung berkaki yang dilepaskan Bora Ra lalu berkawan dengan Zola."
+  },
+  {
+   "n": "Kurita",
+   "a": [],
+   "t": 100,
+   "f": "Kurita sotong kecil yang membesar apabila terkena air."
+  },
+  {
+   "n": "Roktaroka",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Toktaroka",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Rosaksa",
+   "a": [],
+   "t": 100,
+   "f": "Rosaksa penjahat dalam siri pendek Gentar."
+  },
+  {
+   "n": "Maripos",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Muskida",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jagara",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sibella",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "KuPuteri",
+   "a": [
+    "Ku Puteri"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gur'mida",
+   "a": [
+    "Gurmida"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "King Balakung",
+   "a": [
+    "Raja Balakung"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Warden Deemo",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Vespira",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Karantular",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Komputer Ejo Jo",
+   "a": [
+    "Ejo Jo Computer",
+    "Komputer Adu Du"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}
