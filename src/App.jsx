@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import World, { CAMERA } from './World'
+import Ad, { AD_SLOTS } from './Ad'
 import { rideTime } from './climbScene'
 import { LogoMark, Mail, Music, SignArrow, Sound, Share } from './Icons'
 import { CAT_LABEL } from './lib/categories'
@@ -705,6 +706,9 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
         </div>
       </div>
 
+      {/* Stays mounted for the whole game: one ad per game, never refreshed per question. */}
+      <Ad slot={AD_SLOTS.play} kind="play" />
+
       {!ready && <div className="stage"><p className="note panel">Sedang Fikirkan Soalan…</p></div>}
 
       {ready && phase === 'climb' && last && <Climb mode={mode} r={last} from={total(results)} />}
@@ -897,6 +901,8 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
         : <p className="note">Dah habis main untuk hari ini. <Countdown /></p>}
       <button className="btn ghost" onClick={onHome}>Kembali</button>
       </div>
+
+      <Ad slot={AD_SLOTS.result} kind="result" />
 
       <div className="catch">
         <h2 className="catch-h">Semua jawapan <span>Klik soalan untuk senarai penuh</span></h2>

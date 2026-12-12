@@ -313,6 +313,15 @@ main { flex: 1; display: flex; flex-direction: column; }
 /* ---- play ---- */
 /* Play is three bands: HUD on top, the question in the middle, typing docked at the bottom.
    On phones the question sits just above the input so both stay visible with the keyboard up. */
+/* Ads: labelled, on a solid panel, fixed height in play so the question and keyboard never jump. */
+.ad { background: rgba(14, 21, 17, 0.88); border-radius: 10px; padding: 4px 6px 6px; text-align: center; }
+.ad-label { display: block; font-size: 9.5px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+.ad-play { flex: none; }
+.ad-play ins { width: 320px; height: 50px; max-width: 100%; margin: 0 auto; overflow: hidden; }
+@media (min-width: 760px) { .ad-play ins { width: 728px; height: 90px; } }
+.ad-result { margin-top: 4px; }
+.ad ins[data-ad-status="unfilled"] { display: none !important; }
+.ad:has(ins[data-ad-status="unfilled"]) { display: none; }
 .play { flex: 1; display: flex; flex-direction: column; gap: 14px; }
 .hud { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; }
 .hud-box {
