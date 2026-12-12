@@ -23,8 +23,16 @@
     <meta name="twitter:title" content="Tekalahh · Trivia harian Malaysia" />
     <meta name="twitter:description" content="7 soalan sehari tentang Malaysia. Jawapan jarang, markah tinggi." />
     <meta name="twitter:image" content="https://tekalahh.com/og.png" />
-    <!-- Google AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6742850526123350" crossorigin="anonymous"></script>
+    <!-- Google AdSense: loaded on every page except /admin, so admins never see or click ads. -->
+    <script>
+      if (!location.pathname.startsWith('/admin')) {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6742850526123350';
+        s.crossOrigin = 'anonymous';
+        document.head.appendChild(s);
+      }
+    </script>
     <title>Tekalahh · Trivia harian Malaysia</title>
   </head>
   <body>
