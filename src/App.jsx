@@ -9,7 +9,7 @@ import { buildIndex, findAnswer, norm, suggestAnswer } from './lib/match'
 import { logAnswer, playerCount, sendFeedback } from './lib/log'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, READ_SECONDS, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
-  altOf, countExtra, dateOf, extrasLeft, markSeen, markUsedToday, usedToday, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
+  altOf, countExtra, dateOf, extrasLeft, markSeen, upcomingDaily, markUsedToday, usedToday, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
 } from './lib/game'
 
 // Shown in the contact panel on the home page.
@@ -69,10 +69,15 @@ export default function App() {
 
   const startPractice = (m) => {
     setMode(m)
-    if (!extrasLeft(m, day)) return // 3 plays a day per mode: the daily set + 2 extra
-    // not today's daily questions, not any question already shown today, and unseen ones first
+    if (!extrasLeft(m, day)) return // 2 plays a day per mode: the daily set + 1 extra
+    // not today's daily questions, not any question already shown today, not the next few days'
+    // daily questions (so the daily set stays fresh), and unseen ones first
     const today = ACTIVE_MODES.flatMap((x) => saved[x]?.ids?.length ? saved[x].ids : promptsForDay(plan, day, x))
-    const set = practicePrompts(plan, [...today, ...usedToday(day)])
+    const skip = [...today, ...usedToday(day)]
+    const ahead = upcomingDaily(plan, day)
+    // only skip ahead if enough questions are left for a full set without them
+    const room = plan.playable.filter((id) => !skip.includes(id) && !ahead.includes(id)).length
+    const set = practicePrompts(plan, room >= PER_DAY ? [...skip, ...ahead] : skip)
     markSeen(set)
     markUsedToday(day, set)
     countExtra(m, day)

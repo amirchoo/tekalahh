@@ -1,0 +1,842 @@
+{
+ "id": "jalan-kl",
+ "q": "Namakan satu jalan terkenal di Kuala Lumpur",
+ "strip": [
+  "jalan",
+  "jln",
+  "road",
+  "lorong"
+ ],
+ "answers": [
+  {
+   "n": "Jalan Bukit Bintang",
+   "a": [
+    "Jln BB"
+   ],
+   "t": 10,
+   "f": "Jalan ini melalui kawasan hiburan dan beli-belah Bukit Bintang."
+  },
+  {
+   "n": "Jalan Petaling",
+   "a": [
+    "Petaling Street",
+    "Pasar Karat",
+    "Chinatown"
+   ],
+   "t": 10,
+   "f": "Jalan Petaling ialah Chinatown bersejarah Kuala Lumpur."
+  },
+  {
+   "n": "Jalan Tuanku Abdul Rahman",
+   "a": [
+    "Jalan TAR",
+    "Batu Road",
+    "Jalan Tunku Abdul Rahman"
+   ],
+   "t": 10,
+   "f": "Dahulu Batu Road. Dinamakan sempena Yang di-Pertuan Agong pertama."
+  },
+  {
+   "n": "Jalan Sultan Ismail",
+   "a": [
+    "Treacher Road",
+    "Broadrick Road"
+   ],
+   "t": 30,
+   "f": "Dahulu Treacher Road, sempena William Treacher. Sebahagian daripada Inner Ring Road."
+  },
+  {
+   "n": "Jalan Alor",
+   "a": [
+    "Alor Street"
+   ],
+   "t": 30,
+   "f": "Terkenal dengan makanan jalanan, terutama masakan Cina dan Thai. Dahulu pernah menjadi kawasan lampu merah."
+  },
+  {
+   "n": "Jalan Ampang",
+   "a": [],
+   "t": 30,
+   "f": "Dinamakan sempena daerah Ampang. Banyak pusat membeli-belah di sepanjang jalan ini."
+  },
+  {
+   "n": "Jalan Tun Razak",
+   "a": [
+    "Circular Road",
+    "Jalan Pekeliling"
+   ],
+   "t": 30,
+   "f": "Dahulu Circular Road atau Jalan Pekeliling. Dinamakan sempena Perdana Menteri kedua, dan Tun Razak Exchange berada di sini."
+  },
+  {
+   "n": "Jalan Raja Chulan",
+   "a": [
+    "Weld Road"
+   ],
+   "t": 30,
+   "f": "Dahulu Weld Road (1960), dinamakan semula pada 1982 sempena Raja Chulan."
+  },
+  {
+   "n": "Jalan Masjid India",
+   "a": [
+    "Dickson Street",
+    "Jalan Dickson",
+    "Masjid India Street"
+   ],
+   "t": 30,
+   "f": "Dahulu Dickson Street, dinamakan sempena masjid setempat."
+  },
+  {
+   "n": "Jalan Tun Perak",
+   "a": [
+    "Mountbatten Road",
+    "Java Street",
+    "Jalan Jawa"
+   ],
+   "t": 30,
+   "f": "Dahulu Mountbatten Road (1960), sebelum itu Java Street."
+  },
+  {
+   "n": "Jalan Ipoh",
+   "a": [],
+   "t": 30,
+   "f": "Dahulu satu-satunya jalan ke Ipoh. Sebahagian daripada Laluan Persekutuan 1."
+  },
+  {
+   "n": "Jalan Cheras",
+   "a": [],
+   "t": 30,
+   "f": "Dinamakan sempena Cheras, sehingga ke sempadan Selangor."
+  },
+  {
+   "n": "Jalan Klang Lama",
+   "a": [
+    "Old Klang Road"
+   ],
+   "t": 30,
+   "f": "Dahulu laluan utama KL ke Klang."
+  },
+  {
+   "n": "Jalan Kuching",
+   "a": [],
+   "t": 30,
+   "f": "Sebahagian daripada Inner Ring Road dan Lebuhraya KL-Rawang. Sebahagian Laluan Persekutuan 1."
+  },
+  {
+   "n": "Jalan Bangsar",
+   "a": [
+    "Bungsar Road"
+   ],
+   "t": 30,
+   "f": "Pada asalnya sebuah denai, kini dinamakan sempena Bangsar."
+  },
+  {
+   "n": "Jalan Pudu",
+   "a": [
+    "Pudoh Road"
+   ],
+   "t": 30,
+   "f": "Dinamakan sempena kawasan Pudu."
+  },
+  {
+   "n": "Jalan Imbi",
+   "a": [],
+   "t": 30,
+   "f": "Dinamakan sempena kawasan Imbi."
+  },
+  {
+   "n": "Jalan Chow Kit",
+   "a": [
+    "Chowkit"
+   ],
+   "t": 30,
+   "f": "Dinamakan sempena saudagar Loke Chow Kit."
+  },
+  {
+   "n": "Jalan Hang Tuah",
+   "a": [
+    "Shaw Road",
+    "Gaol Road"
+   ],
+   "t": 30,
+   "f": "Dahulu Shaw Road (1938 hingga 1981), sebelum itu Gaol Road. Sebahagian Inner Ring Road."
+  },
+  {
+   "n": "Jalan Dang Wangi",
+   "a": [
+    "Campbell Road"
+   ],
+   "t": 30,
+   "f": "Dahulu Campbell Road. Kebakaran Kompleks Campbell berlaku di sini pada 1976."
+  },
+  {
+   "n": "Jalan Pahang",
+   "a": [
+    "Douglas Road"
+   ],
+   "t": 30,
+   "f": "Dinamakan sempena negeri Pahang. Sebahagian Lebuhraya Genting Klang-Pahang."
+  },
+  {
+   "n": "Jalan Sultan Hishamuddin",
+   "a": [
+    "Victory Avenue"
+   ],
+   "t": 30,
+   "f": "Dahulu Victory Avenue (1960). Stesen Keretapi Kuala Lumpur, Dayabumi dan Masjid Negara berada di sini."
+  },
+  {
+   "n": "Jalan P. Ramlee",
+   "a": [
+    "Parry Road",
+    "Ramlee"
+   ],
+   "t": 30,
+   "f": "Dahulu Parry Road, dinamakan sempena pelakon P. Ramlee pada 1982. Terkenal dengan pub dan kelab malam."
+  },
+  {
+   "n": "Jalan Syed Putra",
+   "a": [
+    "Lornie Road"
+   ],
+   "t": 30,
+   "f": "Dahulu Lornie Road, sempena James Lornie."
+  },
+  {
+   "n": "Jalan Damansara",
+   "a": [],
+   "t": 30,
+   "f": "Dinamakan sempena Bukit Damansara."
+  },
+  {
+   "n": "Jalan Kinabalu",
+   "a": [
+    "Old River Road"
+   ],
+   "t": 30,
+   "f": "Dahulu Old River Road atau Jalan Raja. Jejantas Kinabalu ialah jejantas pertama selepas Merdeka."
+  },
+  {
+   "n": "Jalan Maarof",
+   "a": [],
+   "t": 30,
+   "f": "Dinamakan sempena Kampung Ma'arof (1959)."
+  },
+  {
+   "n": "Jalan Raja Laut",
+   "a": [],
+   "t": 30,
+   "f": "Dinamakan sempena Raja Laut."
+  },
+  {
+   "n": "Jalan Sultan Salahuddin",
+   "a": [
+    "Swettenham Road"
+   ],
+   "t": 30,
+   "f": "Dahulu Swettenham Road (1960), sempena Frank Swettenham."
+  },
+  {
+   "n": "Jalan Segambut",
+   "a": [],
+   "t": 30,
+   "f": "Dinamakan sempena kawasan Segambut."
+  },
+  {
+   "n": "Jalan Kepong",
+   "a": [],
+   "t": 30,
+   "f": "Laluan Persekutuan 54."
+  },
+  {
+   "n": "Jalan Sentul",
+   "a": [],
+   "t": 30,
+   "f": "Dinamakan sempena kawasan Sentul."
+  },
+  {
+   "n": "Jalan Sungai Besi",
+   "a": [
+    "Sg Besi"
+   ],
+   "t": 30,
+   "f": "Dahulu terdapat lombong bijih timah terbuka yang besar di sini."
+  },
+  {
+   "n": "Jalan Duta",
+   "a": [
+    "Jalan Tuanku Abdul Halim",
+    "Jalan Tunku Abdul Halim"
+   ],
+   "t": 30,
+   "f": "Dinamakan semula Jalan Tuanku Abdul Halim pada 2014 oleh DBKL. Dahulu Guillemard Road sebelum 1960."
+  },
+  {
+   "n": "Jalan Pantai Baharu",
+   "a": [
+    "Pantai Baru"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Genting Klang",
+   "a": [],
+   "t": 60,
+   "f": "Sebahagian Lebuhraya Genting Klang-Pahang."
+  },
+  {
+   "n": "Jalan Pinang",
+   "a": [
+    "Penang Street"
+   ],
+   "t": 60,
+   "f": "Dinamakan sempena Pulau Pinang. Pusat Konvensyen Kuala Lumpur berada di sini."
+  },
+  {
+   "n": "Jalan Raja",
+   "a": [],
+   "t": 60,
+   "f": "Melalui Bangunan Sultan Abdul Samad."
+  },
+  {
+   "n": "Jalan Kia Peng",
+   "a": [],
+   "t": 60,
+   "f": "Dinamakan sempena Choo Kia Peng."
+  },
+  {
+   "n": "Jalan Conlay",
+   "a": [],
+   "t": 60,
+   "f": "Dinamakan sempena William Lance Conlay, pegawai kolonial British. Bermula di persimpangan Jalan Raja Chulan hingga Jalan Kia Peng."
+  },
+  {
+   "n": "Jalan Loke Yew",
+   "a": [],
+   "t": 60,
+   "f": "Dinamakan sempena pemimpin masyarakat Cina Loke Yew."
+  },
+  {
+   "n": "Jalan Cochrane",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Yap Kwan Seng",
+   "a": [],
+   "t": 60,
+   "f": "Dinamakan sempena Kapitan Cina Yap Kwan Seng."
+  },
+  {
+   "n": "Jalan Yap Ah Loy",
+   "a": [],
+   "t": 60,
+   "f": "Dinamakan sempena Kapitan Cina Yap Ah Loy."
+  },
+  {
+   "n": "Jalan Tun H S Lee",
+   "a": [
+    "Tun HS Lee",
+    "Jalan HS Lee",
+    "High Street",
+    "Jalan Bandar"
+   ],
+   "t": 60,
+   "f": "Dahulu High Street (1960) atau Jalan Bandar. Dinamakan sempena Henry Lee Hau Shik."
+  },
+  {
+   "n": "Jalan Tun Sambanthan",
+   "a": [
+    "Brickfields Road",
+    "Jalan Sambanthan"
+   ],
+   "t": 60,
+   "f": "Dahulu Brickfields Road (1960)."
+  },
+  {
+   "n": "Jalan Tun Tan Cheng Lock",
+   "a": [
+    "Foch Avenue",
+    "Jalan Foch",
+    "Cheng Lock"
+   ],
+   "t": 60,
+   "f": "Dahulu Foch Avenue. Dinamakan sempena presiden pertama MCA."
+  },
+  {
+   "n": "Jalan Tun Tan Siew Sin",
+   "a": [
+    "Cross Street",
+    "Jalan Silang",
+    "Tan Siew Sin"
+   ],
+   "t": 60,
+   "f": "Dahulu Cross Street atau Jalan Silang, dinamakan semula pada 2003."
+  },
+  {
+   "n": "Jalan Maharajalela",
+   "a": [
+    "Birch Road"
+   ],
+   "t": 60,
+   "f": "Dahulu Birch Road."
+  },
+  {
+   "n": "Jalan Hang Jebat",
+   "a": [
+    "Davidson Road"
+   ],
+   "t": 60,
+   "f": "Dahulu Davidson Road. Merdeka 118 berada di jalan ini."
+  },
+  {
+   "n": "Jalan Hang Kasturi",
+   "a": [
+    "Rodger Street"
+   ],
+   "t": 60,
+   "f": "Dahulu Rodger Street."
+  },
+  {
+   "n": "Jalan Hang Lekir",
+   "a": [
+    "Cecil Street"
+   ],
+   "t": 60,
+   "f": "Dahulu Cecil Street."
+  },
+  {
+   "n": "Jalan Hang Lekiu",
+   "a": [
+    "Klyne Street"
+   ],
+   "t": 60,
+   "f": "Dahulu Klyne Street."
+  },
+  {
+   "n": "Jalan Dewan Bahasa",
+   "a": [
+    "Old Airport Road",
+    "Bellamy Road",
+    "Jalan Lapangan Terbang Lama"
+   ],
+   "t": 60,
+   "f": "Dahulu Old Airport Road."
+  },
+  {
+   "n": "Jalan Istana",
+   "a": [
+    "Taylor Road"
+   ],
+   "t": 60,
+   "f": "Dinamakan sempena Istana Negara lama."
+  },
+  {
+   "n": "Jalan Parlimen",
+   "a": [
+    "Parliament Road",
+    "Club Road"
+   ],
+   "t": 60,
+   "f": "Dahulu Club Road. Menuju ke bangunan Parlimen."
+  },
+  {
+   "n": "Jalan Raja Muda Abdul Aziz",
+   "a": [
+    "Princes Road",
+    "Jalan Raja Muda"
+   ],
+   "t": 60,
+   "f": "Dahulu Princes Road."
+  },
+  {
+   "n": "Jalan Sultan Yahya Petra",
+   "a": [
+    "Jalan Semarak",
+    "Henry Gurney Road",
+    "Gurney Road"
+   ],
+   "t": 60,
+   "f": "Dahulu Jalan Semarak sehingga 2014 dan Henry Gurney Road pada 1960."
+  },
+  {
+   "n": "Jalan Sultan Azlan Shah",
+   "a": [
+    "Azlan Shah"
+   ],
+   "t": 60,
+   "f": "Dahulu sebahagian Jalan Ipoh sehingga 2014."
+  },
+  {
+   "n": "Jalan Sultan Haji Ahmad Shah",
+   "a": [
+    "Sultan Ahmad Shah",
+    "Jalan Khidmat Usaha"
+   ],
+   "t": 60,
+   "f": "Dahulu Jalan Khidmat Usaha sehingga 2014."
+  },
+  {
+   "n": "Jalan Tun Ismail",
+   "a": [
+    "Maxwell Road"
+   ],
+   "t": 60,
+   "f": "Dahulu Maxwell Road."
+  },
+  {
+   "n": "Jalan Peel",
+   "a": [],
+   "t": 60,
+   "f": "Dinamakan sempena Sir William Peel."
+  },
+  {
+   "n": "Jalan Perdana",
+   "a": [
+    "Venning Road"
+   ],
+   "t": 60,
+   "f": "Dahulu Venning Road."
+  },
+  {
+   "n": "Jalan Dato Onn",
+   "a": [
+    "Datuk Onn",
+    "Brockman Road",
+    "Residency Road"
+   ],
+   "t": 60,
+   "f": "Dahulu Brockman Road atau Residency Road."
+  },
+  {
+   "n": "Jalan Travers",
+   "a": [],
+   "t": 60,
+   "f": "Dinamakan sempena Dr Ernest Travers."
+  },
+  {
+   "n": "Jalan Stadium",
+   "a": [],
+   "t": 60,
+   "f": "Dibina pada 1957. Stadium Merdeka berada di sini."
+  },
+  {
+   "n": "Jalan Melayu",
+   "a": [
+    "Malay Street"
+   ],
+   "t": 60,
+   "f": "Menghubungkan Jalan TAR dan Jalan Tun Perak."
+  },
+  {
+   "n": "Jalan Bukit Nanas",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Bukit Aman",
+   "a": [
+    "Bluff Road"
+   ],
+   "t": 60,
+   "f": "Dahulu Bluff Road. Ibu pejabat polis berada di sini."
+  },
+  {
+   "n": "Jalan Binjai",
+   "a": [],
+   "t": 60,
+   "f": "Di kawasan KLCC."
+  },
+  {
+   "n": "Jalan Semantan",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Puchong",
+   "a": [],
+   "t": 60,
+   "f": "Laluan utama ke Puchong Jaya."
+  },
+  {
+   "n": "Changkat Bukit Bintang",
+   "a": [
+    "Changkat",
+    "Jalan Hicks"
+   ],
+   "t": 60,
+   "f": "Dahulu Jalan Hicks."
+  },
+  {
+   "n": "Jalan Gombak",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jalan Sultan Mizan Zainal Abidin",
+   "a": [
+    "Sultan Mizan",
+    "Jalan Khidmat Setia",
+    "Jalan Ibadah"
+   ],
+   "t": 85,
+   "f": "Dahulu Jalan Khidmat Setia dan Jalan Ibadah sehingga 2014."
+  },
+  {
+   "n": "Jalan Tun Mohd Fuad",
+   "a": [
+    "Tun Fuad"
+   ],
+   "t": 85,
+   "f": "Terletak di Taman Tun Dr Ismail."
+  },
+  {
+   "n": "Jalan Tugu",
+   "a": [
+    "Cenotaph Road"
+   ],
+   "t": 85,
+   "f": "Dahulu Cenotaph Road. Tugu Negara kini di sana."
+  },
+  {
+   "n": "Jalan Tangsi",
+   "a": [
+    "Barrack Road"
+   ],
+   "t": 85,
+   "f": "Dahulu Barrack Road."
+  },
+  {
+   "n": "Jalan Kampung Pandan",
+   "a": [
+    "Kg Pandan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Kampung Attap",
+   "a": [
+    "Kg Attap"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Kebun Bunga",
+   "a": [
+    "Orchid Road"
+   ],
+   "t": 85,
+   "f": "Dahulu Orchid Road, berhampiran Taman Tasik."
+  },
+  {
+   "n": "Jalan Sri Hartamas",
+   "a": [
+    "Hartamas"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Pantai Dalam",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Raja Abdullah",
+   "a": [
+    "Hale Road"
+   ],
+   "t": 85,
+   "f": "Dahulu Hale Road."
+  },
+  {
+   "n": "Jalan Raja Alang",
+   "a": [
+    "Perkins Road"
+   ],
+   "t": 85,
+   "f": "Dahulu Perkins Road."
+  },
+  {
+   "n": "Jalan Raja Muda Musa",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Pasar",
+   "a": [],
+   "t": 85,
+   "f": "Terletak di Pudu."
+  },
+  {
+   "n": "Jalan Pudu Lama",
+   "a": [
+    "Old Pudu Road"
+   ],
+   "t": 85,
+   "f": "Dahulu Old Pudu Road (1960)."
+  },
+  {
+   "n": "Jalan Robson",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Eaton",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Ampang Hilir",
+   "a": [
+    "Lower Ampang Road"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Rahim Kajai",
+   "a": [],
+   "t": 85,
+   "f": "Dinamakan sempena Abdul Rahim Haji Salim, 'bapa kewartawanan Melayu'."
+  },
+  {
+   "n": "Jalan U-Thant",
+   "a": [
+    "Freeman Road"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Sultan Sulaiman",
+   "a": [
+    "Suleiman Road"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Tuanku Jaafar",
+   "a": [
+    "Persiaran Tuanku Jaafar",
+    "Persiaran Mahameru",
+    "Mahameru",
+    "Swettenham Drive"
+   ],
+   "t": 85,
+   "f": "Persiaran Tuanku Ja'afar, dahulu Persiaran Mahameru sehingga 2014."
+  },
+  {
+   "n": "Lebuhraya Sultan Iskandar",
+   "a": [
+    "Sultan Iskandar",
+    "Lebuhraya Mahameru",
+    "Mahameru Highway"
+   ],
+   "t": 85,
+   "f": "Dahulu Lebuhraya Mahameru sehingga 2014."
+  },
+  {
+   "n": "Persiaran KLCC",
+   "a": [
+    "KLCC"
+   ],
+   "t": 85,
+   "f": "Terletak di kawasan pembangunan KLCC."
+  },
+  {
+   "n": "Lebuh Pudu",
+   "a": [
+    "Pudu Street"
+   ],
+   "t": 85,
+   "f": "Bersebelahan Jalan Petaling."
+  },
+  {
+   "n": "Jalan Kiara",
+   "a": [
+    "Jalan Duta Kiara",
+    "Mont Kiara"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Stesen Sentral",
+   "a": [
+    "Sentral"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jalan Wickham",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jalan Ritchie",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jalan Thambusamy",
+   "a": [
+    "Thamboosamy"
+   ],
+   "t": 100,
+   "f": "Dinamakan sempena K. Thamboosamy Pillay, pemimpin masyarakat Tamil."
+  },
+  {
+   "n": "Jalan Gereja",
+   "a": [
+    "Church Street"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jalan Balai Polis",
+   "a": [
+    "Station Street"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jalan Esfahan",
+   "a": [
+    "Straits Road",
+    "Jalan Selat"
+   ],
+   "t": 100,
+   "f": "Dahulu Straits Road. Salah satu jalan terpendek di KL."
+  },
+  {
+   "n": "Jalan Tun Dr Ismail",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jalan Thambipillay",
+   "a": [],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

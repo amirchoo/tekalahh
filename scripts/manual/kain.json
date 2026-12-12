@@ -1,0 +1,407 @@
+{
+ "id": "kain",
+ "q": "Namakan satu kain atau tenunan tradisional Malaysia",
+ "strip": [
+  "kain"
+ ],
+ "answers": [
+  {
+   "n": "Batik",
+   "a": [
+    "kain batik",
+    "batik malaysia"
+   ],
+   "t": 10,
+   "f": "Hari Batik Malaysia disambut setiap 3 Disember. Kelantan, Terengganu dan Pahang menghasilkan majoriti batik Malaysia."
+  },
+  {
+   "n": "Songket",
+   "a": [
+    "kain songket",
+    "songket melayu"
+   ],
+   "t": 10,
+   "f": "UNESCO menyenaraikan songket sebagai Warisan Budaya Tak Ketara pada 2021. Ia diiktiraf warisan kebangsaan pada 2012."
+  },
+  {
+   "n": "Pua Kumbu",
+   "a": [
+    "pua",
+    "kain pua",
+    "pua kumbo",
+    "pua kumbu iban"
+   ],
+   "t": 30,
+   "f": "Kain upacara etnik Iban Sarawak, ditenun dengan alat tenun tali belakang. Diisytiharkan Warisan Seni Halus Kebangsaan pada 2012."
+  },
+  {
+   "n": "Tenun Pahang Diraja",
+   "a": [
+    "tenun pahang",
+    "kain tenun pahang",
+    "tenun diraja pahang"
+   ],
+   "t": 30,
+   "f": "Ditenun di Kampung Pulau Keladi, Pahang; Adiguru Kraf Tenun Pahang Diraja ialah Nortipah Abdul Kadir."
+  },
+  {
+   "n": "Kain Pelikat",
+   "a": [
+    "pelikat",
+    "pelekat",
+    "kain pelekat",
+    "sarung pelikat"
+   ],
+   "t": 30,
+   "f": "Kain berpetak-petak berwarna-warni, biasanya dipakai lelaki. Kain putih asas pelikat ialah barang dagangan utama di Melaka."
+  },
+  {
+   "n": "Kain Sarung",
+   "a": [
+    "sarung",
+    "sarong",
+    "kain sarong"
+   ],
+   "t": 30,
+   "f": "Kain lilit bahagian bawah badan, dipakai lelaki dan perempuan."
+  },
+  {
+   "n": "Tenun",
+   "a": [
+    "kain tenun",
+    "tenunan"
+   ],
+   "t": 30,
+   "f": "Antara kain mahal yang dipakai golongan bangsawan."
+  },
+  {
+   "n": "Kain Lepas",
+   "a": [
+    "lepas",
+    "kain batik lepas"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Keringkam",
+   "a": [
+    "kelingkan",
+    "kelingkam",
+    "tudung keringkam",
+    "selayah",
+    "kerikam",
+    "kain keringkam"
+   ],
+   "t": 60,
+   "f": "Sulaman benang emas atau perak pada tudung; istilah keringkam digunakan di Sarawak. Dikatakan bermula di istana Kesultanan Melaka."
+  },
+  {
+   "n": "Tekat",
+   "a": [
+    "tekatan",
+    "sulaman tekat",
+    "kain tekat",
+    "tekat benang emas"
+   ],
+   "t": 60,
+   "f": "Sulaman benang emas dalam tekstil Melayu. Ada yang mengaitkan asalnya dengan kedatangan Baba-Nyonya ke Melaka pada abad ke-15."
+  },
+  {
+   "n": "Kain Limar",
+   "a": [
+    "limar",
+    "kain limar songket"
+   ],
+   "t": 60,
+   "f": "Kain sutera ikat yang menggunakan satu ikatan sahaja; sering dikelirukan dengan cindai."
+  },
+  {
+   "n": "Kain Cindai",
+   "a": [
+    "cindai",
+    "patola",
+    "kain patola"
+   ],
+   "t": 60,
+   "f": "Tekstil ikat berganda, sering dikelirukan dengan limar. Kain cindai abad ke-17 yang berlubang dipercayai digunakan untuk perubatan."
+  },
+  {
+   "n": "Kain Telepuk",
+   "a": [
+    "telepuk",
+    "kain tepuk",
+    "telepok"
+   ],
+   "t": 60,
+   "f": "Kain bersapu serbuk emas; serbuk emas itu tidak tahan lama dan kain tidak boleh dibasuh."
+  },
+  {
+   "n": "Batik Blok",
+   "a": [
+    "batik cap",
+    "blok batik",
+    "batik block",
+    "block batik"
+   ],
+   "t": 60,
+   "f": "Pembuat batik Jawa memperkenalkan blok lilin dan tembaga di pantai timur pada 1920-an."
+  },
+  {
+   "n": "Batik Canting",
+   "a": [
+    "canting",
+    "batik tulis"
+   ],
+   "t": 60,
+   "f": "Batik Malaysia jarang menggunakan canting untuk corak halus berbanding batik Jawa."
+  },
+  {
+   "n": "Batik Lukis",
+   "a": [
+    "batik lukisan",
+    "batik berus",
+    "batik hand painted",
+    "batik hand-drawn"
+   ],
+   "t": 60,
+   "f": "Batik Malaysia banyak bergantung pada lukisan berus untuk mewarnakan corak."
+  },
+  {
+   "n": "Batik Terengganu",
+   "a": [],
+   "t": 60,
+   "f": "Terengganu menghasilkan 36% batik Malaysia."
+  },
+  {
+   "n": "Batik Kelantan",
+   "a": [],
+   "t": 60,
+   "f": "Kelantan menghasilkan 42% batik Malaysia."
+  },
+  {
+   "n": "Kain Pelangi",
+   "a": [
+    "pelangi",
+    "ikat celup",
+    "tie dye",
+    "tie-dye",
+    "kain ikat celup"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ikat",
+   "a": [
+    "tenun ikat",
+    "kain ikat",
+    "ikat tenun"
+   ],
+   "t": 60,
+   "f": "Teknik mengikat benang sebelum dicelup; cindai, limar, pua dan loseng tergolong di bawah ikat."
+  },
+  {
+   "n": "Songket Terengganu",
+   "a": [
+    "songket terengganu"
+   ],
+   "t": 60,
+   "f": "Pengeluaran songket tertumpu di Kuala Terengganu dan Kota Bharu."
+  },
+  {
+   "n": "Songket Kelantan",
+   "a": [],
+   "t": 60,
+   "f": "Pengeluaran songket tertumpu di Kota Bharu dan Kuala Terengganu."
+  },
+  {
+   "n": "Batik Pahang",
+   "a": [],
+   "t": 85,
+   "f": "Pahang menghasilkan 22% batik Malaysia."
+  },
+  {
+   "n": "Batik Sarawak",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Songket Sarawak",
+   "a": [
+    "songket melayu sarawak",
+    "kain songket sarawak"
+   ],
+   "t": 85,
+   "f": "Teknik tapok (benang tersembunyi) membezakannya daripada songket lain. Jenisnya termasuk kain belatak, penakan, berunei dan berturus."
+  },
+  {
+   "n": "Kain Dastar",
+   "a": [
+    "dastar",
+    "songket dastar"
+   ],
+   "t": 85,
+   "f": "Kain tenun kepala etnik Iranun, dipakai juga oleh Dusun dan Bajau untuk upacara."
+  },
+  {
+   "n": "Linangkit",
+   "a": [
+    "rinangkit",
+    "langkit",
+    "olos belangkit",
+    "liangkitan",
+    "sulaman linangkit"
+   ],
+   "t": 85,
+   "f": "Teknik jarum yang menghasilkan panel hiasan padat pada pakaian Dusun, Bajau dan Rungus Sabah."
+  },
+  {
+   "n": "Sinuangga",
+   "a": [
+    "sinuranga",
+    "kain sinuranga",
+    "sinuangga kadazan"
+   ],
+   "t": 85,
+   "f": "Pakaian wanita Kadazan-Dusun Penampang; pasangan lelakinya ialah gaung."
+  },
+  {
+   "n": "Kain Tinohian",
+   "a": [
+    "tinohian",
+    "tenunan rungus",
+    "kain rungus",
+    "tenun rungus"
+   ],
+   "t": 85,
+   "f": "Kain Rungus hitam dan merah yang boleh dipakai dua belah; lelaki memakainya sebagai penutup kepala. Ditenun pada alat tenun tali belakang (babaal)."
+  },
+  {
+   "n": "Kain Kulit Kayu",
+   "a": [
+    "kulit kayu",
+    "bark cloth",
+    "kain kulit pokok"
+   ],
+   "t": 85,
+   "f": "Kebanyakan penduduk asal memakai pakaian kulit kayu dihias manik; Orang Asli masih memakai pakaian daripada bahan semula jadi."
+  },
+  {
+   "n": "Kain Kemban",
+   "a": [
+    "kemban",
+    "kain kemban"
+   ],
+   "t": 85,
+   "f": "Kain yang dililit pada dada dan batang tubuh, dipakai perempuan sahaja."
+  },
+  {
+   "n": "Kain Kelubung",
+   "a": [
+    "kelubung"
+   ],
+   "t": 85,
+   "f": "Kain untuk menutup kepala, bahu dan lengan daripada panas."
+  },
+  {
+   "n": "Batik Johor",
+   "a": [],
+   "t": 100,
+   "f": "Batik Johor menunjukkan pengaruh Jawa dan Sumatera."
+  },
+  {
+   "n": "Ikat Loseng",
+   "a": [
+    "loseng",
+    "kain loseng"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Songket Rajang",
+   "a": [
+    "songket melanau"
+   ],
+   "t": 100,
+   "f": "Tenunan tradisional yang menjadi identiti budaya Melanau Sarawak."
+  },
+  {
+   "n": "Kain Belatak",
+   "a": [
+    "belatak"
+   ],
+   "t": 100,
+   "f": "Jenis songket Sarawak."
+  },
+  {
+   "n": "Kain Penakan",
+   "a": [
+    "penakan"
+   ],
+   "t": 100,
+   "f": "Jenis songket Sarawak."
+  },
+  {
+   "n": "Kain Berunei",
+   "a": [
+    "berunei"
+   ],
+   "t": 100,
+   "f": "Jenis songket Sarawak."
+  },
+  {
+   "n": "Kain Berturus",
+   "a": [
+    "berturus"
+   ],
+   "t": 100,
+   "f": "Jenis songket Sarawak."
+  },
+  {
+   "n": "Kain Mugah",
+   "a": [
+    "mugah",
+    "kain mugah iranun"
+   ],
+   "t": 100,
+   "f": "Kain bermotif menegak, sering dipakai wanita Iranun."
+  },
+  {
+   "n": "Kain Sambitan",
+   "a": [
+    "sambitan"
+   ],
+   "t": 100,
+   "f": "Kain tenun Iranun Sabah."
+  },
+  {
+   "n": "Kain Ampik",
+   "a": [
+    "ampik",
+    "ampit",
+    "kain ampit"
+   ],
+   "t": 100,
+   "f": "Kain tenun Iranun Sabah."
+  },
+  {
+   "n": "Kain Baraguru",
+   "a": [
+    "baraguru"
+   ],
+   "t": 100,
+   "f": "Kain tenun Iranun Sabah."
+  },
+  {
+   "n": "Tapak Sila",
+   "a": [
+    "kain tapak sila"
+   ],
+   "t": 100,
+   "f": "Kain tenun Iranun Sabah."
+  }
+ ]
+}

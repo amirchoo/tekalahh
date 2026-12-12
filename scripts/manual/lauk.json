@@ -1,0 +1,958 @@
+{
+ "id": "lauk",
+ "q": "Namakan satu lauk nasi campur",
+ "strip": [
+  "lauk",
+  "nasi",
+  "campur",
+  "kedai"
+ ],
+ "answers": [
+  {
+   "n": "Ayam masak merah",
+   "a": [
+    "ayam merah",
+    "masak merah"
+   ],
+   "t": 10,
+   "f": "Hidangan ayam popular di Malaysia dan Singapura, direbus dalam sambal cili kering. Resipinya banyak variasi kerana biasanya masakan rumah."
+  },
+  {
+   "n": "Rendang",
+   "a": [
+    "rendang daging",
+    "rendang ayam",
+    "beef rendang",
+    "rendang tok"
+   ],
+   "t": 10,
+   "f": "Rendang daging ialah daging yang dimasak dalam santan sehingga kuahnya pekat."
+  },
+  {
+   "n": "Ayam goreng berempah",
+   "a": [
+    "ayam goreng",
+    "fried chicken",
+    "ayam berempah",
+    "ayam goreng rempah"
+   ],
+   "t": 10,
+   "f": "Ayam goreng berempah antara lauk klasik bersama nasi lemak dan nasi campur Melayu."
+  },
+  {
+   "n": "Sambal sotong",
+   "a": [
+    "sotong sambal",
+    "sotong masak sambal",
+    "sotong cili api",
+    "sotong"
+   ],
+   "t": 30,
+   "f": "Dalam satu senarai lauk nasi lemak, sambal sotong ialah lauk klasik kerana sotong tidak perlu masa lama untuk dimasak."
+  },
+  {
+   "n": "Telur dadar",
+   "a": [
+    "dadar",
+    "telur goreng",
+    "omelette",
+    "omelet",
+    "telur mata kerbau"
+   ],
+   "t": 30,
+   "f": "Telur dadar atau telur goreng ada dalam hampir semua kedai nasi campur dan nasi kandar."
+  },
+  {
+   "n": "Kari ayam",
+   "a": [
+    "ayam kari",
+    "chicken curry"
+   ],
+   "t": 30,
+   "f": "Kari ayam disenaraikan antara lauk nasi campur Melayu dan lauk pendamping nasi."
+  },
+  {
+   "n": "Asam pedas",
+   "a": [
+    "asam pedas ikan",
+    "ikan asam pedas",
+    "asam pedas pari",
+    "asam pedas melaka"
+   ],
+   "t": 30,
+   "f": "Asam pedas amat popular di Melaka dan Johor."
+  },
+  {
+   "n": "Ikan goreng",
+   "a": [
+    "ikan kembung goreng",
+    "ikan selar goreng",
+    "ikan tilapia goreng",
+    "fried fish",
+    "ikan goreng kunyit"
+   ],
+   "t": 30,
+   "f": "Ikan goreng ialah antara lauk asas dalam hidangan nasi kandar awal."
+  },
+  {
+   "n": "Sayur lodeh",
+   "a": [
+    "lodeh",
+    "kuah lodeh"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kangkung belacan",
+   "a": [
+    "kangkung goreng",
+    "kangkung goreng belacan",
+    "kangkong belacan",
+    "kangkung masak belacan",
+    "kangkung"
+   ],
+   "t": 30,
+   "f": "Kangkung ditumis dengan belacan, lauk sayur biasa di kedai nasi campur."
+  },
+  {
+   "n": "Masak lemak cili api",
+   "a": [
+    "masak lemak",
+    "gulai lemak cili api",
+    "lemak cili api",
+    "ikan masak lemak cili api",
+    "ayam masak lemak cili api",
+    "masak lemak cili padi"
+   ],
+   "t": 30,
+   "f": "Masak lemak ialah kuah santan kuning. Satu kedai nasi campur Negeri Sembilan terkenal dengan lauk masak lemak kuning seperti daging salai."
+  },
+  {
+   "n": "Ikan keli berlada",
+   "a": [
+    "keli berlada",
+    "ikan keli goreng berlada",
+    "keli goreng berlada",
+    "ikan keli goreng sambal",
+    "keli goreng sambal",
+    "ikan keli goreng",
+    "ikan keli masak berlada"
+   ],
+   "t": 30,
+   "f": "Ikan keli goreng bersambal dijual di sebuah kedai nasi campur terkenal di Kuala Lumpur."
+  },
+  {
+   "n": "Daging masak hitam",
+   "a": [
+    "masak hitam",
+    "daging hitam",
+    "kari daging hitam"
+   ],
+   "t": 30,
+   "f": "Daging masak hitam disenaraikan antara gaya kari di kedai nasi kandar, bersama kurma, rose dan madu."
+  },
+  {
+   "n": "Kari daging",
+   "a": [
+    "daging kari",
+    "beef curry",
+    "kari lembu"
+   ],
+   "t": 30,
+   "f": "Kari daging ialah salah satu lauk utama nasi kandar."
+  },
+  {
+   "n": "Kari ikan",
+   "a": [
+    "gulai ikan",
+    "ikan kari",
+    "ikan masak kari",
+    "kari ikan bendi",
+    "kari ikan terung",
+    "fish curry"
+   ],
+   "t": 30,
+   "f": "Nasi kandar paling awal dikatakan ada kari ikan bersama terung atau bendi."
+  },
+  {
+   "n": "Tempe goreng",
+   "a": [
+    "tempeh goreng",
+    "tempe",
+    "tempeh",
+    "fried tempeh",
+    "tempe sambal",
+    "sambal tempe"
+   ],
+   "t": 30,
+   "f": "Tempe goreng disenaraikan antara lauk nasi Melayu dan nasi ambeng."
+  },
+  {
+   "n": "Kobis goreng",
+   "a": [
+    "kubis goreng",
+    "kobis",
+    "kubis",
+    "kobis masak lemak",
+    "kubis masak lemak",
+    "kobis goreng kunyit",
+    "cabbage",
+    "braised cabbage"
+   ],
+   "t": 30,
+   "f": "Kubis ialah lauk sayur biasa di kedai nasi kandar dan nasi campur Cina."
+  },
+  {
+   "n": "Ikan bakar",
+   "a": [
+    "ikan panggang",
+    "grilled fish",
+    "ikan bakar sambal",
+    "ikan keli bakar",
+    "ikan pari bakar",
+    "ikan bakar air asam"
+   ],
+   "t": 30,
+   "f": "Ikan keli bakar dalam daun pisang, dimakan dengan air asam, ialah lauk Melayu yang disebut dalam rujukan nasi campur."
+  },
+  {
+   "n": "Kari kambing",
+   "a": [
+    "kambing kari",
+    "mutton curry",
+    "gulai kambing"
+   ],
+   "t": 30,
+   "f": "Kari kambing ialah salah satu kari yang biasa ada di kedai nasi kandar."
+  },
+  {
+   "n": "Kari kepala ikan",
+   "a": [
+    "kepala ikan",
+    "gulai kepala ikan",
+    "fish head curry",
+    "asam pedas kepala ikan"
+   ],
+   "t": 30,
+   "f": "Kari kepala ikan menggunakan ikan merah (red snapper) dan menunjukkan pengaruh India dan Peranakan."
+  },
+  {
+   "n": "Sambal telur",
+   "a": [
+    "telur sambal",
+    "telur masak sambal",
+    "telur rebus sambal",
+    "telur belado",
+    "telur balado"
+   ],
+   "t": 30,
+   "f": "Sambal telur ialah telur dalam sambal, disebut sebagai lauk Melayu bersama nasi."
+  },
+  {
+   "n": "Sambal bilis",
+   "a": [
+    "ikan bilis goreng",
+    "sambal ikan bilis",
+    "bilis goreng",
+    "ikan bilis sambal",
+    "ikan bilis"
+   ],
+   "t": 30,
+   "f": "Ikan bilis ada di plat nasi campur dan juga disebut dalam hidangan nasi Cina ekonomi."
+  },
+  {
+   "n": "Terung sambal",
+   "a": [
+    "sambal terung",
+    "terung goreng sambal",
+    "terung masak sambal",
+    "terung goreng",
+    "terung",
+    "terung berlada"
+   ],
+   "t": 30,
+   "f": "Terung bersambal disebut sebagai lauk Melayu, dan terung ialah sayur biasa di nasi kandar."
+  },
+  {
+   "n": "Bendi goreng",
+   "a": [
+    "bendi",
+    "kacang bendi",
+    "okra",
+    "bendi sambal",
+    "sambal bendi",
+    "bendi rebus",
+    "lady finger",
+    "ladies finger",
+    "bendi masak lemak"
+   ],
+   "t": 30,
+   "f": "Bendi ialah sayur biasa di kedai nasi kandar, selalunya bersama kari."
+  },
+  {
+   "n": "Pucuk ubi masak lemak",
+   "a": [
+    "pucuk ubi",
+    "daun ubi masak lemak",
+    "daun ubi",
+    "pucuk ubi goreng",
+    "daun ubi tumbuk",
+    "masak lemak pucuk ubi"
+   ],
+   "t": 30,
+   "f": "Pucuk ubi masak lemak disebut dalam rujukan nasi campur Melayu bersama ikan keli bakar."
+  },
+  {
+   "n": "Udang goreng",
+   "a": [
+    "udang sambal",
+    "sambal udang",
+    "udang masak sambal",
+    "udang masak lemak",
+    "udang goreng tepung",
+    "prawn",
+    "udang"
+   ],
+   "t": 30,
+   "f": "Udang goreng disenaraikan antara lauk laut nasi kandar."
+  },
+  {
+   "n": "Sotong goreng",
+   "a": [
+    "sotong goreng tepung",
+    "kari sotong",
+    "sotong masak kari",
+    "squid",
+    "sotong kari",
+    "sotong masak hitam",
+    "squid curry"
+   ],
+   "t": 30,
+   "f": "Sotong goreng dan kari sotong disebut sebagai lauk nasi kandar."
+  },
+  {
+   "n": "Ayam masak kicap",
+   "a": [
+    "ayam kicap",
+    "kicap ayam",
+    "ayam masak cili kicap"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Ayam masam manis",
+   "a": [
+    "sweet and sour chicken",
+    "ayam asam manis",
+    "ayam masak masam manis"
+   ],
+   "t": 30,
+   "f": "Masam manis ialah hidangan ala Cina yang sering ada di kedai nasi ekonomi."
+  },
+  {
+   "n": "Tauhu goreng",
+   "a": [
+    "tahu goreng",
+    "fried tofu",
+    "tauhu",
+    "tofu goreng",
+    "tauhu sambal",
+    "tahu sambal",
+    "tauhu sumbat",
+    "tahu sumbat"
+   ],
+   "t": 30,
+   "f": "Tauhu ialah antara pilihan paling murah di gerai nasi ekonomi."
+  },
+  {
+   "n": "Taugeh goreng",
+   "a": [
+    "taugeh",
+    "tauge",
+    "tauge goreng",
+    "taugeh ikan masin",
+    "bean sprouts"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Ayam sambal",
+   "a": [
+    "ayam masak sambal",
+    "ayam sambal pedas",
+    "sambal ayam",
+    "ayam cili api"
+   ],
+   "t": 30,
+   "f": "Ayam sambal ala mamak ada dalam plat nasi kandar klasik."
+  },
+  {
+   "n": "Ikan masak sambal",
+   "a": [
+    "ikan sambal",
+    "ikan goreng sambal",
+    "ikan cili kicap",
+    "ikan goreng cili",
+    "ikan siakap sambal",
+    "ikan kembung sambal"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Sayur campur",
+   "a": [
+    "sayur goreng campur",
+    "mixed vegetables",
+    "sayur tumis campur",
+    "sayur mix"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pucuk paku goreng",
+   "a": [
+    "pucuk paku",
+    "paku pakis goreng",
+    "paku goreng",
+    "pucuk paku masak lemak",
+    "pucuk paku belacan",
+    "midin goreng"
+   ],
+   "t": 60,
+   "f": "Pucuk paku goreng sambal belacan atau masak lemak cili api ialah hidangan kampung klasik."
+  },
+  {
+   "n": "Ayam percik",
+   "a": [
+    "percik ayam",
+    "ayam bakar percik",
+    "ayam bakar"
+   ],
+   "t": 60,
+   "f": "Ayam percik ialah ayam bakar berkuah pedas seakan kari, popular di Pantai Timur Semenanjung."
+  },
+  {
+   "n": "Ayam goreng kunyit",
+   "a": [
+    "ayam kunyit"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tauhu masak kicap",
+   "a": [
+    "braised tofu",
+    "tauhu braised",
+    "tauhu masak",
+    "tahu masak kicap"
+   ],
+   "t": 60,
+   "f": "Braised tofu disenaraikan antara hidangan biasa di gerai nasi ekonomi."
+  },
+  {
+   "n": "Telur kukus",
+   "a": [
+    "steamed egg",
+    "steamed egg custard",
+    "chawanmushi",
+    "telur tim"
+   ],
+   "t": 60,
+   "f": "Steamed egg custard disenaraikan antara hidangan di gerai nasi ekonomi."
+  },
+  {
+   "n": "Telur masin",
+   "a": [
+    "salted egg",
+    "telur itik masin",
+    "telur asin"
+   ],
+   "t": 60,
+   "f": "Telur itik masin ada dalam plat nasi kandar klasik."
+  },
+  {
+   "n": "Telur rebus",
+   "a": [
+    "boiled egg",
+    "telur rebus kicap",
+    "telur masak kicap"
+   ],
+   "t": 60,
+   "f": "Telur rebus ialah lauk ringkas; telur pindang pula ialah telur rebus yang dimasak dengan garam, kulit bawang, daun jati dan rempah."
+  },
+  {
+   "n": "Papadom",
+   "a": [
+    "pappadom",
+    "papadum",
+    "pappadam",
+    "papad"
+   ],
+   "t": 60,
+   "f": "Papadom ada dalam plat nasi kandar klasik."
+  },
+  {
+   "n": "Paru goreng",
+   "a": [
+    "paru goreng cili",
+    "paru",
+    "paru sambal",
+    "paru lembu goreng"
+   ],
+   "t": 60,
+   "f": "Paru goreng cili disenaraikan antara lauk nasi lemak."
+  },
+  {
+   "n": "Telur ikan",
+   "a": [
+    "kari telur ikan",
+    "telur ikan goreng",
+    "fish roe"
+   ],
+   "t": 60,
+   "f": "Telur ikan disenaraikan antara lauk laut nasi kandar."
+  },
+  {
+   "n": "Perkedel",
+   "a": [
+    "begedil",
+    "bergedil",
+    "perkedel kentang",
+    "begedil kentang",
+    "potato patty"
+   ],
+   "t": 60,
+   "f": "Perkedel atau begedil berasal daripada masakan Jawa, selalunya daripada kentang lenyek."
+  },
+  {
+   "n": "Kentang goreng",
+   "a": [
+    "kentang masak kicap",
+    "kentang sambal",
+    "kari kentang",
+    "potato",
+    "kentang",
+    "sambal goreng kentang"
+   ],
+   "t": 60,
+   "f": "Sambal goreng kentang disenaraikan antara lauk nasi lemak."
+  },
+  {
+   "n": "Kerang pedas",
+   "a": [
+    "kerang",
+    "sambal kerang",
+    "kerang rebus",
+    "kari kerang",
+    "kari kerang kentang"
+   ],
+   "t": 60,
+   "f": "Kerang pedas disenaraikan antara lauk nasi lemak."
+  },
+  {
+   "n": "Sambal petai",
+   "a": [
+    "petai goreng",
+    "petai sambal",
+    "sambal petai udang",
+    "petai udang"
+   ],
+   "t": 60,
+   "f": "Sambal petai udang disenaraikan antara lauk nasi lemak."
+  },
+  {
+   "n": "Ikan masin goreng",
+   "a": [
+    "ikan masin",
+    "salted fish"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Labu masak lemak",
+   "a": [
+    "masak lemak labu",
+    "labu kuning masak lemak",
+    "labu",
+    "labu masak"
+   ],
+   "t": 60,
+   "f": "Labu masak lemak dijual di sebuah kedai nasi campur kereta di Kuala Lumpur."
+  },
+  {
+   "n": "Gulai nangka",
+   "a": [
+    "nangka masak lemak",
+    "gulai nangka muda",
+    "nangka muda",
+    "gulai cubadak",
+    "masak lemak cubadak"
+   ],
+   "t": 60,
+   "f": "Gulai cubadak ialah kari nangka muda dalam hidangan nasi Padang."
+  },
+  {
+   "n": "Serunding",
+   "a": [
+    "serunding daging",
+    "serunding kelapa",
+    "serunding ayam"
+   ],
+   "t": 60,
+   "f": "Serunding ialah kelapa parut berempah yang ditumis, dimakan bersama makanan ruji."
+  },
+  {
+   "n": "Acar",
+   "a": [
+    "acar timun",
+    "acar buah",
+    "acar campur",
+    "acar nenas",
+    "achar",
+    "pickles"
+   ],
+   "t": 60,
+   "f": "Acar ialah salad jeruk yang terdapat di Indonesia, Malaysia dan Singapura."
+  },
+  {
+   "n": "Sayur sawi",
+   "a": [
+    "sawi goreng",
+    "sawi",
+    "sawi masak lemak",
+    "caisim",
+    "choy sum"
+   ],
+   "t": 60,
+   "f": "Stir-fried Chinese vegetables disenaraikan antara hidangan biasa di gerai nasi ekonomi."
+  },
+  {
+   "n": "Kailan ikan masin",
+   "a": [
+    "kailan goreng",
+    "kailan",
+    "kai lan",
+    "sayur kailan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bayam goreng",
+   "a": [
+    "bayam",
+    "bayam masak bawang",
+    "bayam masak lemak",
+    "spinach",
+    "bayam sup"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kacang panjang goreng",
+   "a": [
+    "kacang panjang",
+    "kacang panjang tumis",
+    "kacang panjang belacan",
+    "kacang panjang sambal",
+    "kacang buncis",
+    "buncis",
+    "long bean"
+   ],
+   "t": 60,
+   "f": "Kacang panjang disebut antara sayur dalam nasi campur Melayu."
+  },
+  {
+   "n": "Peria goreng",
+   "a": [
+    "peria katak",
+    "peria telur",
+    "peria goreng telur",
+    "bitter gourd",
+    "peria sambal",
+    "peria masak",
+    "peria",
+    "peria isi"
+   ],
+   "t": 60,
+   "f": "Peria ialah sayur biasa di kedai nasi kandar."
+  },
+  {
+   "n": "Brokoli goreng",
+   "a": [
+    "brokoli",
+    "broccoli",
+    "brokoli udang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Chap chye",
+   "a": [
+    "chap chai",
+    "chap choy",
+    "cap chai",
+    "capcai",
+    "cap cai",
+    "chapchai",
+    "chai chye"
+   ],
+   "t": 60,
+   "f": "Chap chye ialah sayur dan makanan laut yang dibraise dalam kuah masin sedap, dan ada versi Nyonya, Hokkien dan Kantonis."
+  },
+  {
+   "n": "Sup",
+   "a": [
+    "sup ayam",
+    "sup daging",
+    "sup tulang",
+    "sup ekor",
+    "sup kambing",
+    "sup sayur",
+    "soup"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kari sayur",
+   "a": [
+    "kari sayuran",
+    "sayur kari",
+    "kari campur",
+    "sayur masak kari",
+    "kari kobis",
+    "kari kubis",
+    "kari tauhu",
+    "kari labu"
+   ],
+   "t": 60,
+   "f": "Kuah kari dicurah terus ke atas nasi di kedai nasi kandar."
+  },
+  {
+   "n": "Ayam goreng tepung",
+   "a": [
+    "ayam goreng rangup",
+    "crispy fried chicken",
+    "chicken crispy",
+    "ayam rangup"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gulai ayam",
+   "a": [
+    "ayam gulai",
+    "gulai lemak ayam"
+   ],
+   "t": 60,
+   "f": "Gulai ayam disenaraikan antara lauk nasi Padang dan hidangan Melayu bersama nasi."
+  },
+  {
+   "n": "Sambal hati",
+   "a": [
+    "hati ayam sambal",
+    "hati masak sambal",
+    "sambal hati ayam",
+    "hati ayam masak sambal"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pucuk manis goreng telur",
+   "a": [
+    "sayur manis goreng telur",
+    "sayur manis",
+    "pucuk manis",
+    "cekur manis goreng telur"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kari telur",
+   "a": [
+    "telur masak kari",
+    "telur rebus kari",
+    "telur kari"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kari limpa",
+   "a": [
+    "limpa kari",
+    "limpa"
+   ],
+   "t": 85,
+   "f": "Kari limpa ialah kari limpa lembu, antara lauk nasi kandar."
+  },
+  {
+   "n": "Kari kurma",
+   "a": [
+    "ayam kurma",
+    "daging kurma",
+    "kurma ayam",
+    "kurma daging",
+    "ayam masak kurma",
+    "korma"
+   ],
+   "t": 85,
+   "f": "Kurma disenaraikan antara gaya kari di kedai nasi kandar."
+  },
+  {
+   "n": "Daging salai masak lemak",
+   "a": [
+    "daging salai",
+    "salai masak lemak",
+    "daging salai cili api"
+   ],
+   "t": 85,
+   "f": "Daging salai masak lemak ialah lauk istimewa sebuah kedai nasi campur Negeri Sembilan."
+  },
+  {
+   "n": "Pajeri nenas",
+   "a": [
+    "pajeri",
+    "pajeri terung",
+    "pajri nenas",
+    "pajeri nanas"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tempoyak ikan patin",
+   "a": [
+    "masak tempoyak",
+    "gulai tempoyak",
+    "patin masak tempoyak",
+    "tempoyak",
+    "patin tempoyak",
+    "patin masak lemak"
+   ],
+   "t": 85,
+   "f": "Ikan patin dimasak dalam kuah durian fermentasi (tempoyak) yang manis dan pedas."
+  },
+  {
+   "n": "Kerabu mangga",
+   "a": [
+    "kerabu",
+    "kerabu timun",
+    "kerabu perut",
+    "kerabu kacang botol",
+    "kerabu sotong",
+    "kerabu taugeh"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sosej goreng",
+   "a": [
+    "sosej",
+    "sosej ayam",
+    "sausage",
+    "sosej sambal"
+   ],
+   "t": 85,
+   "f": "Sosej disenaraikan antara hidangan biasa di gerai nasi ekonomi."
+  },
+  {
+   "n": "Dalca",
+   "a": [
+    "dhal",
+    "dhal kari",
+    "dal",
+    "dalca sayur",
+    "kuah dalca"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Rebung masak lemak",
+   "a": [
+    "rebung",
+    "masak lemak rebung",
+    "gulai rebung",
+    "bamboo shoots"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sambal tumis",
+   "a": [
+    "sambal tumis ikan",
+    "sambal tumis sotong",
+    "sambal tumis udang",
+    "sambal tumis telur"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Gulai tunjang",
+   "a": [
+    "tunjang",
+    "gulai urat",
+    "gulai kaki lembu"
+   ],
+   "t": 85,
+   "f": "Gulai tunjang ialah kari urat kaki lembu dalam hidangan nasi Padang."
+  },
+  {
+   "n": "Telur bungkus",
+   "a": [
+    "telur dadar bungkus",
+    "telur bungkus kari"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Urap",
+   "a": [
+    "urap sayur",
+    "urap-urap",
+    "urap kelapa"
+   ],
+   "t": 100,
+   "f": "Urap ialah sayur kukus dicampur kelapa parut berempah."
+  },
+  {
+   "n": "Jantung pisang masak lemak",
+   "a": [
+    "jantung pisang",
+    "jantung pisang goreng",
+    "masak lemak jantung pisang",
+    "banana blossom"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kerutuk daging",
+   "a": [
+    "kerutuk",
+    "kerutuk ayam",
+    "rendang kerutuk"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

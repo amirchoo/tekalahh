@@ -1,0 +1,656 @@
+{
+ "id": "bunga",
+ "q": "Namakan satu bunga yang tumbuh di Malaysia",
+ "strip": [
+  "bunga",
+  "pokok",
+  "flower"
+ ],
+ "answers": [
+  {
+   "n": "Bunga Raya",
+   "a": [
+    "hibiscus",
+    "bunga sepatu",
+    "kembang sepatu",
+    "bunga raya merah",
+    "kembang sepatu merah"
+   ],
+   "t": 10,
+   "f": "Bunga kebangsaan Malaysia, diisytiharkan pada 28 Julai 1960. Lima kelopaknya melambangkan lima Rukun Negara."
+  },
+  {
+   "n": "Mawar",
+   "a": [
+    "ros",
+    "rose",
+    "roses",
+    "mawar kampung",
+    "rose bush"
+   ],
+   "t": 10,
+   "f": "Antara bunga yang dicadangkan sebagai bunga kebangsaan pada 1958. Ditanam sebagai bunga keratan di Cameron Highlands."
+  },
+  {
+   "n": "Orkid",
+   "a": [
+    "anggerik",
+    "orchid",
+    "orchids"
+   ],
+   "t": 10,
+   "f": "Malaysia ada ratusan spesies orkid. Satu kajian menganggarkan lebih 1,000 spesies di Semenanjung Malaysia."
+  },
+  {
+   "n": "Rafflesia",
+   "a": [
+    "bunga pakma",
+    "padma",
+    "patma",
+    "raflesia",
+    "rafflesia keithii",
+    "rafflesia cantleyi",
+    "rafflesia kerrii",
+    "rafflesia azlanii",
+    "ambai ambai",
+    "bunga bangkai rafflesia"
+   ],
+   "t": 30,
+   "f": "Salah satu bunga terbesar di dunia, ada spesies lebih 100 cm lebar. Ia tiada daun, batang atau akar dan tumbuh sebagai parasit pada pokok menjalar."
+  },
+  {
+   "n": "Teratai",
+   "a": [
+    "seroja",
+    "lotus",
+    "water lily",
+    "nymphaea",
+    "nelumbo"
+   ],
+   "t": 30,
+   "f": "Antara tujuh bunga yang dicadangkan sebagai bunga kebangsaan pada 1958."
+  },
+  {
+   "n": "Melur",
+   "a": [
+    "melati",
+    "jasmine",
+    "jasminum sambac",
+    "jasmin"
+   ],
+   "t": 30,
+   "f": "Sangat wangi, bunga putihnya bertukar merah jambu apabila semakin tua."
+  },
+  {
+   "n": "Kenanga",
+   "a": [
+    "ylang ylang",
+    "cananga",
+    "cananga odorata",
+    "kenanga hutan"
+   ],
+   "t": 30,
+   "f": "Bunga tradisional yang sering diselit dalam lipatan kain untuk mewangikan pakaian dan rumah. Nama saintifiknya Cananga odorata."
+  },
+  {
+   "n": "Cempaka",
+   "a": [
+    "champaca",
+    "magnolia",
+    "cempaka kuning",
+    "cempaka putih",
+    "michelia",
+    "magnolia champaca"
+   ],
+   "t": 30,
+   "f": "Dikenali sebagai champaca dan digunakan untuk membuat kalungan bunga tradisional."
+  },
+  {
+   "n": "Tanjung",
+   "a": [
+    "spanish cherry",
+    "mimusops elengi",
+    "tanjong"
+   ],
+   "t": 30,
+   "f": "Dalam bahasa Inggeris dipanggil Spanish cherry. Antara bunga yang dicadangkan sebagai bunga kebangsaan pada 1958."
+  },
+  {
+   "n": "Kemboja",
+   "a": [
+    "frangipani",
+    "plumeria",
+    "bunga kubur",
+    "bunga jepun",
+    "kemboja merah",
+    "kemboja putih",
+    "kemboja jepun"
+   ],
+   "t": 30,
+   "f": "Mudah tumbuh di Malaysia dan sering ditanam di tanah perkuburan Islam. Berasal dari Amerika Tengah."
+  },
+  {
+   "n": "Bunga Kertas",
+   "a": [
+    "bougainvillea",
+    "bougainvilla",
+    "bunga kertas ungu",
+    "kembang kertas"
+   ],
+   "t": 30,
+   "f": "Warna-warni itu sebenarnya daun pelindung (bract) yang nipis seperti kertas. Malaysia ada kira-kira 100 hingga 200 kultivar dan hibrid."
+  },
+  {
+   "n": "Bunga Matahari",
+   "a": [
+    "sunflower",
+    "sun flower",
+    "sunflowers"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Bunga Kantan",
+   "a": [
+    "torch ginger",
+    "kecombrang",
+    "etlingera elatior",
+    "bunga kantan merah",
+    "bunga kantan putih",
+    "honje",
+    "bunga kantan laksa"
+   ],
+   "t": 30,
+   "f": "Etlingera elatior. Kuntumnya ialah bahan penting dalam laksa dan nasi kerabu."
+  },
+  {
+   "n": "Bunga Telang",
+   "a": [
+    "butterfly pea",
+    "blue pea",
+    "clitoria ternatea",
+    "bunga nasi kerabu",
+    "kacang telang",
+    "bunga biru",
+    "blue butterfly pea",
+    "bunga telang biru"
+   ],
+   "t": 30,
+   "f": "Clitoria ternatea. Digunakan sebagai pewarna biru semula jadi dalam nasi kerabu dan pulut."
+  },
+  {
+   "n": "Bunga Tahi Ayam",
+   "a": [
+    "lantana",
+    "lantana camara",
+    "bunga pagar",
+    "bunga tai ayam"
+   ],
+   "t": 30,
+   "f": "Lantana camara. Dinamakan kerana bau daunnya yang kuat apabila diramas, bukan kerana rupa bunganya."
+  },
+  {
+   "n": "Kekwa",
+   "a": [
+    "chrysanthemum",
+    "krisantemum",
+    "bunga seruni",
+    "kekwa kuning",
+    "mums",
+    "chrysanthemums"
+   ],
+   "t": 30,
+   "f": "Krisantemum ialah tanaman bunga keratan utama di Cameron Highlands."
+  },
+  {
+   "n": "Tulip",
+   "a": [
+    "tulips",
+    "tulip cameron"
+   ],
+   "t": 60,
+   "f": "Tulip boleh ditanam di Cameron Highlands."
+  },
+  {
+   "n": "Dahlia",
+   "a": [
+    "dahlias"
+   ],
+   "t": 60,
+   "f": "Berasal dari Mexico, namanya diambil sempena pakar botani Sweden Anders Dahl."
+  },
+  {
+   "n": "Lili",
+   "a": [
+    "lily",
+    "lilies",
+    "lilium"
+   ],
+   "t": 60,
+   "f": "Tumbuh daripada umbi, ada kira-kira 100 jenis."
+  },
+  {
+   "n": "Anyelir",
+   "a": [
+    "carnation",
+    "carnations",
+    "dianthus",
+    "bunga karnasi"
+   ],
+   "t": 60,
+   "f": "Antara bunga keratan yang ditanam di Cameron Highlands."
+  },
+  {
+   "n": "Gerbera",
+   "a": [
+    "gerbera daisy",
+    "gerberas"
+   ],
+   "t": 60,
+   "f": "Antara bunga keratan yang dijual di Malaysia bersama ros dan anyelir."
+  },
+  {
+   "n": "Senduduk",
+   "a": [
+    "melastoma",
+    "melastoma malabathricum",
+    "singapore rhododendron",
+    "straits rhododendron",
+    "senduduk putih",
+    "senduduk ungu",
+    "malabar gooseberry"
+   ],
+   "t": 60,
+   "f": "Melastoma malabathricum, semak liar yang sangat biasa di kawasan terbuka dan tepi hutan. Namanya 'rhododendron' tetapi tiada kaitan dengan rhododendron sebenar."
+  },
+  {
+   "n": "Ixora",
+   "a": [
+    "jejarum",
+    "bunga pecah periuk",
+    "jarum jarum",
+    "bunga soka"
+   ],
+   "t": 60,
+   "f": "Ixora ada kira-kira 545 spesies."
+  },
+  {
+   "n": "Alamanda",
+   "a": [
+    "allamanda",
+    "allamanda cathartica"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Heliconia",
+   "a": [
+    "helikonia",
+    "lobster claw",
+    "lobster claws",
+    "bird of paradise heliconia"
+   ],
+   "t": 60,
+   "f": "Heliconia ada kira-kira 40 spesies."
+  },
+  {
+   "n": "Lavender",
+   "a": [
+    "lavendar",
+    "lavandula",
+    "lavender cameron"
+   ],
+   "t": 60,
+   "f": "Ada kebun lavender di Cameron Highlands."
+  },
+  {
+   "n": "Daisy",
+   "a": [
+    "daisies",
+    "daisi"
+   ],
+   "t": 60,
+   "f": "Dipamerkan di Rose Centre, Kea Farm, Cameron Highlands."
+  },
+  {
+   "n": "Semalu",
+   "a": [
+    "mimosa pudica",
+    "sensitive plant",
+    "touch me not",
+    "putri malu",
+    "rumput malu",
+    "mimosa"
+   ],
+   "t": 60,
+   "f": "Mimosa pudica, tumbuh di Malaysia."
+  },
+  {
+   "n": "Gladiolus",
+   "a": [
+    "gladioli",
+    "bunga pedang",
+    "sword lily",
+    "gladiola"
+   ],
+   "t": 85,
+   "f": "Antara bunga keratan yang ditanam di Cameron Highlands."
+  },
+  {
+   "n": "Geranium",
+   "a": [
+    "pelargonium"
+   ],
+   "t": 85,
+   "f": "Antara bunga yang ditanam di tanah tinggi Cameron Highlands."
+  },
+  {
+   "n": "Fuchsia",
+   "a": [
+    "fuksia",
+    "bunga anting-anting"
+   ],
+   "t": 85,
+   "f": "Antara bunga yang ditanam di Cameron Highlands."
+  },
+  {
+   "n": "Bunga Merak",
+   "a": [
+    "bunga pride of barbados",
+    "caesalpinia pulcherrima"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Anthurium",
+   "a": [
+    "anturium",
+    "bunga talas hias",
+    "flamingo flower"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Poinsettia",
+   "a": [
+    "poinsetia",
+    "pokok krismas",
+    "christmas flower"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Begonia",
+   "a": [
+    "begonias"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tapak Dara",
+   "a": [
+    "catharanthus",
+    "periwinkle",
+    "madagascar periwinkle"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Balung Ayam",
+   "a": [
+    "celosia",
+    "bunga jengger ayam",
+    "cockscomb"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bunga Pagoda",
+   "a": [
+    "clerodendrum paniculatum",
+    "bunga pagoda merah",
+    "kembang sringungu"
+   ],
+   "t": 85,
+   "f": "Semak hias yang namanya datang daripada bentuk hujung dahannya seperti pagoda."
+  },
+  {
+   "n": "Kemuning",
+   "a": [
+    "murraya paniculata",
+    "orange jasmine",
+    "mock orange",
+    "orange jessamine",
+    "bunga kemuning putih"
+   ],
+   "t": 85,
+   "f": "Murraya paniculata, tumbuh di Malaysia dan dikenali juga sebagai mock orange."
+  },
+  {
+   "n": "Sundal Malam",
+   "a": [
+    "sedap malam",
+    "polianthes",
+    "tuberose",
+    "cestrum nocturnum",
+    "night blooming jasmine",
+    "bunga harum sundal malam"
+   ],
+   "t": 85,
+   "f": "Mekar pada waktu malam dengan haruman kuat."
+  },
+  {
+   "n": "Bunga Pukul Empat",
+   "a": [
+    "four o clock",
+    "four oclock",
+    "mirabilis jalapa",
+    "marvel of peru",
+    "bunga pukul 4"
+   ],
+   "t": 85,
+   "f": "Mirabilis jalapa. Dinamakan kerana mula mekar sekitar pukul empat petang."
+  },
+  {
+   "n": "Bakung",
+   "a": [
+    "spider lily",
+    "bakung labah-labah merah",
+    "bakung labah labah",
+    "bakung merah",
+    "bunga bakung laba-laba",
+    "hymenocallis",
+    "red spider lily"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Rhododendron",
+   "a": [
+    "vireya",
+    "rhododendron kinabalu",
+    "kinabalu rhododendron",
+    "rhododendron buxifolium"
+   ],
+   "t": 85,
+   "f": "Rhododendron buxifolium tumbuh di Gunung Kinabalu antara kira-kira 3,100 hingga 3,900 meter dan tidak ada di tempat lain di dunia."
+  },
+  {
+   "n": "Orkid Harimau",
+   "a": [
+    "tiger orchid",
+    "giant orchid",
+    "grammatophyllum speciosum",
+    "grammatophyllum",
+    "bunga puteri",
+    "bunga bidadari",
+    "ekur gajah",
+    "sugarcane orchid",
+    "anggerik harimau"
+   ],
+   "t": 85,
+   "f": "Mungkin orkid terbesar di Asia Tenggara. Nama Melayunya termasuk bunga puteri, bunga bidadari dan ekur gajah."
+  },
+  {
+   "n": "Orkid Kasut Emas Kinabalu",
+   "a": [
+    "paphiopedilum rothschildianum",
+    "gold of kinabalu",
+    "rothschild's slipper orchid",
+    "rothschilds slipper orchid",
+    "slipper orchid",
+    "orkid kasut",
+    "orkid kinabalu",
+    "paphiopedilum",
+    "orkid kasut kinabalu",
+    "anggerik kasut"
+   ],
+   "t": 85,
+   "f": "Hanya tumbuh di Gunung Kinabalu, Sabah, pada ketinggian kira-kira 500 hingga 1,200 meter. Spesies kritikal terancam dan diburu."
+  },
+  {
+   "n": "Orkid Merpati",
+   "a": [
+    "pigeon orchid",
+    "dendrobium crumenatum",
+    "anggerik merpati",
+    "dendrobium"
+   ],
+   "t": 85,
+   "f": "Dendrobium crumenatum, bunga putihnya berkelompok."
+  },
+  {
+   "n": "Petunia",
+   "a": [
+    "petunias"
+   ],
+   "t": 85,
+   "f": "Dipamerkan di Rose Centre, Kea Farm, Cameron Highlands."
+  },
+  {
+   "n": "Bunga Cenderawasih",
+   "a": [
+    "bird of paradise",
+    "strelitzia"
+   ],
+   "t": 85,
+   "f": "Disenaraikan antara bunga yang ditemui di Sabah."
+  },
+  {
+   "n": "Marigold",
+   "a": [
+    "tagetes",
+    "marigolds"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bunga Tiga Bulan",
+   "a": [
+    "bunga tiga bulan merah"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Brugmansia",
+   "a": [
+    "angel's trumpet",
+    "angel trumpet",
+    "bunga trompet",
+    "bunga terompet",
+    "bunga loceng"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bunga Bangkai",
+   "a": [
+    "corpse flower",
+    "amorphophallus",
+    "titan arum",
+    "bunga bangkai raksasa"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Orkid Buluh",
+   "a": [
+    "bamboo orchid",
+    "arundina",
+    "arundina graminifolia",
+    "anggerik buluh"
+   ],
+   "t": 100,
+   "f": "Orkid tanah yang batangnya seperti rumpun buluh muda, tumbuh di tepi jalan dan tepi hutan."
+  },
+  {
+   "n": "Renanthera",
+   "a": [
+    "renanthera coccinea",
+    "scarlet renanthera"
+   ],
+   "t": 100,
+   "f": "Bunga merah hingga merah jingga berkelompok."
+  },
+  {
+   "n": "Orkid Normah",
+   "a": [
+    "normah orchid",
+    "normah"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Balsam Kinabalu",
+   "a": [
+    "kinabalu balsam",
+    "impatiens kinabaluensis",
+    "impatiens",
+    "bunga balsam"
+   ],
+   "t": 100,
+   "f": "Impatiens kinabaluensis hanya tumbuh liar di Taman Kinabalu pada sekitar 1,700 meter, dengan bunga merah jambu keunguan."
+  },
+  {
+   "n": "Bunga Kenop",
+   "a": [
+    "globe amaranth",
+    "gomphrena",
+    "gomphrena globosa"
+   ],
+   "t": 100,
+   "f": "Gomphrena globosa, berasal dari Amerika. Kepala bunganya berkertas dan kekal berwarna apabila dikeringkan."
+  },
+  {
+   "n": "Iris",
+   "a": [
+    "irises"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Angsana",
+   "a": [
+    "pterocarpus indicus",
+    "angsana kuning"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

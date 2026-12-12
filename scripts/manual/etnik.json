@@ -1,0 +1,1018 @@
+{
+ "id": "etnik",
+ "q": "Namakan satu kaum atau etnik di Malaysia",
+ "strip": [
+  "orang",
+  "kaum",
+  "suku",
+  "etnik",
+  "bangsa",
+  "masyarakat",
+  "people"
+ ],
+ "answers": [
+  {
+   "n": "Melayu",
+   "a": [
+    "malay",
+    "orang melayu",
+    "bangsa melayu"
+   ],
+   "t": 10,
+   "f": "Perkara 160 Perlembagaan mentakrifkan Melayu sebagai orang yang beragama Islam, lazim bercakap bahasa Melayu dan mengikut adat Melayu."
+  },
+  {
+   "n": "Cina",
+   "a": [
+    "chinese",
+    "orang cina",
+    "tionghua",
+    "kaum cina"
+   ],
+   "t": 10,
+   "f": "Penduduk Cina berjumlah 6,892,367 orang atau 23.2% warganegara dalam banci 2020."
+  },
+  {
+   "n": "India",
+   "a": [
+    "indian",
+    "orang india",
+    "kaum india"
+   ],
+   "t": 10,
+   "f": "Tamil ialah kumpulan terbesar dalam masyarakat India di Malaysia."
+  },
+  {
+   "n": "Iban",
+   "a": [
+    "dayak iban"
+   ],
+   "t": 30,
+   "f": "Kumpulan etnik terbesar di Sarawak (28.8%). Kain tenunan upacara mereka ialah pua kumbu."
+  },
+  {
+   "n": "Kadazan-Dusun",
+   "a": [
+    "kadazandusun",
+    "kadazan dusun",
+    "kdm"
+   ],
+   "t": 30,
+   "f": "Kumpulan peribumi terbesar di Sabah (19.3%), petani padi tradisional yang menyambut pesta Kaamatan."
+  },
+  {
+   "n": "Kadazan",
+   "a": [],
+   "t": 30,
+   "f": "Kadazan disifatkan sebagai suku peribumi terbesar di Sabah."
+  },
+  {
+   "n": "Dusun",
+   "a": [],
+   "t": 30,
+   "f": "Dusun digabungkan dengan Kadazan sebagai Kadazan-Dusun, dengan kira-kira 40 sub-kumpulan."
+  },
+  {
+   "n": "Bajau",
+   "a": [
+    "sama bajau"
+   ],
+   "t": 30,
+   "f": "Kumpulan peribumi kedua terbesar di Sabah (16.5%). Bajau Pantai Barat terkenal berkuda, Bajau Pantai Timur ialah nelayan laut."
+  },
+  {
+   "n": "Bidayuh",
+   "a": [
+    "dayak bidayuh",
+    "dayak darat"
+   ],
+   "t": 30,
+   "f": "Kira-kira 170,000 orang, tertumpu di barat daya Sarawak."
+  },
+  {
+   "n": "Murut",
+   "a": [],
+   "t": 30,
+   "f": "Kumpulan peribumi ketiga terbesar di Sabah, tinggal sekitar Keningau, Tenom dan Nabawan. Mereka menyambut Kalimaran."
+  },
+  {
+   "n": "Melanau",
+   "a": [],
+   "t": 30,
+   "f": "Antara penduduk asal Sarawak, kebanyakannya beragama Islam. Songket Rajang ialah identiti budaya Melanau."
+  },
+  {
+   "n": "Orang Asli",
+   "a": [
+    "asli",
+    "orang asal"
+   ],
+   "t": 30,
+   "f": "Penduduk asal Semenanjung. JAKOA membahagikan mereka kepada tiga kumpulan utama, Negrito, Senoi dan Proto-Melayu, dengan 18 etnik kecil."
+  },
+  {
+   "n": "Orang Ulu",
+   "a": [
+    "ulu"
+   ],
+   "t": 30,
+   "f": "Istilah payung kerajaan untuk kumpulan yang tinggal di hulu sungai Sarawak; museum Sarawak (1988) menyenaraikan lebih 20 kumpulan utama dan kecil."
+  },
+  {
+   "n": "Hokkien",
+   "a": [
+    "hokkian",
+    "minnan",
+    "hokkien cina"
+   ],
+   "t": 30,
+   "f": "Kumpulan dialek Cina yang paling awal dominan; bahasa mereka menjadi bahasa perhubungan antara penutur Cina. Ramai di George Town, Klang, Melaka dan Muar."
+  },
+  {
+   "n": "Hakka",
+   "a": [
+    "khek",
+    "kheh",
+    "kejia"
+   ],
+   "t": 30,
+   "f": "Petani bukit dari timur laut Guangdong, dominan di Cameron Highlands dan Kulai. Majoriti Cina Sabah ialah Hakka."
+  },
+  {
+   "n": "Kantonis",
+   "a": [
+    "cantonese",
+    "kanton",
+    "yue"
+   ],
+   "t": 30,
+   "f": "Dikenali dalam perlombongan, tebus guna tanah dan kerja mekanikal. Bahasa utama di Kuala Lumpur, Ipoh, Seremban dan Kuantan."
+  },
+  {
+   "n": "Tamil",
+   "a": [
+    "orang tamil",
+    "kaum tamil"
+   ],
+   "t": 30,
+   "f": "Kumpulan terbesar India di Malaysia; kebanyakan pendatang awal datang dari Tamil Nadu."
+  },
+  {
+   "n": "Punjabi",
+   "a": [
+    "sikh",
+    "punjabi sikh",
+    "orang sikh",
+    "panjabi"
+   ],
+   "t": 30,
+   "f": "Orang Sikh Punjabi pada mulanya diambil British untuk polis dan tentera."
+  },
+  {
+   "n": "Baba Nyonya",
+   "a": [
+    "peranakan",
+    "peranakan cina",
+    "baba",
+    "nyonya",
+    "straits chinese",
+    "cina peranakan",
+    "baba dan nyonya",
+    "babanyonya"
+   ],
+   "t": 30,
+   "f": "Baba ialah panggilan untuk lelaki Cina Peranakan dan Nyonya untuk perempuan. Bahasa Baba Melayu banyak berasaskan bahasa Melayu."
+  },
+  {
+   "n": "Portugis",
+   "a": [
+    "kristang",
+    "portuguese",
+    "portugis melaka",
+    "orang portugis"
+   ],
+   "t": 30,
+   "f": "Kristang terhasil di Melaka antara abad ke-16 dan ke-17. Perkampungan Portugis Melaka ditubuhkan pada 1933 di Ujong Pasir."
+  },
+  {
+   "n": "Siam",
+   "a": [
+    "siamese",
+    "thai",
+    "orang siam",
+    "thai malaysia"
+   ],
+   "t": 30,
+   "f": "Komuniti Siam tertumpu di Perlis, Kedah, Kelantan, Perak, Pulau Pinang dan Terengganu. Mereka diiktiraf sebagai bumiputera."
+  },
+  {
+   "n": "Jawa",
+   "a": [
+    "javanese",
+    "orang jawa",
+    "jawa malaysia"
+   ],
+   "t": 30,
+   "f": "Kumpulan asal Indonesia terbesar dalam masyarakat Melayu Semenanjung; penghijrahan memuncak pada abad ke-19 dan awal abad ke-20."
+  },
+  {
+   "n": "Bugis",
+   "a": [
+    "buginese",
+    "bugis",
+    "orang bugis"
+   ],
+   "t": 30,
+   "f": "Tiba sejak abad ke-17 sebagai tentera upahan dan pedagang. Mereka menubuhkan kesultanan Selangor pada abad ke-18."
+  },
+  {
+   "n": "Minangkabau",
+   "a": [
+    "minang",
+    "orang minang"
+   ],
+   "t": 30,
+   "f": "Menetap di Negeri Sembilan dan berkahwin campur dengan Temuan."
+  },
+  {
+   "n": "Rungus",
+   "a": [
+    "momogun rungus"
+   ],
+   "t": 30,
+   "f": "Sering dikira sub-kumpulan Kadazan-Dusun; wanita Rungus terkenal dengan tenunan dan manik. Di Sabah."
+  },
+  {
+   "n": "Suluk",
+   "a": [
+    "tausug",
+    "orang suluk"
+   ],
+   "t": 30,
+   "f": "Berhijrah dari Kepulauan Sulu, menetap di Sandakan, Semporna dan Lahad Datu. Berbeza daripada pendatang Tausug baharu dari Filipina."
+  },
+  {
+   "n": "Semai",
+   "a": [
+    "senoi semai",
+    "orang semai"
+   ],
+   "t": 30,
+   "f": "Kumpulan Senoi, antara etnik Orang Asli paling ramai (sekitar 26,000 orang menurut jadual Wikipedia)."
+  },
+  {
+   "n": "Jakun",
+   "a": [
+    "orang jakun"
+   ],
+   "t": 30,
+   "f": "Kumpulan Proto-Melayu, antara etnik Orang Asli paling ramai."
+  },
+  {
+   "n": "Dayak",
+   "a": [],
+   "t": 60,
+   "f": "Di Sarawak, Dayak terutamanya merujuk Iban dan Bidayuh."
+  },
+  {
+   "n": "Teochew",
+   "a": [
+    "teochiu",
+    "chaozhou",
+    "tiochiu",
+    "tiu chiu"
+   ],
+   "t": 60,
+   "f": "Dari Chaozhou, timur Guangdong, kebanyakannya bekerja di ladang. Ramai di pantai barat Perak dan Johor Bahru."
+  },
+  {
+   "n": "Hainan",
+   "a": [
+    "hainanese",
+    "hailam"
+   ],
+   "t": 60,
+   "f": "Ramai menjadi tukang masak dan pelayan di kopitiam dan restoran."
+  },
+  {
+   "n": "Foochow",
+   "a": [
+    "fuzhou",
+    "hokchew",
+    "hokchiu",
+    "fuzhounese",
+    "foochew"
+   ],
+   "t": 60,
+   "f": "Dari tengah Fujian, dikaitkan dengan keusahawanan. Antara kumpulan Cina di Sarawak."
+  },
+  {
+   "n": "Telugu",
+   "a": [
+    "telegu",
+    "orang telugu"
+   ],
+   "t": 60,
+   "f": "Antara pendatang awal India Selatan yang bekerja dalam pertanian. Mereka menyambut Ugadi sebagai tahun baru Telugu."
+  },
+  {
+   "n": "Malayali",
+   "a": [
+    "malayalee",
+    "malayalam",
+    "keralite",
+    "orang malayali",
+    "kerala"
+   ],
+   "t": 60,
+   "f": "Ramai memegang jawatan penolong dan pengurus di estet. Mereka menyambut Vishu dan Onam."
+  },
+  {
+   "n": "Chetti",
+   "a": [
+    "chitty",
+    "chitty melaka",
+    "chetti melaka",
+    "peranakan india"
+   ],
+   "t": 60,
+   "f": "Peranakan India beragama Hindu di Melaka. Muzium Chitty ada di Kampung Chitty, Melaka."
+  },
+  {
+   "n": "Serani",
+   "a": [
+    "eurasian",
+    "serani eurasian",
+    "orang serani",
+    "eurasia"
+   ],
+   "t": 60,
+   "f": "Malaysia mengklasifikasikan mereka sebagai Portugis-Eurasian."
+  },
+  {
+   "n": "Banjar",
+   "a": [
+    "banjarese",
+    "orang banjar"
+   ],
+   "t": 60,
+   "f": "Berasal dari Kalimantan Selatan; komuniti ketara di Perak."
+  },
+  {
+   "n": "Boyan",
+   "a": [
+    "boyanese",
+    "bawean",
+    "orang boyan"
+   ],
+   "t": 60,
+   "f": "Antara kumpulan keturunan pendatang dalam masyarakat Melayu."
+  },
+  {
+   "n": "Mandailing",
+   "a": [
+    "mendailing",
+    "orang mandailing"
+   ],
+   "t": 60,
+   "f": "Berasal dari Indonesia; komuniti ketara di Perak."
+  },
+  {
+   "n": "Acheh",
+   "a": [
+    "aceh",
+    "acehnese",
+    "orang acheh"
+   ],
+   "t": 60,
+   "f": "Penduduk Acheh yang ketara ada di Kedah."
+  },
+  {
+   "n": "Kedayan",
+   "a": [
+    "kadayan"
+   ],
+   "t": 60,
+   "f": "Bertutur dialek Melayu Brunei; dikelompokkan dengan Melayu."
+  },
+  {
+   "n": "Melayu Brunei",
+   "a": [
+    "brunei",
+    "brunei malay",
+    "orang brunei"
+   ],
+   "t": 60,
+   "f": "Melayu tradisi di Sabah, kebanyakannya di pantai barat daya seperti Beaufort dan Sipitang."
+  },
+  {
+   "n": "Bisaya",
+   "a": [
+    "bisayah",
+    "visaya"
+   ],
+   "t": 60,
+   "f": "Tinggal di kawasan pantai dan tanah rendah; di Sarawak tertumpu di sekitar Sungai Limbang."
+  },
+  {
+   "n": "Lundayeh",
+   "a": [
+    "lun dayeh",
+    "lundaye",
+    "lun daya"
+   ],
+   "t": 60,
+   "f": "Penduduk tanah tinggi."
+  },
+  {
+   "n": "Lun Bawang",
+   "a": [
+    "lunbawang",
+    "murut sarawak",
+    "lun bawan"
+   ],
+   "t": 60,
+   "f": "Juga dipanggil Murut Sarawak; petani, pemburu dan nelayan terutama di bahagian Limbang."
+  },
+  {
+   "n": "Orang Sungai",
+   "a": [
+    "orang sungei",
+    "sungai",
+    "sungei"
+   ],
+   "t": 60,
+   "f": "Kumpulan Paitanik yang kadangkala dimasukkan dalam Kadazan-Dusun."
+  },
+  {
+   "n": "Iranun",
+   "a": [
+    "illanun",
+    "iranon"
+   ],
+   "t": 60,
+   "f": "Berhijrah dari kawasan Sulu bersama Bajau dan Suluk. Terkenal dengan kain tenun dastar dan mugah."
+  },
+  {
+   "n": "Bajau Laut",
+   "a": [
+    "sama dilaut",
+    "sama bajau laut",
+    "sea bajau",
+    "pelaut bajau"
+   ],
+   "t": 60,
+   "f": "Sub-kumpulan Bajau yang hidup di laut; Sama Dilaut tergolong dalam Bajau Pantai Timur."
+  },
+  {
+   "n": "Kayan",
+   "a": [],
+   "t": 60,
+   "f": "Kira-kira 43,000 orang, tinggal di Baram, hulu Rejang dan hilir Tubau. Terkenal membuat perahu kayu belian."
+  },
+  {
+   "n": "Kenyah",
+   "a": [],
+   "t": 60,
+   "f": "Kira-kira 64,000 orang, tinggal di hulu Belaga dan hulu Baram."
+  },
+  {
+   "n": "Kelabit",
+   "a": [
+    "kalabit",
+    "orang kelabit"
+   ],
+   "t": 60,
+   "f": "Kira-kira 6,000 orang di dataran tinggi Bario; rapat dengan Lun Bawang."
+  },
+  {
+   "n": "Penan",
+   "a": [
+    "punan penan"
+   ],
+   "t": 60,
+   "f": "Satu-satunya masyarakat nomad sebenar di Sarawak, walaupun ramai kini menetap di rumah panjang."
+  },
+  {
+   "n": "Temiar",
+   "a": [
+    "senoi temiar",
+    "orang temiar"
+   ],
+   "t": 60,
+   "f": "Kumpulan Senoi, antara kumpulan Orang Asli terbesar."
+  },
+  {
+   "n": "Temuan",
+   "a": [
+    "orang temuan"
+   ],
+   "t": 60,
+   "f": "Kumpulan Proto-Melayu; berkahwin campur dengan Minangkabau di Negeri Sembilan."
+  },
+  {
+   "n": "Semelai",
+   "a": [
+    "orang semelai"
+   ],
+   "t": 60,
+   "f": "Kumpulan Proto-Melayu."
+  },
+  {
+   "n": "Jahai",
+   "a": [
+    "orang jahai"
+   ],
+   "t": 60,
+   "f": "Kumpulan Negrito (Semang)."
+  },
+  {
+   "n": "Batek",
+   "a": [
+    "bateq",
+    "orang batek"
+   ],
+   "t": 60,
+   "f": "Kumpulan Negrito (Semang)."
+  },
+  {
+   "n": "Mah Meri",
+   "a": [
+    "besisi",
+    "orang mah meri"
+   ],
+   "t": 60,
+   "f": "Kumpulan Senoi."
+  },
+  {
+   "n": "Henghua",
+   "a": [
+    "hinghwa",
+    "henghwa",
+    "putian",
+    "hing hua"
+   ],
+   "t": 85,
+   "f": "Dari timur Fujian, sering menguruskan perniagaan keluarga."
+  },
+  {
+   "n": "Hokchia",
+   "a": [
+    "hokchiah",
+    "fuqing",
+    "hok chia"
+   ],
+   "t": 85,
+   "f": "Dari timur Fujian, sering menguruskan perniagaan keluarga."
+  },
+  {
+   "n": "Kwongsai",
+   "a": [
+    "guangxi",
+    "kwongsai cina",
+    "kwong sai"
+   ],
+   "t": 85,
+   "f": "Dari Guangxi, kebanyakannya dalam sektor buruh. Ramai di Bentong dan Raub."
+  },
+  {
+   "n": "Sindhi",
+   "a": [
+    "sindhi india"
+   ],
+   "t": 85,
+   "f": "Datang sebagai 'passenger Indians', bukan buruh ladang."
+  },
+  {
+   "n": "Gujarati",
+   "a": [
+    "gujerat"
+   ],
+   "t": 85,
+   "f": "Datang sebagai 'passenger Indians'. Peniaga Gujarat antara yang mula memperkenalkan Islam kepada orang Melayu dan Indonesia."
+  },
+  {
+   "n": "Chettiar",
+   "a": [
+    "chetiar",
+    "chettiyar"
+   ],
+   "t": 85,
+   "f": "Kebanyakan perniagaan milik persendirian India dikaitkan dengan Chettiar, terutamanya pinjaman wang dan kewangan."
+  },
+  {
+   "n": "Rawa",
+   "a": [
+    "rao",
+    "rau",
+    "orang rawa"
+   ],
+   "t": 85,
+   "f": "Ramai berhijrah ke Semenanjung pada abad ke-19, tertumpu di Gopeng, Perak."
+  },
+  {
+   "n": "Cham",
+   "a": [
+    "champa",
+    "orang cham",
+    "melayu champa"
+   ],
+   "t": 85,
+   "f": "Ramai tiba semasa Perang Vietnam dan kebanyakannya sudah berasimilasi dengan budaya Melayu."
+  },
+  {
+   "n": "Melayu Patani",
+   "a": [
+    "patani",
+    "pattani",
+    "orang patani"
+   ],
+   "t": 85,
+   "f": "Terdapat di Kelantan dan Terengganu bersama orang Cham."
+  },
+  {
+   "n": "Kimaragang",
+   "a": [
+    "kimaragan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bonggi",
+   "a": [
+    "banggi",
+    "bonggi banggi"
+   ],
+   "t": 85,
+   "f": "Dari Pulau Banggi, Sabah."
+  },
+  {
+   "n": "Lotud",
+   "a": [],
+   "t": 85,
+   "f": "Kumpulan berkaitan Dusun; linangkit ialah teknik sulaman Lotud."
+  },
+  {
+   "n": "Tatana",
+   "a": [],
+   "t": 85,
+   "f": "Kumpulan berkaitan Dusun."
+  },
+  {
+   "n": "Tindal",
+   "a": [
+    "tindal kota belud",
+    "dusun tindal"
+   ],
+   "t": 85,
+   "f": "Kumpulan Dusun di Kota Belud."
+  },
+  {
+   "n": "Tobilung",
+   "a": [
+    "tombilung"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tombonuo",
+   "a": [
+    "tambanuo",
+    "tambanuo tombonuo"
+   ],
+   "t": 85,
+   "f": "Kumpulan Paitanik."
+  },
+  {
+   "n": "Tidong",
+   "a": [
+    "tidung",
+    "tirun"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Idahan",
+   "a": [
+    "idaan",
+    "ida'an"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tagal",
+   "a": [
+    "tahol",
+    "tagal murut",
+    "murut tahol"
+   ],
+   "t": 85,
+   "f": "Murut Tagal ialah bahasa perhubungan antara Murut. Di Sarawak mereka tinggal di tanah rendah sekitar Lawas dan Limbang."
+  },
+  {
+   "n": "Punan Bah",
+   "a": [
+    "punan",
+    "bah punan",
+    "punan ba"
+   ],
+   "t": 85,
+   "f": "Kebanyakannya di sekitar Bintulu. Nama 'Punan' juga digunakan untuk banyak kumpulan yang tidak berkaitan."
+  },
+  {
+   "n": "Sebop",
+   "a": [
+    "sebob"
+   ],
+   "t": 85,
+   "f": "Tinggal di hulu Sungai Tinjar, Miri; menyambut Pesta Coen."
+  },
+  {
+   "n": "Berawan",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Salako",
+   "a": [
+    "selako",
+    "selakau"
+   ],
+   "t": 85,
+   "f": "Diklasifikasikan sebagai Bidayuh tetapi berbeza; kebanyakannya di Lundu."
+  },
+  {
+   "n": "Kensiu",
+   "a": [
+    "orang kensiu"
+   ],
+   "t": 85,
+   "f": "Kumpulan Negrito (Semang)."
+  },
+  {
+   "n": "Kintaq",
+   "a": [
+    "kintak",
+    "orang kintaq"
+   ],
+   "t": 85,
+   "f": "Kumpulan Negrito (Semang)."
+  },
+  {
+   "n": "Lanoh",
+   "a": [
+    "orang lanoh"
+   ],
+   "t": 85,
+   "f": "Kumpulan Negrito (Semang)."
+  },
+  {
+   "n": "Mendriq",
+   "a": [
+    "mendrik",
+    "orang mendriq"
+   ],
+   "t": 85,
+   "f": "Kumpulan Negrito (Semang)."
+  },
+  {
+   "n": "Semaq Beri",
+   "a": [
+    "semoq beri",
+    "semaq beri"
+   ],
+   "t": 85,
+   "f": "Kumpulan Senoi."
+  },
+  {
+   "n": "Jah Hut",
+   "a": [
+    "jahut",
+    "orang jah hut"
+   ],
+   "t": 85,
+   "f": "Kumpulan Senoi."
+  },
+  {
+   "n": "Cheq Wong",
+   "a": [
+    "che wong",
+    "chewong",
+    "cheq wong"
+   ],
+   "t": 85,
+   "f": "Kumpulan Senoi."
+  },
+  {
+   "n": "Orang Kuala",
+   "a": [
+    "kuala"
+   ],
+   "t": 85,
+   "f": "Kumpulan Proto-Melayu."
+  },
+  {
+   "n": "Orang Seletar",
+   "a": [
+    "seletar"
+   ],
+   "t": 85,
+   "f": "Kumpulan Proto-Melayu."
+  },
+  {
+   "n": "Negrito",
+   "a": [
+    "semang"
+   ],
+   "t": 85,
+   "f": "Salah satu daripada tiga kumpulan utama Orang Asli."
+  },
+  {
+   "n": "Senoi",
+   "a": [],
+   "t": 85,
+   "f": "Salah satu daripada tiga kumpulan utama Orang Asli."
+  },
+  {
+   "n": "Proto-Melayu",
+   "a": [
+    "proto melayu",
+    "melayu asli",
+    "proto malay"
+   ],
+   "t": 85,
+   "f": "Salah satu daripada tiga kumpulan utama Orang Asli."
+  },
+  {
+   "n": "Taishan",
+   "a": [
+    "taishanese",
+    "hoisan",
+    "toisan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Marwari",
+   "a": [],
+   "t": 100,
+   "f": "Datang sebagai 'passenger Indians' bersama Gujarati dan Sindhi."
+  },
+  {
+   "n": "Bengali",
+   "a": [
+    "benggali"
+   ],
+   "t": 100,
+   "f": "Datang dari timur India sebagai pekerja migran."
+  },
+  {
+   "n": "Kannadiga",
+   "a": [
+    "kannada"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Cocos Melayu",
+   "a": [
+    "kokos",
+    "cocos malay",
+    "orang kokos",
+    "cocos",
+    "melayu cocos"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ubian",
+   "a": [
+    "bajau ubian",
+    "sama ubian"
+   ],
+   "t": 100,
+   "f": "Sub-kumpulan Bajau."
+  },
+  {
+   "n": "Timugon",
+   "a": [
+    "timugon murut"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Paluan",
+   "a": [
+    "paluan murut"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Saban",
+   "a": [
+    "sa'ban"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kejaman",
+   "a": [
+    "kajaman",
+    "kejamang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kajang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ukit",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lahanan",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sekapan",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bukitan",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tanjong",
+   "a": [
+    "tanjung"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kiput",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sihan",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Miriek",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lara",
+   "a": [],
+   "t": 100,
+   "f": "Diklasifikasikan sebagai Bidayuh tetapi berbeza; kebanyakannya di Lundu."
+  },
+  {
+   "n": "Temoq",
+   "a": [
+    "temok",
+    "orang temoq"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Orang Kanaq",
+   "a": [
+    "kanaq",
+    "kanak"
+   ],
+   "t": 100,
+   "f": "Kumpulan Proto-Melayu."
+  }
+ ]
+}

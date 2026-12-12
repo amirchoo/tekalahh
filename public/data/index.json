@@ -107,6 +107,13 @@
    "since": 5
   },
   {
+   "id": "bunga",
+   "q": "Namakan satu bunga yang tumbuh di Malaysia",
+   "count": 59,
+   "cat": "alam",
+   "since": 7
+  },
+  {
    "id": "daerah",
    "q": "Namakan satu daerah pentadbiran di Malaysia",
    "count": 186,
@@ -117,6 +124,13 @@
    "q": "Namakan satu drama bersiri Melayu yang pernah disiarkan di Malaysia",
    "count": 412,
    "cat": "hiburan"
+  },
+  {
+   "id": "etnik",
+   "q": "Namakan satu kaum atau etnik di Malaysia",
+   "count": 115,
+   "cat": "budaya",
+   "since": 7
   },
   {
    "id": "filem",
@@ -170,6 +184,20 @@
    "count": 148,
    "cat": "makanan",
    "since": 6
+  },
+  {
+   "id": "jalan-kl",
+   "q": "Namakan satu jalan terkenal di Kuala Lumpur",
+   "count": 108,
+   "cat": "tempat",
+   "since": 7
+  },
+  {
+   "id": "kain",
+   "q": "Namakan satu kain atau tenunan tradisional Malaysia",
+   "count": 44,
+   "cat": "budaya",
+   "since": 7
   },
   {
    "id": "kartun",
@@ -266,6 +294,13 @@
    "since": 4
   },
   {
+   "id": "lagu-rakyat",
+   "q": "Namakan satu lagu rakyat Malaysia",
+   "count": 40,
+   "cat": "budaya",
+   "since": 7
+  },
+  {
    "id": "lagu-raya",
    "q": "Namakan satu lagu Hari Raya Aidilfitri Malaysia",
    "count": 191,
@@ -278,6 +313,13 @@
    "count": 344,
    "cat": "hiburan",
    "since": 4
+  },
+  {
+   "id": "lauk",
+   "q": "Namakan satu lauk nasi campur",
+   "count": 82,
+   "cat": "makanan",
+   "since": 7
   },
   {
    "id": "lebuhraya",
@@ -428,6 +470,13 @@
    "since": 5
   },
   {
+   "id": "pelancongan",
+   "q": "Namakan satu tempat pelancongan di Malaysia",
+   "count": 193,
+   "cat": "tempat",
+   "since": 7
+  },
+  {
    "id": "pelawak",
    "q": "Namakan satu pelawak atau komedian Malaysia",
    "count": 203,
@@ -459,6 +508,13 @@
    "count": 53,
    "cat": "budaya",
    "since": 5
+  },
+  {
+   "id": "politik",
+   "q": "Namakan seorang ahli politik Malaysia, semasa atau bekas",
+   "count": 1892,
+   "cat": "politik",
+   "since": 7
   },
   {
    "id": "pramlee",
@@ -504,6 +560,13 @@
    "q": "Namakan satu kawasan rehat dan rawat (R&R) atau hentian sebelah di lebuh raya Malaysia",
    "count": 64,
    "cat": "pengangkutan"
+  },
+  {
+   "id": "sambal",
+   "q": "Namakan satu jenis sambal",
+   "count": 41,
+   "cat": "makanan",
+   "since": 7
   },
   {
    "id": "senjata",
@@ -575,6 +638,13 @@
    "count": 144,
    "cat": "sejarah",
    "since": 5
+  },
+  {
+   "id": "ulam",
+   "q": "Namakan satu ulam atau sayur kampung",
+   "count": 57,
+   "cat": "alam",
+   "since": 7
   },
   {
    "id": "uni",

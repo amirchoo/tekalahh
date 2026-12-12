@@ -1,0 +1,1829 @@
+{
+ "id": "pelancongan",
+ "q": "Namakan satu tempat pelancongan di Malaysia",
+ "strip": [
+  "pulau",
+  "gunung",
+  "bukit",
+  "pantai",
+  "gua",
+  "taman",
+  "tasik",
+  "the",
+  "di"
+ ],
+ "answers": [
+  {
+   "n": "Langkawi",
+   "a": [
+    "langkawi island"
+   ],
+   "t": 10,
+   "f": "Gugusan 99 pulau di Kedah. Langkawi diiktiraf sebagai Geopark Dunia UNESCO pada 2007."
+  },
+  {
+   "n": "Menara Berkembar Petronas",
+   "a": [
+    "klcc",
+    "petronas twin towers",
+    "menara kembar petronas",
+    "twin towers",
+    "menara petronas",
+    "petronas",
+    "menara berkembar"
+   ],
+   "t": 10,
+   "f": "Bangunan tertinggi dunia dari 1998 hingga 2004."
+  },
+  {
+   "n": "Genting Highlands",
+   "a": [
+    "genting",
+    "resorts world genting"
+   ],
+   "t": 10,
+   "f": "Resort bukit di Pahang. First World Hotel di sana mempunyai 7,351 bilik apabila merampas semula rekod Guinness pada 2015."
+  },
+  {
+   "n": "Cameron Highlands",
+   "a": [
+    "cameron",
+    "tanah tinggi cameron"
+   ],
+   "t": 30,
+   "f": "Antara tempat pelancongan tertua di Malaysia, terkenal dengan ladang teh dan cuaca sejuk."
+  },
+  {
+   "n": "Batu Caves",
+   "a": [
+    "gua batu",
+    "batu cave",
+    "batu caves kl"
+   ],
+   "t": 30,
+   "f": "Kuil gua Hindu dengan patung Murugan setinggi 43 m, tumpuan utama perayaan Thaipusam."
+  },
+  {
+   "n": "Melaka",
+   "a": [
+    "malacca",
+    "bandar melaka",
+    "bandar hilir",
+    "melaka bandaraya bersejarah",
+    "melaka city"
+   ],
+   "t": 30,
+   "f": "Bandar bersejarah Melaka disenaraikan sebagai Tapak Warisan Dunia UNESCO pada 2008, bersama George Town."
+  },
+  {
+   "n": "George Town",
+   "a": [
+    "georgetown",
+    "bandar george town",
+    "pulau pinang",
+    "penang"
+   ],
+   "t": 30,
+   "f": "Zon warisan UNESCO dengan 3,642 bangunan warisan yang dikenal pasti secara rasmi."
+  },
+  {
+   "n": "Gunung Kinabalu",
+   "a": [
+    "mount kinabalu",
+    "kinabalu park",
+    "taman negara kinabalu"
+   ],
+   "t": 30,
+   "f": "Puncak tertinggi di Borneo dan Malaysia pada 4,095 m. Taman Kinabalu ialah tapak UNESCO."
+  },
+  {
+   "n": "Pulau Redang",
+   "a": [
+    "redang island"
+   ],
+   "t": 30,
+   "f": "Pulau paling popular untuk melihat penyu menurut Tourism Malaysia."
+  },
+  {
+   "n": "Pulau Tioman",
+   "a": [
+    "tioman island"
+   ],
+   "t": 30,
+   "f": "Kira-kira 58 km dari pantai Pahang di Laut China Selatan, disifatkan sebagai antara pulau percutian terbaik dunia."
+  },
+  {
+   "n": "Pulau Perhentian",
+   "a": [
+    "kepulauan perhentian",
+    "perhentian islands",
+    "pulau perhentian besar",
+    "pulau perhentian kecil",
+    "perhentian besar",
+    "perhentian kecil"
+   ],
+   "t": 30,
+   "f": "Popular untuk pantai dan snorkeling."
+  },
+  {
+   "n": "Bukit Bintang",
+   "a": [
+    "jalan bukit bintang",
+    "bintang walk",
+    "pavilion bukit bintang"
+   ],
+   "t": 30,
+   "f": "Kawasan beli-belah dan hiburan utama di Kuala Lumpur."
+  },
+  {
+   "n": "Menara Kuala Lumpur",
+   "a": [
+    "menara kl",
+    "kl tower",
+    "kuala lumpur tower"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Port Dickson",
+   "a": [
+    "pd"
+   ],
+   "t": 30,
+   "f": "Pantai percutian kira-kira 1 jam 30 minit memandu dari Kuala Lumpur, antara pantainya Teluk Kemang dan Blue Lagoon."
+  },
+  {
+   "n": "Taman Negara",
+   "a": [
+    "taman negara pahang",
+    "national park"
+   ],
+   "t": 30,
+   "f": "Dikongsi antara Pahang, Terengganu dan Kelantan, dan disifatkan sebagai hutan hujan tertua dunia."
+  },
+  {
+   "n": "Pulau Pangkor",
+   "a": [
+    "pangkor island",
+    "pulau pangkor laut",
+    "pangkor laut"
+   ],
+   "t": 30,
+   "f": "Antara tarikan utama Perak menurut Tourism Malaysia."
+  },
+  {
+   "n": "A Famosa",
+   "a": [
+    "a'famosa",
+    "afamosa",
+    "kota famosa"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Jonker Walk",
+   "a": [
+    "jonker street",
+    "jalan hang jebat",
+    "jonker"
+   ],
+   "t": 30,
+   "f": "Pusat komuniti warisan Peranakan Cina di Melaka."
+  },
+  {
+   "n": "Bukit Bendera",
+   "a": [
+    "penang hill",
+    "bukit bendera pulau pinang"
+   ],
+   "t": 30,
+   "f": "Puncak setinggi 833 m. Keretapi bukitnya membawa lebih sejuta pengunjung setakat 2014."
+  },
+  {
+   "n": "Legoland Malaysia",
+   "a": [
+    "legoland",
+    "legoland johor",
+    "lego land"
+   ],
+   "t": 30,
+   "f": "Legoland pertama di Asia dan keenam di dunia."
+  },
+  {
+   "n": "Sunway Lagoon",
+   "a": [
+    "sunway lagon",
+    "sunway"
+   ],
+   "t": 30,
+   "f": "Taman tema di Bandar Sunway, Subang Jaya."
+  },
+  {
+   "n": "Pulau Sipadan",
+   "a": [
+    "sipadan island"
+   ],
+   "t": 30,
+   "f": "Tapak selam terkenal. Akses dihadkan dengan permit, 178 orang sehari sejak 2019. Mahkamah Keadilan Antarabangsa menganugerahkannya kepada Malaysia pada 2002."
+  },
+  {
+   "n": "Putrajaya",
+   "a": [
+    "perdana putra",
+    "dataran putra",
+    "masjid putra",
+    "masjid merah jambu",
+    "pink mosque",
+    "putra mosque"
+   ],
+   "t": 30,
+   "f": "Pusat pentadbiran kerajaan persekutuan sejak 1999."
+  },
+  {
+   "n": "Gunung Mulu",
+   "a": [
+    "taman negara gunung mulu",
+    "mulu caves",
+    "mulu national park",
+    "taman negara mulu"
+   ],
+   "t": 30,
+   "f": "Tapak Warisan Dunia UNESCO di Sarawak yang terkenal dengan gua dan kawasan karst."
+  },
+  {
+   "n": "Sepilok",
+   "a": [
+    "pusat pemulihan orang utan sepilok",
+    "sepilok orangutan",
+    "sepilok orang utan",
+    "sepilok orangutan rehabilitation centre"
+   ],
+   "t": 30,
+   "f": "Dibuka pada 1964. Kira-kira 60 hingga 80 orang utan hidup bebas dalam rizab itu."
+  },
+  {
+   "n": "Bukit Fraser",
+   "a": [
+    "fraser's hill",
+    "frasers hill",
+    "fraser hill",
+    "bukit fraser pahang"
+   ],
+   "t": 30,
+   "f": "Antara resort bukit popular di Pahang."
+  },
+  {
+   "n": "Cherating",
+   "a": [
+    "cherating beach"
+   ],
+   "t": 30,
+   "f": "Antara pantai di Pahang."
+  },
+  {
+   "n": "Desaru",
+   "a": [
+    "desaru coast"
+   ],
+   "t": 30,
+   "f": "Kawasan resort pantai di Johor dan satu-satunya destinasi Malaysia dalam senarai 100 tempat terhebat dunia majalah Time 2021."
+  },
+  {
+   "n": "Zoo Negara",
+   "a": [
+    "national zoo",
+    "zoo negara malaysia",
+    "zoo negara ampang"
+   ],
+   "t": 30,
+   "f": "Zoo terbesar di Malaysia, dengan kira-kira 5,137 haiwan daripada 476 spesies."
+  },
+  {
+   "n": "Petaling Street",
+   "a": [
+    "jalan petaling",
+    "chinatown kl",
+    "pecinan kuala lumpur",
+    "chinatown"
+   ],
+   "t": 30,
+   "f": "Chinatown Kuala Lumpur, penuh dengan gerai makanan."
+  },
+  {
+   "n": "Masjid Sultan Salahuddin Abdul Aziz Shah",
+   "a": [
+    "masjid biru",
+    "masjid biru shah alam",
+    "blue mosque",
+    "masjid shah alam",
+    "blue mosque shah alam"
+   ],
+   "t": 30,
+   "f": "Masjid di Shah Alam yang juga dikenali sebagai Masjid Biru."
+  },
+  {
+   "n": "Kuala Selangor",
+   "a": [
+    "taman alam kuala selangor",
+    "kampung kuantan kelip-kelip",
+    "kelip-kelip",
+    "kuala selangor firefly",
+    "taman eko kelip-kelip"
+   ],
+   "t": 30,
+   "f": "Terkenal dengan pelayaran sungai melihat kelip-kelip."
+  },
+  {
+   "n": "Berjaya Hills",
+   "a": [
+    "bukit tinggi",
+    "colmar tropicale",
+    "bukit tinggi pahang",
+    "berjaya hills bukit tinggi"
+   ],
+   "t": 30,
+   "f": "Bukit Tinggi ialah pekan resort dengan Colmar Tropicale."
+  },
+  {
+   "n": "Ladang Teh BOH",
+   "a": [
+    "boh tea",
+    "boh tea plantation",
+    "boh sungai palas"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Johor Bahru",
+   "a": [
+    "jb"
+   ],
+   "t": 30,
+   "f": "Bandar kedua paling dikunjungi di Malaysia selepas Kuala Lumpur."
+  },
+  {
+   "n": "Batu Ferringhi",
+   "a": [
+    "batu feringghi",
+    "batu ferringi"
+   ],
+   "t": 30,
+   "f": "Destinasi pantai dengan hamparan pasir sepanjang 4 km."
+  },
+  {
+   "n": "Gurney Drive",
+   "a": [
+    "persiaran gurney",
+    "gurney plaza"
+   ],
+   "t": 30,
+   "f": "Tempat makan di tepi laut dengan gerai penjaja."
+  },
+  {
+   "n": "Kek Lok Si",
+   "a": [
+    "kek lok si temple",
+    "kuil kek lok si",
+    "tokong kek lok si"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Jambatan Langit Langkawi",
+   "a": [
+    "langkawi sky bridge",
+    "sky bridge",
+    "skybridge",
+    "langkawi skybridge",
+    "sky cab",
+    "skycab",
+    "langkawi cable car",
+    "kereta kabel langkawi"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Pantai Cenang",
+   "a": [
+    "cenang beach",
+    "pantai chenang",
+    "chenang"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Ipoh",
+   "a": [
+    "bandaraya ipoh",
+    "old town ipoh"
+   ],
+   "t": 30,
+   "f": "Terkenal dengan makanan Cina, gunung batu kapur dan gua."
+  },
+  {
+   "n": "Taiping",
+   "a": [
+    "taiping lake gardens"
+   ],
+   "t": 30,
+   "f": "Terkenal dengan pokok hujan dan taman tasik."
+  },
+  {
+   "n": "Lost World of Tambun",
+   "a": [
+    "tambun",
+    "lost world tambun",
+    "kolam air panas tambun"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Gua Kelam",
+   "a": [
+    "kelam cave",
+    "gua kelam perlis"
+   ],
+   "t": 30,
+   "f": "Gua batu kapur kira-kira 33 km di utara Kangar, dengan sungai bawah tanah. Antara destinasi paling dikunjungi di Perlis."
+  },
+  {
+   "n": "Padang Besar",
+   "a": [
+    "pekan padang besar"
+   ],
+   "t": 30,
+   "f": "Pekan sempadan Malaysia-Thailand yang terkenal dengan membeli-belah bebas cukai."
+  },
+  {
+   "n": "Kuala Perlis",
+   "a": [
+    "jeti kuala perlis"
+   ],
+   "t": 30,
+   "f": "Kampung nelayan dan titik feri ke Langkawi."
+  },
+  {
+   "n": "Kuala Terengganu",
+   "a": [
+    "bandar kuala terengganu",
+    "kt",
+    "bandaraya kuala terengganu"
+   ],
+   "t": 30,
+   "f": "Ibu negeri dan bandar diraja Terengganu."
+  },
+  {
+   "n": "Masjid Kristal",
+   "a": [
+    "crystal mosque",
+    "masjid kristal terengganu"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Tasik Kenyir",
+   "a": [
+    "kenyir lake",
+    "lake kenyir",
+    "empangan kenyir"
+   ],
+   "t": 30,
+   "f": "Tasik buatan manusia terbesar di Malaysia."
+  },
+  {
+   "n": "Pulau Kapas",
+   "a": [
+    "kapas island"
+   ],
+   "t": 30,
+   "f": "Snorkeling di sini disifatkan wajib dilakukan oleh Tourism Malaysia."
+  },
+  {
+   "n": "Kota Bharu",
+   "a": [
+    "kota bahru",
+    "kb",
+    "bandar kota bharu"
+   ],
+   "t": 30,
+   "f": "Ibu negeri Kelantan dan pintu masuk ke Thailand."
+  },
+  {
+   "n": "Pasar Siti Khadijah",
+   "a": [
+    "siti khadijah market",
+    "pasar besar siti khadijah",
+    "pasar khadijah",
+    "pasar besar kota bharu"
+   ],
+   "t": 30,
+   "f": "Pasar yang kebanyakannya diusahakan oleh wanita."
+  },
+  {
+   "n": "Kota Kinabalu",
+   "a": [
+    "kk",
+    "jesselton",
+    "kota kinabalu sabah",
+    "bandar kota kinabalu"
+   ],
+   "t": 30,
+   "f": "Ibu negeri Sabah dan pintu masuk ke Borneo."
+  },
+  {
+   "n": "Semporna",
+   "a": [
+    "bandar semporna"
+   ],
+   "t": 30,
+   "f": "Pintu masuk ke Sipadan dan pulau-pulau sekitarnya."
+  },
+  {
+   "n": "Sungai Kinabatangan",
+   "a": [
+    "kinabatangan",
+    "kinabatangan river",
+    "lower kinabatangan"
+   ],
+   "t": 30,
+   "f": "Sungai kedua terpanjang di Malaysia."
+  },
+  {
+   "n": "Taman Tunku Abdul Rahman",
+   "a": [
+    "tunku abdul rahman park",
+    "pulau manukan",
+    "manukan",
+    "pulau sapi",
+    "sapi island",
+    "pulau mamutik",
+    "mamutik",
+    "manukan island"
+   ],
+   "t": 30,
+   "f": "Taman laut di luar Kota Kinabalu."
+  },
+  {
+   "n": "Hujung Borneo",
+   "a": [
+    "tip of borneo",
+    "tanjung simpang mengayau",
+    "kudat",
+    "tanjong simpang mengayau"
+   ],
+   "t": 30,
+   "f": "Hujung paling utara Borneo di Kudat, dengan mercu tanda dibuka pada 2004."
+  },
+  {
+   "n": "Kuching",
+   "a": [
+    "bandaraya kuching",
+    "waterfront kuching",
+    "kuching waterfront",
+    "kuching sarawak"
+   ],
+   "t": 30,
+   "f": "Ibu negeri Sarawak dan Bandar Gastronomi UNESCO."
+  },
+  {
+   "n": "Taman Negara Bako",
+   "a": [
+    "bako",
+    "bako national park",
+    "taman negara bako sarawak",
+    "bako sarawak"
+   ],
+   "t": 30,
+   "f": "Kira-kira 37 km dari Kuching, dimasuki dengan bot. Ada hutan hujan, pantai dan monyet belanda."
+  },
+  {
+   "n": "Semenggoh",
+   "a": [
+    "semenggoh wildlife centre",
+    "pusat hidupan liar semenggoh",
+    "semenggoh nature reserve",
+    "semenggoh orangutan",
+    "semenggoh orang utan"
+   ],
+   "t": 30,
+   "f": "Pusat perlindungan orang utan berhampiran Kuching."
+  },
+  {
+   "n": "Miri",
+   "a": [
+    "bandar miri",
+    "miri sibuti",
+    "taman negara terumbu karang miri-sibuti",
+    "miri sibuti coral reefs"
+   ],
+   "t": 30,
+   "f": "Miri-Sibuti ialah taman laut terumbu karang yang popular untuk menyelam."
+  },
+  {
+   "n": "Kundasang",
+   "a": [
+    "kundasang sabah"
+   ],
+   "t": 60,
+   "f": "Disenaraikan dalam peta pelancongan rasmi Tourism Malaysia."
+  },
+  {
+   "n": "Aquaria KLCC",
+   "a": [
+    "aquaria",
+    "aquaria kuala lumpur"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Burung Kuala Lumpur",
+   "a": [
+    "kl bird park",
+    "kuala lumpur bird park",
+    "bird park kl",
+    "taman burung kl"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Kesenian Islam",
+   "a": [
+    "islamic arts museum",
+    "muzium seni islam",
+    "muzium kesenian islam malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bangunan Sultan Abdul Samad",
+   "a": [
+    "sultan abdul samad building",
+    "dataran merdeka",
+    "merdeka square",
+    "bangunan sultan abdul samad kl"
+   ],
+   "t": 60,
+   "f": "Dataran Merdeka ialah tempat bendera dinaikkan tepat tengah malam pada 31 Ogos 1957."
+  },
+  {
+   "n": "Merdeka 118",
+   "a": [
+    "menara merdeka 118",
+    "pnb 118",
+    "menara 118"
+   ],
+   "t": 60,
+   "f": "Disenaraikan sebagai bangunan kedua tertinggi dunia pada 678.9 m."
+  },
+  {
+   "n": "Jalan Alor",
+   "a": [
+    "alor street"
+   ],
+   "t": 60,
+   "f": "Terkenal dengan makanan jalanan."
+  },
+  {
+   "n": "Kampung Baru",
+   "a": [
+    "kampung baru kl"
+   ],
+   "t": 60,
+   "f": "Perkampungan Melayu bertentangan dengan KLCC."
+  },
+  {
+   "n": "Taman Botani Perdana",
+   "a": [
+    "perdana botanical gardens",
+    "taman tasik perdana",
+    "lake gardens kl"
+   ],
+   "t": 60,
+   "f": "Taman rekreasi berskala besar pertama sejak 1888."
+  },
+  {
+   "n": "Sepang International Circuit",
+   "a": [
+    "litar sepang",
+    "sirkit sepang",
+    "sepang circuit",
+    "litar antarabangsa sepang",
+    "sic"
+   ],
+   "t": 60,
+   "f": "Menganjurkan Grand Prix Malaysia dari 1999 hingga 2017."
+  },
+  {
+   "n": "I-City",
+   "a": [
+    "icity",
+    "i city shah alam"
+   ],
+   "t": 60,
+   "f": "Hab runcit dan komersial di Shah Alam yang terkenal dengan pameran lampu LED."
+  },
+  {
+   "n": "Sekinchan",
+   "a": [
+    "sawah padi sekinchan",
+    "sekinchan paddy field"
+   ],
+   "t": 60,
+   "f": "Terkenal dengan sawah padi yang tenang."
+  },
+  {
+   "n": "Pulau Ketam",
+   "a": [
+    "crab island"
+   ],
+   "t": 60,
+   "f": "Terletak di luar Port Klang."
+  },
+  {
+   "n": "Pantai Morib",
+   "a": [
+    "morib beach"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "FRIM",
+   "a": [
+    "frim kepong",
+    "institut penyelidikan perhutanan malaysia",
+    "forest research institute malaysia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Janda Baik",
+   "a": [
+    "kampung janda baik"
+   ],
+   "t": 60,
+   "f": "Disenaraikan dalam peta pelancongan rasmi Tourism Malaysia."
+  },
+  {
+   "n": "Kuala Gandah",
+   "a": [
+    "pusat konservasi gajah kuala gandah",
+    "kuala gandah elephant sanctuary",
+    "elephant sanctuary"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kuil Chin Swee",
+   "a": [
+    "chin swee caves temple",
+    "chin swee temple"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sungai Lembing",
+   "a": [
+    "lombong timah sungai lembing"
+   ],
+   "t": 60,
+   "f": "Terkenal dengan lombong timah bersejarahnya."
+  },
+  {
+   "n": "Tasik Chini",
+   "a": [
+    "chini lake",
+    "lake chini"
+   ],
+   "t": 60,
+   "f": "Salah satu daripada dua tasik air tawar semula jadi terbesar di Malaysia, bersama Tasik Bera."
+  },
+  {
+   "n": "Tasik Bera",
+   "a": [
+    "bera lake",
+    "lake bera"
+   ],
+   "t": 60,
+   "f": "Tapak Ramsar pertama Malaysia, diterima pada 1994."
+  },
+  {
+   "n": "Teluk Cempedak",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Endau-Rompin",
+   "a": [
+    "endau rompin",
+    "endau-rompin"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pulau Kukup",
+   "a": [
+    "kukup island",
+    "taman negara pulau kukup"
+   ],
+   "t": 60,
+   "f": "Pulau paya bakau tidak berpenghuni kedua terbesar di dunia."
+  },
+  {
+   "n": "Tanjung Piai",
+   "a": [
+    "tanjong piai",
+    "taman negara tanjung piai"
+   ],
+   "t": 60,
+   "f": "Hujung paling selatan tanah besar Eurasia."
+  },
+  {
+   "n": "Masjid Sultan Abu Bakar",
+   "a": [
+    "sultan abu bakar state mosque",
+    "masjid negeri sultan abu bakar",
+    "masjid abu bakar"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Stadthuys",
+   "a": [
+    "dutch square",
+    "bangunan stadthuys",
+    "red square melaka",
+    "dataran belanda"
+   ],
+   "t": 60,
+   "f": "Bangunan awam era Belanda yang masih berdiri."
+  },
+  {
+   "n": "Gereja Christ",
+   "a": [
+    "christ church melaka",
+    "christ church"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Muzium Istana Kesultanan Melayu Melaka",
+   "a": [
+    "malacca sultanate palace museum",
+    "istana kesultanan melayu melaka",
+    "istana melaka",
+    "replika istana sultan melaka"
+   ],
+   "t": 60,
+   "f": "Pembinaan semula istana Kesultanan Melaka."
+  },
+  {
+   "n": "Melaka Wonderland",
+   "a": [
+    "wonderland melaka"
+   ],
+   "t": 60,
+   "f": "Taman tema air seluas 9.2 hektar."
+  },
+  {
+   "n": "Taman Mini Malaysia",
+   "a": [
+    "mini malaysia & mini asean cultural park",
+    "mini malaysia dan asean cultural park",
+    "taman mini asean"
+   ],
+   "t": 60,
+   "f": "Taman yang mempamerkan budaya Malaysia dan ASEAN."
+  },
+  {
+   "n": "Perkampungan Portugis",
+   "a": [
+    "portuguese settlement",
+    "medan portugis",
+    "kampung portugis"
+   ],
+   "t": 60,
+   "f": "Kediaman komuniti Kristang."
+  },
+  {
+   "n": "Zoo Melaka",
+   "a": [
+    "melaka zoo"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gunung Ledang",
+   "a": [
+    "mount ophir",
+    "gunung ophir"
+   ],
+   "t": 60,
+   "f": "Gunung terpencil setinggi 1,276 m di pertemuan Melaka, Johor dan Negeri Sembilan."
+  },
+  {
+   "n": "Fort Cornwallis",
+   "a": [
+    "kota cornwallis"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Khoo Kongsi",
+   "a": [
+    "kongsi khoo",
+    "rumah kongsi khoo"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kuil Ular",
+   "a": [
+    "snake temple",
+    "kuil ular pulau pinang",
+    "tokong ular"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Pulau Pinang",
+   "a": [
+    "penang national park",
+    "teluk bahang",
+    "taman negara penang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "ESCAPE Penang",
+   "a": [
+    "escape adventure play",
+    "escape theme park",
+    "escape teluk bahang"
+   ],
+   "t": 60,
+   "f": "Taman permainan air di Teluk Bahang yang dilaporkan mempunyai gelongsor air terpanjang dunia."
+  },
+  {
+   "n": "Taman Geoforest Kilim",
+   "a": [
+    "kilim karst geoforest park",
+    "kilim",
+    "hutan geo kilim",
+    "kilim geoforest park",
+    "taman geohutan kilim"
+   ],
+   "t": 60,
+   "f": "Taman geo dengan landskap karst dalam Geopark Langkawi."
+  },
+  {
+   "n": "Tanjung Rhu",
+   "a": [
+    "tanjong rhu"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pulau Dayang Bunting",
+   "a": [
+    "lake of the pregnant maiden"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Dataran Lang",
+   "a": [
+    "eagle square",
+    "langkawi eagle square",
+    "dataran helang",
+    "helang langkawi"
+   ],
+   "t": 60,
+   "f": "Dataran awam di Kuah, Langkawi."
+  },
+  {
+   "n": "Langkawi Underwater World",
+   "a": [
+    "underwater world langkawi",
+    "dunia dasar laut langkawi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Air Terjun Telaga Tujuh",
+   "a": [
+    "seven wells",
+    "seven wells waterfall",
+    "telaga tujuh",
+    "telaga tujuh langkawi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pulau Payar",
+   "a": [
+    "payar island",
+    "taman laut pulau payar",
+    "pulau payar marine park"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Hidupan Liar Langkawi",
+   "a": [
+    "langkawi wildlife park"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Menara Alor Setar",
+   "a": [
+    "alor setar tower"
+   ],
+   "t": 60,
+   "f": "Menara ketiga tertinggi di Malaysia pada 165.5 m."
+  },
+  {
+   "n": "Alor Setar",
+   "a": [],
+   "t": 60,
+   "f": "Dikaitkan dengan sawah padi."
+  },
+  {
+   "n": "Masjid Zahir",
+   "a": [
+    "zahir mosque"
+   ],
+   "t": 60,
+   "f": "Dibina pada 1912, antara masjid tertua di negara ini."
+  },
+  {
+   "n": "Gunung Jerai",
+   "a": [
+    "mount jerai",
+    "kedah peak"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Lembah Bujang",
+   "a": [
+    "bujang valley",
+    "muzium arkeologi lembah bujang",
+    "candi bukit batu pahat"
+   ],
+   "t": 60,
+   "f": "Muzium Arkeologi Lembah Bujang memaparkan artifak perdagangan antarabangsa dan perkembangan Hindu-Buddha dari abad ke-3 hingga ke-12."
+  },
+  {
+   "n": "Zoo Taiping",
+   "a": [
+    "taiping zoo",
+    "zoo taiping dan night safari",
+    "night safari taiping"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bukit Larut",
+   "a": [
+    "maxwell hill",
+    "bukit maxwell"
+   ],
+   "t": 60,
+   "f": "Dikenali juga sebagai Maxwell Hill."
+  },
+  {
+   "n": "Istana Kellie",
+   "a": [
+    "kellie's castle",
+    "kellies castle",
+    "kellie castle"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Menara Condong Teluk Intan",
+   "a": [
+    "leaning tower of teluk intan",
+    "menara condong",
+    "teluk intan",
+    "leaning tower"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gua Tempurung",
+   "a": [
+    "tempurung cave",
+    "gua tempurong"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sam Poh Tong",
+   "a": [
+    "tokong sam poh tong",
+    "sam poh tong temple"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Masjid Ubudiah",
+   "a": [
+    "ubudiah mosque",
+    "ubudiah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Negeri Perlis",
+   "a": [
+    "perlis state park",
+    "gua wang burma",
+    "wang kelian",
+    "taman negeri perlis wang kelian"
+   ],
+   "t": 60,
+   "f": "Kira-kira 5,000 hektar di lereng selatan Banjaran Nakawan."
+  },
+  {
+   "n": "Seremban",
+   "a": [
+    "bandar seremban"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Istana Besar Seri Menanti",
+   "a": [
+    "istana lama seri menanti",
+    "seri menanti",
+    "istana seri menanti",
+    "muzium diraja seri menanti"
+   ],
+   "t": 60,
+   "f": "Kediaman rasmi Yang di-Pertuan Besar di Seri Menanti, Kuala Pilah."
+  },
+  {
+   "n": "Teluk Kemang",
+   "a": [
+    "teluk kemang port dickson"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Blue Lagoon Port Dickson",
+   "a": [
+    "blue lagoon",
+    "pantai blue lagoon",
+    "pantai cahaya negeri"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Tamadun Islam",
+   "a": [
+    "islamic heritage park",
+    "pulau wan man",
+    "taman tamadun islam terengganu"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pulau Lang Tengah",
+   "a": [
+    "lang tengah island"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pulau Tenggol",
+   "a": [
+    "tenggol island"
+   ],
+   "t": 60,
+   "f": "Dikenali sebagai syurga penyelam."
+  },
+  {
+   "n": "Pantai Batu Buruk",
+   "a": [
+    "batu burok",
+    "pantai batu burok",
+    "batu buruk beach"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rantau Abang",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Marang",
+   "a": [
+    "pekan marang",
+    "jeti marang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Air Terjun Sekayu",
+   "a": [
+    "sekayu waterfall",
+    "sekayu",
+    "hutan lipur sekayu"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Wat Phothivihan",
+   "a": [
+    "wat photivihan",
+    "wat pothivihan",
+    "wat phothivihan tumpat",
+    "buddha tidur tumpat",
+    "buddha berbaring"
+   ],
+   "t": 60,
+   "f": "Kuil Buddha Thai di Tumpat. Sejak 1980 patung Buddha berbaringnya dikatakan terpanjang di Asia Tenggara."
+  },
+  {
+   "n": "Gunung Stong",
+   "a": [
+    "taman negeri gunung stong",
+    "jelawang",
+    "air terjun jelawang",
+    "gunung stong kelantan"
+   ],
+   "t": 60,
+   "f": "Taman negeri dengan Air Terjun Jelawang tujuh tingkat, antara yang tertinggi di Malaysia."
+  },
+  {
+   "n": "Pantai Irama",
+   "a": [
+    "irama beach",
+    "pantai irama bachok"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Pulau Mabul",
+   "a": [
+    "mabul island"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Lembah Danum",
+   "a": [
+    "danum valley",
+    "danum valley conservation area",
+    "danum"
+   ],
+   "t": 60,
+   "f": "Kawasan pemuliharaan hutan hujan, dilindungi sejak 1995."
+  },
+  {
+   "n": "Poring Hot Springs",
+   "a": [
+    "poring",
+    "air panas poring",
+    "kolam air panas poring"
+   ],
+   "t": 60,
+   "f": "Ada laluan kanopi di hutan dan kolam air panas semula jadi."
+  },
+  {
+   "n": "Sandakan",
+   "a": [
+    "bandar sandakan"
+   ],
+   "t": 60,
+   "f": "Bandar yang hampir musnah dalam Perang Dunia Kedua dan tapak kem tawanan perang Jepun."
+  },
+  {
+   "n": "Ranau",
+   "a": [
+    "bandar ranau",
+    "pekan ranau"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Gua Niah",
+   "a": [
+    "niah cave",
+    "niah caves",
+    "taman negara niah",
+    "niah national park"
+   ],
+   "t": 60,
+   "f": "Tapak arkeologi dengan sisa manusia dilaporkan kira-kira 65,000 tahun."
+  },
+  {
+   "n": "Santubong",
+   "a": [
+    "taman negara santubong",
+    "damai beach",
+    "pantai damai"
+   ],
+   "t": 60,
+   "f": "Tapak arkeologi berhampiran Kuching tempat ditemui seramik Cina abad ke-8 hingga ke-13."
+  },
+  {
+   "n": "Fort Margherita",
+   "a": [
+    "kota margherita",
+    "fort margharita"
+   ],
+   "t": 60,
+   "f": "Siap pada 1871 untuk membantu melindungi Kuching."
+  },
+  {
+   "n": "Muzium Sarawak",
+   "a": [
+    "sarawak museum"
+   ],
+   "t": 60,
+   "f": "Dibuka pada 1891 dan disifatkan sebagai muzium tertua di Borneo."
+  },
+  {
+   "n": "Taman Negara Gunung Gading",
+   "a": [
+    "gunung gading",
+    "gading national park",
+    "gunung gading national park"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Similajau",
+   "a": [
+    "similajau",
+    "similajau national park"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Labuan",
+   "a": [
+    "victoria labuan",
+    "taman burung labuan",
+    "labuan bird park",
+    "tanah perkuburan perang labuan",
+    "labuan war cemetery"
+   ],
+   "t": 60,
+   "f": "Wilayah persekutuan sejak 1984, terkenal sebagai pusat kewangan luar pesisir."
+  },
+  {
+   "n": "Istana Negara",
+   "a": [
+    "national palace",
+    "istana negara kl"
+   ],
+   "t": 85,
+   "f": "Kediaman rasmi Yang di-Pertuan Agong."
+  },
+  {
+   "n": "Bagan Lalang",
+   "a": [
+    "sepang gold coast"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pekan",
+   "a": [
+    "pekan pahang"
+   ],
+   "t": 85,
+   "f": "Bandar diraja dan tempat bersemayam Sultan Pahang."
+  },
+  {
+   "n": "Gunung Tahan",
+   "a": [
+    "mount tahan"
+   ],
+   "t": 85,
+   "f": "Puncak tertinggi Semenanjung Malaysia pada 2,187 m."
+  },
+  {
+   "n": "Kuil Murugan Maran",
+   "a": [
+    "maran murugan temple",
+    "kuil maran"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pantai Beserah",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Zoo Johor",
+   "a": [
+    "johor zoo",
+    "kebun binatang johor"
+   ],
+   "t": 85,
+   "f": "Zoo tertua di Malaysia."
+  },
+  {
+   "n": "Pulau Besar Melaka",
+   "a": [
+    "pulau besar",
+    "besar island"
+   ],
+   "t": 85,
+   "f": "Pulau terbesar daripada 17 pulau luar pantai Melaka."
+  },
+  {
+   "n": "Bukit Cina",
+   "a": [
+    "chinese hill",
+    "bukit cina melaka"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kota Bastion Middelburg",
+   "a": [
+    "middelburg bastion"
+   ],
+   "t": 85,
+   "f": "Dibina pada 1660 semasa pemerintahan Belanda."
+  },
+  {
+   "n": "Malaysia Heritage Studios",
+   "a": [
+    "mhs"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bukit Mertajam",
+   "a": [
+    "bukit mertajam penang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Legenda Langkawi",
+   "a": [
+    "lagenda park",
+    "legend park langkawi",
+    "taman lagenda"
+   ],
+   "t": 85,
+   "f": "Taman tentang sejarah Langkawi."
+  },
+  {
+   "n": "Sungai Sedim",
+   "a": [
+    "sedim tree top walk",
+    "sungai sedim tree top walk",
+    "titi kanopi sungai sedim",
+    "canopy walk sedim"
+   ],
+   "t": 85,
+   "f": "Dikatakan lorong kanopi terpanjang dunia pada 950 m."
+  },
+  {
+   "n": "Ulu Legong",
+   "a": [
+    "air panas ulu legong",
+    "ulu legong hot spring"
+   ],
+   "t": 85,
+   "f": "Dikatakan satu-satunya air panas yang beroperasi 24 jam, 22 km dari Baling."
+  },
+  {
+   "n": "Tasik Temenggor",
+   "a": [
+    "temenggor lake",
+    "empangan temenggor"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "MAPS Perak",
+   "a": [
+    "malaysia agro-exposition park",
+    "maps",
+    "movie animation park studios perak"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Beruas",
+   "a": [
+    "muzium beruas"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bukit Chabang",
+   "a": [],
+   "t": 85,
+   "f": "Bukit batu kapur berkembar yang menjadi mercu tanda Perlis."
+  },
+  {
+   "n": "Bukit Keteri",
+   "a": [],
+   "t": 85,
+   "f": "Kawasan panjat tebing dengan lebih 50 laluan sukan."
+  },
+  {
+   "n": "Muzium Kota Kayang",
+   "a": [
+    "kota kayang museum",
+    "kota kayang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Tasik Melati",
+   "a": [
+    "melati lake gardens",
+    "taman tasik melati perlis"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pulau Batu Layang",
+   "a": [
+    "batu layang island"
+   ],
+   "t": 85,
+   "f": "Satu-satunya pulau semula jadi di perairan Perlis."
+  },
+  {
+   "n": "Kangar",
+   "a": [
+    "bandar kangar"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Gunung Besar Hantu",
+   "a": [
+    "besar hantu negeri sembilan"
+   ],
+   "t": 85,
+   "f": "Puncak tertinggi Negeri Sembilan pada 1,462 m."
+  },
+  {
+   "n": "Gua Pasoh",
+   "a": [
+    "pasoh caves",
+    "pasoh cave"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lata Kijang",
+   "a": [
+    "air terjun lata kijang"
+   ],
+   "t": 85,
+   "f": "Antara air terjun tertinggi di Semenanjung Malaysia."
+  },
+  {
+   "n": "Lembah Setiu",
+   "a": [
+    "setiu wetlands",
+    "setiu",
+    "hutan paya laut setiu"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pantai Kemasik",
+   "a": [
+    "kemasik beach"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kemaman",
+   "a": [
+    "chukai"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pantai Bisikan Bayu",
+   "a": [
+    "pantai dalam rhu",
+    "beach of whispering breeze"
+   ],
+   "t": 85,
+   "f": "Angin di sini dikatakan berbunyi seperti bisikan halus."
+  },
+  {
+   "n": "Balai Getam Guri",
+   "a": [
+    "kampung kraftangan",
+    "kampung kraf kelantan",
+    "handicraft village kelantan",
+    "kampung kraftangan kelantan"
+   ],
+   "t": 85,
+   "f": "Memaparkan sulaman, tenunan songket, batik, ukiran perak dan kayu tradisional."
+  },
+  {
+   "n": "Istana Jahar",
+   "a": [
+    "muzium istana jahar",
+    "istana jahar kota bharu"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Masjid Kampung Laut",
+   "a": [
+    "kampung laut mosque",
+    "masjid kampung laut kelantan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Masjid Muhammadi",
+   "a": [
+    "muhammadi mosque",
+    "masjid muhammadi kota bharu"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kuil Seng Choon Kiong",
+   "a": [
+    "seng choon kiong",
+    "kuil mazu kelantan",
+    "mazu temple kelantan"
+   ],
+   "t": 85,
+   "f": "Kuil berusia kira-kira 300 tahun di Kampung Tok'kong."
+  },
+  {
+   "n": "Gua Musang",
+   "a": [
+    "gua musang kelantan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pulau Mantanani",
+   "a": [
+    "mantanani island"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Banjaran Crocker",
+   "a": [
+    "crocker range",
+    "crocker range national park"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Gua Batu Tulug",
+   "a": [
+    "agop batu tulug",
+    "batu tulug caves"
+   ],
+   "t": 85,
+   "f": "Ada tapak pengebumian dengan kira-kira 2,000 keranda kayu."
+  },
+  {
+   "n": "Bukit Tengkorak",
+   "a": [
+    "skull hill",
+    "bukit tengkorak semporna"
+   ],
+   "t": 85,
+   "f": "Tapak pembuatan tembikar terbesar di Asia Tenggara zaman Neolitik."
+  },
+  {
+   "n": "Gua Madai",
+   "a": [
+    "madai caves",
+    "madai baturong",
+    "madai cave"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Air Terjun Julan",
+   "a": [
+    "julan waterfall",
+    "usun apau",
+    "julan"
+   ],
+   "t": 85,
+   "f": "Air terjun tertinggi di Sarawak."
+  },
+  {
+   "n": "Gunung Murud",
+   "a": [
+    "mount murud"
+   ],
+   "t": 85,
+   "f": "Puncak tertinggi Sarawak pada 2,424 m."
+  },
+  {
+   "n": "Pantai Pasir Panjang",
+   "a": [
+    "pasir panjang kuching"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Bintulu",
+   "a": [
+    "tanjung batu",
+    "pantai tanjung batu"
+   ],
+   "t": 85,
+   "f": ""
+  }
+ ]
+}

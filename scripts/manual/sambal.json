@@ -1,0 +1,408 @@
+{
+ "id": "sambal",
+ "q": "Namakan satu jenis sambal",
+ "strip": [
+  "sambal"
+ ],
+ "answers": [
+  {
+   "n": "Sambal Belacan",
+   "a": [
+    "sambal belacan cili",
+    "cili belacan",
+    "sambal belacan limau",
+    "sambal belacan brunei"
+   ],
+   "t": 10,
+   "f": "Dibuat daripada cili segar, belacan yang dibakar dan limau kasturi atau limau nipis. Selalu dimakan dengan ikan goreng, ulam dan kerabu."
+  },
+  {
+   "n": "Sambal Tumis",
+   "a": [
+    "sambal nasi lemak",
+    "sambal tumis cili kering",
+    "cili kering",
+    "sambal tumis nasi lemak"
+   ],
+   "t": 10,
+   "f": "Cili kering dan segar dikisar bersama bawang, serai dan belacan, kemudian ditumis lama sehingga pekat dan gelap. Pasangan biasa nasi lemak."
+  },
+  {
+   "n": "Sambal Sotong",
+   "a": [
+    "sambal sotong petai"
+   ],
+   "t": 30,
+   "f": "Sotong dimasak dalam sambal tumis. Menurut Rasa Malaysia, ia hidangan yang digemari di seluruh Malaysia dan sering dimakan dengan nasi lemak."
+  },
+  {
+   "n": "Sambal Ikan Bilis",
+   "a": [
+    "bilis",
+    "sambal bilis nasi lemak",
+    "sambal goreng ikan bilis",
+    "sambal ikan bilis kacang",
+    "sambal bilis kacang",
+    "sambal tomato ikan bilis goreng"
+   ],
+   "t": 30,
+   "f": "Ikan bilis digoreng garing dahulu, kemudian dimasak dalam sambal. Lauk wajib nasi lemak."
+  },
+  {
+   "n": "Sambal Kicap",
+   "a": [
+    "cili kicap",
+    "sambal kicap cair"
+   ],
+   "t": 30,
+   "f": "Cili padi dan bawang putih dicampur kicap manis. Biasa jadi cecah pisang goreng, dan NST menyebutnya sambal yang sesuai dimakan dengan buah seperti mangga masam dan jambu."
+  },
+  {
+   "n": "Sambal Hijau",
+   "a": [
+    "sambal ijo",
+    "cili hijau",
+    "green sambal"
+   ],
+   "t": 30,
+   "f": "Dibuat daripada cili hijau, serai dan tomato ceri. Menurut NST, ia bukan sambal asal Malaysia tetapi popular melalui restoran Indonesia di Lembah Klang."
+  },
+  {
+   "n": "Sambal Tempoyak",
+   "a": [
+    "sambal durian",
+    "sambal tempoyak ikan patin",
+    "tempoyak cili api",
+    "tempoyak ikan"
+   ],
+   "t": 30,
+   "f": "Dibuat daripada tempoyak, iaitu durian yang ditapai. Terdapat di Pahang, Perak dan Sumatera, boleh dimakan mentah dengan ikan bilis atau ditumis dengan serai dan petai."
+  },
+  {
+   "n": "Sambal Udang",
+   "a": [
+    "sambal udang galah",
+    "prawn sambal"
+   ],
+   "t": 30,
+   "f": "Udang dimasak dalam sambal cili. Rasa Malaysia menyebutnya sepupu sambal sotong."
+  },
+  {
+   "n": "Sambal Telur",
+   "a": [
+    "sambal telur rebus",
+    "sambal telur goreng",
+    "egg sambal",
+    "telur masak sambal"
+   ],
+   "t": 30,
+   "f": "Telur dimasak dalam sambal. Antara resipi sambal yang disenaraikan di Rasa Malaysia."
+  },
+  {
+   "n": "Sambal Petai",
+   "a": [
+    "sambal udang petai",
+    "sambal tumis petai",
+    "sambal petai ikan bilis"
+   ],
+   "t": 60,
+   "f": "Petai ditumis dengan sambal tumis. Petai sering dimasak bersama udang atau sotong."
+  },
+  {
+   "n": "Sambal Ayam",
+   "a": [
+    "ayam masak sambal",
+    "sambal ayam goreng"
+   ],
+   "t": 60,
+   "f": "Ayam masak sambal selalu dihidangkan di kenduri kahwin."
+  },
+  {
+   "n": "Sambal Sardin",
+   "a": [
+    "sardine sambal",
+    "sambal tumis sardin"
+   ],
+   "t": 60,
+   "f": "Sardin dikoyak dan dimasak dengan cili boh, asam jawa dan sos tomato. Intinya juga biasa dalam sandwic sambal sardin."
+  },
+  {
+   "n": "Sambal Tomato",
+   "a": [
+    "sambal tomato limau",
+    "sambal lampung",
+    "sambal tomato lampung"
+   ],
+   "t": 60,
+   "f": "Cili dan tomato dikisar halus atau dimasak sebagai sambal. Versi sambal lampung berasal dari Sumatera."
+  },
+  {
+   "n": "Sambal Hitam Pahang",
+   "a": [
+    "hitam",
+    "sambal hitam belimbing",
+    "sambal belimbing buluh",
+    "sambal belimbing hitam",
+    "sambal hitam belimbing buluh",
+    "sambal belimbing",
+    "sambal hitam terengganu"
+   ],
+   "t": 60,
+   "f": "Masakan pantai timur khususnya Pahang dan Terengganu, dibuat daripada belimbing buluh yang direbus lama sehingga hitam, selalunya bersama ikan bilis."
+  },
+  {
+   "n": "Sambal Hae Bee",
+   "a": [
+    "hae bee hiam",
+    "haebee",
+    "hebi",
+    "hebi hiam",
+    "sambal udang kering",
+    "dried prawn sambal",
+    "sambal heebee"
+   ],
+   "t": 60,
+   "f": "Sambal udang kering Nyonya, dibuat daripada udang kering, kelapa parut, cili, asam, serai dan rempah, ditumbuk dan digoreng. Hae bee ialah perkataan Hokkien untuk udang kering."
+  },
+  {
+   "n": "Sambal Tuhau",
+   "a": [
+    "tuhau sabah"
+   ],
+   "t": 60,
+   "f": "Daripada pucuk halia liar dari pedalaman Sabah (Tambunan, Keningau dan Ranau), dicampur cili dan bawang lalu diperap dalam garam dan cuka."
+  },
+  {
+   "n": "Sambal Terung",
+   "a": [
+    "sambal terung bakar",
+    "sambal terung goreng",
+    "eggplant sambal"
+   ],
+   "t": 60,
+   "f": "Terung dimasak atau dibakar dengan sambal. Resipinya ada di Rasa Malaysia dan FMT."
+  },
+  {
+   "n": "Sambal Bawang",
+   "a": [
+    "sambal bawang merah",
+    "sambal bawang goreng"
+   ],
+   "t": 60,
+   "f": "Disenaraikan oleh SAYS antara sambal asas yang perlu dikenali."
+  },
+  {
+   "n": "Sambal Jering",
+   "a": [
+    "sambal ikan bilis jering",
+    "sambal goreng jering",
+    "sambal jering ikan bilis"
+   ],
+   "t": 85,
+   "f": "SAYS ada resipi sambal goreng ikan bilis bersama jering."
+  },
+  {
+   "n": "Sambal Kelapa",
+   "a": [
+    "sambal ikan kelapa",
+    "sambal ikan dan kelapa",
+    "sambal kelapa parut",
+    "sambal kelapa goreng"
+   ],
+   "t": 85,
+   "f": "Kelapa parut yang disangai dicampur ikan bakar, serai, halia dan lada hitam."
+  },
+  {
+   "n": "Sambal Asam",
+   "a": [
+    "sambal asam jawa"
+   ],
+   "t": 85,
+   "f": "Sejenis sambal belacan dengan unsur masam, biasanya asam jawa."
+  },
+  {
+   "n": "Sambal Budu",
+   "a": [
+    "cecah budu",
+    "budu cili padi"
+   ],
+   "t": 85,
+   "f": "Budu, cili padi, limau kasturi, air asam jawa, bawang putih dan bawang merah. Budu ialah sos ikan bilis ditapai terkenal di Kelantan dan Terengganu."
+  },
+  {
+   "n": "Sambal Jeruk",
+   "a": [
+    "cili jeruk",
+    "sambal limau"
+   ],
+   "t": 85,
+   "f": "Cili hijau dan limau. Ada versi guna cuka dan gula, dimakan dengan nasi goreng atau mi."
+  },
+  {
+   "n": "Sambal Manis",
+   "a": [
+    "sambal cili manis"
+   ],
+   "t": 85,
+   "f": "Cili, bawang merah dan gula, memberi rasa manis yang ketara."
+  },
+  {
+   "n": "Sambal Kerang",
+   "a": [
+    "sambal kerang segar"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sambal Totok",
+   "a": [
+    "tok tok",
+    "tuktuk"
+   ],
+   "t": 85,
+   "f": "SAYS: bawang, cili dan belacan digoreng lalu ditumbuk bersama ikan bilis goreng, air limau, garam dan gula."
+  },
+  {
+   "n": "Sambal Limau Nipis",
+   "a": [
+    "sambal limau kasturi",
+    "sambal cili limau"
+   ],
+   "t": 85,
+   "f": "Disenaraikan oleh SAYS dalam sambal asas Malaysia."
+  },
+  {
+   "n": "Sambal Bilis Tempoyak",
+   "a": [
+    "ikan bilis tempoyak",
+    "sambal tempoyak ikan bilis",
+    "sambal tempoyak bilis"
+   ],
+   "t": 85,
+   "f": "Gabungan tempoyak dan ikan bilis, versi biasa di Malaysia."
+  },
+  {
+   "n": "Sambal Terung Asam",
+   "a": [
+    "sambal belacan terung asam",
+    "terung dayak"
+   ],
+   "t": 85,
+   "f": "Terung asam ialah tanaman asli Borneo yang berstatus GI Sarawak. Sambal belacan terung asam ialah cecah Nyonya, dibuat dengan belacan, cili merah dan terung asam."
+  },
+  {
+   "n": "Sambal Putik Pauh",
+   "a": [
+    "pauh",
+    "sambal pauh muda",
+    "sambal mangga muda",
+    "sambal mangga",
+    "sambal pencit"
+   ],
+   "t": 85,
+   "f": "Hidangan Kelantan daripada mangga muda dengan ikan kembung atau selayang dan cili padi tumbuk."
+  },
+  {
+   "n": "Sambal Bajak",
+   "a": [
+    "sambal bajak goreng"
+   ],
+   "t": 85,
+   "f": "Cili digoreng dalam minyak bersama bawang putih, belacan dan perasa lain."
+  },
+  {
+   "n": "Sambal Goreng",
+   "a": [
+    "sambal goreng jawa",
+    "sambal goreng kentang",
+    "sambal goreng tempe"
+   ],
+   "t": 85,
+   "f": "Manis, dengan kacang, ikan bilis, kentang, tempe dan kepingan soya dimasak dalam kicap. Popular dalam kalangan orang Jawa."
+  },
+  {
+   "n": "Sambal Kacang",
+   "a": [
+    "kacang tanah sambal"
+   ],
+   "t": 85,
+   "f": "Kacang tanah dengan rasa manis pedas, kadang-kadang dicampur ikan bilis."
+  },
+  {
+   "n": "Sambal Penyet",
+   "a": [
+    "sambal ayam penyet",
+    "sambal geprek",
+    "sambal ayam geprek"
+   ],
+   "t": 85,
+   "f": "Sambal asas yang digunakan untuk ayam penyet dan ayam geprek."
+  },
+  {
+   "n": "Sambal Sumbat",
+   "a": [
+    "cencaru sumbat sambal",
+    "sambal sumbat ikan",
+    "ikan sumbat sambal"
+   ],
+   "t": 85,
+   "f": "Sambal untuk disumbat dalam ikan, biasanya cencaru. Dibuat daripada bawang, cili, serai, lengkuas, udang kering dan belacan bakar."
+  },
+  {
+   "n": "Sambal Balado",
+   "a": [
+    "sambal lado",
+    "cabai balado",
+    "cabe balado"
+   ],
+   "t": 85,
+   "f": "Berasal dari Minangkabau. Cili digoreng dengan bawang, tomato dan limau."
+  },
+  {
+   "n": "Sambal Terasi",
+   "a": [
+    "sambal terasi jawa"
+   ],
+   "t": 85,
+   "f": "Lebih masam daripada sambal belacan, berasal dari Jawa Timur."
+  },
+  {
+   "n": "Sambal Ulek",
+   "a": [
+    "sambal oelek",
+    "sambal ulek cili",
+    "sambal uleg"
+   ],
+   "t": 85,
+   "f": "Cili ditumbuk kasar, kadang-kadang dengan garam dan limau."
+  },
+  {
+   "n": "Sambal Pehek",
+   "a": [
+    "sambal cili padi tumis",
+    "sambal cili api tumis",
+    "sambal cili padi goreng"
+   ],
+   "t": 100,
+   "f": "Cili padi ditumis dengan bahan lain, tahan lama kerana banyak minyak."
+  },
+  {
+   "n": "Sambal Bacang",
+   "a": [
+    "sambal buah bacang",
+    "sambal asam bacang"
+   ],
+   "t": 100,
+   "f": "Dibuat daripada buah bacang, cili, belacan dan bawang merah."
+  },
+  {
+   "n": "Sambal Kuini",
+   "a": [
+    "sambal buah kuini"
+   ],
+   "t": 100,
+   "f": "Dibuat daripada buah kuini."
+  }
+ ]
+}

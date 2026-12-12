@@ -1,0 +1,684 @@
+{
+ "id": "ulam",
+ "q": "Namakan satu ulam atau sayur kampung",
+ "strip": [
+  "ulam",
+  "ulaman",
+  "pucuk",
+  "daun",
+  "sayur",
+  "kampung"
+ ],
+ "answers": [
+  {
+   "n": "Petai",
+   "a": [
+    "pete",
+    "stink bean",
+    "petai papan",
+    "parkia"
+   ],
+   "t": 10,
+   "f": "Petai ialah ulam paling kerap dimakan dalam satu kajian dewasa Melayu (68.1%). Baunya kuat dan rasanya sedap."
+  },
+  {
+   "n": "Ulam raja",
+   "a": [
+    "cosmos",
+    "cosmos caudatus"
+   ],
+   "t": 10,
+   "f": "Nama saintifiknya Cosmos caudatus. 'Raja' kerana popularitinya, rasanya seperti rumput. Dalam kajian yang sama, 56.8% dewasa Melayu makan ulam ini."
+  },
+  {
+   "n": "Pegaga",
+   "a": [
+    "pennywort",
+    "centella",
+    "pegagan",
+    "centella asiatica",
+    "gotu kola",
+    "daun pegaga"
+   ],
+   "t": 10,
+   "f": "Nama saintifiknya Centella asiatica, dimakan mentah, sebagai ulam atau dimasak. Pengambilan berterusan dalam jumlah banyak dikatakan boleh menjejaskan hati."
+  },
+  {
+   "n": "Timun",
+   "a": [
+    "mentimun",
+    "cucumber"
+   ],
+   "t": 30,
+   "f": "Timun, kacang panjang, kubis dan lobak merah dianggap ulam bukan tradisional kerana benihnya dibawa dari luar negara."
+  },
+  {
+   "n": "Kacang panjang",
+   "a": [
+    "yardlong bean",
+    "long bean",
+    "kacang pnjg"
+   ],
+   "t": 30,
+   "f": "Polongnya boleh sampai 1 meter panjang dan ia sumber vitamin A yang baik."
+  },
+  {
+   "n": "Pucuk paku",
+   "a": [
+    "paku",
+    "paku pakis",
+    "pakis",
+    "fiddlehead",
+    "paku-pakis"
+   ],
+   "t": 30,
+   "f": "Pucuk paku ialah pakis yang berbeza daripada midin. Dalam kajian ulam, 62.9% dewasa Melayu makan pucuk paku."
+  },
+  {
+   "n": "Jering",
+   "a": [
+    "jengkol",
+    "archidendron"
+   ],
+   "t": 30,
+   "f": "Nama saintifiknya Archidendron pauciflorum. Polong berlemak, dan makan terlalu banyak dikatakan boleh membebankan ginjal."
+  },
+  {
+   "n": "Kesum",
+   "a": [
+    "daun kesum",
+    "laksa leaf",
+    "vietnamese coriander",
+    "polygonum minus",
+    "daun laksa",
+    "kesom"
+   ],
+   "t": 30,
+   "f": "Nama saintifiknya Polygonum minus. Dalam kajian ulam, 44.7% dewasa Melayu makan kesum."
+  },
+  {
+   "n": "Kacang botol",
+   "a": [
+    "kacang botor",
+    "winged bean",
+    "four-angled bean",
+    "kecipir"
+   ],
+   "t": 30,
+   "f": "Kaya vitamin A dan C serta tinggi protein."
+  },
+  {
+   "n": "Pucuk ubi",
+   "a": [
+    "pucuk ubi kayu",
+    "daun ubi kayu",
+    "cassava leaves",
+    "daun ubi",
+    "tapioca leaves"
+   ],
+   "t": 30,
+   "f": "Pucuk ubi dimakan dicelur atau direbus, walaupun ubi kayu ditanam untuk umbinya."
+  },
+  {
+   "n": "Terung",
+   "a": [
+    "brinjal",
+    "eggplant",
+    "aubergine",
+    "terung panjang",
+    "terung telunjuk"
+   ],
+   "t": 30,
+   "f": "Ada banyak bentuk dan warna, dan sumber serat serta kalium."
+  },
+  {
+   "n": "Kangkung",
+   "a": [
+    "kangkong",
+    "water spinach",
+    "kangkung air",
+    "kangkung darat",
+    "ipomoea aquatica"
+   ],
+   "t": 30,
+   "f": "Pucuk dan batang mudanya direbus."
+  },
+  {
+   "n": "Bayam",
+   "a": [
+    "spinach",
+    "bayam merah",
+    "bayam duri",
+    "bayam itik",
+    "bayam pasir",
+    "amaranth"
+   ],
+   "t": 30,
+   "f": "Daun dan batang muda bayam dicelur. Ada bayam, bayam duri, bayam merah, bayam itik dan bayam pasir."
+  },
+  {
+   "n": "Kobis",
+   "a": [
+    "kubis",
+    "cabbage"
+   ],
+   "t": 30,
+   "f": "Daun kubis bulat dimakan mentah sebagai ulam."
+  },
+  {
+   "n": "Lobak merah",
+   "a": [
+    "carrot",
+    "lobak",
+    "carrots"
+   ],
+   "t": 30,
+   "f": "Ubi lobak merah dimakan mentah dan dianggap ulam bukan tradisional."
+  },
+  {
+   "n": "Bendi",
+   "a": [
+    "kacang bendi",
+    "okra",
+    "lady finger",
+    "ladies finger"
+   ],
+   "t": 30,
+   "f": "Buah bendi direbus dan disajikan sebagai ulam."
+  },
+  {
+   "n": "Daun selom",
+   "a": [
+    "selom",
+    "water celery",
+    "oenanthe javanica",
+    "selum",
+    "daun selum"
+   ],
+   "t": 60,
+   "f": "Rasanya sedikit pahit dan masam, kaya kalsium dan fosforus. Antara ulam yang biasa ditanam di rumah."
+  },
+  {
+   "n": "Cekur",
+   "a": [
+    "kencur",
+    "sand ginger",
+    "aromatic ginger",
+    "kaempferia galanga",
+    "cekur halia",
+    "daun cekur"
+   ],
+   "t": 60,
+   "f": "Daun dan rizomnya digunakan dalam masakan. Dikenali juga sebagai kencur."
+  },
+  {
+   "n": "Cekur manis",
+   "a": [
+    "sauropus androgynus",
+    "star gooseberry",
+    "sweet leaf",
+    "cekor manis",
+    "pucuk manis"
+   ],
+   "t": 60,
+   "f": "Cekur manis disenaraikan antara ulam popular (Sauropus androgynus) dan biasanya direbus."
+  },
+  {
+   "n": "Daun kaduk",
+   "a": [
+    "kaduk",
+    "betel leaf wild",
+    "piper sarmentosum",
+    "kadok",
+    "daun kadok",
+    "wild pepper leaf"
+   ],
+   "t": 60,
+   "f": "Kaduk mengandungi kalsium, fosforus dan besi paling tinggi berbanding ulam lain dalam satu kajian."
+  },
+  {
+   "n": "Terung pipit",
+   "a": [
+    "turkey berry",
+    "solanum torvum",
+    "terung pipit kecil",
+    "terung berduri"
+   ],
+   "t": 60,
+   "f": "Solanum torvum. Rasanya pahit sedikit dan lembik bila dimasak, kerap dimasukkan dalam kari ikan atau daun ubi tumbuk."
+  },
+  {
+   "n": "Midin",
+   "a": [
+    "lemiding",
+    "lambiding",
+    "kalakai",
+    "pucuk midin",
+    "stenochlaena palustris",
+    "paku midin"
+   ],
+   "t": 60,
+   "f": "Midin (Stenochlaena palustris) ialah pakis liar Sarawak yang kekal rangup bila dimasak. Di Sabah ia dipanggil lambiding."
+  },
+  {
+   "n": "Sambung nyawa",
+   "a": [
+    "longevity spinach",
+    "gynura procumbens",
+    "sambung nyawa daun",
+    "daun sambung nyawa",
+    "gynura",
+    "life spinach"
+   ],
+   "t": 60,
+   "f": "Pesakit tekanan darah rendah tidak digalakkan makan banyak kerana boleh menurunkan tekanan darah lagi."
+  },
+  {
+   "n": "Jantung pisang",
+   "a": [
+    "banana blossom",
+    "banana flower",
+    "bunga pisang",
+    "pisang jantung"
+   ],
+   "t": 60,
+   "f": "Rasanya neutral dan mengandungi magnesium serta zat besi."
+  },
+  {
+   "n": "Pucuk gajus",
+   "a": [
+    "pucuk jambu golok",
+    "cashew leaves",
+    "daun gajus",
+    "pucuk jambu monyet",
+    "jambu golok",
+    "daun jambu golok"
+   ],
+   "t": 60,
+   "f": "Pucuk gajus, atau pucuk jambu golok, dimakan mentah sebagai ulam."
+  },
+  {
+   "n": "Peria",
+   "a": [
+    "peria katak",
+    "bitter gourd",
+    "peria laut",
+    "bitter melon"
+   ],
+   "t": 60,
+   "f": "Rasa sangat pahit dan kulitnya yang berketul-ketul boleh dimakan."
+  },
+  {
+   "n": "Kemangi",
+   "a": [
+    "selasih",
+    "basil",
+    "daun kemangi",
+    "ocimum",
+    "ocimum basilicum"
+   ],
+   "t": 60,
+   "f": "Pucuk kemangi dimakan mentah sebagai ulam."
+  },
+  {
+   "n": "Rebung",
+   "a": [
+    "bamboo shoot",
+    "bamboo shoots",
+    "rebung buluh",
+    "buluh madu",
+    "rebung betong",
+    "rebung asam"
+   ],
+   "t": 60,
+   "f": "Rebung buluh madu dimakan mentah. Rebung antara ulam popular yang dikutip dari alam liar."
+  },
+  {
+   "n": "Pucuk betik",
+   "a": [
+    "daun betik",
+    "papaya shoots",
+    "pucuk papaya",
+    "papaya leaves",
+    "betik",
+    "pucuk pepaya",
+    "daun pepaya"
+   ],
+   "t": 60,
+   "f": "Pucuk betik direbus sebelum dimakan, dan kurang popular sebagai ulam."
+  },
+  {
+   "n": "Kelor",
+   "a": [
+    "daun kelor",
+    "moringa",
+    "drumstick leaves",
+    "pucuk kelor",
+    "moringa oleifera",
+    "daun moringa",
+    "miracle tree"
+   ],
+   "t": 60,
+   "f": "Pucuk kelor direbus sebelum dimakan."
+  },
+  {
+   "n": "Bunga kubis",
+   "a": [
+    "cauliflower",
+    "bunga kobis",
+    "kobis bunga",
+    "kubis bunga",
+    "brokoli",
+    "broccoli",
+    "cauli"
+   ],
+   "t": 60,
+   "f": "Pucuk bunga kubis dimakan mentah sebagai ulam."
+  },
+  {
+   "n": "Kerdas",
+   "a": [
+    "pithecellobium bubalinum",
+    "petai kerdas"
+   ],
+   "t": 85,
+   "f": "Pokok besar yang tumbuh liar dan buahnya boleh dimakan. Pokok kerdas boleh mencapai 20 hingga 30 meter."
+  },
+  {
+   "n": "Tuhau",
+   "a": [
+    "wild ginger tuhau",
+    "etlingera coccinea"
+   ],
+   "t": 85,
+   "f": "Tumbuh berdekatan paya bakau di Sabah dan Sarawak. Dimakan mentah sebagai ulam, dicampur ikan masin, dijadikan sambal atau dijeruk."
+  },
+  {
+   "n": "Tenggek burung",
+   "a": [
+    "euodia ridleyi",
+    "tenggek",
+    "tenggek burong",
+    "melicope ptelefolia"
+   ],
+   "t": 85,
+   "f": "Tinggi serat dan sering dimakan sebagai ulam kerana dikatakan meningkatkan tenaga batin."
+  },
+  {
+   "n": "Daun kari",
+   "a": [
+    "curry leaf",
+    "curry leaves",
+    "pucuk daun kari",
+    "pucuk kari",
+    "kari pokok",
+    "murraya koenigii",
+    "pokok kari",
+    "kadi patta"
+   ],
+   "t": 85,
+   "f": "Pucuk daun kari dimakan mentah sebagai ulam, walaupun kurang popular."
+  },
+  {
+   "n": "Daun mengkudu",
+   "a": [
+    "pucuk mengkudu",
+    "mengkudu",
+    "noni leaves",
+    "daun noni",
+    "pucuk mengkudu siam",
+    "mengkudu siam",
+    "mengkudu kecil"
+   ],
+   "t": 85,
+   "f": "Pucuk mengkudu direbus sebelum dimakan."
+  },
+  {
+   "n": "Beluntas",
+   "a": [
+    "pucuk beluntas",
+    "daun beluntas",
+    "pluchea indica",
+    "indian fleabane",
+    "luntas",
+    "pucuk luntas",
+    "tea tree beluntas"
+   ],
+   "t": 85,
+   "f": "Pucuk beluntas dimakan mentah dan kurang popular sebagai ulam."
+  },
+  {
+   "n": "Bunga turi",
+   "a": [
+    "turi",
+    "geti",
+    "daun turi",
+    "bunga geti",
+    "pucuk turi",
+    "pucuk geti",
+    "sesbania grandiflora",
+    "turi bunga"
+   ],
+   "t": 85,
+   "f": "Pucuk geti (turi) direbus, bunganya dicelur."
+  },
+  {
+   "n": "Terung Dayak",
+   "a": [
+    "terung asam",
+    "terung iban",
+    "borneo sour brinjal",
+    "solanum ferox",
+    "terong dayak",
+    "terung assam",
+    "terong assam",
+    "terung masam"
+   ],
+   "t": 85,
+   "f": "Terung bulat berwarna jingga dengan rasa masam semula jadi, paling sedap dalam sup. Ia ada Petunjuk Geografi Dilindungi di Sarawak."
+  },
+  {
+   "n": "Daun ensabi",
+   "a": [
+    "sawi ensabi",
+    "ensabi",
+    "kasam ensabi",
+    "mustard greens ensabi",
+    "daun sawi ensabi"
+   ],
+   "t": 85,
+   "f": "Rasanya pahit, biasa dimasak dengan belacan dan bawang putih atau dibuat sup. Ia juga dijeruk sebagai kasam ensabi."
+  },
+  {
+   "n": "Latok",
+   "a": [
+    "sea grapes",
+    "anggur laut",
+    "lato",
+    "caulerpa",
+    "caviar laut",
+    "sea caviar",
+    "rumpai latok"
+   ],
+   "t": 85,
+   "f": "Rumpai laut Sabah yang digelar kaviar laut, dimakan sebagai ulam dengan sambal belacan atau kicap."
+  },
+  {
+   "n": "Umbut kelapa",
+   "a": [
+    "umbut",
+    "hati kelapa",
+    "palm heart",
+    "coconut heart",
+    "umbut pokok kelapa",
+    "umbut sawit",
+    "umbut bayas"
+   ],
+   "t": 85,
+   "f": "Umbut kelapa dan bayas dimakan mentah atau dicelur."
+  },
+  {
+   "n": "Nangka muda",
+   "a": [
+    "gulai nangka",
+    "cubadak",
+    "nangka belum masak",
+    "young jackfruit"
+   ],
+   "t": 85,
+   "f": "Nangka muda direbus dan dimakan sebagai ulam."
+  },
+  {
+   "n": "Kacang kelisa",
+   "a": [
+    "kelisa",
+    "kelisa kacang"
+   ],
+   "t": 85,
+   "f": "Antara ulam popular yang biasa ditanam di rumah."
+  },
+  {
+   "n": "Pucuk ara",
+   "a": [
+    "ara",
+    "daun ara",
+    "fig leaves",
+    "pucuk fig",
+    "ficus"
+   ],
+   "t": 100,
+   "f": "Pucuk ara dimakan mentah sebagai ulam."
+  },
+  {
+   "n": "Pucuk kedondong",
+   "a": [
+    "kedondong",
+    "daun kedondong",
+    "ambarella leaves",
+    "pucuk kondong",
+    "pucuk dondong"
+   ],
+   "t": 100,
+   "f": "Pucuk kedondong dimakan mentah sebagai ulam."
+  },
+  {
+   "n": "Pucuk putat",
+   "a": [
+    "putat",
+    "daun putat",
+    "putat air",
+    "putat laut"
+   ],
+   "t": 100,
+   "f": "Pucuk putat kampung dan putat hutan dimakan mentah. Pucuk putat sering dikutip dari alam liar."
+  },
+  {
+   "n": "Kemahang",
+   "a": [
+    "pucuk kemahang",
+    "daun kemahang",
+    "kemahang pucuk"
+   ],
+   "t": 100,
+   "f": "Pucuk kemahang dicelur sebelum dimakan."
+  },
+  {
+   "n": "Maman",
+   "a": [
+    "pucuk maman",
+    "daun maman",
+    "cleome"
+   ],
+   "t": 100,
+   "f": "Pucuk dan batang muda maman direbus sebelum dimakan."
+  },
+  {
+   "n": "Keladan",
+   "a": [
+    "bunga keladan",
+    "keladan bunga"
+   ],
+   "t": 100,
+   "f": "Bunga keladan dimakan mentah sebagai ulam."
+  },
+  {
+   "n": "Paku kubuk",
+   "a": [
+    "kubuk",
+    "pakis kubuk",
+    "paku kubok",
+    "paku bulu"
+   ],
+   "t": 100,
+   "f": "Dikenali dengan batang putih berbulu, tumbuh di tepi jalan dan rasanya agak pahit."
+  },
+  {
+   "n": "Molopou",
+   "a": [
+    "daun molopou",
+    "pucuk molopou"
+   ],
+   "t": 100,
+   "f": "Daun berbentuk anak panah masyarakat Dusun Sabah, dituai dari bendang semasa musim menanam dan dibuat salad, sup atau goreng."
+  },
+  {
+   "n": "Singkah uhut",
+   "a": [
+    "umbut rotan",
+    "singkah",
+    "uhut rotan",
+    "pucuk rotan",
+    "rotan umbut",
+    "singkah rotan"
+   ],
+   "t": 100,
+   "f": "Pucuk rotan Dayak Sarawak yang susah dituai kerana berduri tajam, kemudian ditumis dengan bawang putih atau dimasak juhu."
+  },
+  {
+   "n": "Mulberi",
+   "a": [
+    "pucuk mulberi",
+    "mulberry leaves",
+    "daun mulberi",
+    "pucuk mulberry",
+    "murbei",
+    "mulberry",
+    "daun murbei",
+    "pucuk murbei"
+   ],
+   "t": 100,
+   "f": "Pucuk mulberi dimakan mentah sebagai ulam."
+  },
+  {
+   "n": "Lemak ketam",
+   "a": [
+    "pucuk lemak ketam",
+    "daun lemak ketam",
+    "pucuk lemak"
+   ],
+   "t": 100,
+   "f": "Pucuk lemak ketam dimakan mentah sebagai ulam."
+  },
+  {
+   "n": "Akar som",
+   "a": [
+    "som akar",
+    "akar som pucuk",
+    "pucuk akar som"
+   ],
+   "t": 100,
+   "f": "Pucuk akar som dimakan mentah sebagai ulam."
+  },
+  {
+   "n": "Ketumbar Jawa",
+   "a": [
+    "ketumbar jawa pucuk",
+    "ketumbar java",
+    "daun ketumbar jawa",
+    "pucuk ketumbar jawa"
+   ],
+   "t": 100,
+   "f": "Pucuk ketumbar Jawa dimakan mentah sebagai ulam."
+  }
+ ]
+}

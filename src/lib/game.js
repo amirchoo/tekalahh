@@ -1,7 +1,7 @@
 import { MAX_PER_CAT, MIX_FROM } from './categories.js'
 
 export const PER_DAY = 7
-export const SECONDS = 30 // answer time, counted from when the answer box appears
+export const SECONDS = 20 // answer time, counted from when the answer box appears
 export const READ_SECONDS = 3 // the question shows alone first (Cho, 2026-12-11)
 export const MAX = PER_DAY * 100
 const LAUNCH_UTC = Date.UTC(2026, 11, 8) // Day 1 = 8 Dec 2026, Malaysia time
@@ -248,6 +248,16 @@ function walk(ids, day, mode, catOf, sinceOf) {
   return at === -1 || at >= modesOn(day) ? [] : today.slice(at * PER_DAY, (at + 1) * PER_DAY)
 }
 
+// The daily prompts (both modes) of the next `ahead` days. Random sets skip these so a player who
+// plays extra sets today doesn't meet the same questions as their daily set over the next few days
+// (Cho, 2026-12-12). Admin pins or new questions can still change a future day; that's fine.
+export const SKIP_AHEAD = 3
+export function upcomingDaily(plan, day, ahead = SKIP_AHEAD) {
+  const out = []
+  for (let d = day + 1; d <= day + ahead; d++) ACTIVE_MODES.forEach((m) => out.push(...promptsForDay(plan, d, m)))
+  return [...new Set(out)]
+}
+
 // ---- practice sets ----
 // Questions this device has already seen (daily or practice). A practice set draws only from the
 // rest, so nothing repeats until every question has come up once; then the pool starts over.
@@ -302,10 +312,10 @@ export function practicePrompts(plan, exclude = []) {
 }
 
 // ---- daily play limit (Cho, 2026-12-11) ----
-// Per mode, a device gets the daily set plus EXTRA_PER_DAY random sets a day (3 plays in all).
+// Per mode, a device gets the daily set plus EXTRA_PER_DAY random sets a day (2 plays in all; was 3 until 2026-12-12).
 // A set counts once it starts, like the daily one. Kept in localStorage only, so clearing it resets.
 // Every question shown today (daily sets of both modes + extra sets) is logged, so no extra set repeats one.
-export const EXTRA_PER_DAY = 2
+export const EXTRA_PER_DAY = 1
 const extraKey = (mode, day) => `tekalahh:${mode}:extra:${day}`
 const usedKey = (day) => `tekalahh:used:${day}`
 export function extrasLeft(mode, day) {

@@ -1,0 +1,358 @@
+{
+ "id": "lagu-rakyat",
+ "q": "Namakan satu lagu rakyat Malaysia",
+ "strip": [
+  "lagu",
+  "rakyat"
+ ],
+ "answers": [
+  {
+   "n": "Rasa Sayang",
+   "a": [
+    "rasa sayange"
+   ],
+   "t": 10,
+   "f": "Lagu rakyat berbentuk pantun yang popular di Malaysia, Indonesia, Singapura dan Brunei. Asal-usulnya dipertikaikan, dan Menteri Kebudayaan Malaysia kemudian mengiktirafnya sebagai hak milik bersama dengan Indonesia."
+  },
+  {
+   "n": "Burung Kakak Tua",
+   "a": [
+    "kakak tua",
+    "burung kakaktua"
+   ],
+   "t": 10,
+   "f": "Lagu kanak-kanak tentang seekor burung kakak tua yang tua, popular di Malaysia, Singapura dan Indonesia."
+  },
+  {
+   "n": "Chan Mali Chan",
+   "a": [
+    "chan mali",
+    "mali chan"
+   ],
+   "t": 30,
+   "f": "Lagu rakyat yang ringan dan popular di Malaysia dan Singapura, mungkin berasal daripada pantun. Maksud 'chan mali chan' tidak pasti."
+  },
+  {
+   "n": "Geylang Si Paku Geylang",
+   "a": [
+    "geylang sipaku geylang",
+    "geylang si paku",
+    "geylang sipaku",
+    "geylang"
+   ],
+   "t": 30,
+   "f": "Lagu rakyat Melayu yang merujuk kawasan Geylang, dikongsi antara Malaysia dan Singapura."
+  },
+  {
+   "n": "Bangau Oh Bangau",
+   "a": [
+    "bangau o bangau",
+    "bangau"
+   ],
+   "t": 30,
+   "f": "Lagu permainan kanak-kanak yang dipelajari sebelum bersekolah. Versinya berbeza mengikut negeri."
+  },
+  {
+   "n": "Lenggang Kangkung",
+   "a": [
+    "lenggang kangkong"
+   ],
+   "t": 30,
+   "f": "Dinyanyikan bersama tarian joget pada majlis perkahwinan dan perayaan."
+  },
+  {
+   "n": "Dayung Sampan",
+   "a": [
+    "dayong sampan"
+   ],
+   "t": 30,
+   "f": "Lagu kerja nelayan tentang pelayaran ke laut menangkap ikan. Ramai menganggapnya berasal dari Banten, Indonesia, tetapi ia turut dikenali dalam senarai lagu rakyat Melayu."
+  },
+  {
+   "n": "Anak Itik Tok Wi",
+   "a": [
+    "anak itek tok wi",
+    "itik tok wi",
+    "tok wi"
+   ],
+   "t": 30,
+   "f": "Lagu kanak-kanak tentang anak itik kepunyaan 'Tok Wi', dikaitkan dengan Kelantan dan pantai timur."
+  },
+  {
+   "n": "Suriram",
+   "a": [
+    "soleram",
+    "suliram",
+    "soreram"
+   ],
+   "t": 30,
+   "f": "Lagu buai atau dodoi; perkataan 'suriram' tidak ada maksud khusus. Ia juga dikenali di Riau, Indonesia, dan dirakam oleh The Weavers pada 1949."
+  },
+  {
+   "n": "Wau Bulan",
+   "a": [
+    "wau bulan lagu"
+   ],
+   "t": 30,
+   "f": "Lagu yang dikaitkan dengan budaya Kelantan."
+  },
+  {
+   "n": "Enjit-Enjit Semut",
+   "a": [
+    "enjit enjit semut",
+    "engkit engkit semut",
+    "enjit semut"
+   ],
+   "t": 30,
+   "f": "Lagu permainan kanak-kanak yang dipelajari sebelum bersekolah. Versinya berbeza mengikut negeri."
+  },
+  {
+   "n": "Ikan Kekek",
+   "a": [
+    "ikan kekek"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Trek Tek Tek",
+   "a": [
+    "trek tek tek lagu",
+    "trek-tek-tek"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Jong Jong Inai",
+   "a": [
+    "jong inai",
+    "jong-jong inai",
+    "jonginai"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Di Tanjong Katong",
+   "a": [
+    "tanjung katong",
+    "tanjong katong",
+    "di tanjung katong"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Ulek Mayang",
+   "a": [
+    "ulik mayang",
+    "ulek mayang terengganu",
+    "ulit mayang"
+   ],
+   "t": 60,
+   "f": "Lagu dari Terengganu yang mengiringi tarian ritual Ulek Mayang untuk menyeru atau memujuk semangat laut."
+  },
+  {
+   "n": "Terang Bulan",
+   "a": [
+    "terang bulan lagu"
+   ],
+   "t": 60,
+   "f": "Dikenali di Indonesia, Malaysia, Singapura dan Brunei, dengan lirik dan kadangkala melodi yang berbeza."
+  },
+  {
+   "n": "Jali-Jali",
+   "a": [
+    "jali jali",
+    "jalijali"
+   ],
+   "t": 60,
+   "f": "Dikenali di Indonesia, Malaysia, Singapura dan Brunei, dengan versi yang berbeza."
+  },
+  {
+   "n": "Nenek Si Bongkok Tiga",
+   "a": [
+    "nenek bongkok tiga",
+    "si bongkok tiga"
+   ],
+   "t": 60,
+   "f": "Lagu permainan kanak-kanak yang dipelajari sebelum bersekolah."
+  },
+  {
+   "n": "Anak Ayam",
+   "a": [
+    "anak ayam turun sepuluh"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Air Pasang Pagi",
+   "a": [
+    "air pasang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kopi Susu",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Lompat Si Katak Lompat",
+   "a": [
+    "katak lompat",
+    "lompat katak lompat"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tempuk Amai-Amai",
+   "a": [
+    "tempuk amai amai",
+    "amai amai",
+    "tepuk amai amai"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tudung Periok",
+   "a": [
+    "tudong periok",
+    "tudung periuk",
+    "cik cik periok"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Sri Mersing",
+   "a": [
+    "seri mersing"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Puteri Walinong Sari",
+   "a": [
+    "walinong sari",
+    "puteri wanangseri",
+    "wanang sari"
+   ],
+   "t": 60,
+   "f": "Lagu rakyat Pahang berdasarkan lagenda seorang puteri yang cantik dan handal berlawan."
+  },
+  {
+   "n": "Puteri Santubong",
+   "a": [
+    "santubong",
+    "puteri santubong dan puteri sejinjang",
+    "puteri sejinjang"
+   ],
+   "t": 60,
+   "f": "Lagu Sarawak tentang Puteri Santubong dan Puteri Sejinjang."
+  },
+  {
+   "n": "Bunga Hutan",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Itik Gembo-Gembo",
+   "a": [
+    "itek gembo gembo",
+    "itik gembo gembo",
+    "gembo gembo"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kenek-Kenek Udang",
+   "a": [
+    "kenek kenek udang",
+    "kenek udang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ketipang Payong",
+   "a": [
+    "ketipang payung"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lanchang Kuneng",
+   "a": [
+    "lancang kuning",
+    "lanchang kuning",
+    "lancang kunang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Londeh Mak Londeh",
+   "a": [
+    "londeh"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Nak Dara Rindu",
+   "a": [
+    "nak dara"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tanjong Puteri",
+   "a": [
+    "tanjung puteri"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tumbok Kalang",
+   "a": [
+    "tumbuk kalang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Damak",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Istana Bunian",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Potong Bebek Angsa",
+   "a": [
+    "potong bebek angsa lagu",
+    "bebek angsa"
+   ],
+   "t": 85,
+   "f": "Lagu kanak-kanak dengan gerak tangan."
+  }
+ ]
+}
