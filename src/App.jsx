@@ -209,7 +209,7 @@ function About({ onClose }) {
     <dialog ref={ref} className="about" onClose={onClose} onClick={(e) => { if (e.target === ref.current) onClose() }} aria-labelledby="about-h">
       <div className="about-body">
         <h2 id="about-h">Tentang Tekalahh</h2>
-        <p>Trivia harian tentang Malaysia: makanan, tempat, lagu, kartun, sejarah. Percuma, tiada iklan, tiada akaun.</p>
+        <p>Trivia harian tentang Malaysia: makanan, tempat, lagu, kartun, sejarah. Percuma, tiada akaun. Laman ini dibiayai oleh iklan.</p>
         <p>Dibina oleh {CREATOR_WHO}. Ini projek bebas, bukan milik mana-mana syarikat atau agensi kerajaan.</p>
 
         <h3>Dari mana jawapan datang?</h3>
@@ -221,6 +221,7 @@ function About({ onClose }) {
           <li>Jawapan yang anda taip (betul atau salah) disimpan tanpa nama, bersama ID rawak pelayar ini, supaya kami boleh tambah jawapan yang tertinggal dan kira jumlah pemain.</li>
           <li>Markah dan streak anda disimpan dalam pelayar ini sahaja. Kosongkan data laman untuk padamnya.</li>
           <li>Cadangan yang anda hantar disimpan untuk disemak admin.</li>
+          <li>Iklan dipaparkan oleh Google AdSense. Google dan rakan kongsinya menggunakan kuki untuk memaparkan iklan berdasarkan lawatan anda ke laman ini dan laman lain. Anda boleh tutup iklan berperibadi di <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Tetapan Iklan Google</a>. Lihat juga <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">cara Google menggunakan data</a>.</li>
         </ul>
 
         <h3>Hubungi</h3>
