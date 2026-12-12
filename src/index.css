@@ -185,8 +185,75 @@ main { flex: 1; display: flex; flex-direction: column; }
 }
 .mode-card.turun .mode-arrow { background: var(--white); color: var(--green); }
 .mode-body { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-.mode-name { font-weight: 900; font-size: 28px; line-height: 1; letter-spacing: -0.01em; }
-.mode-goal { font-size: 14.5px; line-height: 1.4; font-weight: 600; margin-top: 4px; }
+.mode-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.mode-name { font-weight: 900; font-size: 30px; line-height: 1; letter-spacing: -0.01em; }
+.mode-status {
+  font-weight: 900; font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase;
+  background: var(--ink); color: var(--yellow); padding: 4px 9px 2px; border-radius: 6px;
+}
+.mode-card.turun .mode-status { background: var(--white); color: var(--green); }
+.mode-rule { font-size: 16.5px; line-height: 1.25; font-weight: 900; margin-top: 8px; }
+.mode-goal { font-size: 14px; line-height: 1.4; font-weight: 600; margin-top: 2px; opacity: 0.85; }
+
+/* how to play: white info panel, like the blue/white guide signs next to the green ones */
+.howto {
+  background: var(--paper); color: var(--ink); border-radius: 14px; padding: 16px 16px 14px;
+  box-shadow: inset 0 0 0 3px var(--paper), inset 0 0 0 5px var(--ink), 0 14px 30px -10px rgba(0, 0, 0, 0.6);
+  animation: sign-in 0.42s var(--ease-out);
+}
+.howto-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.howto h2 { margin: 0; font-size: 20px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.04em; }
+.howto-close {
+  border: 0; border-radius: 8px; padding: 7px 12px 5px; cursor: pointer;
+  background: var(--ink); color: var(--white); font: inherit; font-size: 13px; font-weight: 800;
+}
+.howto-steps { margin: 10px 0 12px; padding-left: 22px; font-size: 14.5px; line-height: 1.4; }
+.howto-steps li + li { margin-top: 4px; }
+.howto-steps li::marker { font-weight: 900; }
+.howto-ex { background: var(--white); border: 2px solid #d4dbd6; border-radius: 10px; padding: 10px 12px 8px; }
+.howto-q { font-weight: 800; font-size: 14.5px; margin-bottom: 6px; }
+.howto-ex table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.howto-ex th, .howto-ex td { padding: 6px 4px 4px; border-top: 1px solid #e3e8e5; text-align: left; }
+.howto-ex thead th { border-top: 0; font-size: 11.5px; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; color: #4b5650; }
+.howto-ex thead th svg { vertical-align: -1px; }
+.howto-ex td, .howto-ex thead th.c-naik, .howto-ex thead th.c-turun { text-align: right; width: 72px; white-space: nowrap; }
+.howto-ex tbody th { font-weight: 700; }
+.howto-ex td { font-weight: 800; color: #4b5650; }
+.howto-ex td.best { color: var(--ink); }
+.howto-ex td.best::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--yellow-deep); margin-right: 6px; vertical-align: 1px; }
+.howto-tier {
+  display: inline-block; margin-left: 7px; padding: 2px 6px 0; border-radius: 5px; vertical-align: 1px;
+  font-size: 10.5px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; color: var(--white); background: var(--t-lazim);
+}
+.howto-tier.biasa { background: var(--t-biasa); }
+.howto-tier.jarang { background: var(--t-jarang); }
+.howto-tier.sejuta { background: var(--yellow); color: var(--ink); }
+.howto-foot { margin: 10px 0 0; font-size: 13.5px; line-height: 1.45; }
+.howto-open {
+  align-self: center; border: 2px solid var(--paper); border-radius: 999px; padding: 7px 16px 5px; cursor: pointer;
+  background: rgba(14, 21, 17, 0.86); color: var(--white); font: inherit; font-size: 14px; font-weight: 800;
+}
+.howto-open:hover { background: var(--paper); color: var(--ink); }
+
+/* Tentang & privasi */
+.foot-link {
+  border: 0; padding: 0; background: none; cursor: pointer; font: inherit; font-weight: 800;
+  color: var(--white); text-decoration: underline; text-underline-offset: 2px;
+}
+.about {
+  width: min(520px, calc(100vw - 24px)); max-height: calc(100dvh - 32px); padding: 0; border: 0; border-radius: 14px;
+  background: var(--paper); color: var(--ink);
+  box-shadow: inset 0 0 0 3px var(--paper), inset 0 0 0 5px var(--ink);
+}
+.about::backdrop { background: rgba(8, 12, 10, 0.72); }
+.about-body { padding: 20px 20px 18px; font-size: 14.5px; line-height: 1.5; }
+.about h2 { margin: 0 0 8px; font-size: 22px; font-weight: 900; }
+.about h3 { margin: 16px 0 4px; font-size: 13px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; color: var(--sign-deep); }
+.about p { margin: 0 0 8px; }
+.about ul { margin: 0; padding-left: 20px; }
+.about li + li { margin-top: 4px; }
+.about a { color: var(--sign-deep); font-weight: 800; word-break: break-all; }
+.about .btn { margin-top: 16px; }
 .mode-card .mode-body { padding-top: 4px; }
 .streak {
   align-self: flex-start; margin-top: 10px; font-weight: 900; font-size: 13px; letter-spacing: 0.04em;

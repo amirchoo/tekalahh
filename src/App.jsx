@@ -13,6 +13,8 @@ import {
 
 // Shown in the contact panel on the home page.
 const CREATOR_EMAIL = 'amirhazif7711@gmail.com'
+// Shown in Tentang. A real name here builds more trust than an anonymous site: edit freely.
+const CREATOR_WHO = 'seorang pelajar Malaysia'
 
 // Questions and answers: the files the admin publishes to Supabase Storage (cached ~1 min), or
 // the copy bundled with the site (public/data) if Storage can't be reached.
@@ -51,6 +53,7 @@ export default function App() {
   const [ride, setRide] = useState(null) // lift ride after an answer (World draws it)
   const [asking, setAsking] = useState(false) // a question is open: the header shows Keluar
   const [dayIds, setDayIds] = useState([]) // locked when a daily mode is opened
+  const [about, setAbout] = useState(false)
   const day = todayNumber()
   const [saved, setSaved] = useState(() => ({ naik: loadDay('naik', day), turun: loadDay('turun', day) }))
 
@@ -181,9 +184,48 @@ export default function App() {
           </div>
         </header>
         <main>{body}</main>
-        {!playing && <footer className="foot">Jawapan daripada Wikipedia (CC BY-SA) dan sumber lain yang dipercayai. Versi awal.</footer>}
+        {!playing && (
+          <footer className="foot">
+            <button type="button" className="foot-link" onClick={() => { sfx.tap(); setAbout(true) }}>Tentang &amp; privasi</button>
+            <span aria-hidden="true"> · </span>Jawapan daripada Wikipedia (CC BY-SA) dan sumber lain yang dipercayai.
+          </footer>
+        )}
+        {about && <About onClose={() => setAbout(false)} />}
       </div>
     </>
+  )
+}
+
+// Who made it, where answers come from, what we store. Plain words; players are wary of unknown links.
+function About({ onClose }) {
+  const ref = useRef(null)
+  // No close() in cleanup: StrictMode re-runs effects, and close() fires onClose (shuts it at once).
+  // Unmounting removes the dialog anyway.
+  useEffect(() => { if (ref.current && !ref.current.open) ref.current.showModal() }, [])
+  return (
+    <dialog ref={ref} className="about" onClose={onClose} onClick={(e) => { if (e.target === ref.current) onClose() }} aria-labelledby="about-h">
+      <div className="about-body">
+        <h2 id="about-h">Tentang Tekalahh</h2>
+        <p>Trivia harian tentang Malaysia: makanan, tempat, lagu, kartun, sejarah. Percuma, tiada iklan, tiada akaun.</p>
+        <p>Dibina oleh {CREATOR_WHO}. Ini projek bebas, bukan milik mana-mana syarikat atau agensi kerajaan.</p>
+
+        <h3>Dari mana jawapan datang?</h3>
+        <p>Senarai jawapan dibina daripada Wikipedia (CC BY-SA) dan sumber lain yang dipercayai, kemudian disemak secara manual. Tahap jarang setiap jawapan dianggar daripada berapa kerap orang mencarinya. Jawapan yang anda rasa patut diterima boleh dicadangkan selepas setiap soalan.</p>
+
+        <h3>Privasi</h3>
+        <ul>
+          <li>Tiada nama, emel atau nombor telefon diminta.</li>
+          <li>Jawapan yang anda taip (betul atau salah) disimpan tanpa nama, bersama ID rawak pelayar ini, supaya kami boleh tambah jawapan yang tertinggal dan kira jumlah pemain.</li>
+          <li>Markah dan streak anda disimpan dalam pelayar ini sahaja. Kosongkan data laman untuk padamnya.</li>
+          <li>Cadangan yang anda hantar disimpan untuk disemak admin.</li>
+        </ul>
+
+        <h3>Hubungi</h3>
+        <p><a href={`mailto:${CREATOR_EMAIL}?subject=Tekalahh`}>{CREATOR_EMAIL}</a></p>
+
+        <button type="button" className="btn primary" onClick={onClose} autoFocus>Tutup</button>
+      </div>
+    </dialog>
   )
 }
 
@@ -268,19 +310,99 @@ function MuteButton() {
   )
 }
 
+// Home copy per mode: one short rule the player can act on (Naik/Turun alone said nothing).
+const MODE_HOME = {
+  naik: { rule: 'Jawapan paling jarang = markah tertinggi', path: 'Panjat dari mamak ke puncak Merdeka 118.' },
+  turun: { rule: 'Jawapan paling awam = markah tertinggi', path: 'Mula di puncak Merdeka 118, turun ke mamak.' },
+}
+
+// A real prompt from the data, so "rarity scores" means something before the first game.
+const HOWTO_EXAMPLE = {
+  q: 'Namakan satu jenis kuih tradisional',
+  rows: [
+    { n: 'Karipap', t: 10 },
+    { n: 'Keria', t: 30 },
+    { n: 'Tebaloi', t: 85 },
+    { n: 'Kuih ulat-ulat', t: 100 },
+  ],
+}
+const HOWTO_KEY = 'tekalahh:howto-seen'
+
+function HowTo({ open, onToggle }) {
+  if (!open) {
+    return (
+      <button type="button" className="howto-open" onClick={() => { sfx.tap(); onToggle(true) }}>
+        Cara main?
+      </button>
+    )
+  }
+  const both = ACTIVE_MODES.length > 1
+  return (
+    <section className="howto" aria-labelledby="howto-h">
+      <div className="howto-head">
+        <h2 id="howto-h">Cara main</h2>
+        <button type="button" className="howto-close" onClick={() => onToggle(false)} aria-label="Tutup cara main">Faham</button>
+      </div>
+      <ol className="howto-steps">
+        <li><b>{PER_DAY} soalan sehari.</b> Setiap soalan ada banyak jawapan betul.</li>
+        <li><b>Taip satu jawapan</b> dalam {SECONDS} saat. Salah? Cuba lagi sampai masa tamat.</li>
+        <li><b>Markah ikut berapa ramai orang terfikir jawapan itu.</b></li>
+      </ol>
+      <div className="howto-ex">
+        <div className="howto-q">“{HOWTO_EXAMPLE.q}”</div>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Jawapan</th>
+              <th scope="col" className="c-naik"><SignArrow dir="up" size={12} /> Naik</th>
+              {both && <th scope="col" className="c-turun"><SignArrow dir="down" size={12} /> Turun</th>}
+            </tr>
+          </thead>
+          <tbody>
+            {HOWTO_EXAMPLE.rows.map((r) => (
+              <tr key={r.n}>
+                <th scope="row">{r.n}<span className={`howto-tier ${MODES.naik.tiers[r.t].cls}`}>{MODES.naik.tiers[r.t].name.replace('!', '')}</span></th>
+                <td className={r.t === 100 ? 'best' : ''}>{r.t}</td>
+                {both && <td className={MODES.turun.score(r.t) === 100 ? 'best' : ''}>{MODES.turun.score(r.t)}</td>}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="howto-foot">
+        {both
+          ? <>Dua mod, soalan berbeza. <b>Naik</b>: cari jawapan yang orang lain tak terfikir. <b>Turun</b>: teka jawapan yang semua orang akan bagi.</>
+          : <>Cari jawapan yang orang lain tak terfikir.</>}
+      </p>
+    </section>
+  )
+}
+
 function Home({ day, saved, promptCount, onOpen }) {
   const allDone = ACTIVE_MODES.every((m) => isDone(saved[m]))
   const [players, setPlayers] = useState(null)
+  // Open for first-timers (never finished a game, never closed it); a small button after that.
+  const [howto, setHowto] = useState(() => {
+    try {
+      return !localStorage.getItem(HOWTO_KEY) && ACTIVE_MODES.every((m) => !loadStats(m).played)
+    } catch { return true }
+  })
+  const toggleHowto = (v) => {
+    setHowto(v)
+    if (!v) try { localStorage.setItem(HOWTO_KEY, '1') } catch { /* private mode */ }
+  }
   useEffect(() => { playerCount().then(setPlayers) }, [])
   return (
     <section className="home">
       <div className="sign big home-sign">
         <span className="shield">{dateOf(day)}</span>
         <h1>Tekalahh</h1>
-        <div className="sign-sub">Sejauh mana anda tahu Tanah Air tercinta?</div>
+        <div className="sign-sub">Trivia harian Malaysia. Jawapan jarang, markah tinggi.</div>
         <div className="sign-rule" />
-        <div className="sign-facts"><span>{PER_DAY} Soalan</span><span>{SECONDS} Saat</span></div>
+        <div className="sign-facts"><span>{PER_DAY} Soalan</span><span>{SECONDS} Saat</span><span>Percuma</span></div>
       </div>
+
+      <HowTo open={howto} onToggle={toggleHowto} />
 
       {ACTIVE_MODES.map((m) => {
         const M = MODES[m]
@@ -288,15 +410,18 @@ function Home({ day, saved, promptCount, onOpen }) {
         const done = isDone(s)
         const started = !!s && s.results.length > 0 && !done
         const stats = loadStats(m)
+        const status = done ? `Selesai · ${total(s.results)}/${MAX}` : started ? 'Sambung' : 'Main'
         return (
-          <button key={m} className={`mode-card ${m}`} onClick={() => { sfx.tap(); onOpen(m) }}>
+          <button key={m} className={`mode-card ${m}`} onClick={() => { sfx.tap(); onOpen(m) }}
+            aria-label={`${M.name}: ${MODE_HOME[m].rule}. ${status}`}>
             <span className="mode-arrow"><SignArrow dir={M.dir} size={34} /></span>
             <span className="mode-body">
-              <span className="mode-name">{(() => {
-                const what = done ? `Selesai · ${total(s.results)}/${MAX}` : started ? 'Sambung' : 'Main'
-                return ACTIVE_MODES.length > 1 ? `${M.name} · ${what}` : what // two modes: say which
-              })()}</span>
-              <span className="mode-goal">{done ? 'Lihat keputusan dan semua jawapan hari ini.' : M.goal}</span>
+              <span className="mode-top">
+                <span className="mode-name">{ACTIVE_MODES.length > 1 ? M.name : 'Main'}</span>
+                {ACTIVE_MODES.length > 1 && <span className="mode-status">{status}</span>}
+              </span>
+              <span className="mode-rule">{MODE_HOME[m].rule}</span>
+              <span className="mode-goal">{done ? 'Lihat keputusan dan semua jawapan hari ini.' : MODE_HOME[m].path}</span>
               {stats.streak > 0 && <span className="streak">{stats.streak} hari berturut-turut</span>}
             </span>
           </button>
