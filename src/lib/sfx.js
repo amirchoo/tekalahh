@@ -148,18 +148,28 @@ export const sfx = {
 }
 
 // ---- background ambience (Cho, 2026-12-12) ----
-// A slow, quiet lo-fi pad (four soft voices gliding through Dmaj7 -> Bm7 -> Gmaj7 -> A6) with a warm
-// low-pass that breathes, and now and then a soft bell through an echo. All synthesized: no audio
-// file to download on mobile data. Starts on the first tap (browsers block audio before that),
-// follows the mute button, and fades out while the tab is hidden.
+// A slow, quiet lo-fi pad (four soft voices) with a warm low-pass that breathes, and now and then a
+// short bell phrase through an echo. All synthesized: no audio file to download on mobile data.
+// Built so it doesn't loop: the next chord is picked at random from the ones that sound good after
+// the current one, each chord lasts 10-20 s, the filter is moved by two slow LFOs at unrelated rates,
+// and the bells play random short phrases with uneven gaps. Starts on the first tap (browsers block
+// audio before that), follows the mute and music buttons, and fades out while the tab is hidden.
 const CHORDS = [
-  [146.83, 185.0, 220.0, 277.18], // Dmaj7
-  [123.47, 146.83, 185.0, 220.0], // Bm7
-  [98.0, 123.47, 146.83, 185.0], // Gmaj7
-  [110.0, 146.83, 164.81, 185.0], // A6sus-ish
+  [146.83, 185.0, 220.0, 277.18], // 0 Dmaj7
+  [123.47, 146.83, 185.0, 220.0], // 1 Bm7
+  [98.0, 123.47, 146.83, 185.0], // 2 Gmaj7
+  [110.0, 146.83, 164.81, 185.0], // 3 A6sus
+  [164.81, 196.0, 246.94, 293.66], // 4 Em7
+  [92.5, 138.59, 164.81, 220.0], // 5 F#m7
+  [98.0, 146.83, 220.0, 246.94], // 6 Gadd9
+  [110.0, 164.81, 196.0, 293.66], // 7 A7sus4
 ]
-const BELLS = [587.33, 659.25, 739.99, 880.0, 987.77, 1174.66] // D major pentatonic, up high
+// Which chords may follow each one (all in D major, so any path sounds fine).
+const NEXT = [[1, 2, 4, 5, 6], [2, 4, 6], [3, 0, 5, 7], [0, 1], [7, 3, 2], [1, 2, 6], [3, 0, 7], [3, 0]]
+const BELLS = [587.33, 659.25, 739.99, 880.0, 987.77, 1174.66, 1318.51] // D major pentatonic, up high
 const AMB_VOL = 0.07 // the whole ambience bed, under master (sfx stay on top)
+const rand = (lo, hi) => lo + Math.random() * (hi - lo)
+const pick = (arr) => arr[Math.floor(Math.random() * arr.length)]
 let amb = null
 
 function ambStart() {
@@ -175,14 +185,18 @@ function ambStart() {
   lp.frequency.value = 650
   lp.Q.value = 0.4
   lp.connect(out)
-  const lfo = a.createOscillator() // the filter breathes, once every ~20 s
-  lfo.frequency.value = 0.05
-  const lfoAmt = a.createGain()
-  lfoAmt.gain.value = 250
-  lfo.connect(lfoAmt).connect(lp.frequency)
-  lfo.start()
+  // Two LFOs at unrelated rates (~20 s and ~73 s): the filter's movement takes ages to repeat.
+  const nodes = []
+  for (const [rate, depth] of [[0.05, 180], [0.0137, 160]]) {
+    const lfo = a.createOscillator()
+    lfo.frequency.value = rate
+    const amt = a.createGain()
+    amt.gain.value = depth
+    lfo.connect(amt).connect(lp.frequency)
+    lfo.start()
+    nodes.push(lfo)
+  }
 
-  const nodes = [lfo]
   const voices = CHORDS[0].map((f, i) => {
     const g = a.createGain()
     g.gain.value = 0.16
@@ -201,7 +215,7 @@ function ambStart() {
     o1.start()
     o2.start()
     nodes.push(o1, o2)
-    return [o1, o2]
+    return { o1, o2, g }
   })
 
   // echo for the bells
@@ -219,32 +233,49 @@ function ambStart() {
   bellBus.connect(out)
   bellBus.connect(delay)
 
+  const note = (freq, at, dur, vol, dest) => {
+    const o = a.createOscillator()
+    const g = a.createGain()
+    o.type = 'sine'
+    o.frequency.value = freq
+    g.gain.setValueAtTime(0.0001, at)
+    g.gain.exponentialRampToValueAtTime(vol, at + 0.03)
+    g.gain.exponentialRampToValueAtTime(0.0001, at + dur)
+    o.connect(g).connect(dest)
+    o.start(at)
+    o.stop(at + dur + 0.1)
+  }
+
   let chord = 0
   const timers = { change: 0, bell: 0 }
   const change = () => {
-    chord = (chord + 1) % CHORDS.length
+    chord = pick(NEXT[chord])
     const t = a.currentTime
-    voices.forEach(([o1, o2], i) => {
+    voices.forEach(({ o1, o2, g }, i) => {
       o1.frequency.setTargetAtTime(CHORDS[chord][i], t, 1.2) // glide, no hard cut
       o2.frequency.setTargetAtTime(CHORDS[chord][i], t, 1.2)
+      g.gain.setTargetAtTime(rand(0.11, 0.2), t, 2) // each chord voiced a little differently
     })
+    if (Math.random() < 0.4 && !document.hidden) note(CHORDS[chord][0] < 120 ? CHORDS[chord][0] : CHORDS[chord][0] / 2, t + 0.3, 4, 0.35, lp) // soft low root (kept above ~70 Hz, phone speakers lose anything lower)
+    timers.change = setTimeout(change, rand(10000, 20000))
   }
-  timers.change = setInterval(change, 14000)
+  timers.change = setTimeout(change, rand(10000, 20000))
+
+  // A short phrase: 1-4 notes walking up or down the scale, sometimes an octave lower.
   const bell = () => {
     if (amb && !document.hidden) {
-      const t = a.currentTime
-      const o = a.createOscillator()
-      const g = a.createGain()
-      o.type = 'sine'
-      o.frequency.value = BELLS[Math.floor(Math.random() * BELLS.length)]
-      g.gain.setValueAtTime(0.0001, t)
-      g.gain.exponentialRampToValueAtTime(0.22, t + 0.03)
-      g.gain.exponentialRampToValueAtTime(0.0001, t + 2.8)
-      o.connect(g).connect(bellBus)
-      o.start(t)
-      o.stop(t + 3)
+      const n = pick([1, 1, 2, 2, 3, 4])
+      const low = Math.random() < 0.2 ? 0.5 : 1
+      let idx = Math.floor(Math.random() * BELLS.length)
+      let at = a.currentTime + 0.05
+      for (let k = 0; k < n; k++) {
+        note(BELLS[idx] * low, at, rand(1.8, 3), rand(0.14, 0.22), bellBus)
+        idx = Math.min(BELLS.length - 1, Math.max(0, idx + pick([-2, -1, -1, 1, 1, 2])))
+        at += rand(0.3, 0.7)
+      }
     }
-    timers.bell = setTimeout(bell, 5000 + Math.random() * 7000)
+    const rest = Math.random() < 0.2 ? rand(18000, 30000) : rand(6000, 15000) // now and then a long quiet
+    timers.bell = setTimeout(bell, rest)
   }
   timers.bell = setTimeout(bell, 3000)
   amb = { out, nodes, timers }
@@ -254,7 +285,7 @@ function ambStop() {
   if (!amb || !ctx) { amb = null; return }
   const { out, nodes, timers } = amb
   amb = null
-  clearInterval(timers.change)
+  clearTimeout(timers.change)
   clearTimeout(timers.bell)
   const t = ctx.currentTime
   out.gain.cancelScheduledValues(t)
