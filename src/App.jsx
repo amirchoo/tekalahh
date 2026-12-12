@@ -14,7 +14,7 @@ import {
 // Shown in the contact panel on the home page.
 const CREATOR_EMAIL = 'amirhazif7711@gmail.com'
 // Shown in Tentang. A real name here builds more trust than an anonymous site: edit freely.
-const CREATOR_WHO = 'seorang pelajar Malaysia'
+const CREATOR_WHO = 'Cho, pelajar Malaysia'
 
 // Questions and answers: the files the admin publishes to Supabase Storage (cached ~1 min), or
 // the copy bundled with the site (public/data) if Storage can't be reached.
