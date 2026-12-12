@@ -9,6 +9,18 @@ export function SignArrow({ dir = 'up', size = 28, className = '' }) {
   )
 }
 
+// The Tekalahh mark: green guide sign with a white T (same as public/favicon.svg).
+export function LogoMark({ size = 28 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden="true" style={{ display: 'block', flex: 'none' }}>
+      <rect x="2" y="2" width="60" height="60" rx="12" fill="#00693e" />
+      <rect x="7" y="7" width="50" height="50" rx="8" fill="none" stroke="#fff" strokeWidth="3" />
+      <rect x="17" y="17" width="30" height="8" fill="#fff" />
+      <rect x="28" y="17" width="8" height="30" fill="#fff" />
+    </svg>
+  )
+}
+
 export function Sound({ on, size = 20 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" fill="none"
@@ -22,6 +34,18 @@ export function Sound({ on, size = 20 }) {
       ) : (
         <path d="m16 9.5 5 5m0-5-5 5" />
       )}
+    </svg>
+  )
+}
+
+export function Music({ on, size = 20 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" fill="none"
+      stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M9 17.5V5.5l10-2v12" />
+      <circle cx="6.5" cy="17.5" r="2.5" fill="currentColor" stroke="none" />
+      <circle cx="16.5" cy="15.5" r="2.5" fill="currentColor" stroke="none" />
+      {!on && <path d="m3.5 3.5 17 17" />}
     </svg>
   )
 }

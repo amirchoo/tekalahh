@@ -40,7 +40,7 @@ Source of truth: tables `prompts`, `answers`, `schedule` (`supabase/migrations/2
 6. Redeploy the edge function so the AI review reads the published files: `supabase functions deploy review-guesses --project-ref imdvfnbfuwptluvwwvfo --no-verify-jwt`
 
 ## Admin (review and fix answers)
-https://tekalahh.vercel.app/admin (or `npm run dev` → /admin, same database). Enter the admin password (or "Masuk dengan emel" for a personal account).
+https://tekalahh.com/admin (or `npm run dev` → /admin, same database). Enter the admin password (or "Masuk dengan emel" for a personal account).
 
 - Every save goes to the database at once, then that question's file and `index.json` are rebuilt and uploaded: live for players in about a minute, no commit, no deploy. If an upload fails the top bar shows "belum terbit: Terbit" to retry.
 - **New questions:** "+ Soalan baru" in the Soalan tab. Add answers one by one ("+ Tambah") or "Tampal senarai": one per line, most common first, `Name | other spelling, other spelling` for extra spellings. It joins the daily schedule once it has 30 answers, at the earliest 2 days after it was made (so past and current days never change).

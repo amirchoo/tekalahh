@@ -89,8 +89,12 @@ main { flex: 1; display: flex; flex-direction: column; }
   font-weight: 900; font-size: 21px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--white);
   background: none; border: 0; padding: 0; cursor: pointer;
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  display: inline-flex; align-items: center; gap: 9px; line-height: 1;
 }
+.logo svg { filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.45)); }
 .top-right { display: flex; align-items: center; gap: 8px; }
+/* mid-game on narrow phones: Keluar + route + 2 sound buttons need the room, keep only the T mark */
+@media (max-width: 440px) { .on-road .logo-word { display: none; } }
 .on-road .top { padding-bottom: 10px; }
 .quit {
   background: rgba(14, 21, 17, 0.82); color: #ccd6d0; border: 0; border-radius: 8px; cursor: pointer;
@@ -113,6 +117,7 @@ main { flex: 1; display: flex; flex-direction: column; }
 }
 .icon-btn:active { transform: scale(0.92); }
 .icon-btn[aria-pressed='false'] { color: var(--muted); }
+.icon-btn:disabled { opacity: 0.5; cursor: default; }
 
 /* ---- sign panel ---- */
 .sign {
@@ -499,7 +504,7 @@ main { flex: 1; display: flex; flex-direction: column; }
 }
 
 /* Layout wrappers: on phones they are plain columns, so the page reads exactly as one stack. */
-.brand { display: flex; align-items: baseline; gap: 14px; }
+.brand { display: flex; align-items: center; gap: 14px; }
 .brand-tag { display: none; }
 .actions { display: flex; flex-direction: column; gap: 10px; }
 

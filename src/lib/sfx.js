@@ -2,10 +2,13 @@
 // The AudioContext is created on the first tap/keypress (browsers block audio before that).
 
 const MUTE_KEY = 'tekalahh:muted'
+const MUSIC_KEY = 'tekalahh:music-off'
 let ctx = null
 let master = null
 let muted = (() => { try { return localStorage.getItem(MUTE_KEY) === '1' } catch { return false } })()
+let musicOff = (() => { try { return localStorage.getItem(MUSIC_KEY) === '1' } catch { return false } })()
 const listeners = new Set()
+const musicListeners = new Set()
 
 function audio() {
   if (muted) return null
@@ -28,6 +31,15 @@ export function setMuted(m) {
   listeners.forEach((f) => f(m))
 }
 export function onMuteChange(f) { listeners.add(f); return () => listeners.delete(f) }
+
+// Background music has its own switch; the main mute still silences everything.
+export const isMusicOn = () => !musicOff
+export function setMusicOn(on) {
+  musicOff = !on
+  try { localStorage.setItem(MUSIC_KEY, on ? '0' : '1') } catch { /* private mode */ }
+  musicListeners.forEach((f) => f(on))
+}
+export function onMusicChange(f) { musicListeners.add(f); return () => musicListeners.delete(f) }
 
 function buzz(pattern) {
   if (muted) return
@@ -132,5 +144,144 @@ export const sfx = {
   },
   count() {
     click(2600, 0.18, 0.02)
+  },
+}
+
+// ---- background ambience (Cho, 2026-12-12) ----
+// A slow, quiet lo-fi pad (four soft voices gliding through Dmaj7 -> Bm7 -> Gmaj7 -> A6) with a warm
+// low-pass that breathes, and now and then a soft bell through an echo. All synthesized: no audio
+// file to download on mobile data. Starts on the first tap (browsers block audio before that),
+// follows the mute button, and fades out while the tab is hidden.
+const CHORDS = [
+  [146.83, 185.0, 220.0, 277.18], // Dmaj7
+  [123.47, 146.83, 185.0, 220.0], // Bm7
+  [98.0, 123.47, 146.83, 185.0], // Gmaj7
+  [110.0, 146.83, 164.81, 185.0], // A6sus-ish
+]
+const BELLS = [587.33, 659.25, 739.99, 880.0, 987.77, 1174.66] // D major pentatonic, up high
+const AMB_VOL = 0.07 // the whole ambience bed, under master (sfx stay on top)
+let amb = null
+
+function ambStart() {
+  const a = audio()
+  if (!a || amb) return
+  const out = a.createGain()
+  out.gain.setValueAtTime(0.0001, a.currentTime)
+  out.gain.exponentialRampToValueAtTime(AMB_VOL, a.currentTime + 4) // slow fade in
+  out.connect(master)
+
+  const lp = a.createBiquadFilter()
+  lp.type = 'lowpass'
+  lp.frequency.value = 650
+  lp.Q.value = 0.4
+  lp.connect(out)
+  const lfo = a.createOscillator() // the filter breathes, once every ~20 s
+  lfo.frequency.value = 0.05
+  const lfoAmt = a.createGain()
+  lfoAmt.gain.value = 250
+  lfo.connect(lfoAmt).connect(lp.frequency)
+  lfo.start()
+
+  const nodes = [lfo]
+  const voices = CHORDS[0].map((f, i) => {
+    const g = a.createGain()
+    g.gain.value = 0.16
+    g.connect(lp)
+    const o1 = a.createOscillator()
+    const o2 = a.createOscillator()
+    o1.type = 'sine'
+    o2.type = 'triangle'
+    o1.frequency.value = f
+    o2.frequency.value = f
+    o2.detune.value = i % 2 ? 7 : -7 // slight chorus
+    const g2 = a.createGain()
+    g2.gain.value = 0.35
+    o1.connect(g)
+    o2.connect(g2).connect(g)
+    o1.start()
+    o2.start()
+    nodes.push(o1, o2)
+    return [o1, o2]
+  })
+
+  // echo for the bells
+  const delay = a.createDelay(1)
+  delay.delayTime.value = 0.42
+  const fb = a.createGain()
+  fb.gain.value = 0.38
+  const dlp = a.createBiquadFilter()
+  dlp.type = 'lowpass'
+  dlp.frequency.value = 1800
+  delay.connect(dlp).connect(fb).connect(delay)
+  dlp.connect(out)
+  const bellBus = a.createGain()
+  bellBus.gain.value = 1
+  bellBus.connect(out)
+  bellBus.connect(delay)
+
+  let chord = 0
+  const timers = { change: 0, bell: 0 }
+  const change = () => {
+    chord = (chord + 1) % CHORDS.length
+    const t = a.currentTime
+    voices.forEach(([o1, o2], i) => {
+      o1.frequency.setTargetAtTime(CHORDS[chord][i], t, 1.2) // glide, no hard cut
+      o2.frequency.setTargetAtTime(CHORDS[chord][i], t, 1.2)
+    })
+  }
+  timers.change = setInterval(change, 14000)
+  const bell = () => {
+    if (amb && !document.hidden) {
+      const t = a.currentTime
+      const o = a.createOscillator()
+      const g = a.createGain()
+      o.type = 'sine'
+      o.frequency.value = BELLS[Math.floor(Math.random() * BELLS.length)]
+      g.gain.setValueAtTime(0.0001, t)
+      g.gain.exponentialRampToValueAtTime(0.22, t + 0.03)
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 2.8)
+      o.connect(g).connect(bellBus)
+      o.start(t)
+      o.stop(t + 3)
+    }
+    timers.bell = setTimeout(bell, 5000 + Math.random() * 7000)
+  }
+  timers.bell = setTimeout(bell, 3000)
+  amb = { out, nodes, timers }
+}
+
+function ambStop() {
+  if (!amb || !ctx) { amb = null; return }
+  const { out, nodes, timers } = amb
+  amb = null
+  clearInterval(timers.change)
+  clearTimeout(timers.bell)
+  const t = ctx.currentTime
+  out.gain.cancelScheduledValues(t)
+  out.gain.setTargetAtTime(0.0001, t, 0.25)
+  nodes.forEach((n) => { try { n.stop(t + 1.5) } catch { /* already stopped */ } })
+  setTimeout(() => out.disconnect(), 1800)
+}
+
+function ambVisible() {
+  if (!amb || !ctx) return
+  const t = ctx.currentTime
+  amb.out.gain.cancelScheduledValues(t)
+  amb.out.gain.setTargetAtTime(document.hidden ? 0.0001 : AMB_VOL, t, document.hidden ? 0.2 : 1)
+}
+
+export const ambience = {
+  // Call once at startup: begins on the first tap/key, then follows mute and tab visibility.
+  init() {
+    // iOS 17+: respect the silent switch and mix with the player's own music instead of stopping it.
+    try { if (navigator.audioSession) navigator.audioSession.type = 'ambient' } catch { /* unsupported */ }
+    let started = false // nothing plays before the first tap/key (browsers block it anyway)
+    const sync = () => (started && !muted && !musicOff ? ambStart() : ambStop())
+    const go = () => { started = true; sync() }
+    window.addEventListener('pointerdown', go, { once: true })
+    window.addEventListener('keydown', go, { once: true })
+    document.addEventListener('visibilitychange', ambVisible)
+    onMuteChange(sync)
+    onMusicChange(sync)
   },
 }

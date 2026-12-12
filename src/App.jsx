@@ -1,9 +1,9 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import World, { CAMERA } from './World'
 import { rideTime } from './climbScene'
-import { Mail, SignArrow, Sound, Share } from './Icons'
+import { LogoMark, Mail, Music, SignArrow, Sound, Share } from './Icons'
 import { CAT_LABEL } from './lib/categories'
-import { isMuted, onMuteChange, setMuted, sfx } from './lib/sfx'
+import { isMuted, isMusicOn, onMusicChange, onMuteChange, setMusicOn, setMuted, sfx } from './lib/sfx'
 import { buildIndex, findAnswer, norm, suggestAnswer } from './lib/match'
 import { logAnswer, playerCount, sendFeedback } from './lib/log'
 import {
@@ -171,7 +171,9 @@ export default function App() {
       <div className={`shell ${playing ? 'on-road' : ''} ${playing && ride ? 'climbing' : ''}`}>
         <header className="top">
           <div className="brand">
-            {playing ? <span className="logo">Tekalahh</span> : <button className="logo" onClick={goHome}>Tekalahh</button>}
+            {playing
+              ? <span className="logo"><LogoMark size={30} /><span className="logo-word">Tekalahh</span></span>
+              : <button className="logo" onClick={goHome}><LogoMark size={30} />Tekalahh</button>}
             <span className="brand-tag">Sejauh mana anda tahu Tanah Air tercinta?</span>
           </div>
           <div className="top-right">
@@ -180,6 +182,7 @@ export default function App() {
               <span className={`route ${mode}`}><SignArrow dir={MODES[mode].dir} size={14} />{MODES[mode].name}</span>
             )}
             {screen === 'home' && <ContactButton />}
+            <MusicButton />
             <MuteButton />
           </div>
         </header>
@@ -306,6 +309,25 @@ function MuteButton() {
       aria-pressed={!m}
     >
       <Sound on={!m} />
+    </button>
+  )
+}
+
+// Music only. Greyed out while all sound is muted (the music can't play then anyway).
+function MusicButton() {
+  const [on, setOn] = useState(isMusicOn)
+  const [m, setM] = useState(isMuted)
+  useEffect(() => onMusicChange(setOn), [])
+  useEffect(() => onMuteChange(setM), [])
+  return (
+    <button
+      className="icon-btn"
+      onClick={() => { setMusicOn(!on); sfx.tap() }}
+      disabled={m}
+      aria-label={on ? 'Matikan muzik' : 'Hidupkan muzik'}
+      aria-pressed={on && !m}
+    >
+      <Music on={on && !m} />
     </button>
   )
 }
