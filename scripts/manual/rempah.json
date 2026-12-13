@@ -1,0 +1,758 @@
+{
+ "id": "rempah",
+ "q": "Namakan satu rempah, herba atau bahan perasa dalam masakan Malaysia",
+ "strip": [
+  "the"
+ ],
+ "answers": [
+  {
+   "n": "Serai",
+   "a": [
+    "lemongrass",
+    "lemon grass",
+    "sereh"
+   ],
+   "t": 10,
+   "f": "Serai (lemongrass) ialah herba aromatik asas dalam masakan Melayu seperti kari dan rendang."
+  },
+  {
+   "n": "Bawang putih",
+   "a": [
+    "garlic",
+    "bawang puteh"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Bawang merah",
+   "a": [
+    "shallot",
+    "shallots",
+    "bawang kecil"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Bawang besar",
+   "a": [
+    "onion",
+    "bawang holland",
+    "bawang benggala",
+    "bawang bombay",
+    "big onion"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Halia",
+   "a": [
+    "ginger",
+    "jahe",
+    "halia tua",
+    "halia muda"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Kunyit",
+   "a": [
+    "turmeric",
+    "kunyit hidup",
+    "kunyit basah",
+    "serbuk kunyit",
+    "turmeric powder"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Cili",
+   "a": [
+    "chilli",
+    "chili",
+    "cili merah",
+    "cili padi",
+    "bird's eye chilli",
+    "cili api",
+    "cili hijau",
+    "cili giling",
+    "cili besar",
+    "cili kisar",
+    "cili api padi",
+    "cili burung"
+   ],
+   "t": 10,
+   "f": "Cili padi ialah cili api kecil yang sangat pedas, bahan utama sambal Melayu."
+  },
+  {
+   "n": "Lengkuas",
+   "a": [
+    "galangal",
+    "laos",
+    "lengkuas muda"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Daun kari",
+   "a": [
+    "curry leaf",
+    "curry leaves",
+    "karuvapillai",
+    "kari leaf"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Daun pandan",
+   "a": [
+    "pandan",
+    "screwpine",
+    "pandan leaf",
+    "pandan wangi",
+    "daun pandan wangi"
+   ],
+   "t": 10,
+   "f": "Pandan (screwpine) ialah daun wangi untuk nasi dan kuih."
+  },
+  {
+   "n": "Belacan",
+   "a": [
+    "shrimp paste",
+    "belachan",
+    "belacan bakar",
+    "terasi",
+    "blacan"
+   ],
+   "t": 10,
+   "f": "Belacan ialah pes udang fermentasi, asas sambal belacan."
+  },
+  {
+   "n": "Santan",
+   "a": [
+    "coconut milk",
+    "santan kelapa",
+    "santan pekat"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Kicap",
+   "a": [
+    "soy sauce",
+    "kicap manis",
+    "sweet soy sauce",
+    "kicap pekat",
+    "kicap cair",
+    "kicap masin",
+    "dark soy sauce",
+    "light soy sauce"
+   ],
+   "t": 10,
+   "f": "Kicap manis dalam masakan Melayu kadang-kadang diperisakan dengan bunga lawang."
+  },
+  {
+   "n": "Garam",
+   "a": [
+    "salt"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Gula",
+   "a": [
+    "sugar",
+    "gula pasir"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Cili kering",
+   "a": [
+    "dried chilli",
+    "dried chili",
+    "cili boh",
+    "cili kisar kering"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Kayu manis",
+   "a": [
+    "cinnamon",
+    "kulit kayu manis",
+    "cinnamon stick",
+    "kulit manis"
+   ],
+   "t": 30,
+   "f": "Kayu manis, bunga lawang, cengkih dan buah pelaga dikenali sebagai rempah sekawan."
+  },
+  {
+   "n": "Bunga lawang",
+   "a": [
+    "star anise",
+    "pekak"
+   ],
+   "t": 30,
+   "f": "Bunga lawang banyak digunakan dalam masakan Melayu."
+  },
+  {
+   "n": "Cengkih",
+   "a": [
+    "clove",
+    "cloves",
+    "bunga cengkih",
+    "bunga cengkeh",
+    "cengkeh"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Buah pelaga",
+   "a": [
+    "cardamom",
+    "pelaga",
+    "kapulaga",
+    "pelaga hijau"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Jintan manis",
+   "a": [
+    "fennel",
+    "fennel seeds",
+    "jinten manis"
+   ],
+   "t": 30,
+   "f": "Jintan manis ialah fennel dalam bahasa Inggeris."
+  },
+  {
+   "n": "Jintan putih",
+   "a": [
+    "cumin",
+    "jintan",
+    "jintan puteh",
+    "cumin seeds",
+    "jeera",
+    "jinten putih"
+   ],
+   "t": 30,
+   "f": "Jintan putih ialah cumin, digunakan dalam kari dan stew daging."
+  },
+  {
+   "n": "Ketumbar",
+   "a": [
+    "coriander",
+    "coriander seeds",
+    "biji ketumbar",
+    "serbuk ketumbar",
+    "dhania"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Lada hitam",
+   "a": [
+    "black pepper",
+    "pepper",
+    "lada",
+    "lada sulah",
+    "lada kasar",
+    "lada hitam kasar"
+   ],
+   "t": 30,
+   "f": "Lada hitam disenaraikan antara rempah ratus asas dapur Malaysia."
+  },
+  {
+   "n": "Daun kesum",
+   "a": [
+    "daun laksa",
+    "vietnamese coriander",
+    "laksa leaf",
+    "kesum",
+    "daun kesom",
+    "kesom",
+    "vietnamese mint"
+   ],
+   "t": 30,
+   "f": "Daun kesum (Persicaria odorata) digunakan dalam nasi kerabu dan asam pedas."
+  },
+  {
+   "n": "Daun limau purut",
+   "a": [
+    "kaffir lime leaf",
+    "kaffir lime leaves",
+    "limau purut",
+    "daun purut",
+    "lime leaf",
+    "makrut lime leaf"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Asam jawa",
+   "a": [
+    "tamarind"
+   ],
+   "t": 30,
+   "f": "Asam jawa (tamarind) ialah bahan masam dalam masakan Malaysia."
+  },
+  {
+   "n": "Asam keping",
+   "a": [
+    "asam gelugur",
+    "asam gelugor",
+    "garcinia atroviridis",
+    "asam kandis"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Budu",
+   "a": [
+    "fermented anchovy sauce",
+    "budu kelantan"
+   ],
+   "t": 30,
+   "f": "Budu ialah sos ikan bilis fermentasi dari Kelantan, dibiarkan hingga kira-kira enam bulan."
+  },
+  {
+   "n": "Cencaluk",
+   "a": [
+    "cincalok",
+    "cincaluk",
+    "fermented shrimp",
+    "fermented krill"
+   ],
+   "t": 30,
+   "f": "Cencaluk ialah udang kecil yang difermentasi."
+  },
+  {
+   "n": "Tempoyak",
+   "a": [
+    "fermented durian",
+    "tempoyak durian"
+   ],
+   "t": 30,
+   "f": "Tempoyak ialah durian fermentasi, dimasak dalam gulai atau sambal."
+  },
+  {
+   "n": "Kerisik",
+   "a": [
+    "toasted coconut",
+    "toasted grated coconut",
+    "kelapa sangai"
+   ],
+   "t": 30,
+   "f": "Kerisik ialah kelapa parut yang disangai dan ditumbuk, dipakai dalam rendang dan laksa."
+  },
+  {
+   "n": "Bunga kantan",
+   "a": [
+    "torch ginger",
+    "kantan",
+    "kecombrang",
+    "bunga kecombrang"
+   ],
+   "t": 30,
+   "f": "Bunga kantan (torch ginger) dipakai dalam asam laksa dan asam pedas."
+  },
+  {
+   "n": "Buah keras",
+   "a": [
+    "candlenut",
+    "candlenuts",
+    "kemiri"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Gula melaka",
+   "a": [
+    "palm sugar",
+    "gula apong",
+    "gula kabung",
+    "gula merah",
+    "coconut sugar"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Limau kasturi",
+   "a": [
+    "calamansi",
+    "calamondin",
+    "kasturi",
+    "limau kesturi"
+   ],
+   "t": 30,
+   "f": "Limau kasturi (calamansi) dipakai sebagai bahan masam."
+  },
+  {
+   "n": "Biji sawi",
+   "a": [
+    "mustard seeds",
+    "mustard seed",
+    "biji mustard"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Daun ketumbar",
+   "a": [
+    "coriander leaf",
+    "coriander leaves",
+    "cilantro"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Daun bawang",
+   "a": [
+    "spring onion",
+    "scallion"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Daun sup",
+   "a": [
+    "celery leaf",
+    "chinese celery",
+    "seledri",
+    "daun saderi",
+    "saderi",
+    "celery"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Daun pudina",
+   "a": [
+    "mint",
+    "pudina",
+    "mint leaves",
+    "daun mint"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Serbuk kari",
+   "a": [
+    "curry powder",
+    "rempah kari"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Bijan",
+   "a": [
+    "sesame",
+    "sesame seeds",
+    "bijan putih",
+    "bijan hitam",
+    "wijen",
+    "minyak bijan"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Cuka",
+   "a": [
+    "vinegar",
+    "cuka getah",
+    "cuka beras"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Sos tiram",
+   "a": [
+    "oyster sauce"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Udang kering",
+   "a": [
+    "dried shrimp",
+    "udang geragau kering",
+    "hae bee"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Ikan bilis",
+   "a": [
+    "dried anchovies",
+    "anchovies"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Serbuk cili",
+   "a": [
+    "chilli powder",
+    "chili powder",
+    "serbuk cabai",
+    "kashmiri chilli"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Lada putih",
+   "a": [
+    "white pepper"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Asam limau",
+   "a": [
+    "limau nipis"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bunga pala",
+   "a": [
+    "mace"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Buah pala",
+   "a": [
+    "nutmeg",
+    "pala"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Halba",
+   "a": [
+    "fenugreek",
+    "uli",
+    "methi",
+    "fenugreek seeds",
+    "halba seeds"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kencur",
+   "a": [
+    "cekur",
+    "aromatic ginger",
+    "sand ginger",
+    "cekur kencur"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Daun salam",
+   "a": [
+    "indonesian bay leaf",
+    "salam leaf",
+    "daun salam koja"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Daun kunyit",
+   "a": [
+    "turmeric leaf",
+    "turmeric leaves"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Selasih",
+   "a": [
+    "basil",
+    "daun selasih",
+    "kemangi",
+    "daun kemangi",
+    "sweet basil",
+    "holy basil",
+    "tulsi",
+    "thai basil"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Daun kaduk",
+   "a": [
+    "daun kadok",
+    "kaduk",
+    "wild betel leaf",
+    "betel leaf",
+    "piper sarmentosum",
+    "kadok"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Daun kelor",
+   "a": [
+    "moringa",
+    "moringa leaf",
+    "kelor",
+    "murungai",
+    "drumstick leaf"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Bunga telang",
+   "a": [
+    "butterfly pea",
+    "telang",
+    "blue pea flower",
+    "clitoria"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Garam masala",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rempah sup",
+   "a": [
+    "soup spice",
+    "soup spices",
+    "sup tulang rempah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kulit limau purut",
+   "a": [
+    "kaffir lime zest",
+    "kulit limau"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Temu kunci",
+   "a": [
+    "fingerroot",
+    "krachai",
+    "kunci",
+    "chinese keys"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tuhau",
+   "a": [
+    "etlingera coccinea"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kesumba",
+   "a": [
+    "saffron",
+    "za'faran",
+    "zafron",
+    "kunyit kesumba",
+    "zaafran",
+    "kunyit parsi"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kayu manis cina",
+   "a": [
+    "cassia",
+    "cassia bark",
+    "kayu cassia"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Pelaga hitam",
+   "a": [
+    "black cardamom",
+    "pelaga besar",
+    "kapulaga hitam"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Inggu",
+   "a": [
+    "asafoetida",
+    "hing",
+    "asafetida",
+    "perungayam"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jerangau",
+   "a": [
+    "acorus",
+    "sweet flag",
+    "jeringau",
+    "jerangau merah"
+   ],
+   "t": 85,
+   "f": ""
+  }
+ ]
+}

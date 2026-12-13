@@ -56,6 +56,13 @@
    "cat": "sukan"
   },
   {
+   "id": "bahasa",
+   "q": "Namakan satu bahasa atau dialek tempatan atau komuniti di Malaysia (bukan bahasa asing seperti Jepun atau Perancis)",
+   "count": 144,
+   "cat": "budaya",
+   "since": 4
+  },
+  {
    "id": "bank",
    "q": "Namakan satu bank yang beroperasi di Malaysia",
    "count": 60,
@@ -100,7 +107,7 @@
   {
    "id": "bunga",
    "q": "Namakan satu bunga yang tumbuh di Malaysia",
-   "count": 59,
+   "count": 74,
    "cat": "alam"
   },
   {
@@ -118,7 +125,7 @@
   {
    "id": "etnik",
    "q": "Namakan satu kaum atau etnik di Malaysia",
-   "count": 115,
+   "count": 197,
    "cat": "budaya"
   },
   {
@@ -140,6 +147,13 @@
    "cat": "kerajaan"
   },
   {
+   "id": "gua",
+   "q": "Namakan satu gua di Malaysia",
+   "count": 99,
+   "cat": "geografi",
+   "since": 4
+  },
+  {
    "id": "gunung",
    "q": "Namakan satu gunung di Malaysia (bukan bukit)",
    "count": 295,
@@ -148,7 +162,7 @@
   {
    "id": "haiwan",
    "q": "Namakan satu haiwan liar yang terdapat di Malaysia",
-   "count": 144,
+   "count": 163,
    "cat": "alam"
   },
   {
@@ -172,13 +186,13 @@
   {
    "id": "jalan-kl",
    "q": "Namakan satu jalan terkenal di Kuala Lumpur",
-   "count": 108,
+   "count": 153,
    "cat": "tempat"
   },
   {
    "id": "kain",
    "q": "Namakan satu kain atau tenunan tradisional Malaysia",
-   "count": 44,
+   "count": 62,
    "cat": "budaya"
   },
   {
@@ -212,9 +226,16 @@
    "cat": "tempat"
   },
   {
+   "id": "kawasan-parlimen",
+   "q": "Namakan satu kawasan Parlimen (kerusi Dewan Rakyat) di Malaysia",
+   "count": 222,
+   "cat": "politik",
+   "since": 4
+  },
+  {
    "id": "kecantikan",
    "q": "Namakan satu jenama kecantikan atau penjagaan diri yang berasal dari Malaysia",
-   "count": 65,
+   "count": 90,
    "cat": "syarikat"
   },
   {
@@ -226,7 +247,7 @@
   {
    "id": "kementerian",
    "q": "Namakan satu kementerian Kerajaan Malaysia (sekarang atau dahulu)",
-   "count": 38,
+   "count": 61,
    "cat": "kerajaan"
   },
   {
@@ -266,9 +287,16 @@
    "cat": "hiburan"
   },
   {
+   "id": "lagu-ajl",
+   "q": "Namakan satu lagu yang pernah masuk peringkat akhir Anugerah Juara Lagu (AJL)",
+   "count": 453,
+   "cat": "hiburan",
+   "since": 4
+  },
+  {
    "id": "lagu-rakyat",
    "q": "Namakan satu lagu rakyat Malaysia",
-   "count": 40,
+   "count": 67,
    "cat": "budaya"
   },
   {
@@ -286,7 +314,7 @@
   {
    "id": "lauk",
    "q": "Namakan satu lauk nasi campur",
-   "count": 82,
+   "count": 154,
    "cat": "makanan"
   },
   {
@@ -294,6 +322,13 @@
    "q": "Namakan satu lebuh raya di Malaysia",
    "count": 157,
    "cat": "pengangkutan"
+  },
+  {
+   "id": "makanan-borneo",
+   "q": "Namakan satu makanan atau hidangan tradisional Sabah atau Sarawak",
+   "count": 56,
+   "cat": "makanan",
+   "since": 4
   },
   {
    "id": "mall-kuala-lumpur",
@@ -310,7 +345,7 @@
   {
    "id": "manual-kenduri",
    "q": "Namakan satu hidangan yang lazim disajikan di majlis kenduri kahwin",
-   "count": 198,
+   "count": 199,
    "cat": "makanan"
   },
   {
@@ -362,6 +397,13 @@
    "cat": "politik"
   },
   {
+   "id": "motosikal",
+   "q": "Namakan satu model motosikal yang pernah dijual di Malaysia",
+   "count": 147,
+   "cat": "pengangkutan",
+   "since": 4
+  },
+  {
    "id": "mrsm",
    "q": "Namakan satu Maktab Rendah Sains MARA (MRSM)",
    "count": 60,
@@ -388,7 +430,7 @@
   {
    "id": "pakaian",
    "q": "Namakan satu pakaian tradisional di Malaysia",
-   "count": 74,
+   "count": 91,
    "cat": "budaya"
   },
   {
@@ -430,7 +472,7 @@
   {
    "id": "pelancongan",
    "q": "Namakan satu tempat pelancongan di Malaysia",
-   "count": 193,
+   "count": 423,
    "cat": "tempat"
   },
   {
@@ -440,9 +482,16 @@
    "cat": "hiburan"
   },
   {
+   "id": "pengarah-filem",
+   "q": "Namakan seorang pengarah filem Malaysia",
+   "count": 136,
+   "cat": "hiburan",
+   "since": 4
+  },
+  {
    "id": "penyanyi",
    "q": "Namakan satu penyanyi Malaysia (10k+ pendengar bulanan Spotify)",
-   "count": 430,
+   "count": 432,
    "cat": "hiburan"
   },
   {
@@ -454,7 +503,7 @@
   {
    "id": "peristiwa",
    "q": "Namakan satu peristiwa penting dalam sejarah Malaysia",
-   "count": 122,
+   "count": 198,
    "cat": "sejarah"
   },
   {
@@ -500,6 +549,13 @@
    "cat": "hiburan"
   },
   {
+   "id": "rempah",
+   "q": "Namakan satu rempah, herba atau bahan perasa dalam masakan Malaysia",
+   "count": 70,
+   "cat": "makanan",
+   "since": 4
+  },
+  {
    "id": "restoran",
    "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman yang berasal dari Malaysia",
    "count": 76,
@@ -512,15 +568,22 @@
    "cat": "pengangkutan"
   },
   {
+   "id": "saluran-tv",
+   "q": "Namakan satu saluran atau stesen TV Malaysia, termasuk yang sudah ditutup",
+   "count": 71,
+   "cat": "hiburan",
+   "since": 4
+  },
+  {
    "id": "sambal",
    "q": "Namakan satu jenis sambal",
-   "count": 41,
+   "count": 49,
    "cat": "makanan"
   },
   {
    "id": "senjata",
    "q": "Namakan satu senjata tradisional di Malaysia",
-   "count": 51,
+   "count": 61,
    "cat": "budaya"
   },
   {
@@ -538,7 +601,7 @@
   {
    "id": "snek",
    "q": "Namakan satu snek atau makanan ringan Malaysia",
-   "count": 152,
+   "count": 155,
    "cat": "makanan"
   },
   {
@@ -566,6 +629,13 @@
    "cat": "geografi"
   },
   {
+   "id": "taman-negara",
+   "q": "Namakan satu taman negara, taman negeri, taman laut atau santuari hidupan liar di Malaysia",
+   "count": 78,
+   "cat": "geografi",
+   "since": 4
+  },
+  {
    "id": "tarian",
    "q": "Namakan satu tarian tradisional di Malaysia",
    "count": 76,
@@ -586,7 +656,7 @@
   {
    "id": "ulam",
    "q": "Namakan satu ulam atau sayur kampung",
-   "count": 57,
+   "count": 73,
    "cat": "alam"
   },
   {

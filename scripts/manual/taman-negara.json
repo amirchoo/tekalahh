@@ -1,0 +1,1122 @@
+{
+ "id": "taman-negara",
+ "q": "Namakan satu taman negara, taman negeri, taman laut atau santuari hidupan liar di Malaysia",
+ "strip": [
+  "taman",
+  "the"
+ ],
+ "answers": [
+  {
+   "n": "Taman Negara",
+   "a": [
+    "taman negara pahang",
+    "taman negara kuala tahan",
+    "kuala tahan",
+    "taman negara malaysia",
+    "national park malaysia",
+    "taman negara kuala tembeling",
+    "taman negara jerantut",
+    "taman negara kelantan",
+    "taman negara terengganu",
+    "taman negara pahang kelantan terengganu",
+    "taman negara national park"
+   ],
+   "t": 10,
+   "f": "Taman negara tertua di Semenanjung, diwartakan pada 1939 dan merentasi Pahang, Kelantan dan Terengganu."
+  },
+  {
+   "n": "Taman Kinabalu",
+   "a": [
+    "kinabalu park",
+    "kinabalu national park",
+    "taman negara kinabalu",
+    "gunung kinabalu",
+    "mount kinabalu",
+    "taman gunung kinabalu",
+    "kinabalu"
+   ],
+   "t": 10,
+   "f": "Diwartakan sebagai taman negara pada 1964 dan dinobatkan Tapak Warisan Dunia UNESCO pada Disember 2000, seluas 754 kilometer persegi."
+  },
+  {
+   "n": "Taman Negara Gunung Mulu",
+   "a": [
+    "mulu national park",
+    "gunung mulu",
+    "mulu",
+    "gunung mulu national park",
+    "taman negara mulu",
+    "taman mulu"
+   ],
+   "t": 10,
+   "f": "Diwartakan pada 1974 dan menjadi Tapak Warisan Dunia UNESCO pada 2000, kira-kira 528 kilometer persegi."
+  },
+  {
+   "n": "Taman Negara Bako",
+   "a": [
+    "Bako",
+    "Bako national park",
+    "taman negara Bako",
+    "Bako np",
+    "taman Bako"
+   ],
+   "t": 30,
+   "f": "Taman negara paling awal di Sarawak, ditubuhkan pada 1957."
+  },
+  {
+   "n": "Taman Negara Niah",
+   "a": [
+    "Niah",
+    "Niah national park",
+    "taman negara Niah",
+    "Niah np",
+    "taman Niah"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Lambir Hills",
+   "a": [
+    "Lambir Hills",
+    "Lambir Hills national park",
+    "taman negara Lambir Hills",
+    "Lambir Hills np",
+    "taman Lambir Hills",
+    "lambir",
+    "bukit lambir",
+    "taman negara bukit lambir",
+    "lambir hills national park"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Gunung Gading",
+   "a": [
+    "Gunung Gading",
+    "Gunung Gading national park",
+    "taman negara Gunung Gading",
+    "Gunung Gading np",
+    "taman Gunung Gading",
+    "gunung gading national park"
+   ],
+   "t": 30,
+   "f": "Taman negara di Sarawak."
+  },
+  {
+   "n": "Taman Negara Kubah",
+   "a": [
+    "Kubah",
+    "Kubah national park",
+    "taman negara Kubah",
+    "Kubah np",
+    "taman Kubah"
+   ],
+   "t": 30,
+   "f": "Taman negara berhampiran Kuching, Sarawak."
+  },
+  {
+   "n": "Taman Negara Batang Ai",
+   "a": [
+    "Batang Ai",
+    "Batang Ai national park",
+    "taman negara Batang Ai",
+    "Batang Ai np",
+    "taman Batang Ai",
+    "tasik batang ai"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Endau-Rompin",
+   "a": [
+    "endau rompin",
+    "endau-rompin",
+    "endau-rompin national park",
+    "endau rompin national park",
+    "taman negara endau rompin",
+    "taman negeri endau-rompin"
+   ],
+   "t": 30,
+   "f": "Diwartakan pada 1993 dan terletak antara Johor dan Pahang."
+  },
+  {
+   "n": "Taman Negara Pulau Pinang",
+   "a": [
+    "penang national park",
+    "taman negara penang",
+    "taman negara teluk bahang",
+    "teluk bahang national park",
+    "pulau pinang national park",
+    "penang np",
+    "taman negara pantai acheh",
+    "taman negara muka head"
+   ],
+   "t": 30,
+   "f": "Diisytiharkan pada 2003 dan sering digelar taman negara terkecil di dunia."
+  },
+  {
+   "n": "Taman Negara Johor Tanjung Piai",
+   "a": [
+    "tanjung piai",
+    "tanjung piai national park",
+    "taman negara tanjung piai",
+    "taman negara johor tanjung piai",
+    "tanjung piai johor national park"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Taman Negeri Royal Belum",
+   "a": [
+    "royal belum",
+    "belum",
+    "royal belum state park",
+    "taman negeri belum",
+    "belum-temengor",
+    "belum temengor",
+    "taman negara royal belum",
+    "taman negara belum",
+    "royal belum rainforest"
+   ],
+   "t": 30,
+   "f": "Diwartakan sebagai taman negeri pada 3 Mei 2007 seluas kira-kira 1,175 kilometer persegi, dan hutannya dikatakan berusia lebih 130 juta tahun."
+  },
+  {
+   "n": "Taman Rimba Templer",
+   "a": [
+    "templer park",
+    "taman templer",
+    "templers park",
+    "taman rimba templer",
+    "templer's park",
+    "taman negeri templer"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Taman Tunku Abdul Rahman",
+   "a": [
+    "tunku abdul rahman park",
+    "tunku abdul rahman marine park",
+    "taman laut tunku abdul rahman",
+    "tar park",
+    "tar marine park",
+    "pulau gaya",
+    "pulau sapi",
+    "pulau manukan",
+    "manukan",
+    "pulau mamutik",
+    "mamutik",
+    "pulau sulug",
+    "taman tuanku abdul rahman",
+    "taman tunku abdul rahman kota kinabalu",
+    "taman negara tunku abdul rahman",
+    "kepulauan tunku abdul rahman",
+    "tunku abdul rahman national park",
+    "sapi island",
+    "manukan island",
+    "mamutik island"
+   ],
+   "t": 30,
+   "f": "Diwartakan pada 1974 meliputi Pulau Gaya dan Sapi, dan diperluas pada 1979 dengan Manukan, Mamutik dan Sulug menjadikan lima pulau."
+  },
+  {
+   "n": "Taman Pulau Sipadan",
+   "a": [
+    "sipadan island park",
+    "sipadan",
+    "pulau sipadan",
+    "sipadan island",
+    "sipadan marine park",
+    "taman laut sipadan"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Taman Pulau Penyu",
+   "a": [
+    "turtle islands park",
+    "turtle islands",
+    "pulau selingan",
+    "taman kepulauan penyu",
+    "turtle islands national park",
+    "taman negara kepulauan penyu",
+    "taman pulau-pulau penyu",
+    "selingan island",
+    "taman negara kepulauan penyu sabah"
+   ],
+   "t": 30,
+   "f": "Terletak kira-kira 40 km dari Sandakan dan ditadbir Taman-Taman Sabah."
+  },
+  {
+   "n": "Santuari Hidupan Liar Kinabatangan Hilir",
+   "a": [
+    "lower kinabatangan wildlife sanctuary",
+    "kinabatangan wildlife sanctuary",
+    "lower kinabatangan",
+    "kinabatangan",
+    "santuari hidupan liar kinabatangan",
+    "santuari kinabatangan",
+    "lower kinabatangan segama wetlands",
+    "santuari hidupan liar lower kinabatangan",
+    "kinabatangan sanctuary"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Taman Laut Pulau Payar",
+   "a": [
+    "Payar",
+    "pulau Payar",
+    "Payar marine park",
+    "pulau Payar marine park",
+    "taman laut Payar",
+    "Payar island marine park",
+    "taman laut pulau Payar",
+    "payar island",
+    "payar marine park",
+    "taman laut payar",
+    "taman laut langkawi"
+   ],
+   "t": 30,
+   "f": "Taman laut di Kedah yang merangkumi Pulau Payar, Lembu, Kaca dan Segantang."
+  },
+  {
+   "n": "Taman Laut Pulau Redang",
+   "a": [
+    "Redang",
+    "pulau Redang",
+    "Redang marine park",
+    "pulau Redang marine park",
+    "taman laut Redang",
+    "Redang island marine park",
+    "taman laut pulau Redang",
+    "redang island",
+    "redang marine park",
+    "taman laut redang",
+    "kepulauan redang",
+    "redang island marine park"
+   ],
+   "t": 30,
+   "f": "Antara pulau di Terengganu yang diwartakan sebagai taman laut."
+  },
+  {
+   "n": "Taman Laut Pulau Perhentian",
+   "a": [
+    "Perhentian",
+    "pulau Perhentian",
+    "Perhentian marine park",
+    "pulau Perhentian marine park",
+    "taman laut Perhentian",
+    "Perhentian island marine park",
+    "taman laut pulau Perhentian",
+    "perhentian island",
+    "perhentian islands",
+    "pulau perhentian besar",
+    "pulau perhentian kecil",
+    "perhentian besar",
+    "perhentian kecil",
+    "taman laut perhentian",
+    "perhentian marine park",
+    "kepulauan perhentian"
+   ],
+   "t": 30,
+   "f": "Terdiri daripada Perhentian Besar dan Perhentian Kecil di Terengganu."
+  },
+  {
+   "n": "Taman Laut Pulau Tioman",
+   "a": [
+    "Tioman",
+    "pulau Tioman",
+    "Tioman marine park",
+    "pulau Tioman marine park",
+    "taman laut Tioman",
+    "Tioman island marine park",
+    "taman laut pulau Tioman",
+    "tioman island",
+    "tioman marine park",
+    "taman laut tioman",
+    "tioman island marine park",
+    "kepulauan tioman"
+   ],
+   "t": 30,
+   "f": "Pulau terbesar dalam taman laut Pahang yang merangkumi sembilan pulau."
+  },
+  {
+   "n": "Taman Laut Pulau Kapas",
+   "a": [
+    "Kapas",
+    "pulau Kapas",
+    "Kapas marine park",
+    "pulau Kapas marine park",
+    "taman laut Kapas",
+    "Kapas island marine park",
+    "taman laut pulau Kapas",
+    "kapas island",
+    "kapas marine park",
+    "taman laut kapas",
+    "pulau gemia"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Similajau",
+   "a": [
+    "Similajau",
+    "Similajau national park",
+    "taman negara Similajau",
+    "Similajau np",
+    "taman Similajau"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Loagan Bunut",
+   "a": [
+    "Loagan Bunut",
+    "Loagan Bunut national park",
+    "taman negara Loagan Bunut",
+    "Loagan Bunut np",
+    "taman Loagan Bunut"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Tanjung Datu",
+   "a": [
+    "Tanjung Datu",
+    "Tanjung Datu national park",
+    "taman negara Tanjung Datu",
+    "Tanjung Datu np",
+    "taman Tanjung Datu"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Kuching Wetlands",
+   "a": [
+    "Kuching Wetlands",
+    "Kuching Wetlands national park",
+    "taman negara Kuching Wetlands",
+    "Kuching Wetlands np",
+    "taman Kuching Wetlands",
+    "kuching wetland",
+    "kuching wetlands national park",
+    "taman negara kuching wetland"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Santubong",
+   "a": [
+    "Santubong",
+    "Santubong national park",
+    "taman negara Santubong",
+    "Santubong np",
+    "taman Santubong"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Gunung Ledang",
+   "a": [
+    "gunung ledang",
+    "gunung ledang national park",
+    "mount ophir",
+    "taman gunung ledang",
+    "taman negara ledang",
+    "gunung ledang johor",
+    "taman negara gunung ledang johor"
+   ],
+   "t": 60,
+   "f": "Diwartakan sebagai taman negara pada 2005."
+  },
+  {
+   "n": "Taman Negara Johor Pulau Kukup",
+   "a": [
+    "pulau kukup",
+    "kukup",
+    "kukup island national park",
+    "taman negara pulau kukup",
+    "taman negara johor pulau kukup",
+    "pulau kukup national park"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Negeri Gunung Stong",
+   "a": [
+    "gunung stong",
+    "gunung stong state park",
+    "taman negara gunung stong",
+    "stong state park",
+    "taman negeri gunung stong kelantan"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Negeri Perlis",
+   "a": [
+    "perlis state park",
+    "taman negeri wang kelian",
+    "wang kelian",
+    "taman negara perlis",
+    "taman negeri perlis wang kelian",
+    "perlis national park"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Alam Kuala Selangor",
+   "a": [
+    "kuala selangor nature park",
+    "taman alam",
+    "taman alam kuala selangor",
+    "kuala selangor nature",
+    "taman semula jadi kuala selangor"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rizab Hidupan Liar Tengku Hassanal",
+   "a": [
+    "tengku hassanal wildlife reserve",
+    "krau wildlife reserve",
+    "krau",
+    "rizab hidupan liar krau",
+    "hutan perlindungan krau",
+    "pusat perlindungan hidupan liar krau",
+    "krau game reserve"
+   ],
+   "t": 60,
+   "f": "Dahulu dikenali sebagai Rizab Hidupan Liar Krau, seluas kira-kira 605 kilometer persegi di Pahang."
+  },
+  {
+   "n": "Taman Negeri Setiu Wetlands",
+   "a": [
+    "setiu wetlands",
+    "setiu wetland",
+    "taman negeri tanah bencah setiu",
+    "taman negeri setiu",
+    "setiu wetlands state park",
+    "tanah bencah setiu",
+    "setiu"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Negeri Kenyir",
+   "a": [
+    "kenyir state park",
+    "taman negeri tasik kenyir",
+    "kenyir",
+    "tasik kenyir",
+    "kenyir lake state park",
+    "taman negara kenyir",
+    "taman tasik kenyir"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Pulau Tiga",
+   "a": [
+    "pulau tiga",
+    "pulau tiga park",
+    "pulau tiga national park",
+    "survivor island",
+    "taman negara pulau tiga",
+    "pulau tiga survivor",
+    "taman pulau tiga sabah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Bukit Tawau",
+   "a": [
+    "tawau hills park",
+    "bukit tawau",
+    "tawau hills",
+    "taman bukit tawau tawau",
+    "taman negara bukit tawau",
+    "tawau hills national park"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Banjaran Crocker",
+   "a": [
+    "crocker range park",
+    "crocker range",
+    "taman crocker range",
+    "banjaran crocker",
+    "crocker range national park",
+    "taman negara crocker range"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Laut Tun Sakaran",
+   "a": [
+    "tun sakaran marine park",
+    "tun sakaran",
+    "taman tun sakaran",
+    "taman laut tun sakaran semporna",
+    "semporna marine park",
+    "taman laut semporna",
+    "taman laut kepulauan semporna",
+    "pulau bohey dulang",
+    "bohey dulang",
+    "pulau mataking",
+    "mataking"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rizab Hidupan Liar Tabin",
+   "a": [
+    "tabin wildlife reserve",
+    "tabin",
+    "rizab hidupan liar tabin lahad datu",
+    "tabin reserve",
+    "tabin sabah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Laut Pulau Lang Tengah",
+   "a": [
+    "Lang Tengah",
+    "pulau Lang Tengah",
+    "Lang Tengah marine park",
+    "pulau Lang Tengah marine park",
+    "taman laut Lang Tengah",
+    "Lang Tengah island marine park",
+    "taman laut pulau Lang Tengah",
+    "lang tengah island",
+    "taman laut lang tengah",
+    "lang tengah marine park"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Laut Pulau Tenggol",
+   "a": [
+    "Tenggol",
+    "pulau Tenggol",
+    "Tenggol marine park",
+    "pulau Tenggol marine park",
+    "taman laut Tenggol",
+    "Tenggol island marine park",
+    "taman laut pulau Tenggol",
+    "tenggol island",
+    "taman negeri pulau tenggol",
+    "tenggol island state park",
+    "taman laut tenggol",
+    "tenggol marine park",
+    "taman negeri tenggol"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Laut Pulau Tinggi",
+   "a": [
+    "pulau Tinggi",
+    "Tinggi marine park",
+    "pulau Tinggi marine park",
+    "taman laut Tinggi",
+    "Tinggi island marine park",
+    "taman laut pulau Tinggi",
+    "tinggi island",
+    "taman laut tinggi",
+    "pulau tinggi marine park",
+    "tinggi marine park",
+    "kepulauan tinggi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Laut Pulau Sibu",
+   "a": [
+    "pulau Sibu",
+    "Sibu marine park",
+    "pulau Sibu marine park",
+    "taman laut Sibu",
+    "Sibu island marine park",
+    "taman laut pulau Sibu",
+    "sibu island",
+    "taman laut sibu",
+    "sibu marine park",
+    "pulau sibu marine park"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Laut Pulau Rawa",
+   "a": [
+    "Rawa",
+    "pulau Rawa",
+    "Rawa marine park",
+    "pulau Rawa marine park",
+    "taman laut Rawa",
+    "Rawa island marine park",
+    "taman laut pulau Rawa",
+    "rawa island",
+    "taman laut rawa",
+    "rawa marine park",
+    "pulau rawa johor",
+    "pulau rawa marine park"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Laut Pulau Aur",
+   "a": [
+    "Aur",
+    "pulau Aur",
+    "Aur marine park",
+    "pulau Aur marine park",
+    "taman laut Aur",
+    "Aur island marine park",
+    "taman laut pulau Aur",
+    "aur island",
+    "taman laut aur",
+    "aur marine park",
+    "pulau aur marine park"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Talang Satang",
+   "a": [
+    "Talang Satang",
+    "Talang Satang national park",
+    "taman negara Talang Satang",
+    "Talang Satang np",
+    "taman Talang Satang",
+    "talang-satang",
+    "taman negara talang-satang",
+    "pulau satang",
+    "taman penyu talang satang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Maludam",
+   "a": [
+    "Maludam",
+    "Maludam national park",
+    "taman negara Maludam",
+    "Maludam np",
+    "taman Maludam"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Rajang Mangroves",
+   "a": [
+    "Rajang Mangroves",
+    "Rajang Mangroves national park",
+    "taman negara Rajang Mangroves",
+    "Rajang Mangroves np",
+    "taman Rajang Mangroves",
+    "paya bakau rajang",
+    "taman negara paya bakau rajang",
+    "poko bakau rajang"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Gunung Buda",
+   "a": [
+    "Gunung Buda",
+    "Gunung Buda national park",
+    "taman negara Gunung Buda",
+    "Gunung Buda np",
+    "taman Gunung Buda",
+    "gunung buda national park"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Pulong Tau",
+   "a": [
+    "Pulong Tau",
+    "Pulong Tau national park",
+    "taman negara Pulong Tau",
+    "Pulong Tau np",
+    "taman Pulong Tau"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Usun Apau",
+   "a": [
+    "Usun Apau",
+    "Usun Apau national park",
+    "taman negara Usun Apau",
+    "Usun Apau np",
+    "taman Usun Apau"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Terumbu Karang Miri-Sibuti",
+   "a": [
+    "miri-sibuti coral reef national park",
+    "miri sibuti",
+    "miri-sibuti",
+    "terumbu karang miri-sibuti",
+    "taman negara miri-sibuti",
+    "miri sibuti coral reef",
+    "taman negara terumbu karang miri sibuti"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Santuari Hidupan Liar Lanjak-Entimau",
+   "a": [
+    "lanjak entimau",
+    "lanjak-entimau",
+    "lanjak entimau wildlife sanctuary",
+    "lanjak-entimau wildlife sanctuary",
+    "taman hidupan liar lanjak-entimau"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Rizab Semula Jadi Gua Angin",
+   "a": [
+    "wind cave nature reserve",
+    "wind cave",
+    "gua angin",
+    "gua angin bau",
+    "rizab semula jadi wind cave"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Negeri Selangor",
+   "a": [
+    "selangor state park",
+    "taman negeri selangor",
+    "taman negara selangor"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Rizab Hidupan Liar Sungai Dusun",
+   "a": [
+    "sungai dusun wildlife reserve",
+    "sungai dusun",
+    "sungai dusun reserve",
+    "pusat perlindungan hidupan liar sungai dusun",
+    "sungai dusun wildlife"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Rizab Hidupan Liar Bukit Fraser",
+   "a": [
+    "fraser's hill wildlife reserve",
+    "bukit fraser wildlife reserve",
+    "fraser hill wildlife reserve",
+    "rizab hidupan liar bukit fraser",
+    "bukit fraser reserve"
+   ],
+   "t": 85,
+   "f": "Diwartakan pada 7 April 1922 seluas kira-kira 2,468 hektar."
+  },
+  {
+   "n": "Rizab Hidupan Liar Sungkai",
+   "a": [
+    "sungkai wildlife reserve",
+    "sungkai",
+    "pusat konservasi hidupan liar sungkai",
+    "sungkai sambar deer and pheasant wildlife reserve",
+    "sungkai deer reserve",
+    "sungkai wildlife conservation centre"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Negeri Bukit Panchor",
+   "a": [
+    "bukit panchor state park",
+    "bukit panchor",
+    "taman negeri panchor",
+    "bukit panchor park"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Negeri Kenong Rimba",
+   "a": [
+    "kenong rimba park",
+    "kenong rimba",
+    "taman kenong rimba",
+    "kenong rimba state park",
+    "taman negeri kenong"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Tun Mustapha",
+   "a": [
+    "tun mustapha marine park",
+    "tun mustapha park",
+    "taman laut tun mustapha",
+    "tun mustapha",
+    "taman tun mustapha kudat",
+    "taman laut kudat",
+    "kudat marine park"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Laut Pulau Pemanggil",
+   "a": [
+    "Pemanggil",
+    "pulau Pemanggil",
+    "Pemanggil marine park",
+    "pulau Pemanggil marine park",
+    "taman laut Pemanggil",
+    "Pemanggil island marine park",
+    "taman laut pulau Pemanggil",
+    "pemanggil island",
+    "taman laut pemanggil",
+    "pemanggil marine park"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Laut Pulau Besar",
+   "a": [
+    "pulau Besar",
+    "Besar marine park",
+    "pulau Besar marine park",
+    "taman laut Besar",
+    "Besar island marine park",
+    "taman laut pulau Besar",
+    "pulau besar mersing",
+    "pulau besar johor",
+    "besar island mersing"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Laut Pulau Kuraman",
+   "a": [
+    "Kuraman",
+    "pulau Kuraman",
+    "Kuraman marine park",
+    "pulau Kuraman marine park",
+    "taman laut Kuraman",
+    "Kuraman island marine park",
+    "taman laut pulau Kuraman",
+    "kuraman island",
+    "taman laut labuan",
+    "labuan marine park",
+    "pulau rusukan besar",
+    "pulau rusukan kecil",
+    "rusukan besar",
+    "rusukan kecil",
+    "taman laut kuraman",
+    "taman laut wilayah persekutuan labuan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Bukit Tiban",
+   "a": [
+    "Bukit Tiban",
+    "Bukit Tiban national park",
+    "taman negara Bukit Tiban",
+    "Bukit Tiban np",
+    "taman Bukit Tiban"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Sedilu",
+   "a": [
+    "Sedilu",
+    "Sedilu national park",
+    "taman negara Sedilu",
+    "Sedilu np",
+    "taman Sedilu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Ulu Sebuyau",
+   "a": [
+    "Ulu Sebuyau",
+    "Ulu Sebuyau national park",
+    "taman negara Ulu Sebuyau",
+    "Ulu Sebuyau np",
+    "taman Ulu Sebuyau"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Pelagus",
+   "a": [
+    "Pelagus",
+    "Pelagus national park",
+    "taman negara Pelagus",
+    "Pelagus np",
+    "taman Pelagus"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Bruit",
+   "a": [
+    "Bruit",
+    "Bruit national park",
+    "taman negara Bruit",
+    "Bruit np",
+    "taman Bruit"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Limbang Mangrove",
+   "a": [
+    "Limbang Mangrove",
+    "Limbang Mangrove national park",
+    "taman negara Limbang Mangrove",
+    "Limbang Mangrove np",
+    "taman Limbang Mangrove",
+    "paya bakau limbang",
+    "limbang mangroves"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Taman Negara Sungai Meluang",
+   "a": [
+    "Sungai Meluang",
+    "Sungai Meluang national park",
+    "taman negara Sungai Meluang",
+    "Sungai Meluang np",
+    "taman Sungai Meluang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Santuari Hidupan Liar Samunsam",
+   "a": [
+    "samunsam",
+    "samunsam wildlife sanctuary",
+    "pusat perlindungan hidupan liar samunsam"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Santuari Hidupan Liar Sibuti",
+   "a": [
+    "sibuti wildlife sanctuary"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Taman Negeri Gunung Setong",
+   "a": [
+    "mount setong state park",
+    "gunung setong",
+    "taman negeri setong"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Taman Negeri Melaka Bukit Sedanan",
+   "a": [
+    "melaka state park",
+    "bukit sedanan",
+    "taman negeri melaka",
+    "taman negeri bukit sedanan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Taman Laut Pulau Seri Buat",
+   "a": [
+    "Seri Buat",
+    "pulau Seri Buat",
+    "Seri Buat marine park",
+    "pulau Seri Buat marine park",
+    "taman laut Seri Buat",
+    "Seri Buat island marine park",
+    "taman laut pulau Seri Buat",
+    "seri buat island",
+    "pulau seri buat",
+    "taman laut seri buat",
+    "seribuat",
+    "kepulauan seribuat",
+    "pulau tulai"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

@@ -1,0 +1,559 @@
+{
+ "id": "makanan-borneo",
+ "q": "Namakan satu makanan atau hidangan tradisional Sabah atau Sarawak",
+ "strip": [
+  "sarawak",
+  "sabah",
+  "sayur",
+  "masakan"
+ ],
+ "answers": [
+  {
+   "n": "Laksa Sarawak",
+   "a": [
+    "sarawak laksa",
+    "kuching laksa",
+    "laksa kuching"
+   ],
+   "t": 10,
+   "f": "Laksa Sarawak disenaraikan sebagai Makanan Warisan Kebangsaan pada 2022. Sup santan berempah dan berasam jawa ini dimakan dengan bihun, udang, ayam suir dan taugeh."
+  },
+  {
+   "n": "Kolo Mee",
+   "a": [
+    "kolok mee",
+    "mee kolok",
+    "mee kolo",
+    "mi kolok",
+    "kolo mi",
+    "kolo mee sarawak"
+   ],
+   "t": 10,
+   "f": "Kolo mee disenaraikan sebagai Makanan Warisan Kebangsaan pada 2022. Mi kering ini ada versi halal dengan daging lembu atau ayam."
+  },
+  {
+   "n": "Kek Lapis Sarawak",
+   "a": [
+    "sarawak layer cake",
+    "layer cake sarawak",
+    "kek lapis"
+   ],
+   "t": 10,
+   "f": "Kek lapis Sarawak ditambah dalam senarai Makanan Warisan Kebangsaan pada 2018, terkenal dengan corak berlapis yang rumit."
+  },
+  {
+   "n": "Manok Pansoh",
+   "a": [
+    "ayam pansuh",
+    "pansuh",
+    "pansoh",
+    "manok pansuh",
+    "ayam pansoh",
+    "pansuh ayam",
+    "pansoh ayam"
+   ],
+   "t": 30,
+   "f": "Hidangan Iban ayam bersama serai dan herba yang dimasak dalam buluh. Disenaraikan sebagai Makanan Warisan Kebangsaan pada 2009."
+  },
+  {
+   "n": "Umai",
+   "a": [
+    "umai ikan",
+    "umai mentah",
+    "umai ikan mentah"
+   ],
+   "t": 30,
+   "f": "Umai ialah hidangan Melanau, ikan mentah diperam dengan limau atau asam bersama bawang dan cili. Disenaraikan sebagai Makanan Warisan Kebangsaan pada 2009."
+  },
+  {
+   "n": "Hinava",
+   "a": [
+    "hinava ikan",
+    "hinava sabah"
+   ],
+   "t": 30,
+   "f": "Hidangan Kadazan-Dusun ikan mentah diperam dengan limau, bawang, halia, cili dan biji bambangan. Disenaraikan sebagai Makanan Warisan Kebangsaan pada 2009."
+  },
+  {
+   "n": "Ambuyat",
+   "a": [
+    "ambuyat sago",
+    "ambuyat sagu"
+   ],
+   "t": 30,
+   "f": "Makanan berkanji daripada sagu yang digulung dengan penyepit dan dicicah kuah berperisa. Ia popular di pantai barat Sabah."
+  },
+  {
+   "n": "Bubur Pedas Sarawak",
+   "a": [
+    "bubur pedas"
+   ],
+   "t": 30,
+   "f": "Bubur nasi pedas yang popular pada bulan Ramadan, ditabur ikan bilis, bawang dan kacang. Disenaraikan sebagai Makanan Warisan Kebangsaan pada 2009."
+  },
+  {
+   "n": "Midin Goreng",
+   "a": [
+    "midin",
+    "sayur midin",
+    "sayur midin goreng",
+    "midin belacan",
+    "sayur midin belacan",
+    "pakis midin",
+    "midin goreng belacan"
+   ],
+   "t": 30,
+   "f": "Sayur midin goreng ditambah dalam senarai Makanan Warisan Kebangsaan pada 2018. Pakis hutan ini biasanya digoreng dengan bawang putih atau belacan."
+  },
+  {
+   "n": "Tebaloi",
+   "a": [
+    "tebaloi sagu",
+    "tebaloi sago"
+   ],
+   "t": 30,
+   "f": "Keropok sagu rangup bercampur telur dan kelapa, dan ditambah dalam senarai Makanan Warisan Kebangsaan pada 2018."
+  },
+  {
+   "n": "Kampua Mee",
+   "a": [
+    "kampua",
+    "mee kampua",
+    "kampua mi",
+    "kampua noodles"
+   ],
+   "t": 30,
+   "f": "Mi kering orang Foochow di Sibu yang kelihatan seperti kolo mee tetapi lebih kering."
+  },
+  {
+   "n": "Tuaran Mee",
+   "a": [
+    "mee tuaran",
+    "mi tuaran",
+    "tuaran mi"
+   ],
+   "t": 30,
+   "f": "Mi telur segar yang digoreng dalam kuali, hidangan wajib cuba di Sabah. Ada versi halal tanpa char siu."
+  },
+  {
+   "n": "Linut",
+   "a": [
+    "linut sagu",
+    "linut sago",
+    "sago linut"
+   ],
+   "t": 60,
+   "f": "Bubur sagu yang dimasak dengan air mendidih, makanan ruji orang Melanau."
+  },
+  {
+   "n": "Kelupis",
+   "a": [
+    "klupis"
+   ],
+   "t": 60,
+   "f": "Kelupis ditambah dalam senarai Makanan Warisan Kebangsaan pada 2018."
+  },
+  {
+   "n": "Kompia",
+   "a": [
+    "kompia foochow",
+    "roti kompia",
+    "kompia sibu"
+   ],
+   "t": 60,
+   "f": "Roti Foochow yang dibakar dalam ketuhar tanah liat dan diisi daging berkuah."
+  },
+  {
+   "n": "Tomato Kueh Teow",
+   "a": [
+    "tomato kuey teow",
+    "tomato koay teow",
+    "tomato kway teow",
+    "tomato kuetiau",
+    "tomato kuih teow",
+    "tomato mee"
+   ],
+   "t": 60,
+   "f": "Kuey teow dalam kuah sos tomato bersama sayur, ayam dan makanan laut."
+  },
+  {
+   "n": "Belacan Bihun",
+   "a": [
+    "bihun belacan",
+    "belacan bee hoon",
+    "belacan beehoon",
+    "belacan bihun sarawak"
+   ],
+   "t": 60,
+   "f": "Bihun dalam kuah belacan pekat bersama sotong dan telur Cina."
+  },
+  {
+   "n": "Manok Kacangma",
+   "a": [
+    "ayam kacangma",
+    "kacangma chicken",
+    "kacang ma",
+    "kacangma",
+    "manok kacang ma"
+   ],
+   "t": 60,
+   "f": "Ayam dimasak dengan halia dan herba kacangma, lazim dimakan oleh ibu dalam pantang."
+  },
+  {
+   "n": "Nasi Aruk",
+   "a": [
+    "nasik aruk",
+    "nasi aruk sarawak",
+    "nasik aruk sarawak"
+   ],
+   "t": 60,
+   "f": "Nasi goreng Melayu Sarawak yang dimasak tanpa minyak dengan bawang, bawang putih dan ikan bilis, berbau asap sedikit."
+  },
+  {
+   "n": "Linopot",
+   "a": [
+    "linopot sabah"
+   ],
+   "t": 60,
+   "f": "Nasi dibungkus rapat dalam daun doringin atau tarap, asalnya sebagai bekal untuk perjalanan jauh atau kerja di ladang."
+  },
+  {
+   "n": "Pinasakan",
+   "a": [
+    "pinarasakan",
+    "pinasakan ikan",
+    "ikan pinasakan"
+   ],
+   "t": 60,
+   "f": "Ikan basung dimasak dengan buah takob akob, kunyit segar dan garam, selalunya dimakan dengan nasi atau ambuyat."
+  },
+  {
+   "n": "Latok",
+   "a": [
+    "anggur laut",
+    "sea grapes",
+    "latok sabah"
+   ],
+   "t": 60,
+   "f": "Rumpai laut bulat daripada masyarakat Bajau, selalunya dimakan dengan ikan bakar, cili dan limau."
+  },
+  {
+   "n": "Tuhau",
+   "a": [
+    "jeruk tuhau",
+    "tuhau jeruk"
+   ],
+   "t": 60,
+   "f": "Batang halia liar yang dijeruk dengan cili dan bawang, berbau kuat. Ada juga dijadikan serunding rangup."
+  },
+  {
+   "n": "Noonsom Bambangan",
+   "a": [
+    "bambangan",
+    "jeruk bambangan",
+    "bambangan jeruk",
+    "nonsom bambangan",
+    "buah bambangan"
+   ],
+   "t": 60,
+   "f": "Bambangan, sejenis mangga hutan Borneo yang berbau tajam, dijeruk bersama garam, biji dan cili. Nama noonsom bermaksud perapan."
+  },
+  {
+   "n": "Beaufort Mee",
+   "a": [
+    "mee beaufort",
+    "mi beaufort",
+    "beaufort noodles"
+   ],
+   "t": 60,
+   "f": "Mi salai buatan tangan dengan kuah pekat dan sayur, dari Beaufort, Sabah."
+  },
+  {
+   "n": "Celorot",
+   "a": [
+    "chelorot"
+   ],
+   "t": 85,
+   "f": "Celorot ditambah dalam senarai Makanan Warisan Kebangsaan pada 2018."
+  },
+  {
+   "n": "Burasak",
+   "a": [
+    "buras",
+    "burasa"
+   ],
+   "t": 85,
+   "f": "Burasak, makanan tradisional masyarakat Bugis, disenaraikan sebagai Makanan Warisan Kebangsaan pada 2022."
+  },
+  {
+   "n": "Borongko",
+   "a": [
+    "burongko"
+   ],
+   "t": 85,
+   "f": "Borongko, makanan tradisional masyarakat Bugis, disenaraikan sebagai Makanan Warisan Kebangsaan pada 2022."
+  },
+  {
+   "n": "Nuba Laya",
+   "a": [
+    "nubalaya",
+    "nuba tinga"
+   ],
+   "t": 85,
+   "f": "Nasi Bario yang ditumbuk lembut dan dibungkus daun, makanan masyarakat Kelabit dan Lun Bawang. Disenaraikan sebagai Makanan Warisan Kebangsaan pada 2022."
+  },
+  {
+   "n": "Mee Sapi",
+   "a": [
+    "mi sapi",
+    "mee sapi kuching"
+   ],
+   "t": 85,
+   "f": "Mi gaya kolo dalam kuah daging lembu dengan taugeh dan hirisan daging."
+  },
+  {
+   "n": "Mee Tauhu",
+   "a": [
+    "mee tau hu",
+    "mee taohu",
+    "mi tauhu",
+    "tawau mee tauhu"
+   ],
+   "t": 85,
+   "f": "Mi kuning dengan kuah taucu dan tauhu, dari Tawau."
+  },
+  {
+   "n": "Nasi Kombos",
+   "a": [
+    "kombos",
+    "nasi kombos lotud"
+   ],
+   "t": 85,
+   "f": "Nasi pulut masyarakat Lotud yang dimasak dengan air kelapa muda dan dihidang dalam tempurung kelapa."
+  },
+  {
+   "n": "Butod",
+   "a": [
+    "ulat sagu",
+    "sago worm",
+    "ulat mulong"
+   ],
+   "t": 85,
+   "f": "Ulat pokok sagu yang dimakan mentah atau digoreng rangup."
+  },
+  {
+   "n": "Bosou",
+   "a": [
+    "nonsom",
+    "noonsom",
+    "tonsom",
+    "pinongian",
+    "nonsom ikan"
+   ],
+   "t": 85,
+   "f": "Ikan air tawar kecil yang diperam dengan garam dan nasi kira-kira dua minggu, kemudian dimakan dengan nasi."
+  },
+  {
+   "n": "Ngiu Chap",
+   "a": [
+    "niu chap",
+    "ngiu chap sabah"
+   ],
+   "t": 85,
+   "f": "Mi dalam kuah daging lembu dengan hirisan daging, bebola daging dan perut."
+  },
+  {
+   "n": "Amplang",
+   "a": [
+    "amplang ikan",
+    "keropok amplang"
+   ],
+   "t": 85,
+   "f": "Keropok goreng daripada ikan tenggiri dan tepung ubi kayu."
+  },
+  {
+   "n": "UFO Tart",
+   "a": [
+    "ufo tarts",
+    "tart ufo",
+    "ufo tart sandakan"
+   ],
+   "t": 85,
+   "f": "Pastri berkastard dan krim yang dibentuk seperti tahi lembu, ikon Sandakan."
+  },
+  {
+   "n": "Gula Mitai",
+   "a": [
+    "gulamitai",
+    "gula-mitai",
+    "gula mitai sarawak"
+   ],
+   "t": 85,
+   "f": "Gula-gula kapas Sarawak daripada gula yang ditarik."
+  },
+  {
+   "n": "Ikan Terubuk Masin",
+   "a": [
+    "terubuk masin",
+    "terubok masin",
+    "ikan terubok masin",
+    "nasi goreng terubuk masin"
+   ],
+   "t": 85,
+   "f": "Ikan terubuk yang diawet dengan garam, hidangan istimewa Sarawak."
+  },
+  {
+   "n": "Bihun Cangkuk Manis",
+   "a": [
+    "mani chai bihun",
+    "cangkuk manis bihun",
+    "mani cai bihun",
+    "bihun cangkuk manis",
+    "bihun mani chai",
+    "cangkuk manis goreng"
+   ],
+   "t": 85,
+   "f": "Bihun goreng orang Hakka dengan sayur cangkuk manis, telur, udang dan ayam."
+  },
+  {
+   "n": "Daun Ubi Tumbuk",
+   "a": [
+    "ubi tumbuk",
+    "sayur ubi tumbuk"
+   ],
+   "t": 85,
+   "f": "Daun ubi kayu yang ditumbuk lumat, tekstur seperti pesto."
+  },
+  {
+   "n": "Asam Siok",
+   "a": [
+    "asam siok bidayuh"
+   ],
+   "t": 100,
+   "f": "Nasi ayam masyarakat Bidayuh yang dimasak dalam buluh."
+  },
+  {
+   "n": "Kasam Ensabi",
+   "a": [
+    "kasam sawi",
+    "kasam ensabi iban"
+   ],
+   "t": 100,
+   "f": "Jeruk sawi masyarakat Iban."
+  },
+  {
+   "n": "Sup Paku Kubok",
+   "a": [
+    "paku kubok",
+    "sup pakis kubok"
+   ],
+   "t": 100,
+   "f": "Sup pakis berbulu dengan ikan bilis dan halia."
+  },
+  {
+   "n": "Sup Ponas Bidayuh",
+   "a": [
+    "sup ponas",
+    "ponas bidayuh"
+   ],
+   "t": 100,
+   "f": "Sup ubi kayu dan serai masyarakat Bidayuh."
+  },
+  {
+   "n": "Nasi Lelapan",
+   "a": [
+    "lelapan",
+    "nasi lelapan sarawak"
+   ],
+   "t": 100,
+   "f": "Nasi dengan satu lauk utama (ikan, ayam atau daging) dan tujuh lauk sampingan."
+  },
+  {
+   "n": "Nasi Mak Entek",
+   "a": [
+    "mak entek",
+    "nasi emak entek"
+   ],
+   "t": 100,
+   "f": "Nasi dengan ayam, kacang panggang, telur dan sambal belacan."
+  },
+  {
+   "n": "Roti Canai Goreng Kapit",
+   "a": [
+    "roti canai kapit",
+    "roti canai goreng",
+    "roti canai goreng kapit"
+   ],
+   "t": 100,
+   "f": "Roti canai goreng dimakan dengan kari ayam, makanan khas Kapit."
+  },
+  {
+   "n": "Bubur Kapu",
+   "a": [
+    "bubur kapu iban"
+   ],
+   "t": 100,
+   "f": "Pencuci mulut tepung beras masyarakat Iban."
+  },
+  {
+   "n": "Urum Giruq",
+   "a": [
+    "urum giruk",
+    "urum girug"
+   ],
+   "t": 100,
+   "f": "Puding masyarakat Orang Ulu."
+  },
+  {
+   "n": "Tetubei",
+   "a": [
+    "tetubi"
+   ],
+   "t": 100,
+   "f": "Hidangan sagu tradisional Melanau."
+  },
+  {
+   "n": "Bee Pang",
+   "a": [
+    "beepang",
+    "bee pang sarawak"
+   ],
+   "t": 100,
+   "f": "Kuih beras rangup Cina."
+  },
+  {
+   "n": "Piaren Ah Manuk",
+   "a": [
+    "piaren",
+    "piaren ah manok",
+    "piaren ayam"
+   ],
+   "t": 100,
+   "f": "Kari ayam santan, ada juga versi ikan dan nangka muda."
+  },
+  {
+   "n": "Sagol",
+   "a": [
+    "sinagol"
+   ],
+   "t": 100,
+   "f": "Ikan cincang yang ditumis dengan kunyit dan rempah, dibuat daripada yu, pari atau buntal."
+  },
+  {
+   "n": "Tompek",
+   "a": [
+    "tompek ubi"
+   ],
+   "t": 100,
+   "f": "Ubi kayu parut yang digoreng atau dipanggang. Versi kukus dipanggil putu."
+  },
+  {
+   "n": "Ubi Daun Kayu",
+   "a": [
+    "daun ubi kayu"
+   ],
+   "t": 100,
+   "f": "Daun ubi kayu, makanan tradisional masyarakat Murut dan Lun Bawang."
+  }
+ ]
+}

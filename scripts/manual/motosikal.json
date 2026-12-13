@@ -1,0 +1,1527 @@
+{
+ "id": "motosikal",
+ "q": "Namakan satu model motosikal yang pernah dijual di Malaysia",
+ "strip": [
+  "motosikal",
+  "motor",
+  "kapcai"
+ ],
+ "answers": [
+  {
+   "n": "Honda EX5",
+   "a": [
+    "EX5",
+    "EX5 Dream",
+    "Honda EX5 Dream",
+    "EX5 Dream Fi",
+    "EX5 High Power",
+    "Honda EX5 High Power"
+   ],
+   "t": 10,
+   "f": "Honda memperkenalkan EX5 100 cc pada 1986 untuk pasaran Asia Tenggara, dan di Malaysia ia mula dijual sebagai EX5 High Power sebelum dinamakan EX5 Dream pada 2003."
+  },
+  {
+   "n": "Yamaha 135LC",
+   "a": [
+    "135LC",
+    "LC135",
+    "Y135LC",
+    "135 LC",
+    "LC 135",
+    "Yamaha LC135",
+    "Yamaha Y135LC",
+    "135LC Fi",
+    "Yamaha Y135 LC"
+   ],
+   "t": 10,
+   "f": "HLYM melancarkan edisi terhad 135LC Fi sempena pengeluaran ke-5 juta pada 2022, hanya 5,000 unit di Malaysia."
+  },
+  {
+   "n": "Modenas Kriss",
+   "a": [
+    "Kriss",
+    "Kriss 100",
+    "Kriss 110",
+    "Kriss 110 SE",
+    "Modenas Kriss 110",
+    "Modenas Kriss 100",
+    "Kriss Modenas",
+    "Modenas Kriss 110 SE"
+   ],
+   "t": 10,
+   "f": "Kriss ialah model pertama Modenas, dilancarkan pada 1996."
+  },
+  {
+   "n": "Honda Wave Alpha",
+   "a": [
+    "Wave Alpha",
+    "Honda Alpha"
+   ],
+   "t": 30,
+   "f": "Honda Wave Alpha masih ada dalam senarai harga Boon Siew Honda pada 2022, bermula RM4,312."
+  },
+  {
+   "n": "Honda Wave 125i",
+   "a": [
+    "Wave 125",
+    "Wave125i",
+    "Honda Wave 125",
+    "Wave 125i"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Honda RS150R",
+   "a": [
+    "RS150R",
+    "RS150",
+    "RS 150",
+    "Honda RS 150R"
+   ],
+   "t": 30,
+   "f": "RS150R dijual pada RM8,299 dalam senarai harga Boon Siew Honda 2022."
+  },
+  {
+   "n": "Honda Dash 125",
+   "a": [
+    "Dash 125",
+    "Honda Dash",
+    "Dash125"
+   ],
+   "t": 30,
+   "f": "Honda Dash 125 dipilih sebagai motosikal untuk perlumbaan Honda one-make dalam Malaysian Cub Prix."
+  },
+  {
+   "n": "Honda C70",
+   "a": [
+    "C70",
+    "Honda Cub",
+    "Cub C70",
+    "Honda Cub C70",
+    "Honda Gboj"
+   ],
+   "t": 30,
+   "f": "Honda C70 dikatakan popular di Malaysia dari hujung 1960-an hingga awal 1990-an dan dipasang oleh Boon Siew Honda di Pulau Pinang."
+  },
+  {
+   "n": "Yamaha RXZ",
+   "a": [
+    "RX-Z",
+    "RX Z",
+    "Yamaha RX-Z",
+    "RXZ 135",
+    "Yamaha RX Z",
+    "RXZ Catalyzer"
+   ],
+   "t": 30,
+   "f": "RX-Z muncul pada 1985, dijual lebih dua dekad sebelum dihentikan pada 2011. Ia berkongsi platform dengan Yamaha RD125 berpenyejuk air."
+  },
+  {
+   "n": "Yamaha Y125ZR",
+   "a": [
+    "Y125Z",
+    "125Z",
+    "125ZR",
+    "Yamaha 125Z",
+    "Yamaha 125ZR",
+    "Yamaha Y125Z",
+    "Tupai",
+    "Y125Z Tupai"
+   ],
+   "t": 30,
+   "f": "Y125Z muncul pada 1998 dan dikeluarkan hingga 2017, dikenali sebagai Tupai di Malaysia. Ia 125 cc dua lejang pertama dengan pemangkin YEIS."
+  },
+  {
+   "n": "Yamaha Y15ZR",
+   "a": [
+    "Y15",
+    "Y15 ZR",
+    "15ZR",
+    "Yamaha Y15",
+    "Y15ZR V2",
+    "Yamaha Y15 ZR"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Yamaha Lagenda 115Z",
+   "a": [
+    "115Z",
+    "Lagenda",
+    "Lagenda 115",
+    "115ZR",
+    "Lagenda 115ZR",
+    "Lagenda SRL 115",
+    "SRL 115",
+    "SRL115",
+    "Yamaha Lagenda",
+    "Lagenda SRL 110",
+    "Lagenda 110Z",
+    "SRL 110",
+    "Yamaha 115Z",
+    "Lagenda 115Z Fi"
+   ],
+   "t": 30,
+   "f": "Lagenda 115Z ialah model Yamaha termurah di Malaysia dalam senarai Zigwheels Disember 2025, RM5,180."
+  },
+  {
+   "n": "Yamaha NVX",
+   "a": [
+    "NVX 155",
+    "NVX155",
+    "Yamaha NVX 155",
+    "NVX V2",
+    "Yamaha NVX V2"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Suzuki RG Sport 110",
+   "a": [
+    "RG Sport",
+    "RGS",
+    "RG110",
+    "Suzuki RG Sport",
+    "RG Sport 110",
+    "Suzuki RG",
+    "RGS 110"
+   ],
+   "t": 30,
+   "f": "RG Sport 110 diperkenalkan di Malaysia pada awal 1990-an, kapcai dua lejang yang pernah dianggap moped ideal."
+  },
+  {
+   "n": "Suzuki Belang F150",
+   "a": [
+    "Belang",
+    "Belang 150",
+    "Suzuki Belang",
+    "F150",
+    "Suzuki F150",
+    "Belang F150",
+    "Belong 150",
+    "Suzuki Belang 150"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki Ninja 250",
+   "a": [
+    "Ninja 250",
+    "Modenas Ninja 250",
+    "Ninja 250 ABS",
+    "Modenas Ninja 250 ABS",
+    "Ninja250",
+    "Ninja 250R"
+   ],
+   "t": 30,
+   "f": "Dilancarkan semula pada Julai 2022 di bawah nama Modenas, RM18,900, dengan enjin 249 cc dua silinder."
+  },
+  {
+   "n": "Modenas Kriss 2",
+   "a": [
+    "Kriss 2",
+    "Kriss 115 Sports",
+    "Kriss Sports",
+    "Kriss 115",
+    "Modenas Kriss 115"
+   ],
+   "t": 30,
+   "f": "Kriss 2 (Kriss 115 Sports) keluar pada 1999 dengan brek cakera depan."
+  },
+  {
+   "n": "Modenas Karisma 125",
+   "a": [
+    "Karisma",
+    "Modenas Karisma",
+    "Karisma 125S",
+    "Karisma 125"
+   ],
+   "t": 30,
+   "f": "Karisma 125 dilancarkan semula pada 2017, dan Karisma 125S berharga RM5,397 pada 2022."
+  },
+  {
+   "n": "Honda Wave Dash",
+   "a": [
+    "Wave Dash",
+    "Wave Dash Fi",
+    "Honda Wave Dash Fi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Honda Wave 100",
+   "a": [
+    "Wave 100",
+    "Honda Wave100"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Honda RS-X",
+   "a": [
+    "RSX",
+    "RS-X",
+    "RS-X Winner",
+    "Honda RSX",
+    "Honda Winner X"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Honda Super Cub C125",
+   "a": [
+    "Super Cub",
+    "C125",
+    "Super Cub 125",
+    "Cub C125",
+    "Honda Super Cub"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Honda BeAT",
+   "a": [
+    "Honda Beat"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Honda Vario 125",
+   "a": [
+    "Vario 125",
+    "Vario 125 Street",
+    "Honda Vario"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Honda Vario 150",
+   "a": [
+    "Vario 150"
+   ],
+   "t": 60,
+   "f": "Honda Vario 150 dilancarkan di Malaysia pada 2018."
+  },
+  {
+   "n": "Honda ADV150",
+   "a": [
+    "ADV150",
+    "ADV 150",
+    "Honda ADV 150"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Honda ADV160",
+   "a": [
+    "ADV160",
+    "ADV 160",
+    "Honda ADV 160"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Honda PCX",
+   "a": [
+    "PCX",
+    "PCX 150",
+    "PCX 160",
+    "Honda PCX 160"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Honda MSX 125",
+   "a": [
+    "MSX125",
+    "MSX",
+    "MSX 125 SF",
+    "Honda MSX",
+    "Honda Grom"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Honda CBR150R",
+   "a": [
+    "CBR150",
+    "CBR 150R",
+    "CBR 150"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Honda CBR250RR",
+   "a": [
+    "CBR250",
+    "CBR 250RR"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Honda Gold Wing",
+   "a": [
+    "Goldwing",
+    "Gold Wing Tour",
+    "GL1800",
+    "Honda Goldwing"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yamaha Y110SS",
+   "a": [
+    "Y110",
+    "110SS",
+    "Yamaha 110SS",
+    "Y110SS Two",
+    "SS Two",
+    "Y110 SS"
+   ],
+   "t": 60,
+   "f": "Y110SS ialah pendahulu Y125Z."
+  },
+  {
+   "n": "Yamaha Y16ZR",
+   "a": [
+    "Y16",
+    "Y16 ZR",
+    "16ZR",
+    "Yamaha Y16"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yamaha EGO S",
+   "a": [
+    "Ego S",
+    "Yamaha Ego",
+    "Yamaha EGO",
+    "Ego LC"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yamaha EGO Solariz",
+   "a": [
+    "Ego Solariz",
+    "Solariz",
+    "Yamaha Solariz"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yamaha FZ150i",
+   "a": [
+    "FZ150",
+    "FZ 150",
+    "FZ150 i",
+    "Yamaha FZ150",
+    "FZ-150i"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yamaha NMAX",
+   "a": [
+    "N-Max",
+    "N Max",
+    "Yamaha N-Max",
+    "NMAX 155"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yamaha XMAX 250",
+   "a": [
+    "XMax",
+    "X-Max",
+    "XMAX",
+    "XMax 250",
+    "Yamaha XMax"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yamaha YZF-R25",
+   "a": [
+    "R25",
+    "YZF R25",
+    "Yamaha R25",
+    "YZFR25"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yamaha MT-15",
+   "a": [
+    "MT15",
+    "MT 15"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Yamaha R15M",
+   "a": [
+    "R15",
+    "YZF-R15",
+    "Yamaha R15",
+    "YZF R15"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Suzuki TXR 150 Panther",
+   "a": [
+    "TXR150",
+    "TXR 150",
+    "Suzuki Panther",
+    "Suzuki TXR150"
+   ],
+   "t": 60,
+   "f": "Suzuki TXR 150 Panther dikatakan saingan RXZ dari segi gaya dan prestasi."
+  },
+  {
+   "n": "Suzuki Raider R150 Fi",
+   "a": [
+    "Raider 150",
+    "Raider R150",
+    "Raider 150 Fi",
+    "Raider R150 FI",
+    "Suzuki Raider"
+   ],
+   "t": 60,
+   "f": "Raider R150 FI, GSX-R150 dan GSX-S150 dilancarkan pada 2022 sebagai model 150 cc pertama Suzuki Malaysia."
+  },
+  {
+   "n": "Suzuki GSX-R150",
+   "a": [
+    "GSXR150",
+    "GSX R150",
+    "GSX-R 150"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Suzuki V-Strom 650",
+   "a": [
+    "Vstrom 650",
+    "V Strom 650",
+    "V-Strom 650XT",
+    "DL650",
+    "Vstrom 650XT"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Suzuki GSX-R1000",
+   "a": [
+    "GSXR1000",
+    "GSX R1000",
+    "GSX-R1000R",
+    "GSXR 1000"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Suzuki Hayabusa",
+   "a": [
+    "Hayabusa",
+    "GSX1300R",
+    "Busa"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki Z250",
+   "a": [
+    "Z250",
+    "Modenas Z250",
+    "Z250 ABS",
+    "Modenas Z250 ABS"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki Ninja ZX-25R",
+   "a": [
+    "ZX25R",
+    "ZX-25R",
+    "Ninja ZX25R",
+    "Ninja 25R",
+    "ZX-25RR",
+    "ZX25RR",
+    "Ninja ZX-25RR"
+   ],
+   "t": 60,
+   "f": "Ninja ZX-25RR dilancarkan di Malaysia pada harga RM36,500."
+  },
+  {
+   "n": "Kawasaki Z900",
+   "a": [
+    "Z900",
+    "Kawasaki Z 900",
+    "Z 900"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki Z650",
+   "a": [
+    "Z650",
+    "Modenas Z650",
+    "Z 650"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki Ninja 650",
+   "a": [
+    "Ninja 650 ABS",
+    "Ninja 650",
+    "Ninja650"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki Ninja ZX-6R",
+   "a": [
+    "ZX6R",
+    "ZX-6R",
+    "Ninja ZX6R",
+    "Ninja 636"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki Versys 650",
+   "a": [
+    "Versys",
+    "Versys650",
+    "Versys 650 SE"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki Vulcan S",
+   "a": [
+    "Vulcan S",
+    "Vulcan 650",
+    "Vulcan650"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Modenas Kriss SG",
+   "a": [
+    "Kriss SG"
+   ],
+   "t": 60,
+   "f": "Modenas Kriss SG dilancarkan pada 2002."
+  },
+  {
+   "n": "Modenas Kriss MR2",
+   "a": [
+    "Kriss MR2",
+    "MR2"
+   ],
+   "t": 60,
+   "f": "Modenas Kriss MR2 dilancarkan pada April 2017."
+  },
+  {
+   "n": "Modenas Elit",
+   "a": [
+    "Elit Sport 150",
+    "Modenas Elit 150",
+    "Elit 150"
+   ],
+   "t": 60,
+   "f": "Elit dilancarkan bersama Ceria pada Ogos 2003, pada asalnya PGO T-Rex berjenama semula."
+  },
+  {
+   "n": "Modenas Ceria",
+   "a": [
+    "Modenas Ceria 2003"
+   ],
+   "t": 60,
+   "f": "Ceria dilancarkan bersama Elit pada Ogos 2003."
+  },
+  {
+   "n": "Modenas Dinamik",
+   "a": [
+    "Dinamik",
+    "Modenas Dinamik 120"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Modenas Pulsar NS200",
+   "a": [
+    "Pulsar NS200",
+    "NS200",
+    "Pulsar 200 NS",
+    "Modenas Pulsar 200",
+    "Bajaj Pulsar NS200",
+    "Pulsar 200"
+   ],
+   "t": 60,
+   "f": "Pulsar NS200, RS200 dan V15 dilancarkan serentak oleh Modenas sebagai model Bajaj berjenama Modenas."
+  },
+  {
+   "n": "Modenas Pulsar RS200",
+   "a": [
+    "Pulsar RS200",
+    "RS200",
+    "Bajaj Pulsar RS200"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Modenas Dominar D400",
+   "a": [
+    "Dominar",
+    "Dominar 400",
+    "D400",
+    "Modenas Dominar 400",
+    "Dominar D400"
+   ],
+   "t": 60,
+   "f": "Dominar D400 ialah model Bajaj ketiga yang dibawa Modenas selepas NS200, RS200 dan V15."
+  },
+  {
+   "n": "Naza Blade",
+   "a": [
+    "Naza Blade Naked",
+    "Blade Naked",
+    "Naza Blade 250"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Honda ADV350",
+   "a": [
+    "ADV350",
+    "ADV 350"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Honda X-ADV",
+   "a": [
+    "XADV",
+    "X ADV",
+    "X-ADV 750"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Honda CB250R",
+   "a": [
+    "CB 250R",
+    "CB250"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Honda CBR1000RR Fireblade SP",
+   "a": [
+    "Fireblade",
+    "CBR1000RR",
+    "Fireblade SP",
+    "CBR1000RR-R"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Honda Rebel 500",
+   "a": [
+    "Rebel 500",
+    "CMX500",
+    "Honda Rebel"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yamaha EGO Avantiz",
+   "a": [
+    "Ego Avantiz",
+    "Avantiz",
+    "Yamaha Avantiz"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yamaha EGO Gear",
+   "a": [
+    "Ego Gear",
+    "Yamaha Gear",
+    "Ego Gear Pro"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yamaha EZ115",
+   "a": [
+    "EZ 115",
+    "Yamaha EZ"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yamaha TMAX",
+   "a": [
+    "T-Max",
+    "T Max",
+    "Yamaha T-Max"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yamaha MT-25",
+   "a": [
+    "MT25",
+    "MT 25"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yamaha MT-09",
+   "a": [
+    "MT09",
+    "MT 09",
+    "Yamaha MT09"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Suzuki GSX-S150",
+   "a": [
+    "GSXS150",
+    "GSX S150",
+    "GSX-S 150"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Suzuki Gixxer 250",
+   "a": [
+    "Gixxer250",
+    "Gixxer"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Suzuki Gixxer SF250",
+   "a": [
+    "Gixxer SF 250",
+    "Gixxer SF250",
+    "Gixxer SF"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Suzuki V-Strom 250 SX",
+   "a": [
+    "Vstrom 250",
+    "V-Strom 250",
+    "V Strom 250 SX",
+    "Vstrom 250 SX"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Suzuki Katana",
+   "a": [
+    "Suzuki Katana 1000"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Suzuki GSX-S750",
+   "a": [
+    "GSXS750",
+    "GSX-S 750"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Suzuki GSX-S1000",
+   "a": [
+    "GSXS1000",
+    "GSX-S 1000"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Suzuki GSX-8S",
+   "a": [
+    "GSX8S",
+    "GSX 8S"
+   ],
+   "t": 85,
+   "f": "Suzuki GSX-8S 776 cc dilancarkan di Malaysia pada 2023 secara import terus dari Jepun, RM50,800."
+  },
+  {
+   "n": "Suzuki SV650",
+   "a": [
+    "SV 650",
+    "SV650X"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Suzuki Burgman Street EX",
+   "a": [
+    "Burgman Street",
+    "Burgman Street 125 EX"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Suzuki Avenis",
+   "a": [
+    "Avenis 125"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki Z900RS",
+   "a": [
+    "Z900 RS",
+    "Z900RS SE"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki Z800",
+   "a": [
+    "Z800",
+    "Z 800"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki Z300",
+   "a": [
+    "Z300",
+    "Z 300"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki ER-6n",
+   "a": [
+    "ER6n",
+    "ER 6n",
+    "ER-6N"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Modenas KR3",
+   "a": [
+    "KR3",
+    "Kr3 Modenas"
+   ],
+   "t": 85,
+   "f": "KR3 ialah motosikal lumba Modenas yang digunakan Team Roberts dari 1997 hingga 2003."
+  },
+  {
+   "n": "Modenas Jaguh 175",
+   "a": [
+    "Jaguh",
+    "Jaguh 175",
+    "Modenas Jaguh"
+   ],
+   "t": 85,
+   "f": "Jaguh 175 (1999) ialah kruzer berasaskan Kawasaki Eliminator."
+  },
+  {
+   "n": "Modenas Elegan",
+   "a": [
+    "Elegan 250",
+    "Modenas Elegan 250"
+   ],
+   "t": 85,
+   "f": "Modenas Elegan dilancarkan pada akhir Februari 2004."
+  },
+  {
+   "n": "Modenas Kristar",
+   "a": [
+    "Kristar"
+   ],
+   "t": 85,
+   "f": "Modenas Kristar dilancarkan pada hujung 2004."
+  },
+  {
+   "n": "Modenas Passion",
+   "a": [
+    "Modenas Passion 2006"
+   ],
+   "t": 85,
+   "f": "Modenas Passion dilancarkan pada Januari 2006."
+  },
+  {
+   "n": "Modenas X-cite",
+   "a": [
+    "X-cite 130",
+    "Xcite",
+    "X cite",
+    "Modenas Xcite",
+    "Modenas X-cite 130"
+   ],
+   "t": 85,
+   "f": "X-cite 130 dilancarkan pada 12 September 2006."
+  },
+  {
+   "n": "Modenas GT128",
+   "a": [
+    "GT128",
+    "GT 128"
+   ],
+   "t": 85,
+   "f": "Modenas GT128 dilancarkan pada Mac 2009."
+  },
+  {
+   "n": "Modenas CT110",
+   "a": [
+    "CT110",
+    "CT 110"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Modenas Pulsar NS160",
+   "a": [
+    "Pulsar NS160",
+    "NS160",
+    "Modenas NS160"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Modenas V15",
+   "a": [
+    "V15",
+    "Modenas V 15",
+    "Bajaj V15"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Modenas Z15GT",
+   "a": [
+    "Z15GT",
+    "Z15 GT",
+    "Modenas Z15"
+   ],
+   "t": 85,
+   "f": "Modenas Z15GT dilancarkan pada Oktober 2025."
+  },
+  {
+   "n": "Benelli TNT25N",
+   "a": [
+    "TNT25N",
+    "TNT 25N",
+    "Benelli TNT25",
+    "TNT25"
+   ],
+   "t": 85,
+   "f": "Benelli TNT25N dilancarkan di Malaysia pada RM12,998."
+  },
+  {
+   "n": "Keeway TX200",
+   "a": [
+    "TX200G",
+    "Keeway TX200G",
+    "TX200",
+    "TX 200"
+   ],
+   "t": 85,
+   "f": "Keeway TX200G, motard, dilancarkan pada 2012 dengan harga RM6,999."
+  },
+  {
+   "n": "Keeway Cafe Racer 152",
+   "a": [
+    "Cafe Racer 152",
+    "Keeway Cafe Racer",
+    "CR152",
+    "Keeway CR152"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Keeway K-Light 202",
+   "a": [
+    "K-Light 202",
+    "K Light 202",
+    "Klight 202",
+    "Keeway K-Light"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Keeway Patagonian Eagle 250",
+   "a": [
+    "Patagonian Eagle",
+    "Patagonian Eagle 250",
+    "Keeway Patagonian"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "SYM VFE185i",
+   "a": [
+    "VFE185i",
+    "VFE 185i",
+    "VFE185",
+    "SYM VFE185",
+    "VFE 185",
+    "SYM VFE 185"
+   ],
+   "t": 85,
+   "f": "SYM VFE185i 2025 berharga RM9,988."
+  },
+  {
+   "n": "SYM Husky 200",
+   "a": [
+    "Husky 200",
+    "SYM Husky"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "SYM VF3i",
+   "a": [
+    "VF3i",
+    "VF3i 185",
+    "SYM VF3i 185",
+    "VF3"
+   ],
+   "t": 85,
+   "f": "SYM VF3i ialah underbone pengeluaran dengan anjakan terbesar, 183 cc."
+  },
+  {
+   "n": "CFMoto 450SR",
+   "a": [
+    "450SR",
+    "CFMoto 450 SR",
+    "450 SR"
+   ],
+   "t": 85,
+   "f": "CFMoto 450SR dilancarkan di Malaysia pada harga RM28,888."
+  },
+  {
+   "n": "Aveta SVR180",
+   "a": [
+    "SVR180",
+    "SVR 180",
+    "Aveta SVR 180"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Aveta VZR250",
+   "a": [
+    "VZR250",
+    "VZR 250",
+    "Aveta VZR 250"
+   ],
+   "t": 85,
+   "f": "VZR250 berharga RM14,998 dan dikatakan dipasang di Malaysia sebagai jenama semula Taro GP1."
+  },
+  {
+   "n": "KTM Duke 250",
+   "a": [
+    "Duke 250",
+    "KTM 250 Duke",
+    "Duke250"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Royal Enfield Classic 350",
+   "a": [
+    "RE Classic 350",
+    "Royal Enfield Classic"
+   ],
+   "t": 85,
+   "f": "Dilancarkan di Malaysia pada Mac 2025 oleh Didi, RM23,700."
+  },
+  {
+   "n": "Ducati Panigale V4",
+   "a": [
+    "Panigale V4",
+    "Ducati Panigale"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Triumph Street Triple 765",
+   "a": [
+    "Street Triple",
+    "Street Triple 765",
+    "Triumph Street Triple",
+    "Street Triple RS"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Triumph Speed 400",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "BMW R 1300 GS",
+   "a": [
+    "R1300GS",
+    "R 1300GS",
+    "R1300 GS",
+    "BMW R1300GS"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "BMW S 1000 RR",
+   "a": [
+    "S1000RR",
+    "S 1000RR",
+    "BMW S1000RR"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Honda CB1100RS",
+   "a": [
+    "CB1100",
+    "CB 1100 RS"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Honda CB1000 SP",
+   "a": [
+    "CB1000SP",
+    "CB 1000 SP"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Honda NSS250",
+   "a": [
+    "NSS 250",
+    "Forza 250"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Yamaha PG-1",
+   "a": [
+    "PG1",
+    "PG 1"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Yamaha RX100",
+   "a": [
+    "RX 100",
+    "Yamaha RX 100"
+   ],
+   "t": 100,
+   "f": "RX100 ialah model jalanan CKD pertama Yamaha di Malaysia, keluar dari Shah Alam pada 1979."
+  },
+  {
+   "n": "Suzuki V-Strom 1050 XT",
+   "a": [
+    "Vstrom 1050",
+    "V-Strom 1050",
+    "V Strom 1050 XT"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki Ninja ZX-11",
+   "a": [
+    "ZX11",
+    "ZX-11",
+    "Ninja ZX11"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kawasaki Ninja 1100SX",
+   "a": [
+    "Ninja 1100",
+    "1100SX",
+    "Ninja 1100 SX"
+   ],
+   "t": 100,
+   "f": "Ninja 1100SX 2026 disenaraikan di Malaysia pada harga RM71,400."
+  },
+  {
+   "n": "Kawasaki Vulcan 1600",
+   "a": [
+    "Vulcan1600",
+    "Vulcan 1600 Classic"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Modenas CT115s",
+   "a": [
+    "CT115s",
+    "CT 115s",
+    "CT115"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Modenas ACE 115",
+   "a": [
+    "ACE115",
+    "Ace 115"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Modenas CTric",
+   "a": [
+    "CTric",
+    "C-Tric",
+    "Modenas Ctric"
+   ],
+   "t": 100,
+   "f": "CTric ialah motosikal elektrik Modenas yang dilancarkan pada 17 Jun 2011."
+  },
+  {
+   "n": "Naza N5R",
+   "a": [
+    "N5R",
+    "N5 R"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "WMoto Griffin 205",
+   "a": [
+    "Griffin 205",
+    "WMoto Griffin"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "WMoto Cruiser AMT 125",
+   "a": [
+    "Cruiser AMT 125",
+    "WMoto Cruiser",
+    "Cruiser AMT"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "WMoto ES250i",
+   "a": [
+    "ES250i",
+    "ES 250i",
+    "WMoto ES250"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "WMoto RT2 250",
+   "a": [
+    "RT2 250",
+    "WMoto RT2",
+    "RT2"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "CFMoto 1000MT-X",
+   "a": [
+    "1000MT-X",
+    "1000MTX",
+    "CFMoto 1000 MT-X"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "CFMoto 750SR-S",
+   "a": [
+    "750SR-S",
+    "750SRS",
+    "CFMoto 750SR"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Aveta Ranger Max Explorer",
+   "a": [
+    "Ranger Max Explorer",
+    "Aveta Ranger Max"
+   ],
+   "t": 100,
+   "f": "Dipasarkan sebagai adventure cub pertama di Malaysia, RM6,988."
+  },
+  {
+   "n": "Aveta VADV 150",
+   "a": [
+    "VADV150",
+    "VADV 150",
+    "VADV V2",
+    "Aveta VADV"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Aveta Vanguard 250",
+   "a": [
+    "Aveta Vanguard"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Aveta VTM 250",
+   "a": [
+    "VTM250",
+    "VTM 250"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Aveta Nova 125",
+   "a": [
+    "Aveta Nova"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Aveta V13R",
+   "a": [
+    "V13R",
+    "V13 R"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Aveta DY90",
+   "a": [
+    "DY90",
+    "DY 90"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Zontes 368K",
+   "a": [
+    "368K",
+    "Zontes 368",
+    "Zontes 368 K"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

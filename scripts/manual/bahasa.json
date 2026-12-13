@@ -1,0 +1,1558 @@
+{
+ "id": "bahasa",
+ "q": "Namakan satu bahasa atau dialek tempatan atau komuniti di Malaysia (bukan bahasa asing seperti Jepun atau Perancis)",
+ "strip": [
+  "bahasa",
+  "dialek",
+  "loghat",
+  "language",
+  "dialect"
+ ],
+ "answers": [
+  {
+   "n": "Bahasa Melayu",
+   "a": [
+    "melayu",
+    "bahasa malaysia",
+    "malay",
+    "bm",
+    "bahasa kebangsaan",
+    "malaysian"
+   ],
+   "t": 10,
+   "f": "Bahasa Melayu ialah bahasa kebangsaan dan bahasa rasmi Malaysia."
+  },
+  {
+   "n": "English",
+   "a": [
+    "inggeris",
+    "bahasa inggeris",
+    "bahasa inggeris malaysia",
+    "malaysian english",
+    "manglish"
+   ],
+   "t": 10,
+   "f": "Bahasa Inggeris digunakan meluas di bandar, perniagaan dan undang-undang di Malaysia."
+  },
+  {
+   "n": "Mandarin",
+   "a": [
+    "cina",
+    "bahasa cina",
+    "chinese",
+    "bahasa mandarin",
+    "putonghua",
+    "hua yu"
+   ],
+   "t": 10,
+   "f": "Mandarin ialah lingua franca masyarakat Cina Malaysia; ada kira-kira 1.0 juta penutur mengikut anggaran 2019."
+  },
+  {
+   "n": "Tamil",
+   "a": [
+    "bahasa tamil",
+    "tamizh"
+   ],
+   "t": 10,
+   "f": "Tamil ialah bahasa India yang paling ramai penuturnya di Malaysia, kira-kira 1.99 juta penutur."
+  },
+  {
+   "n": "Dialek Kelantan",
+   "a": [
+    "kelate",
+    "loghat kelantan",
+    "kecek kelate",
+    "kelantanese malay",
+    "kelantan",
+    "bahasa kelantan",
+    "cakap kelate",
+    "kelantanese",
+    "melayu kelantan"
+   ],
+   "t": 10,
+   "f": "Dialek Kelantan dituturkan oleh kira-kira 1.5 juta orang di Kelantan dan Terengganu."
+  },
+  {
+   "n": "Dialek Kedah",
+   "a": [
+    "utara",
+    "loghat kedah",
+    "loghat utara",
+    "dialek utara",
+    "kedahan malay",
+    "kedah",
+    "bahasa kedah",
+    "bahasa utara",
+    "cakap utara",
+    "melayu kedah",
+    "pesisir utara",
+    "dialek perlis",
+    "perlis",
+    "dialek pulau pinang",
+    "loghat penang",
+    "dialek penang",
+    "penang malay"
+   ],
+   "t": 10,
+   "f": "Dialek Kedah (Utara) dituturkan oleh kira-kira 2.6 juta orang di Kedah, Pulau Pinang, Perlis dan Perak."
+  },
+  {
+   "n": "Iban",
+   "a": [
+    "bahasa iban",
+    "dayak laut",
+    "sea dayak"
+   ],
+   "t": 10,
+   "f": "Iban dituturkan oleh kira-kira 790,000 orang, bahasa peribumi Borneo yang paling ramai penuturnya."
+  },
+  {
+   "n": "Kadazandusun",
+   "a": [
+    "kadazan dusun",
+    "kadazan",
+    "dusun",
+    "bahasa kadazan",
+    "bahasa dusun",
+    "bahasa kadazandusun",
+    "central dusun",
+    "dusun tengah",
+    "kadazan dusun sabah",
+    "coastal kadazan",
+    "kadazan pantai"
+   ],
+   "t": 10,
+   "f": "Dusun Tengah dituturkan oleh kira-kira 140,000 orang di Sabah."
+  },
+  {
+   "n": "Hokkien",
+   "a": [
+    "bahasa hokkien",
+    "hokkian",
+    "min nan",
+    "minnan",
+    "hokkien penang",
+    "penang hokkien"
+   ],
+   "t": 30,
+   "f": "Hokkien ialah bahasa Cina yang paling ramai penuturnya di Malaysia, kira-kira 1.97 juta."
+  },
+  {
+   "n": "Kantonis",
+   "a": [
+    "cantonese",
+    "bahasa kantonis",
+    "bahasa cantonese",
+    "kanton",
+    "guangdonghua"
+   ],
+   "t": 30,
+   "f": "Kantonis dituturkan oleh kira-kira 1.4 juta orang di Malaysia."
+  },
+  {
+   "n": "Hakka",
+   "a": [
+    "bahasa hakka",
+    "kheh",
+    "kek"
+   ],
+   "t": 30,
+   "f": "Hakka dituturkan oleh kira-kira 1.79 juta orang di Malaysia."
+  },
+  {
+   "n": "Teochew",
+   "a": [
+    "teo chew",
+    "tiochew",
+    "teochiu",
+    "chaozhou",
+    "bahasa teochew",
+    "tio chiu"
+   ],
+   "t": 30,
+   "f": "Teochew dituturkan oleh kira-kira 1.04 juta orang di Malaysia."
+  },
+  {
+   "n": "Telugu",
+   "a": [
+    "bahasa telugu"
+   ],
+   "t": 30,
+   "f": "Telugu dituturkan oleh kira-kira 126,000 orang di Malaysia."
+  },
+  {
+   "n": "Malayalam",
+   "a": [
+    "bahasa malayalam",
+    "malayali"
+   ],
+   "t": 30,
+   "f": "Malayalam dituturkan oleh kira-kira 367,000 orang di Malaysia."
+  },
+  {
+   "n": "Punjabi",
+   "a": [
+    "panjabi",
+    "bahasa punjabi"
+   ],
+   "t": 30,
+   "f": "Punjabi dituturkan oleh kira-kira 72,000 orang di Malaysia."
+  },
+  {
+   "n": "Hindi",
+   "a": [
+    "bahasa hindi"
+   ],
+   "t": 30,
+   "f": "Hindi dituturkan oleh kira-kira 63,000 orang di Malaysia."
+  },
+  {
+   "n": "Arab",
+   "a": [
+    "arabic",
+    "bahasa arab"
+   ],
+   "t": 30,
+   "f": "Bahasa Arab dipelajari meluas di Malaysia untuk agama dan sebagai bahasa asing."
+  },
+  {
+   "n": "Thai",
+   "a": [
+    "siam",
+    "bahasa siam",
+    "bahasa thai",
+    "southern thai",
+    "thai selatan",
+    "siam kelantan"
+   ],
+   "t": 30,
+   "f": "Thai Selatan dituturkan oleh kira-kira 70,000 orang di Kedah dan Kelantan."
+  },
+  {
+   "n": "Bahasa Isyarat Malaysia",
+   "a": [
+    "bim",
+    "malaysian sign language",
+    "bahasa isyarat",
+    "sign language",
+    "msl",
+    "bahasa isyarat kod tangan"
+   ],
+   "t": 30,
+   "f": "Bahasa Isyarat Malaysia (BIM) ialah bahasa isyarat orang pekak di Malaysia."
+  },
+  {
+   "n": "Bahasa Rojak",
+   "a": [
+    "rojak",
+    "bahasa pasar",
+    "melayu pasar"
+   ],
+   "t": 30,
+   "f": "Bahasa rojak ialah campuran Melayu, Inggeris dan bahasa lain dalam pertuturan harian."
+  },
+  {
+   "n": "Dialek Terengganu",
+   "a": [
+    "ganu",
+    "loghat terengganu",
+    "kecek ganu",
+    "terengganu malay",
+    "terengganu",
+    "bahasa terengganu",
+    "cakap ganu",
+    "terengganuan",
+    "melayu terengganu"
+   ],
+   "t": 30,
+   "f": "Dialek Terengganu dituturkan oleh kira-kira 1.1 juta orang."
+  },
+  {
+   "n": "Dialek Perak",
+   "a": [
+    "loghat perak",
+    "perak malay",
+    "perak",
+    "bahasa perak",
+    "cakap perak",
+    "melayu perak"
+   ],
+   "t": 30,
+   "f": "Dialek Perak dituturkan oleh kira-kira 1.4 juta orang."
+  },
+  {
+   "n": "Dialek Negeri Sembilan",
+   "a": [
+    "loghat negeri sembilan",
+    "nogori",
+    "cakap nogori",
+    "negeri sembilan malay",
+    "negeri sembilan",
+    "minangkabau negeri sembilan",
+    "bahasa negeri sembilan",
+    "melayu negeri sembilan",
+    "loghat nogori",
+    "nogoghi"
+   ],
+   "t": 30,
+   "f": "Dialek Negeri Sembilan dituturkan oleh kira-kira 500,000 orang di Negeri Sembilan dan Melaka."
+  },
+  {
+   "n": "Dialek Sarawak",
+   "a": [
+    "loghat sarawak",
+    "sarawak malay",
+    "bahasa sarawak",
+    "melayu sarawak",
+    "sarawak",
+    "cakap sarawak",
+    "kecek sarawak"
+   ],
+   "t": 30,
+   "f": "Dialek Melayu Sarawak dituturkan oleh kira-kira 600,000 orang."
+  },
+  {
+   "n": "Dialek Sabah",
+   "a": [
+    "loghat sabah",
+    "sabah malay",
+    "bahasa sabah",
+    "melayu sabah",
+    "sabah",
+    "cakap sabah",
+    "bahasa pasar sabah",
+    "bahasa melayu sabah"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Jawa",
+   "a": [
+    "javanese",
+    "bahasa jawa",
+    "jawa johor",
+    "basa jawa"
+   ],
+   "t": 30,
+   "f": "Bahasa Jawa dituturkan oleh kira-kira 661,000 orang di Malaysia."
+  },
+  {
+   "n": "Bajau",
+   "a": [
+    "bajaw",
+    "bahasa bajau",
+    "bajau sabah",
+    "sama bajau",
+    "bajau laut",
+    "bajau kota belud",
+    "bajau pantai barat",
+    "bajau west coast"
+   ],
+   "t": 30,
+   "f": "Bajau dituturkan oleh kira-kira 436,000 orang di Sabah."
+  },
+  {
+   "n": "Melanau",
+   "a": [
+    "bahasa melanau",
+    "melanau sarawak"
+   ],
+   "t": 30,
+   "f": "Melanau dituturkan oleh kira-kira 110,000 orang di Sarawak."
+  },
+  {
+   "n": "Bidayuh",
+   "a": [
+    "bahasa bidayuh",
+    "land dayak",
+    "dayak darat",
+    "bidayuh bau",
+    "biatah",
+    "bidayuh biatah",
+    "bukar sadong",
+    "bidayuh bukar sadong",
+    "jagoi",
+    "bidayuh jagoi",
+    "bidayuh serian",
+    "serian bidayuh"
+   ],
+   "t": 30,
+   "f": "Biatah, antara loghat Bidayuh, dituturkan oleh kira-kira 72,000 orang."
+  },
+  {
+   "n": "Murut",
+   "a": [
+    "bahasa murut",
+    "murut tahol",
+    "tahol",
+    "murut timugon",
+    "timugon",
+    "timugon murut",
+    "murut keningau",
+    "keningau murut",
+    "murut selungai",
+    "selungai murut",
+    "murut tagol",
+    "tagal murut",
+    "murut paluan",
+    "paluan",
+    "okolod",
+    "murut okolod",
+    "murut nabai",
+    "nabai",
+    "murut sembakung",
+    "sembakung",
+    "sembakung murut",
+    "murut serudung",
+    "serudung",
+    "serudung murut",
+    "murut kalabakan",
+    "kalabakan"
+   ],
+   "t": 30,
+   "f": "Murut Keningau dituturkan oleh kira-kira 7,000 orang di Sabah."
+  },
+  {
+   "n": "Suluk",
+   "a": [
+    "tausug",
+    "bahasa suluk",
+    "bahasa tausug"
+   ],
+   "t": 30,
+   "f": "Suluk (Tausug) dituturkan oleh kira-kira 209,000 orang di Sabah."
+  },
+  {
+   "n": "Semai",
+   "a": [
+    "bahasa semai",
+    "sengoi",
+    "senoi"
+   ],
+   "t": 30,
+   "f": "Semai ialah bahasa Orang Asli yang paling ramai penuturnya, kira-kira 44,000 orang di Pahang dan Perak."
+  },
+  {
+   "n": "Orang Asli",
+   "a": [
+    "bahasa orang asli",
+    "bahasa asli",
+    "orang asli language"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Hainan",
+   "a": [
+    "hainanese",
+    "hailam",
+    "bahasa hainan",
+    "hailam hainan"
+   ],
+   "t": 60,
+   "f": "Hainan dituturkan oleh kira-kira 405,000 orang di Malaysia."
+  },
+  {
+   "n": "Foochow",
+   "a": [
+    "fuzhou",
+    "hokchew",
+    "hockchew",
+    "hok chiu",
+    "bahasa foochow",
+    "foochew"
+   ],
+   "t": 60,
+   "f": "Foochow banyak dituturkan di Sibu dan Sarawak; kira-kira 260,000 penutur."
+  },
+  {
+   "n": "Gujarati",
+   "a": [
+    "bahasa gujarati",
+    "gujerati"
+   ],
+   "t": 60,
+   "f": "Gujarati dituturkan oleh kira-kira 31,000 orang di Malaysia."
+  },
+  {
+   "n": "Bengali",
+   "a": [
+    "bangla",
+    "bahasa bengali"
+   ],
+   "t": 60,
+   "f": "Bengali dituturkan oleh kira-kira 87,000 orang di Malaysia."
+  },
+  {
+   "n": "Urdu",
+   "a": [
+    "bahasa urdu"
+   ],
+   "t": 60,
+   "f": "Urdu dituturkan oleh kira-kira 16,000 orang di Malaysia."
+  },
+  {
+   "n": "Sinhala",
+   "a": [
+    "sinhalese",
+    "singhalese",
+    "bahasa sinhala"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Baba Malay",
+   "a": [
+    "bahasa baba",
+    "peranakan",
+    "baba nyonya",
+    "bahasa baba nyonya",
+    "melayu baba",
+    "baba melaka",
+    "bahasa peranakan"
+   ],
+   "t": 60,
+   "f": "Baba Malay dituturkan oleh kira-kira 12,000 orang, terutamanya di Melaka."
+  },
+  {
+   "n": "Kristang",
+   "a": [
+    "kristan",
+    "portugis melaka",
+    "cristao",
+    "papia kristang",
+    "portugis kristang",
+    "cristang",
+    "bahasa portugis melaka"
+   ],
+   "t": 60,
+   "f": "Kristang ialah kreol berasaskan Portugis di Melaka, kira-kira 2,200 penutur."
+  },
+  {
+   "n": "Dialek Pahang",
+   "a": [
+    "loghat pahang",
+    "pahang malay",
+    "pahang",
+    "bahasa pahang",
+    "melayu pahang"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Dialek Johor",
+   "a": [
+    "loghat johor",
+    "johor malay",
+    "johor",
+    "bahasa johor",
+    "melayu johor",
+    "johor-riau",
+    "johor riau",
+    "melayu johor-riau",
+    "bahasa johor-riau",
+    "bahasa baku"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Dialek Melaka",
+   "a": [
+    "loghat melaka",
+    "melaka",
+    "bahasa melaka",
+    "cakap melaka",
+    "melaka malay",
+    "malacca malay",
+    "melayu melaka"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Dialek Brunei",
+   "a": [
+    "brunei malay",
+    "loghat brunei",
+    "melayu brunei",
+    "bahasa brunei",
+    "brunei",
+    "bahasa melayu brunei"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Dialek Banjar",
+   "a": [
+    "banjarese",
+    "banjar",
+    "bahasa banjar",
+    "banjar malay",
+    "melayu banjar"
+   ],
+   "t": 60,
+   "f": "Banjar dituturkan oleh kira-kira 26,000 orang di Malaysia."
+  },
+  {
+   "n": "Bugis",
+   "a": [
+    "buginese",
+    "bahasa bugis",
+    "bugis malaysia",
+    "basa ugi"
+   ],
+   "t": 60,
+   "f": "Bugis dituturkan oleh kira-kira 143,000 orang di Malaysia."
+  },
+  {
+   "n": "Minangkabau",
+   "a": [
+    "minang",
+    "bahasa minang",
+    "minangkabau malaysia",
+    "bahasa minangkabau",
+    "baso minang"
+   ],
+   "t": 60,
+   "f": "Minangkabau dituturkan oleh kira-kira 931,000 orang di Malaysia."
+  },
+  {
+   "n": "Rungus",
+   "a": [
+    "bahasa rungus",
+    "momogun rungus"
+   ],
+   "t": 60,
+   "f": "Rungus dituturkan oleh kira-kira 60,000 orang di Sabah."
+  },
+  {
+   "n": "Orang Sungai",
+   "a": [
+    "sungai",
+    "bahasa sungai",
+    "orang sungai sabah",
+    "sungai sabah"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Lundayeh",
+   "a": [
+    "lun bawang",
+    "lun dayeh",
+    "bahasa lundayeh",
+    "lun bawang lundayeh",
+    "lundayeh lun bawang",
+    "lun dayah",
+    "lun bawang sarawak",
+    "lundayeh sabah"
+   ],
+   "t": 60,
+   "f": "Lun Bawang dituturkan oleh kira-kira 16,000 orang dan Lundayeh kira-kira 9,000."
+  },
+  {
+   "n": "Kelabit",
+   "a": [
+    "bahasa kelabit",
+    "kelabit sarawak"
+   ],
+   "t": 60,
+   "f": "Kelabit dituturkan oleh kira-kira 6,000 orang di Sarawak."
+  },
+  {
+   "n": "Penan",
+   "a": [
+    "bahasa penan",
+    "penan sarawak",
+    "punan"
+   ],
+   "t": 60,
+   "f": "Penan dituturkan oleh kira-kira 13,000 orang di Sarawak."
+  },
+  {
+   "n": "Kenyah",
+   "a": [
+    "bahasa kenyah",
+    "mainstream kenyah",
+    "kenyah sarawak",
+    "kenyah lepo"
+   ],
+   "t": 60,
+   "f": "Kenyah dituturkan oleh kira-kira 50,000 orang."
+  },
+  {
+   "n": "Kayan",
+   "a": [
+    "bahasa kayan",
+    "kayan baram",
+    "kayan sarawak"
+   ],
+   "t": 60,
+   "f": "Kayan (Baram) dituturkan oleh kira-kira 13,000 orang."
+  },
+  {
+   "n": "Bisaya",
+   "a": [
+    "bahasa bisaya",
+    "bisaya sabah",
+    "sabah bisaya",
+    "brunei bisaya",
+    "bisaya brunei",
+    "visayan",
+    "bisaya sarawak",
+    "bisaya beaufort"
+   ],
+   "t": 60,
+   "f": "Bisaya Sabah dituturkan oleh kira-kira 21,000 orang dan Bisaya Brunei kira-kira 60,000."
+  },
+  {
+   "n": "Iranun",
+   "a": [
+    "bahasa iranun",
+    "irranun",
+    "iranon"
+   ],
+   "t": 60,
+   "f": "Iranun dituturkan oleh kira-kira 22,000 orang di Sabah."
+  },
+  {
+   "n": "Sama",
+   "a": [
+    "bahasa sama",
+    "sama sabah",
+    "sama bajau sabah"
+   ],
+   "t": 60,
+   "f": "Sama dituturkan oleh kira-kira 80,000 orang."
+  },
+  {
+   "n": "Temiar",
+   "a": [
+    "bahasa temiar",
+    "temiar kelantan"
+   ],
+   "t": 60,
+   "f": "Temiar dituturkan oleh kira-kira 15,000 orang."
+  },
+  {
+   "n": "Jakun",
+   "a": [
+    "bahasa jakun",
+    "orang jakun"
+   ],
+   "t": 60,
+   "f": "Jakun dituturkan oleh kira-kira 28,000 orang di Pahang dan Johor."
+  },
+  {
+   "n": "Temuan",
+   "a": [
+    "bahasa temuan",
+    "orang temuan"
+   ],
+   "t": 60,
+   "f": "Temuan dituturkan oleh kira-kira 23,300 orang."
+  },
+  {
+   "n": "Mah Meri",
+   "a": [
+    "bahasa mah meri",
+    "besisi",
+    "bahasa besisi",
+    "mahmeri"
+   ],
+   "t": 60,
+   "f": "Mah Meri dituturkan oleh kira-kira 3,000 orang di Selangor."
+  },
+  {
+   "n": "Min Bei",
+   "a": [
+    "hokchia",
+    "hok chia",
+    "fuqing",
+    "bahasa hokchia",
+    "min pei",
+    "northern min"
+   ],
+   "t": 85,
+   "f": "Min Bei dituturkan oleh kira-kira 397,000 orang di Malaysia."
+  },
+  {
+   "n": "Henghua",
+   "a": [
+    "hinghwa",
+    "henghwa",
+    "puxian",
+    "hing hua",
+    "heng hwa"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Nepali",
+   "a": [
+    "bahasa nepal",
+    "bahasa nepali"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Sindhi",
+   "a": [
+    "bahasa sindhi"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Chitty Malay",
+   "a": [
+    "chitty",
+    "melayu chitty",
+    "bahasa chitty",
+    "chetti melaka",
+    "chitty melaka",
+    "peranakan india",
+    "chetti"
+   ],
+   "t": 85,
+   "f": "Chitty Malay ialah kreol berasaskan Melayu dengan kira-kira 300 penutur di Melaka."
+  },
+  {
+   "n": "Dialek Selangor",
+   "a": [
+    "loghat selangor",
+    "selangor",
+    "bahasa selangor",
+    "melayu selangor"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Acheh",
+   "a": [
+    "acehnese",
+    "aceh",
+    "bahasa acheh",
+    "bahasa aceh",
+    "acheh malaysia"
+   ],
+   "t": 85,
+   "f": "Acheh dituturkan oleh kira-kira 84,000 orang di Malaysia."
+  },
+  {
+   "n": "Mandailing",
+   "a": [
+    "bahasa mandailing",
+    "batak mandailing",
+    "mandailing malaysia"
+   ],
+   "t": 85,
+   "f": "Mandailing dituturkan oleh kira-kira 31,000 orang di Malaysia."
+  },
+  {
+   "n": "Lotud",
+   "a": [
+    "bahasa lotud",
+    "lotud tuaran",
+    "tindal",
+    "tuaran dusun"
+   ],
+   "t": 85,
+   "f": "Lotud dituturkan oleh kira-kira 20,000 orang di Sabah."
+  },
+  {
+   "n": "Tatana",
+   "a": [
+    "tatana'",
+    "bahasa tatana",
+    "kuijau tatana"
+   ],
+   "t": 85,
+   "f": "Tatana' dituturkan oleh kira-kira 21,000 orang di Sabah."
+  },
+  {
+   "n": "Tombonuo",
+   "a": [
+    "tombonuwo",
+    "bahasa tombonuo",
+    "tombonuwo sabah"
+   ],
+   "t": 85,
+   "f": "Tombonuwo dituturkan oleh kira-kira 13,000 orang di Sabah."
+  },
+  {
+   "n": "Ida'an",
+   "a": [
+    "idaan",
+    "idahan",
+    "bahasa idaan",
+    "bahasa idahan",
+    "ida'an sabah",
+    "begahak"
+   ],
+   "t": 85,
+   "f": "Ida'an dituturkan oleh kira-kira 10,000 orang di Sabah."
+  },
+  {
+   "n": "Kimaragang",
+   "a": [
+    "maragang",
+    "bahasa kimaragang",
+    "kimaragang sabah"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Kinabatangan",
+   "a": [
+    "bahasa kinabatangan",
+    "orang sungai kinabatangan",
+    "sungai kinabatangan",
+    "kinabatangan sungai"
+   ],
+   "t": 85,
+   "f": "Kinabatangan dituturkan oleh kira-kira 10,000 orang."
+  },
+  {
+   "n": "Sugut",
+   "a": [
+    "sugut dusun",
+    "bahasa sugut",
+    "dusun sugut"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Semelai",
+   "a": [
+    "bahasa semelai",
+    "semelai tasik bera"
+   ],
+   "t": 85,
+   "f": "Semelai dituturkan oleh kira-kira 4,100 orang."
+  },
+  {
+   "n": "Jah Hut",
+   "a": [
+    "jahut",
+    "bahasa jah hut",
+    "jah hut pahang"
+   ],
+   "t": 85,
+   "f": "Jah Hut dituturkan oleh kira-kira 4,191 orang di Pahang."
+  },
+  {
+   "n": "Semaq Beri",
+   "a": [
+    "semak beri",
+    "bahasa semaq beri",
+    "semaq beri pahang"
+   ],
+   "t": 85,
+   "f": "Semaq Beri dituturkan oleh kira-kira 2,000 orang."
+  },
+  {
+   "n": "Duano",
+   "a": [
+    "duano'",
+    "orang kuala",
+    "bahasa duano",
+    "orang laut duano"
+   ],
+   "t": 85,
+   "f": "Duano' dituturkan oleh kira-kira 4,000 orang di Johor."
+  },
+  {
+   "n": "Orang Seletar",
+   "a": [
+    "seletar",
+    "bahasa seletar",
+    "orang laut seletar"
+   ],
+   "t": 85,
+   "f": "Orang Seletar kira-kira 1,500 penutur di Johor."
+  },
+  {
+   "n": "Batek",
+   "a": [
+    "bahasa batek",
+    "batek de",
+    "batek pahang"
+   ],
+   "t": 85,
+   "f": "Batek dituturkan oleh kira-kira 1,000 orang."
+  },
+  {
+   "n": "Jahai",
+   "a": [
+    "bahasa jahai",
+    "jahai perak"
+   ],
+   "t": 85,
+   "f": "Jahai dituturkan oleh kira-kira 1,000 orang."
+  },
+  {
+   "n": "Cheq Wong",
+   "a": [
+    "che wong",
+    "bahasa cheq wong",
+    "chewong",
+    "che' wong"
+   ],
+   "t": 85,
+   "f": "Cheq Wong dituturkan oleh kira-kira 460 orang di Pahang."
+  },
+  {
+   "n": "Chavacano",
+   "a": [
+    "zamboangueno",
+    "zamboangueno chavacano",
+    "chavacano sabah"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Dialek Reman",
+   "a": [
+    "reman malay",
+    "melayu reman",
+    "loghat reman",
+    "bahasa reman"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Dialek Rawa",
+   "a": [
+    "rawa malay",
+    "melayu rawa",
+    "loghat rawa",
+    "bahasa rawa",
+    "rawa"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Dialek Tioman",
+   "a": [
+    "tioman malay",
+    "melayu tioman",
+    "loghat tioman",
+    "bahasa tioman",
+    "tioman"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Melayu Cocos",
+   "a": [
+    "cocos malay",
+    "bahasa cocos",
+    "cocos",
+    "cocos malay sabah",
+    "bahasa kokos"
+   ],
+   "t": 100,
+   "f": "Melayu Cocos ada kira-kira 5,000 penutur di Sabah."
+  },
+  {
+   "n": "Kerinci",
+   "a": [
+    "bahasa kerinci",
+    "kerinci malaysia"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Cham",
+   "a": [
+    "bahasa cham",
+    "cham malaysia",
+    "bahasa champa"
+   ],
+   "t": 100,
+   "f": "Cham dituturkan oleh kira-kira 13,000 orang di Malaysia."
+  },
+  {
+   "n": "Hokkien Peranakan Kelantan",
+   "a": [
+    "kelantan peranakan hokkien",
+    "peranakan cina kelantan",
+    "bahasa cina kelantan",
+    "hokkien kelantan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Hokkien Terengganu",
+   "a": [
+    "terengganuan hokkien",
+    "bahasa cina terengganu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kuijau",
+   "a": [
+    "kwijau",
+    "bahasa kuijau",
+    "kuijau sabah"
+   ],
+   "t": 100,
+   "f": "Kuijau dituturkan oleh kira-kira 7,900 orang."
+  },
+  {
+   "n": "Bonggi",
+   "a": [
+    "bonggi sabah",
+    "bahasa bonggi",
+    "banggi"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Molbog",
+   "a": [
+    "bahasa molbog",
+    "molbog sabah",
+    "molbok"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Nonukan",
+   "a": [
+    "nunukan",
+    "nonukan tidong",
+    "tidong",
+    "bahasa tidong",
+    "bahasa nonukan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Dumpas",
+   "a": [
+    "bahasa dumpas",
+    "dumpas sabah"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kota Marudu Talantang",
+   "a": [
+    "talantang",
+    "bahasa talantang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Klias River Kadazan",
+   "a": [
+    "klias kadazan",
+    "kadazan klias",
+    "bahasa klias"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Eastern Kadazan",
+   "a": [
+    "kadazan timur",
+    "bahasa kadazan timur"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Papar",
+   "a": [
+    "papar kadazan",
+    "bahasa papar",
+    "dusun papar"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Gana",
+   "a": [
+    "gana'",
+    "bahasa gana"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Berawan",
+   "a": [
+    "bahasa berawan",
+    "berawan sarawak"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bintulu",
+   "a": [
+    "bahasa bintulu",
+    "bintulu sarawak"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Bukitan",
+   "a": [
+    "bahasa bukitan",
+    "bukitan sarawak",
+    "bukitan sebop"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sebop",
+   "a": [
+    "bahasa sebop",
+    "sebop sarawak"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kajaman",
+   "a": [
+    "bahasa kajaman"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kanowit",
+   "a": [
+    "bahasa kanowit",
+    "kanowit sarawak"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kiput",
+   "a": [
+    "bahasa kiput"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lahanan",
+   "a": [
+    "bahasa lahanan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Narom",
+   "a": [
+    "bahasa narom"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sekapan",
+   "a": [
+    "bahasa sekapan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sian",
+   "a": [
+    "bahasa sian"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tutoh",
+   "a": [
+    "bahasa tutoh"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Tring",
+   "a": [
+    "bahasa tring"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ukit",
+   "a": [
+    "bahasa ukit"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Uma Lasan",
+   "a": [
+    "uma' lasan",
+    "bahasa uma lasan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Remun",
+   "a": [
+    "bahasa remun"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Seru",
+   "a": [
+    "bahasa seru"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lelak",
+   "a": [
+    "bahasa lelak"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Punan Batu",
+   "a": [
+    "punan batu sarawak",
+    "bahasa punan batu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kendayan",
+   "a": [
+    "bahasa kendayan",
+    "kanayatn"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jangkang",
+   "a": [
+    "bahasa jangkang",
+    "bidayuh jangkang"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Daro-Matu",
+   "a": [
+    "daro matu",
+    "matu daro",
+    "bahasa daro-matu",
+    "daro-matu melanau"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Murik",
+   "a": [
+    "murik kayan",
+    "bahasa murik"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Abai",
+   "a": [
+    "abai sungai",
+    "bahasa abai",
+    "abai sarawak"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Belait",
+   "a": [
+    "bahasa belait"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lengilu",
+   "a": [
+    "bahasa lengilu"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Minokok",
+   "a": [
+    "bahasa minokok"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kensiu",
+   "a": [
+    "bahasa kensiu",
+    "kensiu kedah"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kintaq",
+   "a": [
+    "bahasa kintaq",
+    "kintak"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Lanoh",
+   "a": [
+    "bahasa lanoh"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Mintil",
+   "a": [
+    "bahasa mintil"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Minriq",
+   "a": [
+    "bahasa minriq",
+    "menriq"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Jedek",
+   "a": [
+    "bahasa jedek",
+    "jedek kelantan"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Semnam",
+   "a": [
+    "bahasa semnam"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Temoq",
+   "a": [
+    "bahasa temoq"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Orang Kanaq",
+   "a": [
+    "kanaq",
+    "bahasa orang kanaq",
+    "kanaq johor"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Mos",
+   "a": [
+    "ten'edn",
+    "tenedn",
+    "bahasa mos"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Kenaboi",
+   "a": [
+    "bahasa kenaboi"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sabum",
+   "a": [
+    "bahasa sabum",
+    "sabüm"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Wila",
+   "a": [
+    "wila'",
+    "bahasa wila"
+   ],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

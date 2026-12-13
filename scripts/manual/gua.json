@@ -1,0 +1,905 @@
+{
+ "id": "gua",
+ "q": "Namakan satu gua di Malaysia",
+ "strip": [
+  "gua",
+  "cave",
+  "caves"
+ ],
+ "answers": [
+  {
+   "n": "Batu Caves",
+   "a": [
+    "gua batu",
+    "batu cave",
+    "gua batu selangor",
+    "batu caves temple",
+    "kuil batu caves"
+   ],
+   "t": 10,
+   "f": "Kompleks gua batu kapur di Selangor dengan kira-kira 20 gua dan patung Murugan setinggi lebih kurang 43 meter. Kuil Hindu di sini siap pada 1891 dan Thaipusam disambut sejak 1892."
+  },
+  {
+   "n": "Gua Tempurung",
+   "a": [
+    "tempurung cave",
+    "gua tempurung gopeng",
+    "gua tempurung perak"
+   ],
+   "t": 10,
+   "f": "Terletak di Gopeng, Perak, panjang sekitar 3 km dan antara gua terpanjang di Semenanjung."
+  },
+  {
+   "n": "Gua Niah",
+   "a": [
+    "niah cave",
+    "niah caves",
+    "gua niah sarawak",
+    "great cave niah",
+    "gua besar niah"
+   ],
+   "t": 30,
+   "f": "Di Sarawak. Tengkorak manusia 'Deep Skull' ditemui pada Februari 1958 dan dianggar berusia sekitar 37,000 tahun."
+  },
+  {
+   "n": "Deer Cave",
+   "a": [
+    "gua rusa",
+    "gua deer",
+    "deer cave mulu"
+   ],
+   "t": 30,
+   "f": "Dalam Taman Negara Gunung Mulu, Sarawak, lorongnya selebar 120 hingga 150 meter."
+  },
+  {
+   "n": "Clearwater Cave",
+   "a": [
+    "gua air jernih",
+    "gua clearwater",
+    "clearwater cave mulu"
+   ],
+   "t": 30,
+   "f": "Dalam Gunung Mulu, Sarawak. Sistem gua ini antara yang terpanjang di Asia dengan lorong diterokai ratusan kilometer."
+  },
+  {
+   "n": "Gua Kelam",
+   "a": [
+    "kelam cave",
+    "gua kelam perlis",
+    "gua kelam kaki bukit"
+   ],
+   "t": 30,
+   "f": "Di Kaki Bukit, Perlis, gua batu kapur sepanjang sekitar 370 meter."
+  },
+  {
+   "n": "Gua Charas",
+   "a": [
+    "charas cave",
+    "gua charah",
+    "panching cave",
+    "gua panching",
+    "charah cave"
+   ],
+   "t": 30,
+   "f": "Di Pahang, dikenali juga sebagai Gua Panching, mengandungi simbol Buddha dan Hindu."
+  },
+  {
+   "n": "Gua Musang",
+   "a": [
+    "musang cave",
+    "gua musang kelantan"
+   ],
+   "t": 30,
+   "f": "Gua di Kelantan yang menjadi nama daerah Gua Musang."
+  },
+  {
+   "n": "Gomantong Caves",
+   "a": [
+    "gua gomantong",
+    "gomantong cave",
+    "gomantong",
+    "gomantong sabah"
+   ],
+   "t": 30,
+   "f": "Gua di Sabah. Gomantong disenaraikan dalam kumpulan gua Sabah."
+  },
+  {
+   "n": "Perak Tong",
+   "a": [
+    "gua perak tong",
+    "perak tong cave temple",
+    "kuil gua perak tong"
+   ],
+   "t": 30,
+   "f": "Salah satu kuil gua Ipoh di Perak."
+  },
+  {
+   "n": "Sam Poh Tong",
+   "a": [
+    "gua sam poh tong",
+    "sam poh tong cave temple",
+    "kuil gua sam poh tong"
+   ],
+   "t": 30,
+   "f": "Salah satu kuil gua Ipoh di Perak."
+  },
+  {
+   "n": "Fairy Cave",
+   "a": [
+    "gua fairy",
+    "fairy cave bau",
+    "gua pari-pari",
+    "gua pari pari"
+   ],
+   "t": 30,
+   "f": "Gua batu kapur di Bau, Sarawak."
+  },
+  {
+   "n": "Gua Gunung Runtuh",
+   "a": [
+    "gunung runtuh cave",
+    "gua gunung runtuh lenggong",
+    "gunung runtuh",
+    "gua perak man",
+    "perak man cave"
+   ],
+   "t": 60,
+   "f": "Gua di Lenggong, Perak."
+  },
+  {
+   "n": "Gua Kek Look Tong",
+   "a": [
+    "kek lok tong",
+    "kek look tong",
+    "kek lok tong cave temple",
+    "kek look tong cave temple"
+   ],
+   "t": 60,
+   "f": "Salah satu kuil gua Ipoh di Perak."
+  },
+  {
+   "n": "Gua Tambun",
+   "a": [
+    "tambun cave",
+    "gua tambun ipoh"
+   ],
+   "t": 60,
+   "f": "Gua di Lembah Kinta, Perak."
+  },
+  {
+   "n": "Gua Gunung Keriang",
+   "a": [
+    "gunung keriang cave",
+    "gua keriang",
+    "gua gunung keriang alor setar"
+   ],
+   "t": 60,
+   "f": "Gua di Kedah."
+  },
+  {
+   "n": "Gua Cerita",
+   "a": [
+    "cerita cave",
+    "gua cerita langkawi",
+    "cave of legends",
+    "gua cerita 1"
+   ],
+   "t": 60,
+   "f": "Gua di Langkawi, Kedah."
+  },
+  {
+   "n": "Gua Kelawar",
+   "a": [
+    "bat cave",
+    "gua kelawar langkawi",
+    "kelawar cave"
+   ],
+   "t": 60,
+   "f": "Gua di Langkawi, Kedah."
+  },
+  {
+   "n": "Gua Ikan",
+   "a": [
+    "ikan cave",
+    "fish cave",
+    "gua ikan dabong"
+   ],
+   "t": 60,
+   "f": "Gua di Dabong, Kelantan."
+  },
+  {
+   "n": "Gua Keris",
+   "a": [
+    "keris cave",
+    "gua keris dabong"
+   ],
+   "t": 60,
+   "f": "Gua di Dabong, Kelantan."
+  },
+  {
+   "n": "Gua Cha",
+   "a": [
+    "cha cave",
+    "gua cha kelantan"
+   ],
+   "t": 60,
+   "f": "Gua di Kelantan."
+  },
+  {
+   "n": "Gua Hari Malaysia",
+   "a": [
+    "gua padang kawad",
+    "hari malaysia cave",
+    "gua hari malaysia merapoh",
+    "padang kawad cave"
+   ],
+   "t": 60,
+   "f": "Di Merapoh, Pahang, dikenali juga sebagai Gua Padang Kawad."
+  },
+  {
+   "n": "Gunung Senyum",
+   "a": [
+    "gua gunung senyum",
+    "senyum cave",
+    "gunung senyum cave",
+    "gua senyum"
+   ],
+   "t": 60,
+   "f": "Kawasan gua di Pahang."
+  },
+  {
+   "n": "Gua Bewah",
+   "a": [
+    "bewah cave",
+    "gua bewah kenyir"
+   ],
+   "t": 60,
+   "f": "Gua di Tasik Kenyir, Terengganu."
+  },
+  {
+   "n": "Dark Cave",
+   "a": [
+    "gua gelap",
+    "dark cave batu caves",
+    "gua gelap batu caves"
+   ],
+   "t": 60,
+   "f": "Bahagian Batu Caves yang dilindungi dan hanya boleh dimasuki dengan lawatan berpandu. Rumah kepada labah-labah endemik Liphistius batuensis."
+  },
+  {
+   "n": "Temple Cave",
+   "a": [
+    "gua kuil",
+    "temple cave batu caves"
+   ],
+   "t": 60,
+   "f": "Gua utama Batu Caves yang menempatkan kuil Hindu."
+  },
+  {
+   "n": "Ramayana Cave",
+   "a": [
+    "gua ramayana",
+    "ramayana cave batu caves"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Painted Cave",
+   "a": [
+    "gua lukisan",
+    "painted cave niah",
+    "gua bercat niah"
+   ],
+   "t": 60,
+   "f": "Bersebelahan Gua Niah di Sarawak. Lukisan batunya berusia kira-kira 1,200 tahun dan ada keranda kayu 'kapal maut'."
+  },
+  {
+   "n": "Wind Cave",
+   "a": [
+    "gua angin",
+    "wind cave bau",
+    "gua angin bau"
+   ],
+   "t": 60,
+   "f": "Rizab semula jadi di Bau, Sarawak."
+  },
+  {
+   "n": "Agop Batu Tulug",
+   "a": [
+    "batu tulug caves",
+    "gua batu tulug",
+    "batu tulug",
+    "agop batu tulug caves",
+    "batu tulug cave"
+   ],
+   "t": 60,
+   "f": "Gua di Sabah."
+  },
+  {
+   "n": "Madai Cave",
+   "a": [
+    "gua madai",
+    "madai caves",
+    "gua madai kunak"
+   ],
+   "t": 60,
+   "f": "Gua di Sabah."
+  },
+  {
+   "n": "Gua Kandu",
+   "a": [
+    "kandu cave",
+    "gua kandu perak"
+   ],
+   "t": 85,
+   "f": "Salah satu gua di Lembah Kinta, Perak."
+  },
+  {
+   "n": "Gua Kanthan",
+   "a": [
+    "kanthan cave",
+    "gua kanthan chemor"
+   ],
+   "t": 85,
+   "f": "Gua di Lembah Kinta, Perak."
+  },
+  {
+   "n": "Gua Datok",
+   "a": [
+    "datok cave",
+    "gua datuk"
+   ],
+   "t": 85,
+   "f": "Gua di Lembah Kinta, Perak."
+  },
+  {
+   "n": "Gua Kerbau",
+   "a": [
+    "kerbau cave",
+    "gua kerbau kedah"
+   ],
+   "t": 85,
+   "f": "Gua di Kedah."
+  },
+  {
+   "n": "Gua Jepun",
+   "a": [
+    "japanese cave",
+    "gua jepun baling"
+   ],
+   "t": 85,
+   "f": "Gua di Baling, Kedah."
+  },
+  {
+   "n": "Gua Langsir",
+   "a": [
+    "langsir cave",
+    "gua langsir langkawi"
+   ],
+   "t": 85,
+   "f": "Gua di Langkawi, Kedah."
+  },
+  {
+   "n": "Gua Landak",
+   "a": [
+    "landak cave",
+    "gua landak langkawi"
+   ],
+   "t": 85,
+   "f": "Gua di Langkawi, Kedah."
+  },
+  {
+   "n": "Gua Buaya",
+   "a": [
+    "crocodile cave",
+    "gua buaya langkawi"
+   ],
+   "t": 85,
+   "f": "Gua di Langkawi, Kedah."
+  },
+  {
+   "n": "Gua Madu",
+   "a": [
+    "madu cave",
+    "gua madu gua musang"
+   ],
+   "t": 85,
+   "f": "Gua di daerah Gua Musang, Kelantan."
+  },
+  {
+   "n": "Gua Chiku",
+   "a": [
+    "chiku cave",
+    "gua chiku 2"
+   ],
+   "t": 85,
+   "f": "Gua di daerah Gua Musang, Kelantan."
+  },
+  {
+   "n": "Gua Air Mata Dayang",
+   "a": [
+    "air mata dayang cave",
+    "gua air mata dayang merapoh"
+   ],
+   "t": 85,
+   "f": "Gua di Merapoh, Pahang."
+  },
+  {
+   "n": "Gua Seribu Cerita",
+   "a": [
+    "seribu cerita cave",
+    "gua seribu cerita merapoh"
+   ],
+   "t": 85,
+   "f": "Gua di Merapoh, Pahang."
+  },
+  {
+   "n": "Gua Wang Burma",
+   "a": [
+    "wang burma cave",
+    "gua wang burma perlis"
+   ],
+   "t": 85,
+   "f": "Gua di Perlis."
+  },
+  {
+   "n": "Gua Bintong",
+   "a": [
+    "bintong cave",
+    "gua bintong perlis"
+   ],
+   "t": 85,
+   "f": "Gua di Perlis."
+  },
+  {
+   "n": "Gua Taat",
+   "a": [
+    "taat cave",
+    "gua taat kenyir"
+   ],
+   "t": 85,
+   "f": "Gua di Tasik Kenyir, Terengganu."
+  },
+  {
+   "n": "Gua Badak",
+   "a": [
+    "badak cave",
+    "gua badak lenggong"
+   ],
+   "t": 85,
+   "f": "Gua di Lenggong, Perak."
+  },
+  {
+   "n": "Art Gallery Cave",
+   "a": [
+    "gua galeri seni",
+    "art gallery cave batu caves"
+   ],
+   "t": 85,
+   "f": "Salah satu gua dalam kompleks Batu Caves."
+  },
+  {
+   "n": "Lang's Cave",
+   "a": [
+    "lang cave",
+    "gua lang",
+    "langs cave"
+   ],
+   "t": 85,
+   "f": "Dalam kawasan Gunung Mulu, Sarawak."
+  },
+  {
+   "n": "Sarawak Chamber",
+   "a": [
+    "sarawak chamber cave",
+    "dewan sarawak"
+   ],
+   "t": 85,
+   "f": "Antara ruang gua terbesar di dunia, di Gunung Mulu, Sarawak."
+  },
+  {
+   "n": "Baturong Cave",
+   "a": [
+    "gua baturong",
+    "baturong caves"
+   ],
+   "t": 85,
+   "f": "Gua di Sabah."
+  },
+  {
+   "n": "Gua Kelambu",
+   "a": [
+    "kelambu cave"
+   ],
+   "t": 100,
+   "f": "Gua di Baling, Kedah."
+  },
+  {
+   "n": "Gua Tembus",
+   "a": [
+    "tembus cave"
+   ],
+   "t": 100,
+   "f": "Gua di Baling, Kedah."
+  },
+  {
+   "n": "Gua Sireh",
+   "a": [
+    "sireh cave"
+   ],
+   "t": 100,
+   "f": "Gua di Baling, Kedah."
+  },
+  {
+   "n": "Gua Dangli",
+   "a": [
+    "dangli cave"
+   ],
+   "t": 100,
+   "f": "Gua di Langkawi, Kedah."
+  },
+  {
+   "n": "Gua Pasir Dagang",
+   "a": [
+    "pasir dagang cave"
+   ],
+   "t": 100,
+   "f": "Gua di Langkawi, Kedah."
+  },
+  {
+   "n": "Gua Pinang",
+   "a": [
+    "pinang cave"
+   ],
+   "t": 100,
+   "f": "Gua di Langkawi, Kedah."
+  },
+  {
+   "n": "Gua Tok Sabung",
+   "a": [
+    "tok sabung cave"
+   ],
+   "t": 100,
+   "f": "Gua di Langkawi, Kedah."
+  },
+  {
+   "n": "Gunung Reng",
+   "a": [
+    "gua gunung reng",
+    "reng cave"
+   ],
+   "t": 100,
+   "f": "Kawasan gua batu kapur di Kelantan."
+  },
+  {
+   "n": "Gua Jinjang Pelamin",
+   "a": [
+    "jinjang pelamin cave"
+   ],
+   "t": 100,
+   "f": "Gua di Merapoh, Pahang."
+  },
+  {
+   "n": "Gua Tahi Bintang",
+   "a": [
+    "tahi bintang cave"
+   ],
+   "t": 100,
+   "f": "Gua di Merapoh, Pahang."
+  },
+  {
+   "n": "Gua Batu Maloi",
+   "a": [
+    "batu maloi cave",
+    "gua maloi"
+   ],
+   "t": 100,
+   "f": "Gua talus di Negeri Sembilan."
+  },
+  {
+   "n": "Gua Pasoh",
+   "a": [
+    "pasoh caves",
+    "pasoh cave",
+    "gua gua pasoh"
+   ],
+   "t": 100,
+   "f": "Gua karst di Negeri Sembilan."
+  },
+  {
+   "n": "Gua Kajang",
+   "a": [
+    "kajang cave",
+    "gua kajang lenggong"
+   ],
+   "t": 100,
+   "f": "Gua di Lenggong, Perak."
+  },
+  {
+   "n": "Gua Tok Giring",
+   "a": [
+    "tok giring cave"
+   ],
+   "t": 100,
+   "f": "Gua di Lenggong, Perak."
+  },
+  {
+   "n": "Gua Teluk Kelawar",
+   "a": [
+    "teluk kelawar cave"
+   ],
+   "t": 100,
+   "f": "Gua di Lenggong, Perak."
+  },
+  {
+   "n": "Gua Ngaum",
+   "a": [
+    "ngaum cave"
+   ],
+   "t": 100,
+   "f": "Gua di Lenggong, Perak."
+  },
+  {
+   "n": "Gua Asar",
+   "a": [
+    "asar cave"
+   ],
+   "t": 100,
+   "f": "Gua di Lenggong, Perak."
+  },
+  {
+   "n": "Green Cathedral Cave",
+   "a": [
+    "green cathedral",
+    "gua green cathedral"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Racer Cave",
+   "a": [
+    "gua racer"
+   ],
+   "t": 100,
+   "f": "Gua di Gunung Mulu, Sarawak."
+  },
+  {
+   "n": "Cobweb Cave",
+   "a": [
+    "gua cobweb"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Drunken Forest Cave",
+   "a": [
+    "gua drunken forest"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Metric Cave",
+   "a": [
+    "gua metric"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Thunder Cave",
+   "a": [
+    "gua thunder",
+    "gua guruh"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Snake Track Cave",
+   "a": [
+    "gua snake track"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Solo Pot",
+   "a": [
+    "gua solo pot"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Tardis Cave",
+   "a": [
+    "gua tardis"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "White Rock Cave",
+   "a": [
+    "gua white rock"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Black Rock Cave",
+   "a": [
+    "gua black rock"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Stone Horse Cave",
+   "a": [
+    "gua stone horse",
+    "gua kuda batu"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Cobra Cave",
+   "a": [
+    "gua cobra"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Snail Shell Cave",
+   "a": [
+    "gua snail shell"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Hornbill's Secret Cave",
+   "a": [
+    "hornbill secret cave",
+    "gua hornbill"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Deliverance Cave",
+   "a": [
+    "gua deliverance"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Disappointment Cave",
+   "a": [
+    "gua disappointment"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Perseverance Cave",
+   "a": [
+    "gua perseverance"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Deception Cave",
+   "a": [
+    "gua deception"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Green Cave",
+   "a": [
+    "gua green"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Pepper Leaf Cave",
+   "a": [
+    "gua pepper leaf"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Biocyclone Cave",
+   "a": [
+    "gua biocyclone"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Viper's Pit",
+   "a": [
+    "vipers pit",
+    "viper pit"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Ulat Cincin Cave",
+   "a": [
+    "gua ulat cincin"
+   ],
+   "t": 100,
+   "f": "Gua di Sarawak."
+  },
+  {
+   "n": "Tapadong Cave",
+   "a": [
+    "gua tapadong"
+   ],
+   "t": 100,
+   "f": "Gua di Sabah."
+  },
+  {
+   "n": "Batu Punggul Cave",
+   "a": [
+    "gua batu punggul"
+   ],
+   "t": 100,
+   "f": "Gua di Sabah."
+  },
+  {
+   "n": "Batu Timbang Cave",
+   "a": [
+    "gua batu timbang"
+   ],
+   "t": 100,
+   "f": "Gua di Sabah."
+  },
+  {
+   "n": "Keningau Cave",
+   "a": [
+    "gua keningau"
+   ],
+   "t": 100,
+   "f": "Gua di Sabah."
+  },
+  {
+   "n": "Punan Batu Cave",
+   "a": [
+    "gua punan batu"
+   ],
+   "t": 100,
+   "f": "Gua di Sabah."
+  },
+  {
+   "n": "Sinobang Cave",
+   "a": [
+    "gua sinobang"
+   ],
+   "t": 100,
+   "f": "Gua di Sabah."
+  },
+  {
+   "n": "Sipit Cave",
+   "a": [
+    "gua sipit"
+   ],
+   "t": 100,
+   "f": "Gua di Sabah."
+  }
+ ]
+}

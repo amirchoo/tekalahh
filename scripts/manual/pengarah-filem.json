@@ -1,0 +1,920 @@
+{
+ "id": "pengarah-filem",
+ "q": "Namakan seorang pengarah filem Malaysia",
+ "strip": [
+  "pengarah",
+  "dato",
+  "datuk",
+  "dr",
+  "haji",
+  "hj",
+  "encik"
+ ],
+ "answers": [
+  {
+   "n": "P. Ramlee",
+   "a": [
+    "p ramlee",
+    "tan sri p ramlee"
+   ],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Yasmin Ahmad",
+   "a": [],
+   "t": 10,
+   "f": ""
+  },
+  {
+   "n": "Syamsul Yusof",
+   "a": [],
+   "t": 10,
+   "f": "Memenangi Pengarah Terbaik di Festival Filem Asia Pasifik ke-7 di Phnom Penh untuk Munafik."
+  },
+  {
+   "n": "Mamat Khalid",
+   "a": [],
+   "t": 30,
+   "f": "Mengarah Hantu Kak Limah, filem seram komedi 2018."
+  },
+  {
+   "n": "U-Wei Haji Saari",
+   "a": [
+    "u-wei",
+    "uwei",
+    "u wei",
+    "u-wei hj saari",
+    "uwei saari",
+    "u-wei saari",
+    "uwei hj saari"
+   ],
+   "t": 30,
+   "f": "Kaki Bakar arahannya ialah filem Malaysia pertama yang masuk Festival Filem Cannes pada 1995."
+  },
+  {
+   "n": "Shuhaimi Baba",
+   "a": [
+    "shuhaimi lua abdullah"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Osman Ali",
+   "a": [],
+   "t": 30,
+   "f": "Antara filemnya ialah Langit Cinta."
+  },
+  {
+   "n": "Afdlin Shauki",
+   "a": [
+    "afdlin"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Syafiq Yusof",
+   "a": [],
+   "t": 30,
+   "f": "Mengarah Polis Evo 3 dan Sheriff: Narko Integriti."
+  },
+  {
+   "n": "Aziz M. Osman",
+   "a": [
+    "aziz osman",
+    "aziz m osman"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Yusof Haslam",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Ahmad Idham",
+   "a": [
+    "dr ahmad idham"
+   ],
+   "t": 30,
+   "f": "Mengarah Anak Perjanjian Syaitan 2."
+  },
+  {
+   "n": "Chiu Keng Guan",
+   "a": [
+    "chiu kengguan",
+    "chiu keng kuan"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Namewee",
+   "a": [
+    "wee meng chee",
+    "wee meng"
+   ],
+   "t": 30,
+   "f": "Mengarah dan membintangi Nasi Lemak 2.0 (2011)."
+  },
+  {
+   "n": "Adrian Teh",
+   "a": [],
+   "t": 30,
+   "f": "Mengarah Malbatt: Misi Bakara."
+  },
+  {
+   "n": "Awie",
+   "a": [
+    "wan aizuddin"
+   ],
+   "t": 30,
+   "f": "Mengarah filem Rebel."
+  },
+  {
+   "n": "Pierre Andre",
+   "a": [],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "Azhari Zain",
+   "a": [],
+   "t": 30,
+   "f": "Mengarah Abnormal: Buas."
+  },
+  {
+   "n": "James Wan",
+   "a": [],
+   "t": 30,
+   "f": "Dilahirkan di Kuching, Sarawak, dan menjadi pengarah Hollywood."
+  },
+  {
+   "n": "Pekin Ibrahim",
+   "a": [
+    "pekin"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Kabir Bhatia",
+   "a": [
+    "kabir"
+   ],
+   "t": 60,
+   "f": "Filem pertama arahannya, Cinta, mendapat sambutan baik."
+  },
+  {
+   "n": "Nik Amir Mustapha",
+   "a": [],
+   "t": 60,
+   "f": "Filem ketiganya, Imaginur, dilancarkan pada awal 2023."
+  },
+  {
+   "n": "Tunku Mona Riza",
+   "a": [
+    "mona riza"
+   ],
+   "t": 60,
+   "f": "Mengarah Rain Town (2024)."
+  },
+  {
+   "n": "Dain Said",
+   "a": [
+    "dain"
+   ],
+   "t": 60,
+   "f": "Mengarah Bunohan dan Harum Malam (2023)."
+  },
+  {
+   "n": "Amir Muhammad",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Saw Teong Hin",
+   "a": [],
+   "t": 60,
+   "f": "Mengarah You Mean The World To Me."
+  },
+  {
+   "n": "Jins Shamsuddin",
+   "a": [
+    "jins"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Hatta Azad Khan",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Rahim Razali",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Othman Hafsham",
+   "a": [],
+   "t": 60,
+   "f": "Mengarah KKC."
+  },
+  {
+   "n": "Erma Fatima",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Aziz Sattar",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "A. Razak Mohaideen",
+   "a": [
+    "razak mohaideen",
+    "abdul razak mohaideen",
+    "a razak mohaideen"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Raja Azmi",
+   "a": [],
+   "t": 60,
+   "f": "Mengarah Volkswagen Kuning."
+  },
+  {
+   "n": "Zulkarnain Azhar",
+   "a": [],
+   "t": 60,
+   "f": "Mengarah Takluk: Lahad Datu."
+  },
+  {
+   "n": "Areel Abu Bakar",
+   "a": [],
+   "t": 60,
+   "f": "Mengarah Geran dan Walid."
+  },
+  {
+   "n": "Pitt Hanif",
+   "a": [],
+   "t": 60,
+   "f": "Mengarah Coast Guard Malaysia: Ops Helang."
+  },
+  {
+   "n": "Nizam Razak",
+   "a": [],
+   "t": 60,
+   "f": "Mengarah Papa Zola: The Movie."
+  },
+  {
+   "n": "Woo Ming Jin",
+   "a": [],
+   "t": 60,
+   "f": "The Tiger Factory (2010) arahannya ditayangkan di Directors' Fortnight, Cannes."
+  },
+  {
+   "n": "Ho Yuhang",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Tan Chui Mui",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Liew Seng Tat",
+   "a": [],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "James Lee",
+   "a": [],
+   "t": 60,
+   "f": "Mengarah Legasi: Bomba the Movie bersama Frank See."
+  },
+  {
+   "n": "Karthik Shamalan",
+   "a": [
+    "karthik shaamalan"
+   ],
+   "t": 60,
+   "f": "Mengarah C4 Cinta dan Adai Mazhai Kaalam."
+  },
+  {
+   "n": "Mior Hashim Manap",
+   "a": [
+    "mior hashim"
+   ],
+   "t": 60,
+   "f": "Mengarah Imam."
+  },
+  {
+   "n": "Hishamuddin Rais",
+   "a": [
+    "hishamuddin rais"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Eddie Pak",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Edry KRU",
+   "a": [
+    "edry"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yusry KRU",
+   "a": [
+    "yusry"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Along Kamaludin",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ho Wi-ding",
+   "a": [
+    "ho wi ding"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tsai Ming-liang",
+   "a": [
+    "tsai ming liang"
+   ],
+   "t": 85,
+   "f": "Dilahirkan di Kuching, Sarawak, dan berkarya di Taiwan."
+  },
+  {
+   "n": "Edmund Yeo",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jason Chong",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lau Kok Rui",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Chong Keat Aun",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Chris Chong Chan Fui",
+   "a": [
+    "chris chong"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lee Thean-jeen",
+   "a": [
+    "lee thean jeen"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ng Tian Hann",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Tan Poi Sin",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Wong Kew-Lit",
+   "a": [
+    "wong kew lit"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Isaac Hor",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Hassan Muthalib",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Joel Soh",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jin Ong",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Adman Salleh",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "A. Rahim",
+   "a": [
+    "a rahim"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Al Jafree Md Yusop",
+   "a": [
+    "al jafree"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Rusdi Ramli",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Anwari Ashraf",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Anwardi Jamil",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Jamil Sulong",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Maria Menado",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Vimala Perumal",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Shalini Balasundaram",
+   "a": [],
+   "t": 85,
+   "f": "Mengarah filem Tamil Vinveli Devathai."
+  },
+  {
+   "n": "Nadira Ilana",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Praboo Ariva",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Ananth Subramaniam",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Perakas Rajaram",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "V. Nagaraj",
+   "a": [
+    "v nagaraj"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "L. Krishnan",
+   "a": [
+    "l krishnan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "M. S. Prem Nath",
+   "a": [
+    "prem nath",
+    "ms prem nath"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Yen Tan",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Desiree Lim",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Lim Kah Wai",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Low Ngai Yuen",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Aaron Aziz",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "A. R. Tompel",
+   "a": [
+    "ar tompel",
+    "tompel"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Mat Sentol",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Khairil M. Bahar",
+   "a": [
+    "khairil bahar"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Hussein Abu Hassan",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Murali Abdullah",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Michael Chuah",
+   "a": [],
+   "t": 85,
+   "f": "Mengarah Tuah Seed of Darkness."
+  },
+  {
+   "n": "Ambri Kailani Zain",
+   "a": [],
+   "t": 85,
+   "f": "Mengarah Black Maria."
+  },
+  {
+   "n": "Azizi Chunk Adnan",
+   "a": [
+    "azizi chunk",
+    "chunk adnan"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Azaromi Ghozali",
+   "a": [
+    "mohd azaromi ghozali"
+   ],
+   "t": 85,
+   "f": "Mengarah Waruga: Kutukan Ilmu Hitam dan Leha."
+  },
+  {
+   "n": "Farid Kamil",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Zarina Abdullah",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Gavin Yap",
+   "a": [],
+   "t": 85,
+   "f": "Mengarah Geng Kubur."
+  },
+  {
+   "n": "Faisal Ishak",
+   "a": [],
+   "t": 85,
+   "f": "Mengarah Padu the Movie."
+  },
+  {
+   "n": "Faizul A. Rashid",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Rozinor Razali",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Mat London",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Mahadi J. Murat",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Martias Ali",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Pveezi Zain",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Opie Zami",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Julian Cheah",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Michael Ang",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Eyra Rahman",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ezrie Gazali",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Fazli Yasin",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Nasir Jani",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Nurhanisham Muhammad",
+   "a": [
+    "nurhanisham"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Nazifdin Nasrudin",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Nordin Ahmad",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Rosnani Jamil",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Raja Ahmad Alauddin",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Razaisyam Rashid",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Rahila Ali",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Silver Chung",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Wan Hafiz",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Yana Samsudin",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Zek Zukry",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Zulkifli M. Osman",
+   "a": [
+    "zulkifli osman"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Z. Lokman",
+   "a": [
+    "z lokman"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Zulaikha Zakaria",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Baldev Singh",
+   "a": [],
+   "t": 100,
+   "f": "Mengarah Jiwa 8 Belas."
+  },
+  {
+   "n": "Sham Jr",
+   "a": [],
+   "t": 100,
+   "f": "Mengarah Janna Endoro."
+  },
+  {
+   "n": "Kash Villanz",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Guna Jayakumar",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Shaharuddin Dali",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sabri Yunus",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Ikhwansha Hazer",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Hafiz Nafiah",
+   "a": [],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Amor Rizan",
+   "a": [],
+   "t": 100,
+   "f": ""
+  }
+ ]
+}

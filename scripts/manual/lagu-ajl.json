@@ -1,0 +1,2788 @@
+{
+ "id": "lagu-ajl",
+ "q": "Namakan satu lagu yang pernah masuk peringkat akhir Anugerah Juara Lagu (AJL)",
+ "strip": [],
+ "answers": [
+  {
+   "n": "Isabella",
+   "a": [],
+   "t": 10,
+   "f": "AJL ke-4, nyanyian Kumpulan Search (juara)."
+  },
+  {
+   "n": "Cindai",
+   "a": [],
+   "t": 10,
+   "f": "AJL ke-13, nyanyian Siti Nurhaliza (juara)."
+  },
+  {
+   "n": "Gemilang",
+   "a": [],
+   "t": 10,
+   "f": "AJL ke-20, nyanyian Jaclyn Victor (juara)."
+  },
+  {
+   "n": "Sekadar di Pinggiran",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-1, nyanyian Francissca Peter (juara)."
+  },
+  {
+   "n": "Menaruh Harapan",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-2, nyanyian Zaiton Sameon (juara)."
+  },
+  {
+   "n": "Kau Kunci Cintaku Dalam Hatimu",
+   "a": [
+    "kau kunci cintaku",
+    "kau kunci cintaku dalam hatimu"
+   ],
+   "t": 30,
+   "f": "AJL ke-3, nyanyian Ramlah Ram (juara)."
+  },
+  {
+   "n": "Janji Manis Mu",
+   "a": [
+    "janji manismu"
+   ],
+   "t": 30,
+   "f": "AJL ke-5, nyanyian Aishah (juara)."
+  },
+  {
+   "n": "Takdir dan Waktu",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-6, nyanyian Kumpulan Mega (juara)."
+  },
+  {
+   "n": "Pada Syurga di Wajahmu",
+   "a": [
+    "pada syurga diwajahmu"
+   ],
+   "t": 30,
+   "f": "AJL ke-7, nyanyian Nash (juara)."
+  },
+  {
+   "n": "Teratai Layu di Tasik Madu",
+   "a": [
+    "teratai layu"
+   ],
+   "t": 30,
+   "f": "AJL ke-8, nyanyian Fauziah Latiff (juara)."
+  },
+  {
+   "n": "Tanya Sama Itu Hud Hud",
+   "a": [
+    "tanya sama itu hudhud",
+    "hud hud"
+   ],
+   "t": 30,
+   "f": "AJL ke-9, nyanyian M. Nasir (juara)."
+  },
+  {
+   "n": "Cinta Beralih Arah",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-10, nyanyian Aishah (juara)."
+  },
+  {
+   "n": "Jerat Percintaan",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-11, nyanyian Siti Nurhaliza (juara)."
+  },
+  {
+   "n": "Ghazal Untuk Rabiah",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-12, nyanyian Jamal Abdillah & M. Nasir (juara)."
+  },
+  {
+   "n": "Andalusia",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-14, nyanyian M. Nasir (juara)."
+  },
+  {
+   "n": "Balqis",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-15, nyanyian Siti Nurhaliza (juara)."
+  },
+  {
+   "n": "Mimpi Laila",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-16, nyanyian Yasin Sulaiman (juara)."
+  },
+  {
+   "n": "Keliru",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-17, nyanyian Ajai & Nurul (juara)."
+  },
+  {
+   "n": "Bunga-bunga Cinta",
+   "a": [
+    "bunga bunga cinta",
+    "bungabunga cinta"
+   ],
+   "t": 30,
+   "f": "AJL ke-18, nyanyian Misha Omar (juara)."
+  },
+  {
+   "n": "Relaku Pujuk",
+   "a": [
+    "rela ku pujuk",
+    "rela kupujuk"
+   ],
+   "t": 30,
+   "f": "AJL ke-19, nyanyian Kumpulan Spider (juara)."
+  },
+  {
+   "n": "Terlalu Istimewa",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-21, nyanyian Adibah Noor (juara)."
+  },
+  {
+   "n": "Itu Kamu",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-22, nyanyian Estranged (juara)."
+  },
+  {
+   "n": "Lagu Untukmu",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-23, nyanyian Meet Uncle Hussain (juara)."
+  },
+  {
+   "n": "Pergi",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-24, nyanyian Aizat Amdan (juara)."
+  },
+  {
+   "n": "Tolong Ingatkan Aku",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-25, nyanyian Ana Raffali (juara)."
+  },
+  {
+   "n": "Awan Nano",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-26, nyanyian Hafiz Suip (juara)."
+  },
+  {
+   "n": "Terukir Di Bintang",
+   "a": [
+    "terukir dibintang"
+   ],
+   "t": 30,
+   "f": "AJL ke-27, nyanyian Aizat Amdan (juara)."
+  },
+  {
+   "n": "Bahagiamu Deritaku",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-28, nyanyian Hafiz Suip (juara)."
+  },
+  {
+   "n": "Apa Khabar",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-29, nyanyian SonaOne & Joe Flizzow (juara)."
+  },
+  {
+   "n": "Potret",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-30, nyanyian Akim & The Majistret (juara)."
+  },
+  {
+   "n": "Lelaki Teragung",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-31, nyanyian Dayang Nurfaizah (juara)."
+  },
+  {
+   "n": "Jampi",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-32, nyanyian Hael Husaini (juara)."
+  },
+  {
+   "n": "Haram",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-33, nyanyian Hael Husaini & Dayang Nurfaizah (juara)."
+  },
+  {
+   "n": "Sumpah",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-34, nyanyian Aina Abdul; AJL ke-34, nyanyian Naim Daniel (juara)."
+  },
+  {
+   "n": "Gila",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-35, nyanyian Kaka Azraff, Noki & Loca B (juara)."
+  },
+  {
+   "n": "Pelukan Angkasa",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-36, nyanyian Sekumpulan Orang Gila & Shila Amzah (juara)."
+  },
+  {
+   "n": "Terus Hidup",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-37, nyanyian Aina Abdul (juara)."
+  },
+  {
+   "n": "Hasrat",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-38, nyanyian Amir Jahari (juara)."
+  },
+  {
+   "n": "Hening Rindu",
+   "a": [],
+   "t": 30,
+   "f": "AJL ke-39, nyanyian Marsha Milan (juara)."
+  },
+  {
+   "n": "Taman Rashidah Utama",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-4, nyanyian Kumpulan Wings."
+  },
+  {
+   "n": "Misteri Mimpi Syakila",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-4, nyanyian Kumpulan Wings."
+  },
+  {
+   "n": "Sekuntum Bunga Sakura Di Gurun Sahara",
+   "a": [
+    "bunga sakura di gurun sahara"
+   ],
+   "t": 60,
+   "f": "AJL ke-5, nyanyian Kumpulan Mega."
+  },
+  {
+   "n": "Mustika",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-5, nyanyian M. Nasir."
+  },
+  {
+   "n": "Sejati",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-5, nyanyian Kumpulan Wings; AJL ke-32, nyanyian Azmi Caliph Busker."
+  },
+  {
+   "n": "Memburu Rindu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-6, nyanyian Hattan."
+  },
+  {
+   "n": "Madah Berhelah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-7, nyanyian Ziana Zain."
+  },
+  {
+   "n": "Mahligai Syahdu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-7, nyanyian Hattan dan Kumpulan Double Trouble."
+  },
+  {
+   "n": "Kekasih Awal dan Akhir",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-7, nyanyian Jamal Abdillah."
+  },
+  {
+   "n": "Di Muara Sepi",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-8, nyanyian Fauziah Latiff."
+  },
+  {
+   "n": "Bonda",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-9, nyanyian M. Nasir."
+  },
+  {
+   "n": "Di Bayang Awan",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-10, nyanyian Awie."
+  },
+  {
+   "n": "Kemelut Di Muara Kasih",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-11, nyanyian Ziana Zain."
+  },
+  {
+   "n": "Sahabat",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-11, nyanyian Fauziah Latiff; AJL ke-28, nyanyian Najwa Latif, Syam Kamarul & Sleeq."
+  },
+  {
+   "n": "Senja Nan Merah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-12, nyanyian Awie & Ziana Zain."
+  },
+  {
+   "n": "Biru Mata Hitamku",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-12, nyanyian Kumpulan Wings."
+  },
+  {
+   "n": "Aku Cinta Padamu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-12, nyanyian Siti Nurhaliza."
+  },
+  {
+   "n": "Kalau Mencari Teman",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-12, nyanyian Ziana Zain."
+  },
+  {
+   "n": "Seroja",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-12, nyanyian Kumpulan Search."
+  },
+  {
+   "n": "Wajah Kekasih",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-13, nyanyian Siti Nurhaliza."
+  },
+  {
+   "n": "Bisikan Asmara",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-13, nyanyian Siti Nurhaliza."
+  },
+  {
+   "n": "Puncak Kasih",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-13, nyanyian Ziana Zain."
+  },
+  {
+   "n": "Hati Kama",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-14, nyanyian Noraniza Idris & Siti Nurhaliza."
+  },
+  {
+   "n": "Purnama Merindu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-14, nyanyian Siti Nurhaliza."
+  },
+  {
+   "n": "Satu Cinta Dua Jiwa",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-14, nyanyian Siti Nurhaliza."
+  },
+  {
+   "n": "Syurga Di Hati Kita",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-14, nyanyian Ziana Zain."
+  },
+  {
+   "n": "Samrah Mentari",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-14, nyanyian Jamal Abdillah."
+  },
+  {
+   "n": "Nian Di Hati",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-15, nyanyian Siti Nurhaliza."
+  },
+  {
+   "n": "Kau Kekasihku",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-15, nyanyian Siti Nurhaliza."
+  },
+  {
+   "n": "Percayalah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-16, nyanyian Siti Nurhaliza; AJL ke-29, nyanyian Indah Ruhaila."
+  },
+  {
+   "n": "Ya Maulai",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-16, nyanyian Siti Nurhaliza."
+  },
+  {
+   "n": "Engkau Bagaikan Permata",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-16, nyanyian Siti Nurhaliza."
+  },
+  {
+   "n": "Raikan Cinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-16, nyanyian M. Nasir."
+  },
+  {
+   "n": "Menadah Gerimis",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-17, nyanyian Ziana Zain."
+  },
+  {
+   "n": "Nirmala",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-17, nyanyian Siti Nurhaliza."
+  },
+  {
+   "n": "Bicara Manis Menghiris Kalbu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-17, nyanyian Siti Nurhaliza."
+  },
+  {
+   "n": "Ku Milikmu",
+   "a": [
+    "kumilikmu"
+   ],
+   "t": 60,
+   "f": "AJL ke-18, nyanyian Siti Nurhaliza."
+  },
+  {
+   "n": "Semalakama",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-20, nyanyian Zehra Zambri."
+  },
+  {
+   "n": "Elegi Sepi",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-20, nyanyian Azharina."
+  },
+  {
+   "n": "Pop Ye Ye",
+   "a": [
+    "pop yeye"
+   ],
+   "t": 60,
+   "f": "AJL ke-20, nyanyian Kumpulan V.E."
+  },
+  {
+   "n": "Taat",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-20, nyanyian Rohana Jalil."
+  },
+  {
+   "n": "Awan Yang Terpilu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-20, nyanyian Ning Baizura."
+  },
+  {
+   "n": "Tak Tahu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-20, nyanyian Adam."
+  },
+  {
+   "n": "Ayuh! Juragan",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-20, nyanyian Noraniza Idris."
+  },
+  {
+   "n": "Wajah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-20, nyanyian Jaclyn Victor."
+  },
+  {
+   "n": "Gaia",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-20, nyanyian Zainalabidin."
+  },
+  {
+   "n": "Aduh Saliha",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-20, nyanyian Mawi."
+  },
+  {
+   "n": "Hantaran Hati",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-21, nyanyian Bos Yusof & Rosiah Chik."
+  },
+  {
+   "n": "Juwita Citra Terindah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-21, nyanyian M. Nasir."
+  },
+  {
+   "n": "Ku Seru",
+   "a": [
+    "kuseru"
+   ],
+   "t": 60,
+   "f": "AJL ke-21, nyanyian Misha Omar."
+  },
+  {
+   "n": "Zapin Cinta SMS",
+   "a": [
+    "zapin cinta sms"
+   ],
+   "t": 60,
+   "f": "AJL ke-21, nyanyian Kumpulan Senario & Adibah Noor."
+  },
+  {
+   "n": "Diari Seorang Lelaki",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-21, nyanyian Kumpulan Pretty Ugly."
+  },
+  {
+   "n": "Mungkir Bahagia",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-21, nyanyian Hazami."
+  },
+  {
+   "n": "Candak",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-21, nyanyian Syura."
+  },
+  {
+   "n": "Lagu Jiwa Lagu Cinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-21, nyanyian Mawi & M. Nasir."
+  },
+  {
+   "n": "Warkah Buat Laila",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-21, nyanyian Zahid."
+  },
+  {
+   "n": "Tak Tercapai Akalmu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-21, nyanyian Elyana."
+  },
+  {
+   "n": "Secebis Harapan",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-21, nyanyian Nora Ariffin."
+  },
+  {
+   "n": "Angan dan Sedar",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-22, nyanyian Mawi."
+  },
+  {
+   "n": "Janjiku",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-22, nyanyian Sofaz."
+  },
+  {
+   "n": "Farhana (Putri Bumi Kenyalang)",
+   "a": [
+    "farhana"
+   ],
+   "t": 60,
+   "f": "AJL ke-22, nyanyian Jinbara."
+  },
+  {
+   "n": "Destinasi Cinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-22, nyanyian Siti Nurhaliza."
+  },
+  {
+   "n": "Sembunyi",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-22, nyanyian Misha Omar & Andy Flop Poppy."
+  },
+  {
+   "n": "Izinku Pergi",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-22, nyanyian Sahri."
+  },
+  {
+   "n": "Harapan",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-22, nyanyian Fazli Zainal."
+  },
+  {
+   "n": "Mahakarya Cinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-22, nyanyian Fiq."
+  },
+  {
+   "n": "Kasih Tercipta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-22, nyanyian Bob AF2."
+  },
+  {
+   "n": "Ceritera Cinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-22, nyanyian Jaclyn Victor & Lah V.E."
+  },
+  {
+   "n": "Dirgahayu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-22, nyanyian Ramlah Ram."
+  },
+  {
+   "n": "Kasihnya Balqis",
+   "a": [
+    "kasih nya balqis"
+   ],
+   "t": 60,
+   "f": "AJL ke-22, nyanyian Aishah."
+  },
+  {
+   "n": "Samudera",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-22, nyanyian Nora."
+  },
+  {
+   "n": "Bukan Di Sini",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-23, nyanyian Kumpulan Sofazr."
+  },
+  {
+   "n": "Lagu Kita",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-23, nyanyian Aizat Amdan."
+  },
+  {
+   "n": "Dusta Berkalang",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-23, nyanyian Aiman Sidek."
+  },
+  {
+   "n": "Cuba",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-23, nyanyian Faizal Tahir."
+  },
+  {
+   "n": "Yang Pernah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-23, nyanyian Kumpulan Estranged."
+  },
+  {
+   "n": "Hanya Di Mercu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-23, nyanyian Ayu Damit."
+  },
+  {
+   "n": "Doa Dalam Lagu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-23, nyanyian Mawi & Heliza Helmi."
+  },
+  {
+   "n": "Sampai Syurga",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-23, nyanyian Faizal Tahir."
+  },
+  {
+   "n": "Bila Nak Saksi",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-23, nyanyian Kumpulan Spider."
+  },
+  {
+   "n": "Aku Stacy",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-23, nyanyian Stacy."
+  },
+  {
+   "n": "Dingin",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-23, nyanyian Ziana Zain."
+  },
+  {
+   "n": "Persoalan Cinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-23, nyanyian Farawahida Razali."
+  },
+  {
+   "n": "Kalis Rindu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-23, nyanyian Elyana."
+  },
+  {
+   "n": "Aurora",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-24, nyanyian Richael Lawrence Gimbang."
+  },
+  {
+   "n": "Tak Mungkin Kerana Sayang",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-24, nyanyian Alyah."
+  },
+  {
+   "n": "Cinta Adam dan Hawa",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-24, nyanyian Misha Omar."
+  },
+  {
+   "n": "Masih Jelas",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-24, nyanyian Hafiz Suip."
+  },
+  {
+   "n": "Situasi",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-24, nyanyian Bunkface."
+  },
+  {
+   "n": "Pakai Buang",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-24, nyanyian Stacy."
+  },
+  {
+   "n": "Aku Skandal",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-24, nyanyian Kumpulan Hujan."
+  },
+  {
+   "n": "Rindu Terhenti",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-24, nyanyian Tomok."
+  },
+  {
+   "n": "Aku Rindu Sayang Kamu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-24, nyanyian Black Hanifah."
+  },
+  {
+   "n": "Bengang",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-24, nyanyian Akim Ahmad."
+  },
+  {
+   "n": "Dan Sebenarnya",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-24, nyanyian Yuna."
+  },
+  {
+   "n": "Kau, Aku",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-24, nyanyian Aizat Amdan."
+  },
+  {
+   "n": "Bencinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-24, nyanyian Faizal Tahir."
+  },
+  {
+   "n": "Cinta Sempurna",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-25, nyanyian Yuna."
+  },
+  {
+   "n": "Berlari",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-25, nyanyian Tomok."
+  },
+  {
+   "n": "Pelita",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-25, nyanyian Kumpulan A.P.I."
+  },
+  {
+   "n": "Kebahagiaan dalam Perpisahan",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-25."
+  },
+  {
+   "n": "Drama King",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-25, nyanyian Meet Uncle Hussain & Black Hanifah."
+  },
+  {
+   "n": "Noktah Cinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-25, nyanyian Hafiz Suip."
+  },
+  {
+   "n": "Selamat Malam",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-25, nyanyian Faizal Tahir."
+  },
+  {
+   "n": "Ku Ada Kamu",
+   "a": [
+    "kuada kamu"
+   ],
+   "t": 60,
+   "f": "AJL ke-25."
+  },
+  {
+   "n": "Extravaganza",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-25, nyanyian Kumpulan Bunkface."
+  },
+  {
+   "n": "Sofea Jane",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-25, nyanyian Black Hanifah."
+  },
+  {
+   "n": "Hanyut",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-25, nyanyian Faizal Tahir."
+  },
+  {
+   "n": "Jahat",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-25."
+  },
+  {
+   "n": "Mencari Konklusi",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-25, nyanyian Kumpulan Hujan."
+  },
+  {
+   "n": "Wanita Seluruh Dunia",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-26, nyanyian Kumpulan Projek Pistol."
+  },
+  {
+   "n": "Sedetik Lebih",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-26, nyanyian Jaclyn Victor."
+  },
+  {
+   "n": "Kekanda Adinda",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-26, nyanyian MonoloQue."
+  },
+  {
+   "n": "Gadis Semasa",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-26, nyanyian Yuna."
+  },
+  {
+   "n": "Kalau Berpacaran",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-26, nyanyian Sohaimi Mior Hassan, Ana Raffali & Altimet."
+  },
+  {
+   "n": "Cinta Muka Buku",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-26, nyanyian Najwa Latif."
+  },
+  {
+   "n": "Karma",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-26, nyanyian Faizal Tahir."
+  },
+  {
+   "n": "Kisah Hati",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-26, nyanyian Alyah."
+  },
+  {
+   "n": "Sungai Lui",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-26, nyanyian Aizat Amdan."
+  },
+  {
+   "n": "Penakut",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-26, nyanyian Yuna."
+  },
+  {
+   "n": "Beribu Sesalan",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-26, nyanyian 3 Suara."
+  },
+  {
+   "n": "Ombak Rindu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-27, nyanyian Hafiz & Adira."
+  },
+  {
+   "n": "Patah Seribu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-27."
+  },
+  {
+   "n": "Simetri",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-27, nyanyian Hazama & Amy Search."
+  },
+  {
+   "n": "Idola",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-27, nyanyian Azlan & The Typewriter."
+  },
+  {
+   "n": "Pelangi Senja",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-27, nyanyian Stacy."
+  },
+  {
+   "n": "Tanpamu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-27."
+  },
+  {
+   "n": "Teman Pengganti",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-27, nyanyian Black & RJ."
+  },
+  {
+   "n": "Ku Akui",
+   "a": [
+    "kuakui"
+   ],
+   "t": 60,
+   "f": "AJL ke-27."
+  },
+  {
+   "n": "Andaiku Bercinta Lagi",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-27, nyanyian Mojo."
+  },
+  {
+   "n": "Anak Kampung",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-27, nyanyian Jimmy Palikat & One Nation Emcees."
+  },
+  {
+   "n": "Aku Pelat",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-28, nyanyian Salammusik."
+  },
+  {
+   "n": "Takkan Terpisah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-28, nyanyian Black Hanifah."
+  },
+  {
+   "n": "In Love With You",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-28, nyanyian Aizat Amdan & Noh Salleh."
+  },
+  {
+   "n": "Hanya Aku",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-28, nyanyian Hyper Act."
+  },
+  {
+   "n": "Bosan",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-28, nyanyian Stacy."
+  },
+  {
+   "n": "Penglipurlara",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-28, nyanyian Hazama & The Penglipurlara."
+  },
+  {
+   "n": "Ikut Rentakku",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-28, nyanyian Jaclyn Victor."
+  },
+  {
+   "n": "Tanda Tanya",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-28, nyanyian Azlan & The Typewriter."
+  },
+  {
+   "n": "Kau Yang Terindah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-28, nyanyian Alyah."
+  },
+  {
+   "n": "Kalau Aku Kaya",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-28, nyanyian Altimet & Awi Rafael."
+  },
+  {
+   "n": "Malaikat",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-29, nyanyian Hazama & The Penglipur Lara."
+  },
+  {
+   "n": "Sesal Separuh Nyawa",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-29, nyanyian Alyah."
+  },
+  {
+   "n": "Gadis Jolobu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-29."
+  },
+  {
+   "n": "Romancinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-29, nyanyian Mojo & Caliph Buskers."
+  },
+  {
+   "n": "Rentak Laguku",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-29."
+  },
+  {
+   "n": "Gilalah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-29, nyanyian Stacy."
+  },
+  {
+   "n": "Di Pintu Syurga",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-29, nyanyian Dayang Nurfaizah."
+  },
+  {
+   "n": "Matahari",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-29, nyanyian Hafiz Suip."
+  },
+  {
+   "n": "Lelaki",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-29, nyanyian Najwa Mahiaddin & The Palauan."
+  },
+  {
+   "n": "Masih Aku Cinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-29, nyanyian Shila Amzah."
+  },
+  {
+   "n": "Malam Ini Kita Punya",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-30, nyanyian Bunkface."
+  },
+  {
+   "n": "Angin Kencang",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-30, nyanyian Noh Salleh."
+  },
+  {
+   "n": "Assalamualaikum",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-30, nyanyian Faizal Tahir."
+  },
+  {
+   "n": "Bukan Hal Aku",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-30, nyanyian The Good Fellas."
+  },
+  {
+   "n": "Sampai Mati",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-30, nyanyian Hazama."
+  },
+  {
+   "n": "Hanya NamaMu",
+   "a": [
+    "hanya namamu"
+   ],
+   "t": 60,
+   "f": "AJL ke-30, nyanyian Caliph Buskers."
+  },
+  {
+   "n": "Knock Knock",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-30, nyanyian Elizabeth Tan."
+  },
+  {
+   "n": "Biarkanlah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-30, nyanyian Drama Band."
+  },
+  {
+   "n": "Not For Sale",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-30, nyanyian Stacy & Altimet."
+  },
+  {
+   "n": "Mana Mungkin",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-30, nyanyian Black."
+  },
+  {
+   "n": "Tak Pernah Menyerah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-30, nyanyian Dayang Nurfaizah."
+  },
+  {
+   "n": "Obses",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-31, nyanyian Akim & The Majistret."
+  },
+  {
+   "n": "Ku Rela Dibenci",
+   "a": [
+    "kurela dibenci"
+   ],
+   "t": 60,
+   "f": "AJL ke-31, nyanyian Aiman Tino."
+  },
+  {
+   "n": "Anugerah Terindah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-31, nyanyian Black Hanifah; AJL ke-37, nyanyian Alif Satar & The Locos."
+  },
+  {
+   "n": "Setia",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-31, nyanyian Elizabeth Tan & Awi Rafael."
+  },
+  {
+   "n": "Kalah Dalam Menang",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-31, nyanyian Mawi & Syamsul Yusof."
+  },
+  {
+   "n": "Hang Pi Mana",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-31, nyanyian Khalifah."
+  },
+  {
+   "n": "Terakhir",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-31, nyanyian Sufian Suhaimi."
+  },
+  {
+   "n": "Di Amaran Mama",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-31, nyanyian Hazama & The Penglipur Lara."
+  },
+  {
+   "n": "Terima Ku Seadanya",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-31."
+  },
+  {
+   "n": "Sudah Ku Tahu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-31."
+  },
+  {
+   "n": "Selamanya Cinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-31."
+  },
+  {
+   "n": "Lebih Sempurna",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-32, nyanyian Syamel."
+  },
+  {
+   "n": "Aku Yang Sebenar",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-32, nyanyian Hazama & The Penglipurlara."
+  },
+  {
+   "n": "Menahan Rindu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-32, nyanyian Wany Hasrita."
+  },
+  {
+   "n": "Akhirnya Cinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-32, nyanyian Salma Asis."
+  },
+  {
+   "n": "Separuh Mati Ku Bercinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-32, nyanyian Dayang Nurfaizah."
+  },
+  {
+   "n": "Aku Cinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-32, nyanyian Syamel & Ernie Zakri."
+  },
+  {
+   "n": "Amboi",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-32, nyanyian Altimet."
+  },
+  {
+   "n": "Warkah Untukku",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-32, nyanyian Ara Johari."
+  },
+  {
+   "n": "Bayang",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-32, nyanyian Khai Bahar."
+  },
+  {
+   "n": "Tergantung Sepi",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-32, nyanyian Haqiem Rusli."
+  },
+  {
+   "n": "Luluh",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-33."
+  },
+  {
+   "n": "Jatuh Bangun",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-33, nyanyian Haqiem Rusli & Aman RA."
+  },
+  {
+   "n": "Nisan Cinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-33, nyanyian Siti Nordiana & Jaclyn Victor."
+  },
+  {
+   "n": "Kau Pun Sama",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-33, nyanyian Syamel."
+  },
+  {
+   "n": "Hajat",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-33, nyanyian Hael Husaini."
+  },
+  {
+   "n": "Tak Pernah Hilang",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-33, nyanyian Amylea Azizan & Kaer Azami."
+  },
+  {
+   "n": "Di Matamu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-33, nyanyian Sufian Suhaimi."
+  },
+  {
+   "n": "Semakin",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-33, nyanyian Siti Sarah."
+  },
+  {
+   "n": "Sampai Bila",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-33, nyanyian Misha Omar."
+  },
+  {
+   "n": "Dinda",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-34, nyanyian Kugiran Masdo."
+  },
+  {
+   "n": "Rampas",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-34, nyanyian Akim & The Majistret."
+  },
+  {
+   "n": "Ragaman",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-34, nyanyian Fairuz Misran."
+  },
+  {
+   "n": "Ku Bersuara",
+   "a": [
+    "kubersuara"
+   ],
+   "t": 60,
+   "f": "AJL ke-34, nyanyian Ernie Zakri."
+  },
+  {
+   "n": "Anta Permana",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-34, nyanyian Bob Yusof."
+  },
+  {
+   "n": "Peneman",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-34, nyanyian Hazama & The Penglipurlara."
+  },
+  {
+   "n": "Kisah Cinta Kita",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-34, nyanyian Hafiz Suip."
+  },
+  {
+   "n": "Bangun",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-34, nyanyian Aman RA."
+  },
+  {
+   "n": "Drama",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-34, nyanyian Drama Band."
+  },
+  {
+   "n": "Lembah Kesepian",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-34, nyanyian Haqiem Rusli."
+  },
+  {
+   "n": "7 Nasihat",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-35, nyanyian Kmy Kmo, Luca Sickta & Shiha Zikir."
+  },
+  {
+   "n": "Jangan Khianati Aku",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-35, nyanyian Azlan & The Typewriter."
+  },
+  {
+   "n": "Belenggu Rindu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-35, nyanyian Wany Hasrita & Jamal Abdillah."
+  },
+  {
+   "n": "Kau Sakiti",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-35, nyanyian Amir Masdi."
+  },
+  {
+   "n": "Semalam",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-35, nyanyian Aina Abdul."
+  },
+  {
+   "n": "Peluang Kedua",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-35."
+  },
+  {
+   "n": "Hutang",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-35, nyanyian Floor 88."
+  },
+  {
+   "n": "Gundah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-35, nyanyian Ernie Zakri."
+  },
+  {
+   "n": "Aku Bidadari Syurgamu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-35, nyanyian Aishah."
+  },
+  {
+   "n": "Purnama",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-36, nyanyian Naim Daniel."
+  },
+  {
+   "n": "Nafas Cinta",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-36, nyanyian Khai Bahar & Aina Abdul."
+  },
+  {
+   "n": "Boneka",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-36, nyanyian Firdaus Rahmat."
+  },
+  {
+   "n": "Intan Payung",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-36, nyanyian Bunga & Noraniza Idris."
+  },
+  {
+   "n": "Angkara",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-36, nyanyian Siti Nordiana."
+  },
+  {
+   "n": "AEWO",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-36, nyanyian Shiha Zikir & Noki."
+  },
+  {
+   "n": "Mimpi",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-36, nyanyian Haqiem Rusli."
+  },
+  {
+   "n": "Salahku",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-36, nyanyian Yonnyboii."
+  },
+  {
+   "n": "Sepi",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-36, nyanyian Aina Abdul."
+  },
+  {
+   "n": "Lara",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-36."
+  },
+  {
+   "n": "Korban",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-37."
+  },
+  {
+   "n": "Bahagiakan Dia",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-37, nyanyian Liza Hanim & Shila Amzah."
+  },
+  {
+   "n": "Satu Malam di Temasek",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-37, nyanyian Joe Flizzow & SonaOne."
+  },
+  {
+   "n": "Kembali Terang",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-37, nyanyian Marsha Milan."
+  },
+  {
+   "n": "Payung Pelangi",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-37."
+  },
+  {
+   "n": "Irama",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-37, nyanyian Shiha Zikir."
+  },
+  {
+   "n": "Nang",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-37, nyanyian Iman Troye."
+  },
+  {
+   "n": "Debu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-37, nyanyian Dayang Nurfaizah & Amir Masdi."
+  },
+  {
+   "n": "Sengsara",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-37, nyanyian Khai Bahar."
+  },
+  {
+   "n": "Mainan",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-37, nyanyian Naim Daniel."
+  },
+  {
+   "n": "Jangan Mati Rasa Itu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-38, nyanyian Aina Abdul."
+  },
+  {
+   "n": "Sutera",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-38, nyanyian Aisha Retno."
+  },
+  {
+   "n": "Santai",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-38."
+  },
+  {
+   "n": "Inilah Jalannya",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-38."
+  },
+  {
+   "n": "Astana",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-38."
+  },
+  {
+   "n": "Darah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-38."
+  },
+  {
+   "n": "Kalam",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-38."
+  },
+  {
+   "n": "Kucuma",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-38."
+  },
+  {
+   "n": "Bintang",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-38."
+  },
+  {
+   "n": "Waktu",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-38."
+  },
+  {
+   "n": "Selagi Ku Ada",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-38."
+  },
+  {
+   "n": "Sengaja",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-39, nyanyian Amir Masdi."
+  },
+  {
+   "n": "Pujaanku",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-39, nyanyian Kugiran Masdo & Aisyah Aziz."
+  },
+  {
+   "n": "Terus Bersinar",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-39, nyanyian Hafiz Suip."
+  },
+  {
+   "n": "Saksama",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-39, nyanyian Akim & The Majistret."
+  },
+  {
+   "n": "Aura",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-39, nyanyian Ernie Zakri."
+  },
+  {
+   "n": "Puas Sudah",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-39, nyanyian Aina Abdul."
+  },
+  {
+   "n": "Diam",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-39, nyanyian Hael Husaini."
+  },
+  {
+   "n": "Bukan Lagi Kita",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-39, nyanyian Nadeera Zaini."
+  },
+  {
+   "n": "Risiko",
+   "a": [],
+   "t": 60,
+   "f": "AJL ke-39."
+  },
+  {
+   "n": "Aku Kehilanganmu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-1, nyanyian Francissca Peter."
+  },
+  {
+   "n": "Sampaikan Salam Cintaku",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-1, nyanyian Alleycats."
+  },
+  {
+   "n": "Perjalananku",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-1, nyanyian Azman Abu Hassan."
+  },
+  {
+   "n": "Wajah Siapa di Hatimu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-1, nyanyian Azlina Aziz."
+  },
+  {
+   "n": "Suatu Waktu Dahulu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-1, nyanyian Dwen."
+  },
+  {
+   "n": "Usah Bertanya Lagi",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-1, nyanyian Siti Fairuz."
+  },
+  {
+   "n": "Derita Seorang Insan",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-1, nyanyian Alleycats."
+  },
+  {
+   "n": "Cinta yang Terbiar",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-1, nyanyian Rohana Jalil."
+  },
+  {
+   "n": "Mulanya Di Sini",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-2, nyanyian Freedom."
+  },
+  {
+   "n": "Hadirmu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-2, nyanyian Alleycats."
+  },
+  {
+   "n": "Kerna Terpaksa",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-2, nyanyian Francissca Peter."
+  },
+  {
+   "n": "Angan Angan",
+   "a": [
+    "angan-angan"
+   ],
+   "t": 85,
+   "f": "AJL ke-2, nyanyian Skyfire."
+  },
+  {
+   "n": "Mengapa Sepi Tanpa Berita",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-2, nyanyian Steps."
+  },
+  {
+   "n": "Ku Pendam Sebuah Duka",
+   "a": [
+    "kupendam sebuah duka"
+   ],
+   "t": 85,
+   "f": "AJL ke-2, nyanyian Khadijah Ibrahim."
+  },
+  {
+   "n": "Sayang Semuanya Sudah Terlambat",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-2, nyanyian Shidee."
+  },
+  {
+   "n": "Memori Luka",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-2, nyanyian Headwind."
+  },
+  {
+   "n": "Merisik Khabar",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-2, nyanyian Sudirman."
+  },
+  {
+   "n": "Sekeping Hati Yang Luka",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-2, nyanyian Alleycats."
+  },
+  {
+   "n": "Suratan Takdir",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-3, nyanyian Kumpulan Gersang."
+  },
+  {
+   "n": "Rayuanku",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-3, nyanyian Rohana Jalil."
+  },
+  {
+   "n": "Tugu Cinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-3, nyanyian Zamree."
+  },
+  {
+   "n": "Tika & Saat Ini",
+   "a": [
+    "tika dan saat ini",
+    "tika saat ini"
+   ],
+   "t": 85,
+   "f": "AJL ke-3, nyanyian Kumpulan Medicine."
+  },
+  {
+   "n": "Bila Rindu Kusebut Namamu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-3, nyanyian Siti Fairuz."
+  },
+  {
+   "n": "Ilusi Satu Penantian",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-3, nyanyian Ben Nathan."
+  },
+  {
+   "n": "Masih Aku Terasa",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-3, nyanyian Kumpulan Gersang."
+  },
+  {
+   "n": "Diriku Terbelenggu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-3, nyanyian Francissca Peter."
+  },
+  {
+   "n": "Cukuplah Sekali",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-3, nyanyian Jay Jay."
+  },
+  {
+   "n": "Sekian Lama Aku Merinduimu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-3, nyanyian Kumpulan Steps."
+  },
+  {
+   "n": "Segalanya Ku Terima",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-4, nyanyian Kumpulan Illusi."
+  },
+  {
+   "n": "Sekali Aku Jatuh Cinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-4, nyanyian Nassier Wahab."
+  },
+  {
+   "n": "Bersama Suara Hati",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-4, nyanyian Kumpulan Gersang."
+  },
+  {
+   "n": "Resahku",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-4, nyanyian Rohana Jalil."
+  },
+  {
+   "n": "Sendiri",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-4, nyanyian Kumpulan May."
+  },
+  {
+   "n": "Kad Ucapan Mu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-4, nyanyian Noorshila Amin."
+  },
+  {
+   "n": "Janganlah Menghancurkan",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-4, nyanyian Shidee."
+  },
+  {
+   "n": "Cintaku Hanyut Di Lautan Sepi",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-4, nyanyian Ramlah Ram."
+  },
+  {
+   "n": "Sangkar Emas",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-5, nyanyian Endang S. Taurina."
+  },
+  {
+   "n": "Kembang Terhalang",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-5, nyanyian Kumpulan Gamma."
+  },
+  {
+   "n": "Pusara Di Lebuhraya",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-5, nyanyian Kumpulan Ekamatra."
+  },
+  {
+   "n": "Dari Sinar Mata",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-5, nyanyian Kumpulan Bumiputera Rockers."
+  },
+  {
+   "n": "Sentuhan Kecundang",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-5, nyanyian Kumpulan Ekamatra."
+  },
+  {
+   "n": "C.I.N.T.A",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-5, nyanyian Kumpulan XPDC; AJL ke-17, nyanyian Kumpulan Flop Poppy; AJL ke-36, nyanyian Marsha Milan."
+  },
+  {
+   "n": "Suci Dalam Debu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-5, nyanyian Kumpulan Iklim."
+  },
+  {
+   "n": "Umpama Mimpi Dalam Mimpi",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-6, nyanyian Kumpulan Damasutra."
+  },
+  {
+   "n": "Penantian",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-6, nyanyian Kumpulan Blackrose."
+  },
+  {
+   "n": "Gugurnya Bunga Cinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-6, nyanyian Kumpulan Laksamana."
+  },
+  {
+   "n": "Sepi Sekuntum Mawar Merah",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-6, nyanyian Ella."
+  },
+  {
+   "n": "Patahnya Sayap Malam",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-6, nyanyian Kumpulan Masa."
+  },
+  {
+   "n": "Setelah Aku Kau Miliki",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-6, nyanyian Shima."
+  },
+  {
+   "n": "Cinta Bandar Tasik Selatan",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-6, nyanyian Kumpulan Olan."
+  },
+  {
+   "n": "Tiara",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-6, nyanyian Kumpulan Kris."
+  },
+  {
+   "n": "Antara Gadis",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-6, nyanyian Kumpulan Dinamik."
+  },
+  {
+   "n": "Pagar Padi",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-7, nyanyian Razak Ahmad."
+  },
+  {
+   "n": "Yang Remeh Temeh",
+   "a": [
+    "yang remeh temeh"
+   ],
+   "t": 85,
+   "f": "AJL ke-7, nyanyian Pak Pandir."
+  },
+  {
+   "n": "Untukmu Ibu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-7, nyanyian Kumpulan Exist."
+  },
+  {
+   "n": "Selasihku Sayang",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-7, nyanyian Adnan Abu Hassan & Syaliaty Wahab."
+  },
+  {
+   "n": "Syakila",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-7, nyanyian Razzi Rahman."
+  },
+  {
+   "n": "Sinambungan Cinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-7, nyanyian Kumpulan Graviti."
+  },
+  {
+   "n": "Siti Payung",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-7, nyanyian Liza Aziz."
+  },
+  {
+   "n": "Di Alam Fana Cinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-7, nyanyian Kumpulan Fotograf."
+  },
+  {
+   "n": "Ratnaku",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-8, nyanyian Roy Alwi."
+  },
+  {
+   "n": "Rumah Kecil Tiang Seribu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-8, nyanyian Azian Mazwan Sapuwan."
+  },
+  {
+   "n": "Dir",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-8, nyanyian Rahim Maarof."
+  },
+  {
+   "n": "Inang Bujang dan Dara",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-8, nyanyian Kumpulan Illusi."
+  },
+  {
+   "n": "Kelmarin",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-8, nyanyian Zur Eda."
+  },
+  {
+   "n": "Seni Berzaman",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-8, nyanyian To'ki."
+  },
+  {
+   "n": "Sampai Hati",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-8, nyanyian Kumpulan Spring."
+  },
+  {
+   "n": "Sudi Katakan Sudi",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-8, nyanyian Hasnol."
+  },
+  {
+   "n": "Puteri Ledang",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-8, nyanyian Lina Kamsan."
+  },
+  {
+   "n": "Teringin",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-8, nyanyian Shima."
+  },
+  {
+   "n": "Jangan Main Mata",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-9, nyanyian Rohana Jalil."
+  },
+  {
+   "n": "Curiga",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-9, nyanyian Ning Baizura."
+  },
+  {
+   "n": "Anugerah",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-9, nyanyian Kumpulan Exists."
+  },
+  {
+   "n": "Selamat Jalan Romeo",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-9, nyanyian Ramlah Ram."
+  },
+  {
+   "n": "Naluri Cinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-9, nyanyian Rohana Jalil & To'ki."
+  },
+  {
+   "n": "Mungkin",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-9, nyanyian Ning Baizura."
+  },
+  {
+   "n": "Ratib Orang Lautan",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-9, nyanyian Sheqal."
+  },
+  {
+   "n": "Usang",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-9, nyanyian Rahim Maarof."
+  },
+  {
+   "n": "Mengerti",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-9, nyanyian Kumpulan KRU."
+  },
+  {
+   "n": "Bukan Aku Tak Cinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-9, nyanyian Kumpulan Iklim."
+  },
+  {
+   "n": "Zapin Senandung Dua",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-10, nyanyian Rosiah Chik."
+  },
+  {
+   "n": "Lamunan Terhenti",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-10, nyanyian Aris Ariwatan."
+  },
+  {
+   "n": "Kau dan Aku",
+   "a": [
+    "kau & aku"
+   ],
+   "t": 85,
+   "f": "AJL ke-10, nyanyian Kumpulan Kool."
+  },
+  {
+   "n": "Diari Y.B.",
+   "a": [
+    "diari yb"
+   ],
+   "t": 85,
+   "f": "AJL ke-10, nyanyian ND Lala."
+  },
+  {
+   "n": "Di Persimpangan Dilema",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-10, nyanyian Nora Ariffin."
+  },
+  {
+   "n": "Seribu Impian",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-10, nyanyian Casey Subramaniam."
+  },
+  {
+   "n": "Cinta Dangdut",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-10, nyanyian Masleena."
+  },
+  {
+   "n": "Manis Masa Bercinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-10, nyanyian Haida Hassan."
+  },
+  {
+   "n": "Di Pintu Mahligai",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-10, nyanyian Kumpulan Iklim."
+  },
+  {
+   "n": "Meniti Hari",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-10, nyanyian Amy Mastura."
+  },
+  {
+   "n": "Bulan Cinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-11, nyanyian Kumpulan Eva."
+  },
+  {
+   "n": "Syair Cak Pong",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-11, nyanyian ND Lala."
+  },
+  {
+   "n": "Ah! Rindu Lagi",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-11, nyanyian Amelina."
+  },
+  {
+   "n": "Demam Cinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-11, nyanyian Azura Aziz."
+  },
+  {
+   "n": "Gerimis Mengundang",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-11, nyanyian Kumpulan Slam."
+  },
+  {
+   "n": "Romantis",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-11, nyanyian Kumpulan Spring."
+  },
+  {
+   "n": "Sebenarnya",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-11, nyanyian Man Bai."
+  },
+  {
+   "n": "Janji Seorang Kekasih",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-11, nyanyian Adilla Idris."
+  },
+  {
+   "n": "Bebas",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-11, nyanyian Kumpulan Kool."
+  },
+  {
+   "n": "Hela Bubu Hela",
+   "a": [
+    "hela bubu"
+   ],
+   "t": 85,
+   "f": "AJL ke-12, nyanyian Kumpulan A to Z."
+  },
+  {
+   "n": "Apa Ku Rasa",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-12, nyanyian Shima."
+  },
+  {
+   "n": "Naluri (Hadirlah Kekasih)",
+   "a": [
+    "naluri hadirlah kekasih"
+   ],
+   "t": 85,
+   "f": "AJL ke-12, nyanyian Nora Ariffin."
+  },
+  {
+   "n": "Awallah Dondang",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-12, nyanyian Noraniza Idris."
+  },
+  {
+   "n": "Itik Gembo-gembo",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-12, nyanyian Kumpulan A to Z."
+  },
+  {
+   "n": "Cemburu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-12, nyanyian Kumpulan Kool."
+  },
+  {
+   "n": "Zapin Yang Tinggal",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-13, nyanyian Ramlah Ram."
+  },
+  {
+   "n": "Joget Angan Tak Sudah",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-13, nyanyian Jay Jay."
+  },
+  {
+   "n": "Dikir Puteri",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-13, nyanyian Noraniza Idris."
+  },
+  {
+   "n": "Getaran Cinta di Jiwa",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-13, nyanyian Liza Hanim."
+  },
+  {
+   "n": "Firasat",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-13, nyanyian To'ki."
+  },
+  {
+   "n": "Bila Resah",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-13, nyanyian Anuar Zain."
+  },
+  {
+   "n": "Satu Arah",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-13, nyanyian Kumpulan Kool."
+  },
+  {
+   "n": "Juwita",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-13, nyanyian Saleem."
+  },
+  {
+   "n": "Istimewa",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-14, nyanyian Kumpulan Indigo."
+  },
+  {
+   "n": "Aku Tetap Aku",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-14, nyanyian Shima."
+  },
+  {
+   "n": "Jendela Hati",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-14, nyanyian Erra Fazira."
+  },
+  {
+   "n": "Dondang Mustika",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-14, nyanyian Kumpulan Kopratasa."
+  },
+  {
+   "n": "Hanya Satu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-14, nyanyian Nora Ariffin."
+  },
+  {
+   "n": "Dondang Dendang",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-14, nyanyian Noraniza Idris."
+  },
+  {
+   "n": "Sha Na Na",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-15, nyanyian Amy Mastura."
+  },
+  {
+   "n": "Ngajat Tampi",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-15, nyanyian Noraniza Idris."
+  },
+  {
+   "n": "Impian Realiti",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-15, nyanyian Syafinaz Selamat."
+  },
+  {
+   "n": "Tinting",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-15, nyanyian Noraniza Idris."
+  },
+  {
+   "n": "Melodi Hati",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-15, nyanyian Shawn Baharin."
+  },
+  {
+   "n": "Pasrah",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-15, nyanyian Erra Fazira."
+  },
+  {
+   "n": "Bintang Hati",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-15, nyanyian Amy Mastura."
+  },
+  {
+   "n": "Impian Cinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-15, nyanyian Rem Kassim."
+  },
+  {
+   "n": "Cepat Kaya",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-15, nyanyian Kumpulan Senario."
+  },
+  {
+   "n": "Marilah Maria",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-16, nyanyian Kumpulan Def Gab C."
+  },
+  {
+   "n": "Desa Tercinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-16, nyanyian Nora Ariffin."
+  },
+  {
+   "n": "Bahagia",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-16, nyanyian Dayang Nurfaizah."
+  },
+  {
+   "n": "Andainya Aku Bersuara",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-16, nyanyian Liza Hanim."
+  },
+  {
+   "n": "Maafkanku",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-16, nyanyian Ajai & Nurul."
+  },
+  {
+   "n": "Menyemai Cinta Bersamamu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-16, nyanyian Nora Ariffin."
+  },
+  {
+   "n": "Seandainya Masih Ada Cinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-16, nyanyian Dayang Nurfaizah."
+  },
+  {
+   "n": "Tenung-Tenung Renung-Renung",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-17, nyanyian M. Daud Kilau & Syura."
+  },
+  {
+   "n": "Akan Datang",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-17, nyanyian Amy Mastura."
+  },
+  {
+   "n": "Gelisah Mimpi",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-17, nyanyian Liza Hanim."
+  },
+  {
+   "n": "Syair Si Pari-Pari",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-17, nyanyian Zamani Ibrahim."
+  },
+  {
+   "n": "Joget Langkah Delapan",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-17, nyanyian Syazliana Abdul Karim."
+  },
+  {
+   "n": "Julia",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-17, nyanyian Kumpulan Exists."
+  },
+  {
+   "n": "Hala Timur",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-17, nyanyian Noraniza Idris."
+  },
+  {
+   "n": "Akustatik",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-18, nyanyian Kumpulan Old Automatic Garbage (OAG)."
+  },
+  {
+   "n": "Selagi Ada Cinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-18, nyanyian Ning Baizura."
+  },
+  {
+   "n": "Wassini",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-18, nyanyian Waheeda."
+  },
+  {
+   "n": "Hi Hi Bye Bye",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-18, nyanyian Ezlynn."
+  },
+  {
+   "n": "Keabadian Cinta",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-18, nyanyian Anuar Zain."
+  },
+  {
+   "n": "Salsabila",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-18, nyanyian Yasin Sulaiman."
+  },
+  {
+   "n": "Tandang Bermadah",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-18, nyanyian Noraniza Idris."
+  },
+  {
+   "n": "Percayakan Siti",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-18, nyanyian Kumpulan Exists."
+  },
+  {
+   "n": "Sinar",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-18, nyanyian Kumpulan May."
+  },
+  {
+   "n": "Hasrat Perindu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-18, nyanyian Mas Idayu."
+  },
+  {
+   "n": "Nazam Berkasih",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-19, nyanyian Syura Badron."
+  },
+  {
+   "n": "Tipah Tertipu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-19, nyanyian Kumpulan Ruffedge."
+  },
+  {
+   "n": "Semua Untukmu",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-19, nyanyian Anuar Zain."
+  },
+  {
+   "n": "Syair Pesona",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-19, nyanyian Sharifah Zarina."
+  },
+  {
+   "n": "Hanya Di Mata",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-19, nyanyian Erra Fazira."
+  },
+  {
+   "n": "Kala Hujan",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-19, nyanyian Zamani Ibrahim."
+  },
+  {
+   "n": "Hatinya Tak Tahan",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-19, nyanyian Noraniza Idris."
+  },
+  {
+   "n": "Simbiosis (Cinta Padamu)",
+   "a": [
+    "simbiosis"
+   ],
+   "t": 85,
+   "f": "AJL ke-19, nyanyian Ella."
+  },
+  {
+   "n": "Mengapa Harus Cinta?",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-19, nyanyian Vince Chong."
+  },
+  {
+   "n": "Erti Hidup",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-19, nyanyian Dayang Nurfaizah."
+  },
+  {
+   "n": "Pulangkan",
+   "a": [],
+   "t": 85,
+   "f": "AJL ke-19, nyanyian Misha Omar."
+  }
+ ]
+}

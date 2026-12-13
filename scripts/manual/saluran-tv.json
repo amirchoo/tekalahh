@@ -1,0 +1,625 @@
+{
+ "id": "saluran-tv",
+ "q": "Namakan satu saluran atau stesen TV Malaysia, termasuk yang sudah ditutup",
+ "strip": [
+  "saluran",
+  "stesen",
+  "channel",
+  "hd"
+ ],
+ "answers": [
+  {
+   "n": "TV3",
+   "a": [
+    "TV 3",
+    "TV Tiga",
+    "Saluran 3"
+   ],
+   "t": 10,
+   "f": "TV3 mula bersiaran pada 1 Jun 1984 dan kini milik Media Prima."
+  },
+  {
+   "n": "TV1",
+   "a": [
+    "TV 1",
+    "RTM 1",
+    "RTM1",
+    "Saluran 1",
+    "Channel 1",
+    "TV Satu"
+   ],
+   "t": 10,
+   "f": "TV1 ialah saluran RTM yang bermula sebagai Televisyen Malaysia pada 28 Disember 1963."
+  },
+  {
+   "n": "TV2",
+   "a": [
+    "TV 2",
+    "RTM 2",
+    "RTM2",
+    "Saluran 2",
+    "Channel 2",
+    "TV Dua"
+   ],
+   "t": 10,
+   "f": "TV2 dilancarkan pada 17 November 1969."
+  },
+  {
+   "n": "8TV",
+   "a": [
+    "8 TV",
+    "TV8",
+    "TV 8",
+    "Lapan TV"
+   ],
+   "t": 30,
+   "f": "8TV dilancarkan semula pada Januari 2004, menggantikan MetroVision di bawah pengurusan Media Prima."
+  },
+  {
+   "n": "ntv7",
+   "a": [
+    "NTV 7",
+    "NTV7",
+    "TV7",
+    "Channel 7"
+   ],
+   "t": 30,
+   "f": "ntv7 mula bersiaran pada 1998 dan dibeli Media Prima pada 2005. Saluran ini digantikan DidikTV KPM pada 2021."
+  },
+  {
+   "n": "TV9",
+   "a": [
+    "TV 9",
+    "TV Sembilan"
+   ],
+   "t": 30,
+   "f": "TV9 dilancarkan pada 2006 menggantikan Channel 9."
+  },
+  {
+   "n": "Astro Ria",
+   "a": [],
+   "t": 30,
+   "f": "Bermula sebagai Ria pada 1 Jun 1996, antara 22 saluran pertama Astro, dan dinamakan Astro Ria pada 29 September 2003."
+  },
+  {
+   "n": "Astro Prima",
+   "a": [],
+   "t": 30,
+   "f": "Saluran Melayu Astro yang menerima program Astro Warna pada 2024."
+  },
+  {
+   "n": "Astro Oasis",
+   "a": [],
+   "t": 30,
+   "f": "Saluran program Islamik Astro, dilancarkan dalam SD pada 13 Oktober 2007."
+  },
+  {
+   "n": "Astro Ceria",
+   "a": [
+    "Astro Ceria HD"
+   ],
+   "t": 30,
+   "f": "Saluran kanak-kanak Astro, dilancarkan dalam SD pada 31 Ogos 2006."
+  },
+  {
+   "n": "Astro Awani",
+   "a": [
+    "Awani",
+    "Astro News Awani"
+   ],
+   "t": 30,
+   "f": "Saluran berita Astro."
+  },
+  {
+   "n": "Astro Arena",
+   "a": [
+    "Astro Arena HD"
+   ],
+   "t": 30,
+   "f": "Saluran sukan Astro; Astro Arena 2 dinamakan semula Astro Stadium pada 2026."
+  },
+  {
+   "n": "Astro Citra",
+   "a": [
+    "Astro Mustika"
+   ],
+   "t": 30,
+   "f": "Dahulu Astro Mustika, dinamakan semula Citra pada 2018, dan menerima kandungan Astro Premier pada 20 November 2024."
+  },
+  {
+   "n": "Astro Warna",
+   "a": [],
+   "t": 30,
+   "f": "Ditutup sebagai saluran TV pada 3 Disember 2024 dan kandungan utamanya dipindahkan ke Astro Prima."
+  },
+  {
+   "n": "Astro AEC",
+   "a": [
+    "AEC",
+    "Astro Entertainment Chinese"
+   ],
+   "t": 30,
+   "f": ""
+  },
+  {
+   "n": "TV Okey",
+   "a": [
+    "TV Okay",
+    "RTMi",
+    "Muzik Aktif",
+    "TVi",
+    "TV Oke"
+   ],
+   "t": 30,
+   "f": "TV Okey dilancarkan pada 21 Mac 2018, sebelum itu dikenali sebagai RTMi, Muzik Aktif dan TVi."
+  },
+  {
+   "n": "TV AlHijrah",
+   "a": [
+    "TV Al Hijrah",
+    "Al Hijrah",
+    "TV Hijrah",
+    "Alhijrah",
+    "TV Al-Hijrah"
+   ],
+   "t": 30,
+   "f": "TV AlHijrah bermula pada 2010, dikendalikan AlHijrah Media Corporation."
+  },
+  {
+   "n": "Bernama TV",
+   "a": [
+    "Bernama",
+    "Bernama News Channel",
+    "Bernama News"
+   ],
+   "t": 30,
+   "f": "Bernama TV bermula pada 2008."
+  },
+  {
+   "n": "Berita RTM",
+   "a": [
+    "RTM News",
+    "RTM Berita",
+    "Berita RTM Channel"
+   ],
+   "t": 60,
+   "f": "Saluran berita RTM yang dilancarkan pada 25 Jun 2020."
+  },
+  {
+   "n": "Sukan RTM",
+   "a": [
+    "Sukan+",
+    "Sukan Plus",
+    "RTM Sukan"
+   ],
+   "t": 60,
+   "f": "Sukan RTM dilancarkan pada 1 April 2021 dan disenaraikan sebagai Sukan+."
+  },
+  {
+   "n": "Astro Maya",
+   "a": [
+    "Astro Maya HD"
+   ],
+   "t": 60,
+   "f": "Astro Maya HD dilancarkan pada 24 Jun 2013; pada Januari 2019 ia dipecahkan kepada simulcast HD Astro Prima dan Astro Oasis."
+  },
+  {
+   "n": "Astro Premier",
+   "a": [],
+   "t": 60,
+   "f": "Saluran Astro Premier ditamatkan pada 20 November 2024 dan kandungan utamanya dipindahkan ke Astro Citra."
+  },
+  {
+   "n": "Astro Vaanavil",
+   "a": [
+    "Vaanavil",
+    "Vanavil",
+    "Astro Vanavil"
+   ],
+   "t": 60,
+   "f": "Saluran Tamil Astro, naik taraf HD pada 2020."
+  },
+  {
+   "n": "Astro Vellithirai",
+   "a": [
+    "Vellithirai",
+    "Vellithirai HD"
+   ],
+   "t": 60,
+   "f": "Saluran filem Tamil Astro."
+  },
+  {
+   "n": "Astro Vinmeen",
+   "a": [
+    "Vinmeen",
+    "Vinmeen HD",
+    "Astro Vinmeen HD"
+   ],
+   "t": 60,
+   "f": "Saluran Tamil Astro, HD pada 2020."
+  },
+  {
+   "n": "Astro Tutor TV",
+   "a": [
+    "Tutor TV",
+    "Astro Tutor"
+   ],
+   "t": 60,
+   "f": "Kembali sebagai saluran tetap pada 9 Disember 2010."
+  },
+  {
+   "n": "Astro Xiao Tai Yang",
+   "a": [
+    "Xiao Tai Yang",
+    "XTY",
+    "Astro XTY"
+   ],
+   "t": 60,
+   "f": "Ditambah Astro pada 13 Oktober 2007 bersama Astro Oasis."
+  },
+  {
+   "n": "Astro Quan Jia",
+   "a": [
+    "Astro QJ",
+    "QJ",
+    "Quan Jia"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Astro Wah Lai Toi",
+   "a": [
+    "Wah Lai Toi",
+    "Kah Lai Toi",
+    "Astro Kah Lai Toi"
+   ],
+   "t": 60,
+   "f": ""
+  },
+  {
+   "n": "Astro SuperSport",
+   "a": [
+    "SuperSport",
+    "Astro Super Sport"
+   ],
+   "t": 60,
+   "f": "Jenama saluran sukan Astro, dijenamakan semula pada 2024."
+  },
+  {
+   "n": "Astro Bella",
+   "a": [],
+   "t": 60,
+   "f": "Ditamatkan pada 2018."
+  },
+  {
+   "n": "MetroVision",
+   "a": [
+    "Metro Vision",
+    "Metrovision TV"
+   ],
+   "t": 60,
+   "f": "Ditutup pada 1999 dan digantikan 8TV."
+  },
+  {
+   "n": "Channel 9",
+   "a": [
+    "Channel9",
+    "Saluran 9"
+   ],
+   "t": 60,
+   "f": "Dilancarkan pada 2003, berhenti pada 2005 dan dilancarkan semula sebagai TV9 pada 2006."
+  },
+  {
+   "n": "Mega TV",
+   "a": [
+    "MegaTV"
+   ],
+   "t": 60,
+   "f": "Stesen TV berbayar yang ditutup pada 2001."
+  },
+  {
+   "n": "TV6",
+   "a": [
+    "TV 6",
+    "RTM TV6"
+   ],
+   "t": 60,
+   "f": "Saluran retro RTM yang berhenti bersiaran pada 1 Julai 2026."
+  },
+  {
+   "n": "DidikTV KPM",
+   "a": [
+    "Didik TV",
+    "DidikTV",
+    "Didik TV KPM"
+   ],
+   "t": 60,
+   "f": "Bermula pada 2021, menggantikan ntv7."
+  },
+  {
+   "n": "Astro Grandstand",
+   "a": [],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Astro Premier League",
+   "a": [
+    "Astro EPL",
+    "Astro Premier League HD"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Astro Badminton",
+   "a": [
+    "Astro Badminton HD"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Astro Football",
+   "a": [
+    "Astro Football HD"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Astro Cricket",
+   "a": [
+    "Astro Cricket HD"
+   ],
+   "t": 85,
+   "f": "Digantikan Cricbuzz TV HD pada 2026."
+  },
+  {
+   "n": "Astro Golf",
+   "a": [
+    "Astro Golf HD"
+   ],
+   "t": 85,
+   "f": "Dijenamakan semula daripada Golf Channel pada 2026."
+  },
+  {
+   "n": "Astro Stadium",
+   "a": [
+    "Astro Arena 2"
+   ],
+   "t": 85,
+   "f": "Dinamakan semula daripada Astro Arena 2 pada 2026."
+  },
+  {
+   "n": "Astro Kirana",
+   "a": [],
+   "t": 85,
+   "f": "Ditamatkan pada 2009 dan digantikan Citra."
+  },
+  {
+   "n": "Astro Aruna",
+   "a": [],
+   "t": 85,
+   "f": "Ditamatkan pada 2010."
+  },
+  {
+   "n": "Astro Hitz",
+   "a": [],
+   "t": 85,
+   "f": "Ditamatkan pada 2016."
+  },
+  {
+   "n": "Astro Naura",
+   "a": [
+    "Naura HD"
+   ],
+   "t": 85,
+   "f": "Ditamatkan pada 2022."
+  },
+  {
+   "n": "Astro TVIQ",
+   "a": [
+    "TVIQ",
+    "TV IQ",
+    "Astro TVIQ HD"
+   ],
+   "t": 85,
+   "f": "Ditamatkan pada 2022."
+  },
+  {
+   "n": "Astro Best",
+   "a": [],
+   "t": 85,
+   "f": "Ditamatkan pada 2023."
+  },
+  {
+   "n": "Astro Shuang Xing",
+   "a": [
+    "Shuang Xing"
+   ],
+   "t": 85,
+   "f": "Ditutup pada 2023."
+  },
+  {
+   "n": "Astro Box Office",
+   "a": [
+    "Astro Box Office Tayangan Hebat"
+   ],
+   "t": 85,
+   "f": "Ditamatkan pada 2021."
+  },
+  {
+   "n": "TV Pendidikan",
+   "a": [
+    "TV Edu",
+    "TVP"
+   ],
+   "t": 85,
+   "f": "Berkongsi masa siaran RTM dari 1972 hingga 1999, dan kembali menerusi TV Okey pada 6 April 2020."
+  },
+  {
+   "n": "TVS",
+   "a": [
+    "TV Sarawak",
+    "TVS Sarawak"
+   ],
+   "t": 85,
+   "f": "Saluran Sarawak Media Group, dilancarkan 2020."
+  },
+  {
+   "n": "SUKE TV",
+   "a": [
+    "Suke TV",
+    "SUKE"
+   ],
+   "t": 85,
+   "f": "Bersiaran di MYTV saluran 116."
+  },
+  {
+   "n": "HyppSports",
+   "a": [
+    "Hypp Sports",
+    "Hypp Sport"
+   ],
+   "t": 85,
+   "f": "Saluran sukan HyppTV, dihentikan 2018."
+  },
+  {
+   "n": "Unifi Sports",
+   "a": [
+    "Unifi Sport",
+    "Unifi Sports HD"
+   ],
+   "t": 85,
+   "f": ""
+  },
+  {
+   "n": "Astro Sports Plus",
+   "a": [
+    "Astro Sports Plus HD"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Astro Showtime",
+   "a": [
+    "Astro Showtime HD"
+   ],
+   "t": 100,
+   "f": "Ditambah pada 2026, menggantikan saluran HBO."
+  },
+  {
+   "n": "Astro FAM Time",
+   "a": [
+    "Astro FAM Time HD"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Astro Daebak",
+   "a": [
+    "Astro Daebak HD"
+   ],
+   "t": 100,
+   "f": "Ditambah pada 2026 menggantikan ONE HD."
+  },
+  {
+   "n": "Astro Zhi Zun",
+   "a": [
+    "Zhi Zun",
+    "Astro Zhi Zun HD"
+   ],
+   "t": 100,
+   "f": "Dijenamakan semula pada 2014."
+  },
+  {
+   "n": "EduWebTV",
+   "a": [
+    "Edu Web TV"
+   ],
+   "t": 100,
+   "f": "Menggantikan TV Pendidikan pada 2008."
+  },
+  {
+   "n": "Rangkaian Ketiga",
+   "a": [
+    "Third Network",
+    "Rangkaian 3",
+    "Sabah TV"
+   ],
+   "t": 100,
+   "f": "Rangkaian Ketiga RTM berhenti bersiaran pada pertengahan 1985."
+  },
+  {
+   "n": "SIARA TV",
+   "a": [
+    "Siara"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Hankuk TV",
+   "a": [
+    "MY Hankuk TV",
+    "Hankuk"
+   ],
+   "t": 100,
+   "f": "Mula siaran ujian pada 16 Februari 2026."
+  },
+  {
+   "n": "Selangor TV",
+   "a": [
+    "Selangor Tv"
+   ],
+   "t": 100,
+   "f": ""
+  },
+  {
+   "n": "Sensasi",
+   "a": [
+    "Hypp Sensasi"
+   ],
+   "t": 100,
+   "f": "Dinamakan semula daripada saluran Hypp pada 2022."
+  },
+  {
+   "n": "Inspirasi",
+   "a": [
+    "Inspirasi HD",
+    "Hypp Inspirasi"
+   ],
+   "t": 100,
+   "f": "Dinamakan semula daripada saluran Hypp pada 2022."
+  },
+  {
+   "n": "Channel W",
+   "a": [
+    "ChannelW"
+   ],
+   "t": 100,
+   "f": "Ditamatkan pada 2019."
+  },
+  {
+   "n": "Awesome TV",
+   "a": [
+    "Awesome Tv"
+   ],
+   "t": 100,
+   "f": "Ditamatkan di Astro pada 2024."
+  },
+  {
+   "n": "Wow Shop",
+   "a": [
+    "CJ Wow Shop",
+    "Wowshop"
+   ],
+   "t": 100,
+   "f": "Dilancarkan sebagai CJ Wow Shop pada 2016 dan dinamakan Wow Shop pada 2020."
+  }
+ ]
+}
