@@ -4,6 +4,7 @@ import '@fontsource-variable/overpass'
 import './index.css'
 import App from './App.jsx'
 import { ambience } from './lib/sfx.js'
+import { resetForEpoch } from './lib/game.js'
 
 const root = createRoot(document.getElementById('root'))
 const render = (Page) => root.render(<StrictMode><Page /></StrictMode>)
@@ -13,6 +14,7 @@ const render = (Page) => root.render(<StrictMode><Page /></StrictMode>)
 if (location.pathname.startsWith('/admin')) {
   import('./Admin.jsx').then((m) => render(m.default))
 } else {
+  resetForEpoch() // before App reads today's saves
   ambience.init()
   render(App)
 }

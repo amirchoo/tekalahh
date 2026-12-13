@@ -1,7 +1,8 @@
-// Tekalahh nightly AI review of wrong guesses (Gemini, free tier).
+// Tekalahh AI review of wrong guesses (Gemini, free tier). pg_cron calls "run" every 2 hours;
+// each run reviews new guesses, then auto-accepts the safe ones (auto.ts).
 //
 // POST with header x-review-secret: <REVIEW_SECRET> and a JSON body:
-//   {"action":"run"}                              review new wrong guesses (pg_cron, nightly)
+//   {"action":"run"}                              review new wrong guesses + auto-accept (pg_cron, every 2 h)
 //   {"action":"list"}                             pending suggestions + recent AI rejections
 //   {"action":"decide","id":1,"status":"approved"} mark one suggestion approved/rejected
 //
@@ -10,11 +11,12 @@
 //
 // Secrets (dashboard → Edge Functions → Secrets): GEMINI_API_KEY, REVIEW_SECRET.
 // Optional: REVIEW_MODELS (comma list, tried in order when one is busy),
-//           REVIEW_MAX_GUESSES (default 150, the per-night cap), SITE_URL.
+//           REVIEW_MAX_GUESSES (default 150, the per-run cap), SITE_URL.
 import {
   BATCH, SCHEMA, SYSTEM, checkVerdicts, chunk, groupQueue, userMessage,
   type Prompt, type QueueRow, type Suggestion,
 } from './review.ts'
+import { autoApply } from './auto.ts'
 
 const env = (k: string) => Deno.env.get(k) ?? ''
 const REST = `${env('SUPABASE_URL')}/rest/v1`
@@ -32,7 +34,7 @@ const GEMINI_KEY = env('GEMINI_API_KEY')
 const MODELS = (env('REVIEW_MODELS') || 'gemini-3.8-flash,gemini-3.5-flash-lite,gemini-2.5-flash-lite')
   .split(',').map((m) => m.trim()).filter((m) => /^[a-z0-9.-]{1,60}$/.test(m))
 const MAX = Math.min(Number(env('REVIEW_MAX_GUESSES')) || 150, 500)
-const TIME_BUDGET = 110_000 // stop starting new model calls after this (edge wall clock is 150 s)
+const TIME_BUDGET = 90_000 // stop starting new model calls after this (edge wall clock is 150 s; auto-accept needs the rest)
 const WORKERS = 3
 const ID = /^[a-z0-9-]{1,48}$/
 
@@ -69,6 +71,22 @@ function saveRows(rows: Suggestion[]) {
     headers: { Prefer: 'resolution=ignore-duplicates,return=minimal' },
     body: JSON.stringify(rows),
   })
+}
+
+// Upload one game file to the public "data" bucket, like upload() in src/lib/adminDb.js.
+async function upload(name: string, body: unknown) {
+  const r = await fetch(`${env('SUPABASE_URL')}/storage/v1/object/data/${name}`, {
+    method: 'POST',
+    headers: {
+      apikey: KEY,
+      ...(KEY.startsWith('eyJ') ? { Authorization: `Bearer ${KEY}` } : {}),
+      'Content-Type': 'application/json',
+      'x-upsert': 'true',
+      'cache-control': 'max-age=60',
+    },
+    body: JSON.stringify(body),
+  })
+  if (!r.ok) throw new Error(`upload ${name} ${r.status}: ${(await r.text()).slice(0, 200)}`)
 }
 
 type Usage = { input: number; output: number }
@@ -176,11 +194,22 @@ async function run() {
   }
   await Promise.all(Array.from({ length: WORKERS }, worker))
 
+  let auto = { applied: [] as string[], already: 0, waiting: 0, notes: [] as string[] }
+  try {
+    auto = await autoApply(db, upload)
+    notes.push(...auto.notes)
+  } catch (e) {
+    notes.push(`auto: ${(e as Error).message.slice(0, 200)}`)
+  }
+
   const summary = {
     models: MODELS,
     queued: queue.length,
     skippedForTime: jobs.length - next,
     ...totals,
+    auto: auto.applied.length,
+    autoApplied: auto.applied,
+    autoAlready: auto.already,
     seconds: Math.round((Date.now() - start) / 1000),
     notes,
   }
@@ -190,11 +219,13 @@ async function run() {
 
 async function list() {
   const cols = 'id,created_at,prompt_id,guess,players,verdict,name,alias_of,tier,fact,confidence,reason,model,status'
-  const [pending, aiRejected] = await Promise.all([
+  const [pending, aiRejected, aiApproved] = await Promise.all([
     db(`/answer_suggestion?select=${cols}&status=eq.pending&order=players.desc,created_at.asc&limit=300`),
     db(`/answer_suggestion?select=${cols}&status=eq.rejected&decided_at=is.null&order=created_at.desc&limit=100`),
+    // approved with no decided_at = auto-accepted by the AI
+    db(`/answer_suggestion?select=${cols}&status=eq.approved&decided_at=is.null&order=id.desc&limit=100`),
   ])
-  return { pending, aiRejected }
+  return { pending, aiRejected, aiApproved }
 }
 
 async function decide(id: unknown, status: unknown) {

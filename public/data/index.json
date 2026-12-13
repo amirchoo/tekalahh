@@ -5,15 +5,13 @@
    "id": "agensi-kerajaan",
    "q": "Namakan satu agensi, jabatan atau badan berkanun (badan yang ditubuhkan melalui akta) kerajaan persekutuan Malaysia, bukan kementerian; nama penuh atau singkatan",
    "count": 241,
-   "cat": "kerajaan",
-   "since": 4
+   "cat": "kerajaan"
   },
   {
    "id": "agensi-penguatkuasa",
    "q": "Namakan satu agensi penguatkuasa undang-undang di Malaysia (nama penuh atau singkatan)",
    "count": 133,
-   "cat": "kerajaan",
-   "since": 4
+   "cat": "kerajaan"
   },
   {
    "id": "airport",
@@ -25,22 +23,19 @@
    "id": "airterjun",
    "q": "Namakan satu air terjun di Malaysia",
    "count": 311,
-   "cat": "geografi",
-   "since": 5
+   "cat": "geografi"
   },
   {
    "id": "akhbar",
    "q": "Namakan satu akhbar atau majalah Malaysia, termasuk yang sudah ditutup",
    "count": 231,
-   "cat": "syarikat",
-   "since": 5
+   "cat": "syarikat"
   },
   {
    "id": "alatmuzik",
    "q": "Namakan satu alat muzik tradisional di Malaysia",
    "count": 72,
-   "cat": "budaya",
-   "since": 5
+   "cat": "budaya"
   },
   {
    "id": "app",
@@ -52,8 +47,7 @@
    "id": "artis",
    "q": "Namakan seorang artis Malaysia (penyanyi atau pelakon)",
    "count": 1042,
-   "cat": "hiburan",
-   "since": 4
+   "cat": "hiburan"
   },
   {
    "id": "badminton",
@@ -71,8 +65,7 @@
    "id": "bantuan",
    "q": "Namakan satu bantuan, subsidi atau program kerajaan Malaysia untuk rakyat, termasuk yang sudah tamat (contoh: BR1M, PTPTN)",
    "count": 83,
-   "cat": "kerajaan",
-   "since": 6
+   "cat": "kerajaan"
   },
   {
    "id": "bas",
@@ -84,8 +77,7 @@
    "id": "biasiswa",
    "q": "Namakan satu biasiswa, tajaan atau pinjaman pendidikan yang ditawarkan di Malaysia",
    "count": 132,
-   "cat": "kerajaan",
-   "since": 5
+   "cat": "kerajaan"
   },
   {
    "id": "bola",
@@ -103,15 +95,13 @@
    "id": "buah",
    "q": "Namakan satu buah-buahan tempatan atau ulam di Malaysia",
    "count": 128,
-   "cat": "makanan",
-   "since": 5
+   "cat": "makanan"
   },
   {
    "id": "bunga",
    "q": "Namakan satu bunga yang tumbuh di Malaysia",
    "count": 59,
-   "cat": "alam",
-   "since": 7
+   "cat": "alam"
   },
   {
    "id": "daerah",
@@ -129,29 +119,25 @@
    "id": "etnik",
    "q": "Namakan satu kaum atau etnik di Malaysia",
    "count": 115,
-   "cat": "budaya",
-   "since": 7
+   "cat": "budaya"
   },
   {
    "id": "filem",
    "q": "Namakan satu filem Malaysia (tajuk filem)",
    "count": 701,
-   "cat": "hiburan",
-   "since": 5
+   "cat": "hiburan"
   },
   {
    "id": "gelaran",
    "q": "Namakan satu gelaran kehormat atau gelaran diraja di Malaysia (contoh: Datuk, Tan Sri)",
    "count": 92,
-   "cat": "budaya",
-   "since": 6
+   "cat": "budaya"
   },
   {
    "id": "glc",
    "q": "Namakan satu GLC (syarikat milik atau dikawal kerajaan) atau badan pelaburan kerajaan Malaysia",
    "count": 118,
-   "cat": "kerajaan",
-   "since": 5
+   "cat": "kerajaan"
   },
   {
    "id": "gunung",
@@ -163,8 +149,7 @@
    "id": "haiwan",
    "q": "Namakan satu haiwan liar yang terdapat di Malaysia",
    "count": 144,
-   "cat": "alam",
-   "since": 6
+   "cat": "alam"
   },
   {
    "id": "hantu",
@@ -182,22 +167,19 @@
    "id": "ikan",
    "q": "Namakan satu jenis ikan yang biasa dimakan di Malaysia",
    "count": 148,
-   "cat": "makanan",
-   "since": 6
+   "cat": "makanan"
   },
   {
    "id": "jalan-kl",
    "q": "Namakan satu jalan terkenal di Kuala Lumpur",
    "count": 108,
-   "cat": "tempat",
-   "since": 7
+   "cat": "tempat"
   },
   {
    "id": "kain",
    "q": "Namakan satu kain atau tenunan tradisional Malaysia",
    "count": 44,
-   "cat": "budaya",
-   "since": 7
+   "cat": "budaya"
   },
   {
    "id": "kartun",
@@ -209,36 +191,31 @@
    "id": "kartun-boboiboy",
    "q": "Namakan satu watak dalam BoBoiBoy (termasuk BoBoiBoy Galaxy dan filemnya)",
    "count": 130,
-   "cat": "hiburan",
-   "since": 6
+   "cat": "hiburan"
   },
   {
    "id": "kartun-ejenali",
    "q": "Namakan satu watak dalam Ejen Ali (termasuk filemnya)",
    "count": 67,
-   "cat": "hiburan",
-   "since": 6
+   "cat": "hiburan"
   },
   {
    "id": "kartun-upin",
    "q": "Namakan satu watak dalam Upin & Ipin",
    "count": 57,
-   "cat": "hiburan",
-   "since": 6
+   "cat": "hiburan"
   },
   {
    "id": "kawasan-kl",
    "q": "Namakan satu kawasan atau kejiranan di Kuala Lumpur",
    "count": 145,
-   "cat": "tempat",
-   "since": 5
+   "cat": "tempat"
   },
   {
    "id": "kecantikan",
    "q": "Namakan satu jenama kecantikan atau penjagaan diri yang berasal dari Malaysia",
    "count": 65,
-   "cat": "syarikat",
-   "since": 6
+   "cat": "syarikat"
   },
   {
    "id": "kelabbola",
@@ -250,15 +227,13 @@
    "id": "kementerian",
    "q": "Namakan satu kementerian Kerajaan Malaysia (sekarang atau dahulu)",
    "count": 38,
-   "cat": "kerajaan",
-   "since": 6
+   "cat": "kerajaan"
   },
   {
    "id": "kerajaan-lama",
    "q": "Namakan satu kerajaan, kesultanan atau empayar lama yang pernah memerintah sebahagian Malaysia hari ini",
    "count": 47,
-   "cat": "sejarah",
-   "since": 5
+   "cat": "sejarah"
   },
   {
    "id": "kereta",
@@ -270,15 +245,13 @@
    "id": "kicap-sos",
    "q": "Namakan satu jenama kicap, sos, sambal atau rempah yang berasal dari Malaysia",
    "count": 49,
-   "cat": "syarikat",
-   "since": 6
+   "cat": "syarikat"
   },
   {
    "id": "kota",
    "q": "Namakan satu kota, kubu atau tapak bersejarah di Malaysia",
    "count": 112,
-   "cat": "sejarah",
-   "since": 5
+   "cat": "sejarah"
   },
   {
    "id": "kuih",
@@ -290,36 +263,31 @@
    "id": "kumpulan",
    "q": "Namakan satu kumpulan muzik atau band dari Malaysia",
    "count": 272,
-   "cat": "hiburan",
-   "since": 4
+   "cat": "hiburan"
   },
   {
    "id": "lagu-rakyat",
    "q": "Namakan satu lagu rakyat Malaysia",
    "count": 40,
-   "cat": "budaya",
-   "since": 7
+   "cat": "budaya"
   },
   {
    "id": "lagu-raya",
    "q": "Namakan satu lagu Hari Raya Aidilfitri Malaysia",
    "count": 191,
-   "cat": "hiburan",
-   "since": 5
+   "cat": "hiburan"
   },
   {
    "id": "lagu-siti",
    "q": "Namakan satu lagu nyanyian Dato' Sri Siti Nurhaliza",
    "count": 344,
-   "cat": "hiburan",
-   "since": 4
+   "cat": "hiburan"
   },
   {
    "id": "lauk",
    "q": "Namakan satu lauk nasi campur",
    "count": 82,
-   "cat": "makanan",
-   "since": 7
+   "cat": "makanan"
   },
   {
    "id": "lebuhraya",
@@ -385,15 +353,13 @@
    "id": "menteri",
    "q": "Namakan seorang menteri kabinet Malaysia, semasa atau bekas",
    "count": 260,
-   "cat": "politik",
-   "since": 4
+   "cat": "politik"
   },
   {
    "id": "menteribesar",
    "q": "Namakan seorang Menteri Besar atau Ketua Menteri, semasa atau bekas",
    "count": 155,
-   "cat": "politik",
-   "since": 4
+   "cat": "politik"
   },
   {
    "id": "mrsm",
@@ -405,8 +371,7 @@
    "id": "muzium",
    "q": "Namakan satu muzium di Malaysia",
    "count": 182,
-   "cat": "sejarah",
-   "since": 5
+   "cat": "sejarah"
   },
   {
    "id": "nasi",
@@ -418,22 +383,19 @@
    "id": "olimpik",
    "q": "Namakan seorang atlet yang pernah mewakili Malaysia di Sukan Olimpik",
    "count": 398,
-   "cat": "sukan",
-   "since": 5
+   "cat": "sukan"
   },
   {
    "id": "pakaian",
    "q": "Namakan satu pakaian tradisional di Malaysia",
    "count": 74,
-   "cat": "budaya",
-   "since": 6
+   "cat": "budaya"
   },
   {
    "id": "panggilan",
    "q": "Namakan satu panggilan untuk ahli keluarga yang digunakan di Malaysia (dalam apa-apa bahasa)",
    "count": 191,
-   "cat": "budaya",
-   "since": 5
+   "cat": "budaya"
   },
   {
    "id": "pantai",
@@ -445,36 +407,31 @@
    "id": "parlimen",
    "q": "Namakan seorang Ahli Parlimen Dewan Rakyat penggal ke-15 (sejak Pilihan Raya Umum ke-15, PRU15, 2022)",
    "count": 225,
-   "cat": "politik",
-   "since": 4
+   "cat": "politik"
   },
   {
    "id": "parti",
    "q": "Namakan satu parti atau gabungan politik Malaysia, termasuk yang telah dibubarkan",
    "count": 207,
-   "cat": "politik",
-   "since": 4
+   "cat": "politik"
   },
   {
    "id": "pasaraya",
    "q": "Namakan satu rangkaian pasar raya, hypermarket atau kedai serbaneka (convenience store) yang berasal dari Malaysia, termasuk yang sudah ditutup",
    "count": 101,
-   "cat": "syarikat",
-   "since": 5
+   "cat": "syarikat"
   },
   {
    "id": "pasukan",
    "q": "Namakan satu pasukan, rejimen atau unit keselamatan di Malaysia (Angkatan Tentera Malaysia, Polis Diraja Malaysia atau agensi lain)",
    "count": 74,
-   "cat": "kerajaan",
-   "since": 5
+   "cat": "kerajaan"
   },
   {
    "id": "pelancongan",
    "q": "Namakan satu tempat pelancongan di Malaysia",
    "count": 193,
-   "cat": "tempat",
-   "since": 7
+   "cat": "tempat"
   },
   {
    "id": "pelawak",
@@ -492,43 +449,37 @@
    "id": "perayaan",
    "q": "Namakan satu perayaan atau hari cuti umum yang disambut di Malaysia",
    "count": 90,
-   "cat": "budaya",
-   "since": 5
+   "cat": "budaya"
   },
   {
    "id": "peristiwa",
    "q": "Namakan satu peristiwa penting dalam sejarah Malaysia",
    "count": 122,
-   "cat": "sejarah",
-   "since": 6
+   "cat": "sejarah"
   },
   {
    "id": "permainan",
    "q": "Namakan satu permainan tradisional di Malaysia",
    "count": 53,
-   "cat": "budaya",
-   "since": 5
+   "cat": "budaya"
   },
   {
    "id": "politik",
    "q": "Namakan seorang ahli politik Malaysia, semasa atau bekas",
    "count": 1892,
-   "cat": "politik",
-   "since": 7
+   "cat": "politik"
   },
   {
    "id": "pramlee",
    "q": "Namakan satu filem lakonan atau arahan P. Ramlee",
    "count": 67,
-   "cat": "hiburan",
-   "since": 5
+   "cat": "hiburan"
   },
   {
    "id": "pramlee-lagu",
    "q": "Namakan satu lagu nyanyian atau ciptaan P. Ramlee",
    "count": 306,
-   "cat": "hiburan",
-   "since": 6
+   "cat": "hiburan"
   },
   {
    "id": "pulau",
@@ -540,8 +491,7 @@
    "id": "radio",
    "q": "Namakan satu stesen radio di Malaysia, termasuk yang sudah ditutup",
    "count": 94,
-   "cat": "hiburan",
-   "since": 5
+   "cat": "hiburan"
   },
   {
    "id": "realiti",
@@ -565,15 +515,13 @@
    "id": "sambal",
    "q": "Namakan satu jenis sambal",
    "count": 41,
-   "cat": "makanan",
-   "since": 7
+   "cat": "makanan"
   },
   {
    "id": "senjata",
    "q": "Namakan satu senjata tradisional di Malaysia",
    "count": 51,
-   "cat": "budaya",
-   "since": 6
+   "cat": "budaya"
   },
   {
    "id": "seram",
@@ -585,8 +533,7 @@
    "id": "skuasy",
    "q": "Namakan seorang pemain skuasy yang pernah mewakili Malaysia",
    "count": 58,
-   "cat": "sukan",
-   "since": 5
+   "cat": "sukan"
   },
   {
    "id": "snek",
@@ -610,8 +557,7 @@
    "id": "stesen-ktm",
    "q": "Namakan satu stesen keretapi KTM (Komuter, ETS atau Tren Timur), termasuk yang sudah ditutup",
    "count": 175,
-   "cat": "pengangkutan",
-   "since": 6
+   "cat": "pengangkutan"
   },
   {
    "id": "sungai",
@@ -623,8 +569,7 @@
    "id": "tarian",
    "q": "Namakan satu tarian tradisional di Malaysia",
    "count": 76,
-   "cat": "budaya",
-   "since": 5
+   "cat": "budaya"
   },
   {
    "id": "tasik",
@@ -636,15 +581,13 @@
    "id": "tokoh",
    "q": "Namakan seorang tokoh atau pahlawan dalam sejarah Malaysia",
    "count": 144,
-   "cat": "sejarah",
-   "since": 5
+   "cat": "sejarah"
   },
   {
    "id": "ulam",
    "q": "Namakan satu ulam atau sayur kampung",
    "count": 57,
-   "cat": "alam",
-   "since": 7
+   "cat": "alam"
   },
   {
    "id": "uni",
@@ -656,8 +599,7 @@
    "id": "zoo",
    "q": "Namakan satu zoo, taman burung, akuarium atau pusat haiwan di Malaysia yang boleh dilawati",
    "count": 41,
-   "cat": "tempat",
-   "since": 5
+   "cat": "tempat"
   }
  ],
  "hidden": [],
@@ -678,8 +620,7 @@
    "id": "kartun-watak",
    "q": "Namakan satu watak dalam siri kartun atau animasi terbitan Malaysia",
    "count": 123,
-   "cat": "hiburan",
-   "since": 6
+   "cat": "hiburan"
   },
   {
    "id": "mall",
@@ -718,14 +659,5 @@
    "cat": "geografi"
   }
  ],
- "schedule": {
-  "3": [
-   null,
-   null,
-   null,
-   null,
-   null,
-   "agensi-kerajaan"
-  ]
- }
+ "schedule": {}
 }

@@ -18,7 +18,7 @@ const DEV = import.meta.env.DEV
 const PAGE = 80
 const AUTO_HINT = 60 // an answer added with "Auto" ranks at the end of the 60s
 const tierName = (t) => MODES.naik.tiers[t]?.name || t
-const LAUNCH = Date.UTC(2026, 11, 8)
+const LAUNCH = Date.UTC(2026, 11, 13) // day 1, same as game.js
 const dateOf = (day) =>
   new Date(LAUNCH + (day - 1) * 86400000).toLocaleDateString('ms-MY', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })
 const ago = (ts) => {
@@ -836,7 +836,7 @@ function History({ id, names, busy, run, histKey }) {
             return (
               <li key={r.id}>
                 <span className={`adm-kind k-${kind}`}>{kind}</span>
-                <span className="label" title={label}>{label} <span className="adm-muted">· {r.by ? names[r.by] || 'admin' : 'skrip'} · {ago(r.at)}</span></span>
+                <span className="label" title={label}>{label} <span className="adm-muted">· {r.by === AI_ID ? 'AI' : r.by ? names[r.by] || 'admin' : 'skrip'} · {ago(r.at)}</span></span>
                 {canUndo ? <button disabled={busy} onClick={() => run(id, () => db.undo(r), `Undo: ${label}`)}>Undo</button> : <span />}
               </li>
             )
@@ -1047,9 +1047,11 @@ async function review(body) {
 }
 
 const CONF = { high: 'yakin', medium: 'agak yakin', low: 'kurang yakin' }
+// The AI's id in Sejarah (auto-accept, see supabase/migrations/*_ai_auto_accept.sql)
+const AI_ID = '00000000-0000-4000-8000-00000000a1a1'
 
 function Suggestions({ all, busy, run, say, onOpen }) {
-  const [data, setData] = useState(null) // {pending, aiRejected}
+  const [data, setData] = useState(null) // {pending, aiRejected, aiApproved}
   const [err, setErr] = useState('')
   const [running, setRunning] = useState(false)
   const [editing, setEditing] = useState(null) // suggestion id
@@ -1107,7 +1109,7 @@ function Suggestions({ all, busy, run, say, onOpen }) {
     setRunning(true)
     try {
       const r = await review({ action: 'run' })
-      say(`✓ ${r.queued} tekaan dalam queue · ${r.new} baru · ${r.alias} alias · ${r.invalid} ditolak · ${r.input + r.output} token${r.notes?.length ? ` · ${r.notes.length} nota` : ''}`)
+      say(`✓ ${r.queued} tekaan dalam queue · ${r.new} baru · ${r.alias} alias · ${r.invalid} ditolak · ${r.auto ? `${r.auto} auto-terima · ` : ''}${r.input + r.output} token${r.notes?.length ? ` · ${r.notes.length} nota` : ''}`)
       if (r.notes?.length) console.warn('review notes', r.notes)
       await load()
     } catch (e) {
@@ -1132,14 +1134,14 @@ function Suggestions({ all, busy, run, say, onOpen }) {
     <main className="adm-page">
       <div className="adm-bar">
         <span>
-          <b>{data.pending.length}</b> <span className="adm-muted">cadangan menunggu · AI semak tekaan salah setiap malam, anda yang putuskan</span>
+          <b>{data.pending.length}</b> <span className="adm-muted">cadangan menunggu · AI semak tekaan salah setiap 2 jam. Yakin + 2 pemain + bukan politik masuk sendiri, yang lain anda putuskan</span>
         </span>
         <button className="adm-sug-run" disabled={running} onClick={runNow} title="Panggil Gemini sekarang">
           {running ? 'Menyemak…' : 'Semak sekarang'}
         </button>
       </div>
 
-      {!data.pending.length && <p className="adm-empty">Tiada cadangan baru. Semakan seterusnya malam ni.</p>}
+      {!data.pending.length && <p className="adm-empty">Tiada cadangan baru. Semakan seterusnya dalam 2 jam.</p>}
 
       <ul className="adm-sugs">
         {data.pending.map((s) => {
@@ -1200,6 +1202,21 @@ function Suggestions({ all, busy, run, say, onOpen }) {
           )
         })}
       </ul>
+
+      {data.aiApproved?.length > 0 && (
+        <details className="adm-fixes adm-sug-rejected">
+          <summary>{data.aiApproved.length} yang AI terima sendiri <span className="adm-muted">· silap? Undo di Sejarah soalan tu</span></summary>
+          <ul>
+            {data.aiApproved.map((s) => (
+              <li key={s.id}>
+                <button className="adm-link adm-mono" onClick={() => onOpen(s.prompt_id)}>{s.prompt_id}</button>
+                <span className="label"><code>{s.guess}</code> → {s.verdict === 'alias' ? `alias ${s.alias_of}` : `baru: ${s.name}`} · {s.reason}</span>
+                <span />
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
 
       {data.aiRejected.length > 0 && (
         <details className="adm-fixes adm-sug-rejected">

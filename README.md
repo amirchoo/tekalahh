@@ -54,9 +54,11 @@ https://tekalahh.com/admin (or `npm run dev` → /admin, same database). Enter t
 
 ## AI review of wrong guesses
 
-Every night the `review-guesses` edge function takes new wrong guesses from `answer_log` and asks Gemini (free tier), one call per prompt (up to 40 guesses each), whether each one is a missing answer, a different spelling of an answer we already have, or wrong. Its suggestions show up in admin under **Cadangan AI**. Nothing goes live unless you click Terima (which saves the answer or spelling like any admin edit, and publishes it).
+Every 2 hours the `review-guesses` edge function takes new wrong guesses from `answer_log` and asks Gemini (free tier), one call per prompt (up to 40 guesses each), whether each one is a missing answer, a different spelling of an answer we already have, or wrong. Its suggestions show up in admin under **Cadangan AI**. Nothing goes live unless you click Terima (which saves the answer or spelling like any admin edit, and publishes it), except auto-accept below.
 
-- Each guess is reviewed only once (`unique (prompt_id, guess)`), and at most `REVIEW_MAX_GUESSES` (default 150) go to Gemini per night. That keeps you inside the free-tier limits, because anyone can log junk guesses.
+**Auto-accept** (`supabase/functions/review-guesses/auto.ts`, since 2026-12-13): after each run, a suggestion is applied and published by itself only if the AI said yakin, 2+ different players typed that guess (counted live), the question is not politik, and (for a new answer) it goes in with tier Auto and no fact. Everything else waits in Cadangan AI. Auto-accepted ones are listed at the bottom of that tab and show as "AI" in each question's Sejarah, where Undo works. At most 30 per run. Needs `supabase/migrations/20261213010000_ai_auto_accept.sql`.
+
+- Each guess is reviewed only once (`unique (prompt_id, guess)`), and at most `REVIEW_MAX_GUESSES` (default 150) go to Gemini per run. That keeps you inside the free-tier limits, because anyone can log junk guesses.
 - Models are tried in order (`REVIEW_MODELS`, default `gemini-3.8-flash,gemini-3.5-flash-lite,gemini-2.5-flash-lite`). Free-tier Flash models often answer 503 "high demand", and the next one is used instead. The run summary lists any skips under `notes`.
 - Free tier: Google may use the prompts to improve its products. They contain only anonymous guesses and the public answer list.
 - Guesses the AI marks invalid are rejected automatically. The latest 100 are listed at the bottom of the tab in case it got one wrong.
@@ -72,7 +74,7 @@ One-off setup (project `imdvfnbfuwptluvwwvfo`):
 6. Schedule it. Enable the `pg_cron` and `pg_net` extensions under Database → Extensions, then run this in the SQL editor with your secret pasted in. Keep this SQL out of git.
 
         select vault.create_secret('<REVIEW_SECRET>', 'review_secret');
-        select cron.schedule('tekalahh-review-guesses', '30 16 * * *',  -- 00:30 MYT
+        select cron.schedule('tekalahh-review-guesses', '0 */2 * * *',  -- every 2 hours
           $$ select net.http_post(
                url := 'https://imdvfnbfuwptluvwwvfo.supabase.co/functions/v1/review-guesses',
                headers := jsonb_build_object('Content-Type', 'application/json',
@@ -83,7 +85,7 @@ One-off setup (project `imdvfnbfuwptluvwwvfo`):
 7. Test it: `npm run dev`, open /admin → Cadangan AI → Semak sekarang. Run logs are under Edge Functions → review-guesses → Logs. To stop it: `select cron.unschedule('tekalahh-review-guesses');`
 
 ## Game rules in code
-- `src/lib/game.js`: day number (Malaysia time, day 1 = 8 Dec 2026), daily prompt schedule (seeded, all prompts used before repeats), tiers, share text, localStorage.
+- `src/lib/game.js`: day number (Malaysia time, day 1 = 13 Dec 2026, reset from 8 Dec), daily prompt schedule (seeded, all prompts used before repeats), tiers, share text, localStorage.
 - `src/lib/match.js`: typo-tolerant matching. Ties go to the more common answer.
 - Refreshing mid-question counts that question as a miss.
 

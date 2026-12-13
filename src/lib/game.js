@@ -4,7 +4,10 @@ export const PER_DAY = 7
 export const SECONDS = 20 // answer time, counted from when the answer box appears
 export const READ_SECONDS = 3 // the question shows alone first (Cho, 2026-12-11)
 export const MAX = PER_DAY * 100
-const LAUNCH_UTC = Date.UTC(2026, 11, 8) // Day 1 = 8 Dec 2026, Malaysia time
+// Day 1 = 13 Dec 2026, Malaysia time. Reset from 8 Dec on 2026-12-13 (Cho): the schedule starts over
+// clean, with every question in from day 1. Keep in step with game_day() in Supabase.
+export const EPOCH = '2026-12-13'
+const LAUNCH_UTC = Date.UTC(2026, 11, 13)
 const MYT_OFFSET = 8 * 3600 * 1000
 
 // Answers carry a rarity tier t (10 = most obvious ... 100 = rarest).
@@ -138,13 +141,10 @@ function shuffled(arr, seed) {
   return a
 }
 
-// Turun ("most common answer wins") released on day 3, 10 Dec 2026 (Cho). From TURUN_FROM the
-// schedule gives each mode its own 7 prompts a day so the reveal can't spoil the other; days before
-// it keep 7 a day, so past days and Naik's picks on day 3 stay exactly what players already saw.
+// Each mode gets its own 7 prompts a day so the Turun reveal can't spoil Naik (or the other way).
 export const TURUN_ENABLED = true
-export const TURUN_FROM = 3
 export const ACTIVE_MODES = TURUN_ENABLED ? ['naik', 'turun'] : ['naik']
-const modesOn = (day) => (TURUN_ENABLED && day >= TURUN_FROM ? 2 : 1)
+const modesOn = () => ACTIVE_MODES.length
 
 // Walk the schedule forward from day 1 so it's the same for everyone: every prompt is used once
 // before any repeats (shuffled per cycle), and a day never has two prompts from one topic family
@@ -152,9 +152,6 @@ const modesOn = (day) => (TURUN_ENABLED && day >= TURUN_FROM ? 2 : 1)
 // "manual-" is only where a question was made (scripts/manual), not a topic: each is its own family
 const familyOf = (id) => (id.startsWith('manual-') ? id : id.split('-')[0])
 const scheduleCache = new Map()
-const SPARE_SINCE_FROM = 5 // see promptsForDay
-// Prompts deleted after launch -> the day they left. Before that day they still play/sub as they did.
-const LEFT_ON = { 'peribahasa-badan': 3, 'peribahasa-buah': 3, 'peribahasa-dapur': 3, 'peribahasa-haiwan': 3 }
 
 // What the daily schedule needs from index.json. pool = every prompt the walk below runs over,
 // including ones too small to play or deleted, so adding or removing one only touches the days
@@ -178,22 +175,18 @@ export function promptsForDay(plan, day, mode) {
     if (j !== -1) out[j] = out[i] // pinned prompt was already elsewhere today: swap
     out[i] = id
   })
-  // Prompts deleted later still count as playable on days before they left, so past days don't change.
-  const kept = Object.keys(LEFT_ON).filter((id) => day < LEFT_ON[id])
-  const playable = [...plan.playable, ...kept.filter((id) => !plan.playable.includes(id))]
-  const ok = new Set(playable)
+  const ok = new Set(plan.playable)
   // A prompt joining later (since > day) can't be a sub before it joins, so adding one never
-  // reshuffles past days' subs. Prompts with since < SPARE_SINCE_FROM were already subs before
-  // this rule existed (2026-12-10) and stay in, so days 1-4 keep exactly what players saw.
+  // reshuffles past days' subs.
   const since = (id) => (plan.sinceOf || {})[id] || 1
-  const live = playable.filter((id) => since(id) < SPARE_SINCE_FROM || since(id) <= day)
+  const live = plan.playable.filter((id) => since(id) <= day)
   const spare = shuffled(live.sort(), 4409 + day)
-  // From TURUN_FROM a sub never borrows (or shares a family with) the other mode's prompts that day,
-  // and after it avoids yesterday's and tomorrow's too: the reveal would spoil it. Days 1-3 are untouched.
+  // A sub never borrows (or shares a family with) the other mode's prompts that day, and avoids
+  // yesterday's and tomorrow's too: the reveal would spoil it.
   const raw = (d, m) => walk(plan.pool, d, m, plan.catOf || {}, plan.sinceOf || {})
-  const other = mode === 'turun' ? promptsForDay(plan, day, 'naik') : day >= TURUN_FROM ? raw(day, 'turun') : []
-  const near1 = (d) => ACTIVE_MODES.flatMap((m) => raw(d, m))
-  const before = day > TURUN_FROM || (mode === 'turun' && day === TURUN_FROM) ? [...near1(day - 1), ...near1(day + 1)] : []
+  const other = mode === 'turun' ? promptsForDay(plan, day, 'naik') : ACTIVE_MODES.includes('turun') ? raw(day, 'turun') : []
+  const near1 = (d) => (d < 1 ? [] : ACTIVE_MODES.flatMap((m) => raw(d, m)))
+  const before = [...near1(day - 1), ...near1(day + 1)]
   for (let i = 0; i < out.length; i++) {
     if (ok.has(out[i])) continue
     const free = (id) => !out.includes(id) && !other.includes(id)
@@ -219,7 +212,7 @@ function walk(ids, day, mode, catOf, sinceOf) {
     const today = []
     const sorted = live(days.length + 1)
     const n = sorted.length
-    const perDay = Math.min(PER_DAY, n) * modesOn(days.length + 1)
+    const perDay = Math.min(PER_DAY, n) * modesOn()
     let tries = 0
     while (today.length < perDay && tries++ < n * 4) {
       if (!queue.length) queue = shuffled(sorted, 9173 + ++cycle)
@@ -245,7 +238,7 @@ function walk(ids, day, mode, catOf, sinceOf) {
   days.queue = queue
   const today = days[day - 1]
   const at = ACTIVE_MODES.indexOf(mode)
-  return at === -1 || at >= modesOn(day) ? [] : today.slice(at * PER_DAY, (at + 1) * PER_DAY)
+  return at === -1 || at >= modesOn() ? [] : today.slice(at * PER_DAY, (at + 1) * PER_DAY)
 }
 
 // The daily prompts (both modes) of the next `ahead` days. Random sets skip these so a player who
@@ -345,6 +338,23 @@ export function shareText(mode, day, results) {
 }
 
 // ---- storage ----
+// The day reset (EPOCH) reuses day numbers 1, 2, ... so anything saved under the old numbering
+// would show as already played. Once per device, drop the day-keyed saves and stats. Kept: the
+// player id, sound settings, the how-to flag.
+const EPOCH_KEY = 'tekalahh:epoch'
+export function resetForEpoch() {
+  try {
+    if (localStorage.getItem(EPOCH_KEY) === EPOCH) return
+    const old = []
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i)
+      if (/^tekalahh:(([a-z]+:(day|extra):\d+)|used:\d+|[a-z]+:stats|seen)$/.test(k)) old.push(k)
+    }
+    old.forEach((k) => localStorage.removeItem(k))
+    localStorage.setItem(EPOCH_KEY, EPOCH)
+  } catch { /* private mode */ }
+}
+
 const dayKey = (mode, day) => `tekalahh:${mode}:day:${day}`
 const statsKey = (mode) => `tekalahh:${mode}:stats`
 const EMPTY_STATS = { played: 0, streak: 0, best: 0, lastDay: 0 }
