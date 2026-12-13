@@ -225,6 +225,7 @@ function About({ onClose }) {
         <ul>
           <li>Tiada nama, emel atau nombor telefon diminta.</li>
           <li>Jawapan yang anda taip (betul atau salah) disimpan tanpa nama, bersama ID rawak pelayar ini, supaya kami boleh tambah jawapan yang tertinggal dan kira jumlah pemain.</li>
+          <li>Untuk menyekat spam, kami simpan kod pendek yang dijana daripada alamat IP rangkaian anda (hash bergaram). Alamat IP sebenar tidak disimpan dan kod itu tidak boleh ditukar balik kepada IP.</li>
           <li>Markah dan streak anda disimpan dalam pelayar ini sahaja. Kosongkan data laman untuk padamnya.</li>
           <li>Cadangan yang anda hantar disimpan untuk disemak admin.</li>
           <li>Iklan dipaparkan oleh Google AdSense. Google dan rakan kongsinya menggunakan kuki untuk memaparkan iklan berdasarkan lawatan anda ke laman ini dan laman lain. Anda boleh tutup iklan berperibadi di <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Tetapan Iklan Google</a>. Lihat juga <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">cara Google menggunakan data</a>.</li>
