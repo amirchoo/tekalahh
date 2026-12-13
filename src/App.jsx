@@ -69,7 +69,7 @@ export default function App() {
 
   const startPractice = (m) => {
     setMode(m)
-    if (!extrasLeft(m, day)) return // 2 plays a day per mode: the daily set + 1 extra
+    if (!extrasLeft(m, day)) return // 3 plays a day per mode: the daily set + 2 random sets
     // not today's daily questions, not any question already shown today, not the next few days'
     // daily questions (so the daily set stays fresh), and unseen ones first
     const today = ACTIVE_MODES.flatMap((x) => saved[x]?.ids?.length ? saved[x].ids : promptsForDay(plan, day, x))

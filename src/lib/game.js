@@ -305,10 +305,10 @@ export function practicePrompts(plan, exclude = []) {
 }
 
 // ---- daily play limit (Cho, 2026-12-11) ----
-// Per mode, a device gets the daily set plus EXTRA_PER_DAY random sets a day (2 plays in all; was 3 until 2026-12-12).
+// Per mode, a device gets the daily set plus EXTRA_PER_DAY random sets a day (3 plays in all; 2 on 2026-12-12, back to 3 on 2026-12-13).
 // A set counts once it starts, like the daily one. Kept in localStorage only, so clearing it resets.
 // Every question shown today (daily sets of both modes + extra sets) is logged, so no extra set repeats one.
-export const EXTRA_PER_DAY = 1
+export const EXTRA_PER_DAY = 2
 const extraKey = (mode, day) => `tekalahh:${mode}:extra:${day}`
 const usedKey = (day) => `tekalahh:used:${day}`
 export function extrasLeft(mode, day) {
