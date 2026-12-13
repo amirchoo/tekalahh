@@ -31,7 +31,9 @@ const SECRET = env('REVIEW_SECRET')
 const SITE = env('SITE_URL') || 'https://tekalahh.vercel.app'
 const GEMINI_KEY = env('GEMINI_API_KEY')
 // Free-tier Flash models often answer 503 "high demand"; try the next one instead of giving up.
-const MODELS = (env('REVIEW_MODELS') || 'gemini-3.8-flash,gemini-3.5-flash-lite,gemini-2.5-flash-lite')
+// All four are free tier (Google pricing page, checked 2026-12-13); each has its own quota.
+// gemini-2.5-flash-lite was dropped: 404 for this key (2.5 is limited to earlier users).
+const MODELS = (env('REVIEW_MODELS') || 'gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite')
   .split(',').map((m) => m.trim()).filter((m) => /^[a-z0-9.-]{1,60}$/.test(m))
 const MAX = Math.min(Number(env('REVIEW_MAX_GUESSES')) || 150, 500)
 const TIME_BUDGET = 90_000 // stop starting new model calls after this (edge wall clock is 150 s; auto-accept needs the rest)
@@ -91,6 +93,12 @@ async function upload(name: string, body: unknown) {
 
 type Usage = { input: number; output: number }
 
+const CALL_TIMEOUT = 30_000
+// Models that failed in a way that won't fix itself within a run (404 gone, 429 quota, timeout)
+// are skipped for the rest of the run, so later batches don't wait on them again. 503 "busy"
+// is per request: the model stays in and the batch just moves to the next one.
+const benched = new Set<string>()
+
 // One batch to Gemini with a JSON schema on the reply. Falls through MODELS on busy/errors.
 async function askModel(p: Prompt, batch: QueueRow[]) {
   const body = JSON.stringify({
@@ -101,15 +109,17 @@ async function askModel(p: Prompt, batch: QueueRow[]) {
   const usage: Usage = { input: 0, output: 0 }
   const tried: string[] = []
   for (const model of MODELS) {
+    if (benched.has(model)) continue
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'x-goog-api-key': GEMINI_KEY },
       body,
-      signal: AbortSignal.timeout(60_000),
+      signal: AbortSignal.timeout(CALL_TIMEOUT),
     }).catch((e) => ({ ok: false, status: 0, json: async () => ({ error: { message: String(e) } }) }) as unknown as Response)
     const d = await r.json().catch(() => ({}))
     if (!r.ok) {
-      tried.push(`${model} ${r.status}`)
+      tried.push(`${model} ${r.status || 'timeout'}`)
+      if ([0, 404, 429].includes(r.status)) benched.add(model)
       continue
     }
     const m = d.usageMetadata || {}
@@ -153,6 +163,7 @@ async function fetchPrompt(url: string, id: string): Promise<Prompt | null> {
 
 async function run() {
   const start = Date.now()
+  benched.clear() // a warm worker can be reused: start each run with every model
   const queue: QueueRow[] = (await db('/rpc/review_queue', { method: 'POST', body: JSON.stringify({ p_limit: MAX }) })) || []
   const jobs: { p: Prompt; batch: QueueRow[] }[] = []
   const notes: string[] = []
@@ -204,6 +215,7 @@ async function run() {
 
   const summary = {
     models: MODELS,
+    benched: [...benched],
     queued: queue.length,
     skippedForTime: jobs.length - next,
     ...totals,
