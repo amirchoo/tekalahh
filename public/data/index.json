@@ -45,8 +45,8 @@
   },
   {
    "id": "artis",
-   "q": "Namakan seorang artis Malaysia (penyanyi atau pelakon)",
-   "count": 1042,
+   "q": "Namakan seorang pelakon Malaysia (filem atau drama TV)",
+   "count": 787,
    "cat": "hiburan"
   },
   {
@@ -441,8 +441,8 @@
   },
   {
    "id": "penyanyi",
-   "q": "Namakan satu penyanyi Malaysia",
-   "count": 379,
+   "q": "Namakan satu penyanyi Malaysia (10k+ pendengar bulanan Spotify)",
+   "count": 430,
    "cat": "hiburan"
   },
   {
