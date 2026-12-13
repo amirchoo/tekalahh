@@ -4,7 +4,7 @@
   {
    "id": "agensi-kerajaan",
    "q": "Namakan satu agensi, jabatan atau badan berkanun (badan yang ditubuhkan melalui akta) kerajaan persekutuan Malaysia, bukan kementerian; nama penuh atau singkatan",
-   "count": 241,
+   "count": 243,
    "cat": "kerajaan"
   },
   {
@@ -112,7 +112,7 @@
   {
    "id": "drama",
    "q": "Namakan satu drama bersiri Melayu yang pernah disiarkan di Malaysia",
-   "count": 412,
+   "count": 414,
    "cat": "hiburan"
   },
   {
@@ -316,13 +316,13 @@
   {
    "id": "manual-kuihraya",
    "q": "Namakan satu kuih atau biskut yang biasa dihidangkan semasa Hari Raya",
-   "count": 111,
+   "count": 112,
    "cat": "makanan"
   },
   {
    "id": "manual-mamak",
    "q": "Namakan satu menu yang boleh dipesan di restoran mamak",
-   "count": 165,
+   "count": 166,
    "cat": "makanan"
   },
   {
@@ -334,7 +334,7 @@
   {
    "id": "manual-slang",
    "q": "Namakan satu perkataan slang yang biasa digunakan oleh rakyat Malaysia",
-   "count": 156,
+   "count": 158,
    "cat": "budaya"
   },
   {
@@ -346,7 +346,7 @@
   {
    "id": "mee",
    "q": "Namakan satu hidangan mi, bihun atau kuey teow Malaysia (bukan masakan luar negara seperti ramen)",
-   "count": 68,
+   "count": 70,
    "cat": "makanan"
   },
   {
@@ -400,7 +400,7 @@
   {
    "id": "pantai",
    "q": "Namakan satu pantai di Malaysia",
-   "count": 127,
+   "count": 128,
    "cat": "geografi"
   },
   {
@@ -442,7 +442,7 @@
   {
    "id": "penyanyi",
    "q": "Namakan satu penyanyi Malaysia",
-   "count": 378,
+   "count": 379,
    "cat": "hiburan"
   },
   {
@@ -544,7 +544,7 @@
   {
    "id": "stadium",
    "q": "Namakan satu stadium bola sepak di Malaysia",
-   "count": 75,
+   "count": 76,
    "cat": "tempat"
   },
   {
