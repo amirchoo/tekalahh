@@ -72,6 +72,13 @@ export async function autoApply(db: Db, upload: Upload) {
             out.notes.push(`${id}: skip ${s.guess} (no name, no key or name taken)`)
             continue
           }
+          // ai_save_answer takes these keys off other answers (and deletes one left with none),
+          // so an AI-picked name like "Proton Saga." could quietly remove a real answer. Leave
+          // any overlap for a human.
+          if (answers.some((x) => x.keys.some((k) => keys.includes(k)))) {
+            out.notes.push(`${id}: skip ${s.guess} (key already belongs to another answer)`)
+            continue
+          }
           args = { p_id: null, p_name: name, p_keys: keys, p_tier: AUTO_HINT, p_pinned: false }
         }
         await db('/rpc/ai_save_answer', { method: 'POST', body: JSON.stringify({ p_prompt: id, ...args }) })
