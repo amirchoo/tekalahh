@@ -1,0 +1,5 @@
+project_id = "imdvfnbfuwptluvwwvfo"
+
+# Called by pg_cron with x-review-secret only (no JWT); the shared secret is checked in the function.
+[functions.review-guesses]
+verify_jwt = false
