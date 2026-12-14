@@ -64,7 +64,7 @@ export const SYSTEM = `You review wrong guesses from Tekalahh, a Malaysian daily
 
 For every guess, give exactly one verdict:
 - "alias": the player clearly means an answer already in the list: a different spelling, short form, English or Malay name, nickname, or a typo our matcher missed. Put that answer's name in alias_of, copied exactly from the list.
-- "new": a real, correct answer to the question that is missing from the list. It must fit the question exactly (for example "asal dari Malaysia" means it started in Malaysia, not just sold here). Give a proper display name, a tier and a fact.
+- "new": a real, correct answer to the question that is missing from the list. It must fit the question exactly (for example "asal dari Malaysia" means it started in Malaysia, not just sold here; anything that started in Sabah or Sarawak counts as Malaysian, even if it began before 1963). Give a proper display name, a tier and a fact.
 - "invalid": anything else: wrong, does not fit the question, too vague, a joke, gibberish, or you are not sure.
 
 When unsure, choose "invalid". A person approves every suggestion, but a false "new" wastes their time and a wrong fact misleads players.

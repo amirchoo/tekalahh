@@ -41,23 +41,26 @@ export async function token() {
 /* ---------- read ---------- */
 
 const ANSWER_COLS = 'id,prompt_id,name,keys,tier,pinned,fact,example,pos,source,edited,updated_at,updated_by'
+const DECOY_COLS = 'id,prompt_id,name,keys,fact,updated_at,updated_by'
 
 export async function loadAll() {
-  const [prompts, answers, schedule, admins] = await Promise.all([
+  const [prompts, answers, schedule, admins, decoys] = await Promise.all([
     pages('prompts', '*'),
     pages('answers', ANSWER_COLS, (q) => q.eq('deleted', false)),
     ok(await sb.from('schedule').select('*').order('day')),
     ok(await sb.from('admins').select('user_id,name')),
+    pages('decoys', DECOY_COLS, (q) => q.eq('deleted', false)),
   ])
-  return { prompts, answers, schedule, admins }
+  return { prompts, answers, schedule, admins, decoys }
 }
 
 export async function loadPrompt(id) {
-  const [prompt, answers] = await Promise.all([
+  const [prompt, answers, decoys] = await Promise.all([
     ok(await sb.from('prompts').select('*').eq('id', id).single()),
     pages('answers', ANSWER_COLS, (q) => q.eq('prompt_id', id).eq('deleted', false)),
+    pages('decoys', DECOY_COLS, (q) => q.eq('prompt_id', id).eq('deleted', false)),
   ])
-  return { prompt, answers }
+  return { prompt, answers, decoys }
 }
 
 export async function history(promptId) {
@@ -77,6 +80,15 @@ export const saveAnswer = async (promptId, a) =>
     p_prompt: promptId, p_id: a.id ?? null, p_name: a.name, p_keys: a.keys, p_tier: a.tier,
     p_pinned: !!a.pinned, p_fact: a.fact ?? null, p_pos: a.pos ?? null,
   }))
+
+// Decoys (public.decoys): d = {id?, name, keys, fact}. Keys a real answer has are dropped when
+// the file is published, so a decoy can never hide an answer.
+export async function saveDecoy(promptId, d) {
+  const row = { name: d.name.trim(), keys: d.keys, fact: d.fact.trim() }
+  if (d.id) return ok(await sb.from('decoys').update({ ...row, deleted: false }).eq('id', d.id).eq('prompt_id', promptId))
+  return ok(await sb.from('decoys').insert({ prompt_id: promptId, ...row }))
+}
+export const removeDecoy = async (id) => ok(await sb.from('decoys').update({ deleted: true }).eq('id', id))
 
 export const removeAnswer = async (id) => ok(await sb.from('answers').update({ deleted: true }).eq('id', id))
 export const setTiers = async (ids, tier) => ok(await sb.from('answers').update({ tier, pinned: true }).in('id', ids))
@@ -100,6 +112,11 @@ export async function undo(rev) {
     return ok(await sb.from('answers').update({
       name: o.name, keys: o.keys, tier: o.tier, pinned: o.pinned, fact: o.fact, pos: o.pos, deleted: o.deleted,
     }).eq('id', o.id))
+  }
+  if (rev.tbl === 'decoys') {
+    if (rev.action === 'INSERT') return ok(await sb.from('decoys').update({ deleted: true }).eq('id', rev.new.id))
+    const o = rev.old
+    return ok(await sb.from('decoys').update({ name: o.name, keys: o.keys, fact: o.fact, deleted: o.deleted }).eq('id', o.id))
   }
   if (rev.tbl === 'prompts' && rev.action === 'UPDATE') {
     const o = rev.old
@@ -129,9 +146,9 @@ async function upload(name, body) {
 export async function publish(ids) {
   const fresh = {}
   for (const id of ids) {
-    const { prompt, answers } = await loadPrompt(id)
-    await upload(`p/${id}.json`, promptFile(prompt, answers))
-    fresh[id] = { prompt, answers }
+    const { prompt, answers, decoys } = await loadPrompt(id)
+    await upload(`p/${id}.json`, promptFile(prompt, answers, decoys))
+    fresh[id] = { prompt, answers, decoys }
   }
   await publishIndex()
   for (const id of ids) {

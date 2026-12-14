@@ -48,28 +48,46 @@ export function buildIndex(prompt) {
       if (!cur || a.t < cur.t) exact.set(sq, a)
     }
   }
-  return { strip, exact, keys: [...exact.keys()] }
+  // Decoys (prompt.x): common wrong guesses with a fact saying why they don't count. Kept apart
+  // so a real answer always wins, and only checked when no real answer matched.
+  const decoys = new Map()
+  for (const d of prompt.x || []) {
+    for (const k of d.k) {
+      const sq = squash(k)
+      if (!exact.has(sq) && !decoys.has(sq)) decoys.set(sq, { ...d, x: true })
+    }
+  }
+  return { strip, exact, keys: [...exact.keys()], decoys, decoyKeys: [...decoys.keys()] }
 }
 
 // Returns the matched answer or null. Typos allowed, scaled by length;
 // ties go to the more common answer so spamming near-misses doesn't pay.
+// A decoy match comes back as { n, k, f, x: true }: not an answer, the caller shows its fact.
+// Order: exact answer, exact decoy, answer with a typo, decoy with a typo.
 export function findAnswer(input, index) {
   const tries = [squash(keyify(input, index.strip)), squash(norm(input))]
-  for (const t of tries) {
-    if (t.length >= 2 && index.exact.has(t)) return index.exact.get(t)
+  for (const map of [index.exact, index.decoys]) {
+    if (!map) continue
+    for (const t of tries) {
+      if (t.length >= 2 && map.has(t)) return map.get(t)
+    }
   }
   const q = tries[0]
+  return closest(q, index.keys, index.exact) || (index.decoys ? closest(q, index.decoyKeys, index.decoys) : null)
+}
+
+function closest(q, keys, map) {
   // 5-letter guesses must be exact: one typo there turns real names into other answers
   // ("najib" -> "nasib"). suggestAnswer still offers those as "Maksud kau ...?".
   const max = q.length >= 9 ? 2 : q.length >= 6 ? 1 : 0
   if (!max) return null
   let best = null
   let bestD = max + 1
-  for (const k of index.keys) {
+  for (const k of keys) {
     const d = editDistance(q, k, max)
     if (d > max) continue
-    const a = index.exact.get(k)
-    if (d < bestD || (d === bestD && a.t < best.t)) {
+    const a = map.get(k)
+    if (d < bestD || (d === bestD && (a.t ?? 0) < (best.t ?? 0))) {
       best = a
       bestD = d
     }

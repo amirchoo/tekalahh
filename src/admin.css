@@ -324,3 +324,7 @@ textarea.adm-input { resize: vertical; line-height: 1.45; }
 .adm-new { width: 100%; margin-bottom: 8px; }
 .adm-newq { margin-bottom: 10px; grid-template-columns: 1fr; }
 .adm-top-note .adm-link { font-size: inherit; padding: 0; }
+
+/* umpan (decoys) */
+.adm-decoys li { grid-template-columns: minmax(90px, 170px) 1fr auto; }
+.adm-decoys .adm-form, .adm-decoys .adm-link { margin-top: 10px; }

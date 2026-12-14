@@ -50,7 +50,8 @@ export function retier(rows) {
 }
 
 // One prompt's file. answers = its rows from public.answers (deleted ones are skipped).
-export function promptFile(prompt, answers) {
+// decoys = its rows from public.decoys: published as x, minus any key a real answer has.
+export function promptFile(prompt, answers, decoys = []) {
   const out = {
     id: prompt.id,
     q: prompt.q.trim(),
@@ -63,6 +64,12 @@ export function promptFile(prompt, answers) {
       ...(a.example ? { e: a.example } : {}),
     })),
   }
+  const taken = new Set(out.answers.flatMap((a) => a.k))
+  const x = decoys
+    .filter((d) => !d.deleted)
+    .map((d) => ({ n: d.name, k: d.keys.filter((k) => !taken.has(k)), f: d.fact }))
+    .filter((d) => d.k.length)
+  if (x.length) out.x = x
   if (prompt.cat) out.cat = prompt.cat
   return out
 }

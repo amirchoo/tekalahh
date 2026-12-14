@@ -50,11 +50,18 @@ export async function autoApply(db: Db, upload: Upload) {
     if (!prompt) continue
     const strip = new Set<string>(prompt.strip || [])
     let answers = await loadAnswers(db, id)
+    const decoys = await loadDecoys(db, id)
     for (const s of rows) {
       if (out.applied.length >= AUTO_MAX) break
       try {
+        const hit = findAnswer(s.guess, buildIndex(promptFile(prompt, answers, decoys)))
+        // a decoy (a known wrong answer, public.decoys): never add it, leave it for a human
+        if (hit?.x) {
+          out.notes.push(`${id}: skip ${s.guess} (decoy ${hit.n})`)
+          continue
+        }
         // already scores (someone added it since the review): just close it
-        if (findAnswer(s.guess, buildIndex(promptFile(prompt, answers)))) {
+        if (hit) {
           await mark(s.id)
           out.already++
           continue
@@ -97,6 +104,8 @@ export async function autoApply(db: Db, upload: Upload) {
 }
 
 const ANSWER_COLS = 'id,name,keys,tier,pinned,fact,example,pos,deleted'
+const loadDecoys = async (db: Db, id: string): Promise<{ id: number; name: string; keys: string[]; fact: string; deleted: boolean }[]> =>
+  (await db(`/decoys?select=id,name,keys,fact,deleted&prompt_id=eq.${id}&deleted=is.false&order=id&limit=1000`)) || []
 const loadAnswers = async (db: Db, id: string): Promise<Row[]> =>
   (await db(`/answers?select=${ANSWER_COLS}&prompt_id=eq.${id}&deleted=is.false&order=id&limit=5000`)) || []
 
@@ -105,7 +114,7 @@ async function publish(db: Db, upload: Upload, ids: string[]) {
   const stamped: { id: string; at: string }[] = []
   for (const id of ids) {
     const [prompt] = await db(`/prompts?select=*&id=eq.${id}`)
-    await upload(`p/${id}.json`, promptFile(prompt, await loadAnswers(db, id)))
+    await upload(`p/${id}.json`, promptFile(prompt, await loadAnswers(db, id), await loadDecoys(db, id)))
     stamped.push({ id, at: prompt.updated_at })
   }
   const [prompts, counts, schedule] = await Promise.all([

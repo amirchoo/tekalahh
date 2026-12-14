@@ -1,0 +1,427 @@
+{
+ "restoran": {
+  "decoy": [
+   {
+    "n": "Kopi Kenangan",
+    "a": [
+     "Kenangan",
+     "Kenangan Coffee",
+     "Kopi Kenangan Coffee"
+    ],
+    "f": "Kopi Kenangan asal Indonesia, dibuka di Jakarta pada 2017."
+   },
+   {
+    "n": "Mixue",
+    "a": [
+     "Mixue Ice Cream",
+     "Mixue Ice Cream & Tea"
+    ],
+    "f": "Mixue asal China, bermula di Zhengzhou pada 1997."
+   },
+   {
+    "n": "Chatime",
+    "a": [
+     "Cha Time"
+    ],
+    "f": "Chatime asal Taiwan, dibuka pada 2005."
+   },
+   {
+    "n": "Luckin Coffee",
+    "a": [
+     "Luckin"
+    ],
+    "f": "Luckin Coffee asal China, dibuka pada 2017."
+   },
+   {
+    "n": "Chagee",
+    "a": [
+     "Cha Gee",
+     "Chagee Tea"
+    ],
+    "f": "Chagee asal China, dari Yunnan (2017)."
+   },
+   {
+    "n": "Starbucks",
+    "a": [
+     "Starbuck",
+     "Sbux"
+    ],
+    "f": "Starbucks asal Amerika Syarikat, bermula di Seattle pada 1971."
+   },
+   {
+    "n": "Tim Hortons",
+    "a": [
+     "Tim Horton"
+    ],
+    "f": "Tim Hortons asal Kanada (1964)."
+   },
+   {
+    "n": "A&W",
+    "a": [
+     "A and W",
+     "AnW",
+     "A W"
+    ],
+    "f": "A&W asal Amerika Syarikat (1919). Cawangan pertama Malaysia dibuka pada 1963."
+   },
+   {
+    "n": "Texas Chicken",
+    "a": [
+     "Texas"
+    ],
+    "f": "Texas Chicken asal Amerika Syarikat, dari San Antonio, Texas (1952)."
+   },
+   {
+    "n": "KFC",
+    "a": [
+     "Kentucky Fried Chicken"
+    ],
+    "f": "KFC asal Amerika Syarikat, dari negeri Kentucky."
+   },
+   {
+    "n": "McDonald's",
+    "a": [
+     "McDonalds",
+     "McD",
+     "Mekdi",
+     "Mcdonald"
+    ],
+    "f": "McDonald's asal Amerika Syarikat."
+   },
+   {
+    "n": "Nando's",
+    "a": [
+     "Nandos"
+    ],
+    "f": "Nando's asal Afrika Selatan (1987)."
+   },
+   {
+    "n": "Ayam Gepuk Pak Gembus",
+    "a": [
+     "Pak Gembus"
+    ],
+    "f": "Ayam Gepuk Pak Gembus berasal dari Indonesia."
+   }
+  ]
+ },
+ "kecantikan": {
+  "decoy": [
+   {
+    "n": "Nivea",
+    "f": "Nivea asal Jerman, keluar pertama kali pada 1911."
+   },
+   {
+    "n": "Cetaphil",
+    "f": "Cetaphil asal Amerika Syarikat (1947)."
+   },
+   {
+    "n": "Garnier",
+    "f": "Garnier asal Perancis (1904), kini milik L'Oréal."
+   },
+   {
+    "n": "L'Oréal",
+    "a": [
+     "Loreal",
+     "L Oreal"
+    ],
+    "f": "L'Oréal asal Perancis (1909)."
+   },
+   {
+    "n": "The Body Shop",
+    "a": [
+     "Body Shop"
+    ],
+    "f": "The Body Shop asal United Kingdom, dibuka di Brighton pada 1976."
+   },
+   {
+    "n": "The Face Shop",
+    "a": [
+     "Face Shop"
+    ],
+    "f": "The Face Shop asal Korea Selatan (2003)."
+   },
+   {
+    "n": "Innisfree",
+    "f": "Innisfree asal Korea Selatan (2000)."
+   },
+   {
+    "n": "Maybelline",
+    "a": [
+     "Maybeline"
+    ],
+    "f": "Maybelline asal Amerika Syarikat (1915)."
+   },
+   {
+    "n": "Sephora",
+    "f": "Sephora asal Perancis (1970)."
+   },
+   {
+    "n": "Huda Beauty",
+    "f": "Huda Beauty asal Dubai, Emiriah Arab Bersatu (2013)."
+   },
+   {
+    "n": "Watsons",
+    "a": [
+     "Watson"
+    ],
+    "f": "Watsons asal Hong Kong."
+   },
+   {
+    "n": "Johnson's",
+    "a": [
+     "Johnson",
+     "Johnsons",
+     "Johnson & Johnson"
+    ],
+    "f": "Johnson's asal Amerika Syarikat."
+   },
+   {
+    "n": "Wardah",
+    "f": "Wardah asal Indonesia (1995)."
+   },
+   {
+    "n": "Kahf",
+    "f": "Kahf jenama Indonesia."
+   }
+  ]
+ },
+ "kicap-sos": {
+  "decoy": [
+   {
+    "n": "Lee Kum Kee",
+    "a": [
+     "LKK"
+    ],
+    "f": "Lee Kum Kee bermula di China pada 1888, kini berpusat di Hong Kong."
+   },
+   {
+    "n": "Kikkoman",
+    "f": "Kikkoman asal Jepun."
+   },
+   {
+    "n": "Heinz",
+    "f": "Heinz asal Amerika Syarikat (1869)."
+   },
+   {
+    "n": "Maggi",
+    "a": [
+     "Maggie",
+     "Sos Maggi",
+     "Cili Maggi"
+    ],
+    "f": "Maggi asal Switzerland, dicipta Julius Maggi pada 1880-an, kini milik Nestlé."
+   },
+   {
+    "n": "Knorr",
+    "f": "Knorr asal Jerman (1838)."
+   },
+   {
+    "n": "Tabasco",
+    "f": "Tabasco asal Amerika Syarikat (Louisiana, 1868)."
+   },
+   {
+    "n": "Ayam Brand",
+    "a": [
+     "Ayam"
+    ],
+    "f": "Ayam Brand bermula pada 1892 oleh syarikat Perancis, Denis Frères."
+   }
+  ]
+ },
+ "brand": {
+  "decoy": [
+   {
+    "n": "Bata",
+    "f": "Bata bermula di Zlín, Czech pada 1894. Ibu pejabatnya kini di Switzerland."
+   },
+   {
+    "n": "Milo",
+    "f": "Milo dicipta di Australia pada 1934 oleh Thomas Mayne, kini milik Nestlé."
+   },
+   {
+    "n": "Dutch Lady",
+    "f": "Dutch Lady asal Belanda, milik FrieslandCampina."
+   },
+   {
+    "n": "Ayam Brand",
+    "f": "Ayam Brand bermula pada 1892 oleh syarikat Perancis, Denis Frères."
+   },
+   {
+    "n": "F&N",
+    "a": [
+     "FnN",
+     "F and N",
+     "Fraser and Neave",
+     "Fraser & Neave"
+    ],
+    "f": "F&N (Fraser and Neave) asal Singapura, ditubuhkan pada 1883."
+   },
+   {
+    "n": "Maggi",
+    "a": [
+     "Maggie"
+    ],
+    "f": "Maggi asal Switzerland, dicipta Julius Maggi pada 1880-an, kini milik Nestlé."
+   },
+   {
+    "n": "Kopi Kenangan",
+    "a": [
+     "Kenangan"
+    ],
+    "f": "Kopi Kenangan asal Indonesia, dibuka di Jakarta pada 2017."
+   },
+   {
+    "n": "Mixue",
+    "f": "Mixue asal China, bermula di Zhengzhou pada 1997."
+   },
+   {
+    "n": "Shopee",
+    "f": "Shopee asal Singapura, milik Sea Group (2015)."
+   },
+   {
+    "n": "Lazada",
+    "f": "Lazada asal Singapura (2012), kini milik Alibaba."
+   },
+   {
+    "n": "Daiso",
+    "f": "Daiso asal Jepun."
+   },
+   {
+    "n": "Uniqlo",
+    "f": "Uniqlo asal Jepun."
+   }
+  ]
+ },
+ "pasaraya": {
+  "decoy": [
+   {
+    "n": "FamilyMart",
+    "a": [
+     "Family Mart",
+     "Famima"
+    ],
+    "f": "FamilyMart asal Jepun."
+   },
+   {
+    "n": "7-Eleven",
+    "a": [
+     "7 Eleven",
+     "Seven Eleven",
+     "7E",
+     "Sevel"
+    ],
+    "f": "7-Eleven bermula di Dallas, Amerika Syarikat (1927), kini milik syarikat Jepun."
+   },
+   {
+    "n": "AEON",
+    "a": [
+     "Aeon Big",
+     "Aeon Mall"
+    ],
+    "f": "AEON (dulu Jusco) asal Jepun."
+   },
+   {
+    "n": "Tesco",
+    "f": "Tesco asal United Kingdom. Cawangannya di Malaysia kini dikenali sebagai Lotus's."
+   },
+   {
+    "n": "Lotus's",
+    "a": [
+     "Lotus",
+     "Lotuss"
+    ],
+    "f": "Lotus's milik CP Group dari Thailand."
+   },
+   {
+    "n": "Carrefour",
+    "f": "Carrefour asal Perancis. Ia keluar dari Malaysia pada 2012."
+   },
+   {
+    "n": "Cold Storage",
+    "f": "Cold Storage bermula di Singapura pada 1903."
+   }
+  ]
+ },
+ "app": {
+  "decoy": [
+   {
+    "n": "Shopee",
+    "f": "Shopee asal Singapura, milik Sea Group (2015)."
+   },
+   {
+    "n": "Grab",
+    "a": [
+     "MyTeksi",
+     "Grab Car",
+     "GrabFood"
+    ],
+    "f": "Grab bermula di Malaysia sebagai MyTeksi (2012), tapi ibu pejabatnya kini di Singapura."
+   },
+   {
+    "n": "Lazada",
+    "f": "Lazada asal Singapura (2012), kini milik Alibaba."
+   },
+   {
+    "n": "foodpanda",
+    "a": [
+     "Food Panda",
+     "Panda"
+    ],
+    "f": "foodpanda bermula di Singapura (2012), kini milik Delivery Hero dari Jerman."
+   },
+   {
+    "n": "TikTok",
+    "a": [
+     "Tik Tok"
+    ],
+    "f": "TikTok milik ByteDance dari China."
+   },
+   {
+    "n": "WhatsApp",
+    "a": [
+     "Whatsapp",
+     "WA"
+    ],
+    "f": "WhatsApp asal Amerika Syarikat (2009), kini milik Meta."
+   }
+  ]
+ },
+ "snek": {
+  "decoy": [
+   {
+    "n": "Kopiko",
+    "f": "Kopiko asal Indonesia, milik Mayora."
+   },
+   {
+    "n": "Pringles",
+    "f": "Pringles asal Amerika Syarikat (1968)."
+   },
+   {
+    "n": "Lay's",
+    "a": [
+     "Lays"
+    ],
+    "f": "Lay's asal Amerika Syarikat."
+   },
+   {
+    "n": "Oreo",
+    "f": "Oreo asal Amerika Syarikat (1912)."
+   },
+   {
+    "n": "KitKat",
+    "a": [
+     "Kit Kat"
+    ],
+    "f": "KitKat asal United Kingdom (1935)."
+   },
+   {
+    "n": "Maggi",
+    "a": [
+     "Maggie",
+     "Maggi Mee"
+    ],
+    "f": "Maggi asal Switzerland, dicipta Julius Maggi pada 1880-an, kini milik Nestlé."
+   }
+  ]
+ }
+}

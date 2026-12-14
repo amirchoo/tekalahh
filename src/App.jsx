@@ -76,8 +76,8 @@ export default function App() {
     const skip = [...today, ...usedToday(day)]
     const ahead = upcomingDaily(plan, day)
     // only skip ahead if enough questions are left for a full set without them
-    const room = plan.playable.filter((id) => !skip.includes(id) && !ahead.includes(id)).length
-    const set = practicePrompts(plan, room >= PER_DAY ? [...skip, ...ahead] : skip)
+    const room = plan.playable.filter((id) => (plan.sinceOf[id] || 1) <= day && !skip.includes(id) && !ahead.includes(id)).length
+    const set = practicePrompts(plan, room >= PER_DAY ? [...skip, ...ahead] : skip, day)
     markSeen(set)
     markUsedToday(day, set)
     countExtra(m, day)
@@ -499,6 +499,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
   const [reading, setReading] = useState(false) // the question shows alone for READ_SECONDS, then the answer box
   const [input, setInput] = useState('')
   const [wrong, setWrong] = useState(null) // last rejected guess
+  const [decoy, setDecoy] = useState(null) // last guess that hit a decoy: {input, n, f}, stays until the next guess
   const [suggest, setSuggest] = useState(null) // near-miss answer offered as a button
   const suggestedRef = useRef(false) // one suggestion per question
   const deadline = useRef(0)
@@ -525,6 +526,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
       setPrompt(p)
       setInput('')
       setWrong(null)
+      setDecoy(null)
       setSuggest(null)
       suggestedRef.current = false
       setLeft(SECONDS)
@@ -629,6 +631,21 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
     e.preventDefault()
     if (phase !== 'asking' || reading || !input.trim()) return
     const a = findAnswer(input, indexRef.current)
+    setDecoy(null)
+    if (a?.x) {
+      // a decoy: a popular wrong answer. Same as wrong (no points, keep going), but say why.
+      const guess = input.trim().toLowerCase()
+      if (!triedRef.current.has(guess)) {
+        triedRef.current.add(guess)
+        log('wrong', { answer: guess })
+      }
+      setWrong(null)
+      setSuggest(null)
+      setDecoy({ input: input.trim(), n: a.n, f: a.f })
+      sfx.wrong()
+      shakePlate()
+      return
+    }
     if (!a) {
       const guess = input.trim().toLowerCase()
       if (!triedRef.current.has(guess)) {
@@ -730,7 +747,11 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
                 {mode === 'naik' ? 'Cari jawapan paling jarang' : 'Cari jawapan paling awam'}
               </div>
             </div>
-            {reading ? null : suggest ? (
+            {reading ? null : decoy ? (
+              <p className="wrong show decoy" aria-live="polite">
+                <b>“{decoy.input}” tak dikira.</b> <span>{decoy.f}</span>
+              </p>
+            ) : suggest ? (
               <div className="suggest" aria-live="polite">
                 <span>Hampir tepat. Adakah maksud Anda</span>
                 <button type="button" className="suggest-btn" onClick={takeSuggestion}>{suggest.n}</button>

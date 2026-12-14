@@ -404,6 +404,8 @@ main { flex: 1; display: flex; flex-direction: column; }
 
 .wrong { min-height: 20px; color: #ff9da0; font-weight: 800; text-align: center; margin: -2px 0 0; font-size: 15px; opacity: 0; transition: opacity 0.15s; }
 .wrong.show { opacity: 1; }
+.wrong.decoy { max-width: min(34ch, 92vw); line-height: 1.3; padding-top: 6px; padding-bottom: 6px; }
+.wrong.decoy span { display: block; color: #f3ecd9; font-weight: 600; font-size: 14px; margin-top: 2px; }
 
 .suggest {
   display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px;

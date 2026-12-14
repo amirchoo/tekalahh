@@ -270,8 +270,11 @@ export function markSeen(ids) {
 
 // A random practice set: unseen questions first, never today's daily set (exclude), and the same
 // mix rules as the daily schedule (one question per topic family, at most MAX_PER_CAT a category).
-export function practicePrompts(plan, exclude = []) {
-  const skip = new Set(exclude)
+export function practicePrompts(plan, exclude = [], day = todayNumber()) {
+  // A question joining later (since > today) stays out of random sets too, not only the daily
+  // schedule: index.json lists it as soon as it's in the database (leak found 2026-12-14).
+  const notYet = Object.entries(plan.sinceOf || {}).filter(([, s]) => s > day).map(([id]) => id)
+  const skip = new Set([...exclude, ...notYet])
   const seen = loadSeen()
   const rnd = () => Math.floor(Math.random() * 1e9)
   const unseen = shuffled(plan.playable.filter((id) => !skip.has(id) && !seen.has(id)), rnd())

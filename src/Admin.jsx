@@ -39,8 +39,9 @@ const slug = (q) =>
   norm(q.replace(/^\s*namakan\s+(satu|sebuah|seorang|seekor)\s+/i, '')).split(' ').filter((w) => !['di', 'dan', 'yang', 'atau', 'ke', 'dari'].includes(w)).slice(0, 4).join('-').slice(0, 48)
 
 // A prompt as the page shows it: published tiers worked out from the rows, like the game file.
-function view(prompt, rows) {
+function view(prompt, rows, decoys = []) {
   return {
+    x: decoys.map((d) => ({ id: d.id, n: d.name, k: d.keys, f: d.fact })),
     id: prompt.id,
     q: prompt.q,
     strip: prompt.strip || [],
@@ -144,6 +145,7 @@ function Login({ why, onDone }) {
 function AdminApp({ user }) {
   const [prompts, setPrompts] = useState(null) // id -> prompt row
   const [rows, setRows] = useState({}) // id -> answer rows (not deleted)
+  const [xrows, setXrows] = useState({}) // id -> decoy rows (not deleted)
   const [schedule, setSchedule] = useState([])
   const [names, setNames] = useState({}) // admin user id -> name
   const [sel, setSel] = useState(null)
@@ -161,8 +163,11 @@ function AdminApp({ user }) {
     const d = await db.loadAll()
     const by = Object.fromEntries(d.prompts.map((p) => [p.id, []]))
     for (const a of d.answers) by[a.prompt_id]?.push(a)
+    const xs = Object.fromEntries(d.prompts.map((p) => [p.id, []]))
+    for (const x of d.decoys) xs[x.prompt_id]?.push(x)
     setPrompts(Object.fromEntries(d.prompts.map((p) => [p.id, p])))
     setRows(by)
+    setXrows(xs)
     setSchedule(d.schedule)
     setNames(Object.fromEntries(d.admins.map((a) => [a.user_id, a.name])))
   }, [])
@@ -173,12 +178,13 @@ function AdminApp({ user }) {
 
   const all = useMemo(() => {
     if (!prompts) return null
-    return Object.fromEntries(Object.values(prompts).map((p) => [p.id, view(p, rows[p.id] || [])]))
-  }, [prompts, rows])
+    return Object.fromEntries(Object.values(prompts).map((p) => [p.id, view(p, rows[p.id] || [], xrows[p.id] || [])]))
+  }, [prompts, rows, xrows])
 
   const take = useCallback((fresh) => {
     setPrompts((ps) => ({ ...ps, ...Object.fromEntries(Object.entries(fresh).map(([id, f]) => [id, f.prompt])) }))
     setRows((rs) => ({ ...rs, ...Object.fromEntries(Object.entries(fresh).map(([id, f]) => [id, f.answers])) }))
+    setXrows((xs) => ({ ...xs, ...Object.fromEntries(Object.entries(fresh).map(([id, f]) => [id, f.decoys || []])) }))
   }, [])
 
   // Open a prompt with its latest rows (someone else may have changed it).
@@ -638,12 +644,16 @@ function Editor({ prompt, busy, run, names, histKey, locked, pinnedOn }) {
         <input className="adm-input" placeholder="Taip macam pemain, cth: tiomen" value={tryText} onChange={(e) => setTryText(e.target.value)} />
         {tried === undefined ? (
           <span className="adm-muted">Tunjuk jawapan mana yang diterima, termasuk salah eja</span>
+        ) : tried?.x ? (
+          <span className="adm-bad">✗ Umpan: {tried.n} · pemain nampak “{tried.f}”</span>
         ) : tried ? (
           <span className={`adm-tier t${tried.t}`}>✓ {tried.n} · {tried.t} {tierName(tried.t)}</span>
         ) : (
           <span className="adm-bad">✗ Tak diterima</span>
         )}
       </div>
+
+      <Decoys prompt={prompt} strip={strip} busy={busy} run={run} />
 
       <History id={id} names={names} busy={busy} run={run} histKey={histKey} />
 
@@ -786,6 +796,76 @@ function Editor({ prompt, busy, run, names, histKey, locked, pinnedOn }) {
   )
 }
 
+/* ---------- decoys ---------- */
+
+// Umpan: guesses people often give that don't count (e.g. a foreign brand on a "from Malaysia"
+// question). The player sees the fact instead of "tiada dalam senarai". No points.
+function Decoys({ prompt, strip, busy, run }) {
+  const id = prompt.id
+  const [form, setForm] = useState(null) // null | {id?, n, a, f}
+  const [err, setErr] = useState('')
+  const list = prompt.x || []
+  const answerKeys = useMemo(() => new Set(prompt.answers.flatMap((a) => a.k)), [prompt.answers])
+
+  async function save(e) {
+    e.preventDefault()
+    const n = form.n.trim()
+    const f = form.f.trim()
+    if (!n) return setErr('Nama kosong')
+    if (f.length < 5) return setErr('Tulis fakta: kenapa ia tak dikira')
+    if (list.some((d) => d.id !== form.id && d.n.toLowerCase() === n.toLowerCase())) return setErr('Umpan ni dah ada')
+    const keys = [...new Set([...(form.keys || []), ...keysFor(strip, n, splitAliases(form.a))])]
+    const real = keys.filter((k) => answerKeys.has(k))
+    if (real.length === keys.length) return setErr(`Ini jawapan sebenar (${real.join(', ')}). Buang jawapan dulu kalau ia salah.`)
+    setErr('')
+    if (await run(id, () => db.saveDecoy(id, { id: form.id, name: n, keys: keys.filter((k) => !answerKeys.has(k)), fact: f }), `Umpan: ${n}`)) setForm(null)
+  }
+
+  return (
+    <details className="adm-fixes adm-decoys">
+      <summary>Umpan <span className="adm-muted">· {list.length ? `${list.length} · ` : ''}jawapan salah yang popular, pemain nampak fakta kenapa ia salah</span></summary>
+      {list.length > 0 && (
+        <ul>
+          {list.map((d) => (
+            <li key={d.id}>
+              <b className="label">{d.n}</b>
+              <span className="label adm-muted" title={d.f}>{d.f}</span>
+              <span className="adm-actions">
+                <button disabled={busy} onClick={() => { setErr(''); setForm({ id: d.id, n: d.n, a: '', f: d.f, keys: d.k }) }}>Edit</button>
+                <button className="danger" disabled={busy} onClick={() => run(id, () => db.removeDecoy(d.id), `Umpan dibuang: ${d.n}`)}>Buang</button>
+              </span>
+            </li>
+          ))}
+        </ul>
+      )}
+      {form ? (
+        <form className="adm-form" onSubmit={save} onKeyDown={(e) => e.key === 'Escape' && setForm(null)}>
+          <h4>{form.id ? `Edit umpan ${form.n}` : 'Umpan baru'}</h4>
+          <label>
+            <span>Nama</span>
+            <input className="adm-input" value={form.n} onChange={(e) => setForm({ ...form, n: e.target.value })} autoFocus maxLength={120} placeholder="cth: Kopi Kenangan" />
+          </label>
+          <label className="wide">
+            <span>Ejaan lain · pisah dengan koma{form.keys?.length ? ` · sekarang: ${form.keys.join(', ')}` : ''}</span>
+            <input className="adm-input" value={form.a} onChange={(e) => setForm({ ...form, a: e.target.value })} placeholder="cth: Kenangan, Kenangan Coffee" />
+          </label>
+          <label className="wide">
+            <span>Fakta untuk pemain · kenapa ia tak dikira ({form.f.length}/200)</span>
+            <input className="adm-input" value={form.f} onChange={(e) => setForm({ ...form, f: e.target.value })} maxLength={200} placeholder="cth: Kopi Kenangan asal Indonesia, dibuka di Jakarta pada 2017." />
+          </label>
+          {err && <p className="adm-bad wide">{err}</p>}
+          <div className="adm-actions wide">
+            <button type="submit" className="primary" disabled={busy}>Simpan</button>
+            <button type="button" onClick={() => setForm(null)}>Batal</button>
+          </div>
+        </form>
+      ) : (
+        <button className="adm-link" onClick={() => { setErr(''); setForm({ n: '', a: '', f: '' }) }}>+ Tambah umpan</button>
+      )}
+    </details>
+  )
+}
+
 /* ---------- history ---------- */
 
 function describe(r) {
@@ -796,6 +876,11 @@ function describe(r) {
     if (r.action === 'DELETE') return ['Padam', `Soalan dipadam terus: ${o.q}`]
     const bits = [o.q !== n.q && `soalan → “${n.q}”`, o.cat !== n.cat && `kategori → ${CAT_LABEL[n.cat] || 'tiada'}`, o.hidden !== n.hidden && (n.hidden ? 'dipadam' : 'dipulihkan')].filter(Boolean)
     return ['Soalan', bits.join(' · ') || 'diubah']
+  }
+  if (r.tbl === 'decoys') {
+    if (r.action === 'INSERT') return ['Umpan', `+ ${n.name}`]
+    if (!o.deleted && n.deleted) return ['Umpan', `− ${o.name}`]
+    return ['Umpan', `${n.name || o.name} diubah`]
   }
   if (r.action === 'DELETE') return ['Buang', `${o.name} (dipadam terus dari database)`]
   if (r.action === 'INSERT') return ['Tambah', `${n.name}${n.pinned ? ` (${n.tier})` : ''}`]
@@ -869,7 +954,7 @@ function matchLines(text, prompt, index, asNew) {
     }
     if (!match && !asNew.has(line)) {
       const f = findAnswer(line, index)
-      if (f) { match = f; how = 'hampir' }
+      if (f && !f.x) { match = f; how = 'hampir' }
     }
     const key = match ? `a:${match.id}` : `n:${norm(line)}`
     const dup = seen.get(key) ?? null
@@ -1170,6 +1255,11 @@ function Suggestions({ all, busy, run, say, onOpen }) {
 
               {!prompt ? (
                 <div className="adm-actions"><span className="adm-muted">Soalan ni tiada lagi.</span><button onClick={() => decide(s, 'rejected')}>Tolak</button></div>
+              ) : hit?.x ? (
+                <div className="adm-actions">
+                  <span className="adm-muted">Ini umpan <b>{hit.n}</b>: bukan jawapan.</span>
+                  <button onClick={() => decide(s, 'rejected')}>Tolak</button>
+                </div>
               ) : hit ? (
                 <div className="adm-actions">
                   <span className="adm-muted">Dah diterima sebagai <b>{hit.n}</b>.</span>

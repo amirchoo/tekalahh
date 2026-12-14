@@ -14,8 +14,9 @@
 //                                             Anything edited, added or removed in the admin is
 //                                             left alone; a new prompt is added whole.
 //   node scripts/db_sync.mjs --add <file>    bulk additions, JSON: {"<id>": {"add": [{"n", "a": [..],
-//                                             "f"}], "alias": {"<answer name>": [..]}}}. Skips any
-//                                             spelling another answer already has.
+//                                             "f"}], "alias": {"<answer name>": [..]}, "decoy": [{"n",
+//                                             "a": [..], "f"}]}}. Skips any spelling another answer
+//                                             already has. Decoys: see the decoys migration.
 //   node scripts/db_sync.mjs --check         build every file from the database and compare
 //                                             with public/data (what changed since the import)
 //   node scripts/db_sync.mjs --publish       build every file from the database and upload it to
@@ -216,18 +217,35 @@ async function addFile(file) {
       adds.push(row)
       log.push(`  + ${a.n}`)
     }
-    console.log(`${id}: ${adds.length} added${DRY ? ' (dry)' : ''}\n${log.join('\n')}`)
+    // decoys: [{n, a, f}] wrong-but-common guesses with a fact (public.decoys). Skips a name that
+    // is already a decoy, and any spelling a real answer or another decoy already has.
+    const xs = (await readAll('decoys', `&prompt_id=eq.${encodeURIComponent(id)}`)).filter((r) => !r.deleted)
+    const xOwner = new Map(xs.flatMap((r) => r.keys.map((k) => [sq(k), r.name])))
+    const xAdds = []
+    for (const d of s.decoy || []) {
+      if (!d.f) { log.push(`  ? decoy ${d.n}: no fact`); continue }
+      const keys = [...new Set([d.n, ...(d.a || [])].map(key))].filter((k) => k.length >= 2 && !owner.has(sq(k)) && !xOwner.has(sq(k)))
+      if (owner.has(sq(key(d.n)))) { log.push(`  - decoy ${d.n}: is a real answer (${owner.get(sq(key(d.n))).name})`); continue }
+      if (!keys.includes(key(d.n))) { log.push(`  - decoy ${d.n}: already a decoy`); continue }
+      keys.forEach((k) => xOwner.set(sq(k), d.n))
+      xAdds.push({ prompt_id: id, name: d.n.trim(), keys, fact: d.f.trim() })
+      log.push(`  x ${d.n}`)
+    }
+    console.log(`${id}: ${adds.length} added, ${xAdds.length} decoys${DRY ? ' (dry)' : ''}\n${log.join('\n')}`)
     await insert('answers', adds)
+    await insert('decoys', xAdds)
   }
 }
 
 /* ---------- --check / --snapshot ---------- */
 
 async function build() {
-  const [prompts, answers, schedule] = await Promise.all([readAll('prompts'), readAll('answers', '&deleted=is.false'), readAll('schedule')])
+  const [prompts, answers, schedule, decoys] = await Promise.all([readAll('prompts'), readAll('answers', '&deleted=is.false'), readAll('schedule'), readAll('decoys', '&deleted=is.false')])
   const by = new Map(prompts.map((p) => [p.id, []]))
   for (const a of answers) by.get(a.prompt_id)?.push(a)
-  const files = Object.fromEntries(prompts.map((p) => [p.id, promptFile(p, by.get(p.id))]))
+  const xs = new Map(prompts.map((p) => [p.id, []]))
+  for (const d of decoys) xs.get(d.prompt_id)?.push(d)
+  const files = Object.fromEntries(prompts.map((p) => [p.id, promptFile(p, by.get(p.id), xs.get(p.id))]))
   const index = indexFile(prompts, Object.fromEntries(Object.values(files).map((f) => [f.id, f.answers.length])), schedule)
   return { files, index, prompts }
 }
