@@ -40,13 +40,13 @@
   {
    "id": "app",
    "q": "Namakan satu aplikasi mudah alih yang dibangunkan oleh syarikat Malaysia (bukan syarikat luar negara seperti Shopee atau Grab)",
-   "count": 113,
+   "count": 138,
    "cat": "syarikat"
   },
   {
    "id": "artis",
    "q": "Namakan seorang pelakon Malaysia (filem atau drama TV)",
-   "count": 787,
+   "count": 2090,
    "cat": "hiburan"
   },
   {
@@ -65,7 +65,7 @@
   {
    "id": "bank",
    "q": "Namakan satu bank yang beroperasi di Malaysia",
-   "count": 60,
+   "count": 63,
    "cat": "syarikat"
   },
   {
@@ -95,7 +95,7 @@
   {
    "id": "brand",
    "q": "Namakan satu jenama yang berasal dari Malaysia",
-   "count": 327,
+   "count": 869,
    "cat": "syarikat"
   },
   {
@@ -119,7 +119,7 @@
   {
    "id": "drama",
    "q": "Namakan satu drama bersiri Melayu yang pernah disiarkan di Malaysia",
-   "count": 414,
+   "count": 415,
    "cat": "hiburan"
   },
   {
@@ -131,7 +131,7 @@
   {
    "id": "filem",
    "q": "Namakan satu filem Malaysia (tajuk filem)",
-   "count": 701,
+   "count": 1252,
    "cat": "hiburan"
   },
   {
@@ -265,7 +265,7 @@
   {
    "id": "kicap-sos",
    "q": "Namakan satu jenama kicap, sos, sambal atau rempah yang berasal dari Malaysia",
-   "count": 49,
+   "count": 78,
    "cat": "syarikat"
   },
   {
@@ -283,7 +283,7 @@
   {
    "id": "kumpulan",
    "q": "Namakan satu kumpulan muzik atau band dari Malaysia",
-   "count": 272,
+   "count": 857,
    "cat": "hiburan"
   },
   {
@@ -357,7 +357,7 @@
   {
    "id": "manual-mamak",
    "q": "Namakan satu menu yang boleh dipesan di restoran mamak",
-   "count": 166,
+   "count": 167,
    "cat": "makanan"
   },
   {
@@ -399,7 +399,7 @@
   {
    "id": "motosikal",
    "q": "Namakan satu model motosikal yang pernah dijual di Malaysia",
-   "count": 147,
+   "count": 148,
    "cat": "pengangkutan",
    "since": 4
   },
@@ -460,7 +460,7 @@
   {
    "id": "pasaraya",
    "q": "Namakan satu rangkaian pasar raya, hypermarket atau kedai serbaneka (convenience store) yang berasal dari Malaysia, termasuk yang sudah ditutup",
-   "count": 101,
+   "count": 110,
    "cat": "syarikat"
   },
   {
@@ -478,7 +478,7 @@
   {
    "id": "pelawak",
    "q": "Namakan satu pelawak atau komedian Malaysia",
-   "count": 203,
+   "count": 270,
    "cat": "hiburan"
   },
   {
@@ -491,7 +491,7 @@
   {
    "id": "penyanyi",
    "q": "Namakan satu penyanyi Malaysia (10k+ pendengar bulanan Spotify)",
-   "count": 432,
+   "count": 441,
    "cat": "hiburan"
   },
   {
@@ -545,7 +545,7 @@
   {
    "id": "realiti",
    "q": "Namakan satu rancangan realiti atau hiburan TV Malaysia",
-   "count": 188,
+   "count": 198,
    "cat": "hiburan"
   },
   {
@@ -558,7 +558,7 @@
   {
    "id": "restoran",
    "q": "Namakan satu rangkaian restoran, kafe atau kedai minuman yang berasal dari Malaysia",
-   "count": 76,
+   "count": 138,
    "cat": "syarikat"
   },
   {
@@ -589,7 +589,7 @@
   {
    "id": "seram",
    "q": "Namakan satu filem seram terbitan Malaysia",
-   "count": 181,
+   "count": 242,
    "cat": "hiburan"
   },
   {
@@ -601,7 +601,7 @@
   {
    "id": "snek",
    "q": "Namakan satu snek atau makanan ringan Malaysia",
-   "count": 155,
+   "count": 237,
    "cat": "makanan"
   },
   {
