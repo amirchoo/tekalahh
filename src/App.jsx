@@ -6,7 +6,7 @@ import { LogoMark, Mail, Music, SignArrow, Sound, Share } from './Icons'
 import { CAT_LABEL } from './lib/categories'
 import { isMuted, isMusicOn, onMusicChange, onMuteChange, setMusicOn, setMuted, sfx } from './lib/sfx'
 import { buildIndex, findAnswer, norm, suggestAnswer } from './lib/match'
-import { logAnswer, playerCount, sendFeedback } from './lib/log'
+import { logAnswer, playerCount, scoreSpread, sendFeedback } from './lib/log'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, READ_SECONDS, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
   altOf, countExtra, dateOf, extrasLeft, markSeen, upcomingDaily, markUsedToday, usedToday, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
@@ -342,8 +342,8 @@ function MusicButton() {
 
 // Home copy per mode: one short rule the player can act on (Naik/Turun alone said nothing).
 const MODE_HOME = {
-  naik: { rule: 'Jawapan paling jarang = markah tertinggi', path: 'Panjat dari mamak ke puncak Merdeka 118.' },
-  turun: { rule: 'Jawapan paling awam = markah tertinggi', path: 'Mula di puncak Merdeka 118, turun ke mamak.' },
+  naik: { rule: 'Jawapan paling jarang menang' },
+  turun: { rule: 'Jawapan paling awam menang' },
 }
 
 // A real prompt from the data, so "rarity scores" means something before the first game.
@@ -374,8 +374,7 @@ function HowTo({ open, onToggle }) {
         <button type="button" className="howto-close" onClick={() => onToggle(false)} aria-label="Tutup cara main">Faham</button>
       </div>
       <ol className="howto-steps">
-        <li><b>{PER_DAY} soalan sehari.</b> Setiap soalan ada banyak jawapan betul.</li>
-        <li><b>Taip satu jawapan</b> dalam {SECONDS} saat. Salah? Cuba lagi sampai masa tamat.</li>
+        <li><b>Taip satu jawapan</b> dalam {SECONDS} saat.</li>
         <li><b>Markah ikut berapa ramai orang terfikir jawapan itu.</b></li>
       </ol>
       <div className="howto-ex">
@@ -391,7 +390,7 @@ function HowTo({ open, onToggle }) {
           <tbody>
             {HOWTO_EXAMPLE.rows.map((r) => (
               <tr key={r.n}>
-                <th scope="row">{r.n}<span className={`howto-tier ${MODES.naik.tiers[r.t].cls}`}>{MODES.naik.tiers[r.t].name.replace('!', '')}</span></th>
+                <th scope="row">{r.n}</th>
                 <td className={r.t === 100 ? 'best' : ''}>{r.t}</td>
                 {both && <td className={MODES.turun.score(r.t) === 100 ? 'best' : ''}>{MODES.turun.score(r.t)}</td>}
               </tr>
@@ -399,11 +398,6 @@ function HowTo({ open, onToggle }) {
           </tbody>
         </table>
       </div>
-      <p className="howto-foot">
-        {both
-          ? <>Dua mod, soalan berbeza. <b>Naik</b>: cari jawapan yang orang lain tak terfikir. <b>Turun</b>: teka jawapan yang semua orang akan bagi.</>
-          : <>Cari jawapan yang orang lain tak terfikir.</>}
-      </p>
     </section>
   )
 }
@@ -427,7 +421,7 @@ function Home({ day, saved, promptCount, onOpen }) {
       <div className="sign big home-sign">
         <span className="shield">{dateOf(day)}</span>
         <h1>Tekalahh</h1>
-        <div className="sign-sub">Trivia harian Malaysia. Jawapan jarang, markah tinggi.</div>
+        <div className="sign-sub">Trivia harian Malaysia</div>
         <div className="sign-rule" />
         <div className="sign-facts"><span>{PER_DAY} Soalan</span><span>{SECONDS} Saat</span><span>Percuma</span></div>
       </div>
@@ -451,7 +445,6 @@ function Home({ day, saved, promptCount, onOpen }) {
                 {ACTIVE_MODES.length > 1 && <span className="mode-status">{status}</span>}
               </span>
               <span className="mode-rule">{MODE_HOME[m].rule}</span>
-              <span className="mode-goal">{done ? 'Lihat keputusan dan semua jawapan hari ini.' : MODE_HOME[m].path}</span>
               {stats.streak > 0 && <span className="streak">{stats.streak} hari berturut-turut</span>}
             </span>
           </button>
@@ -459,14 +452,14 @@ function Home({ day, saved, promptCount, onOpen }) {
       })}
 
       <p className="home-meta">
-        {allDone ? <Countdown /> : 'Set baharu setiap hari, 12 tengah malam'}
+        {allDone ? <Countdown /> : 'Set baharu 12 tengah malam'}
         <span aria-hidden="true"> · </span>{promptCount} topik
         {players > 0 && <><span aria-hidden="true"> · </span><b>{players.toLocaleString('en-MY')}</b> pemain</>}
       </p>
 
       <FeedbackBox
         kind="question"
-        cta="Ada idea soalan? Cadangkan kepada kami"
+        cta="Cadang soalan"
         title="Cadang soalan baharu"
         placeholder="Contoh: Namakan satu jenis sambal"
       />
@@ -916,6 +909,8 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
         </div>
       </div>
 
+      {!practice && <Spread mode={mode} day={day} score={sum} />}
+
       <div className="actions">
       {!practice && (
         <>
@@ -954,6 +949,43 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
           })}
         </ul>
       </div>
+    </section>
+  )
+}
+
+// Where today's players landed in this mode, and where you are among them. Daily sets only (random
+// sets aren't logged). Asked a moment after the result shows, so your own last answer is counted.
+const SPREAD_MIN = 3 // fewer finished players than this: no graph, it would say nothing
+function Spread({ mode, day, score }) {
+  const [d, setD] = useState(null)
+  useEffect(() => {
+    let live = true
+    const t = setTimeout(() => scoreSpread(day, mode, score).then((x) => live && setD(x)), 1200)
+    return () => { live = false; clearTimeout(t) }
+  }, [day, mode, score])
+  if (!d || d.players < SPREAD_MIN) return null
+  const n = Math.max(d.players, d.above + d.below + 1) // you, even if your logs haven't landed
+  const rank = d.above + 1
+  const beat = Math.round((d.below / Math.max(n - 1, 1)) * 100)
+  const mine = Math.min(Math.floor(score / 50), 13)
+  // your own logs may not have landed yet: count you in your bar so it never reads empty
+  const buckets = d.buckets.map((c, i) => (i === mine && n > d.players ? c + 1 : c))
+  const top = Math.max(...buckets, 1)
+  return (
+    <section className="spread panel" aria-labelledby="spread-h">
+      <h2 id="spread-h" className="spread-h">
+        <span>#{rank} daripada {n} pemain</span>
+        <small>{beat > 0 ? `Lebih baik daripada ${beat}% pemain hari ini` : 'Pemain hari ini'}</small>
+      </h2>
+      <div className="spread-bars" role="img"
+        aria-label={`Taburan markah ${n} pemain hari ini. Anda ${score} mata, kedudukan ${rank}.`}>
+        {buckets.map((c, i) => (
+          <span key={i} className={`spread-bar ${i === mine ? 'you' : ''}`} style={{ '--h': `${(c / top) * 100}%` }}>
+            {i === mine && <em>Anda</em>}
+          </span>
+        ))}
+      </div>
+      <div className="spread-axis" aria-hidden="true"><span>0</span><span>350</span><span>{MAX}</span></div>
     </section>
   )
 }

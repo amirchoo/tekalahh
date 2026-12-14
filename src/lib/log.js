@@ -46,6 +46,24 @@ export async function playerCount() {
   }
 }
 
+// How today's players scored in one mode (see supabase/migrations/*_score_spread.sql):
+// {players, buckets: 14 counts of 50 points, above, below} for the score given. null if unknown.
+export async function scoreSpread(day, mode, score) {
+  if (!URL || !KEY) return null
+  try {
+    const r = await fetch(`${URL}/rest/v1/rpc/score_spread`, {
+      method: 'POST',
+      headers: { apikey: KEY, Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ p_day: day, p_mode: mode, p_score: score }),
+    })
+    if (!r.ok) return null
+    const d = await r.json()
+    return d && Array.isArray(d.buckets) ? d : null
+  } catch {
+    return null
+  }
+}
+
 // Player feedback (see supabase/migrations/*_feedback.sql). Resolves true when the server took it.
 export async function sendFeedback({ kind, promptId = null, body }) {
   if (!URL || !KEY) return false

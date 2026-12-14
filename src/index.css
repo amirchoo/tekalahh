@@ -173,7 +173,7 @@ main { flex: 1; display: flex; flex-direction: column; }
 
 /* ---- home ---- */
 .home, .result { display: flex; flex-direction: column; gap: 14px; }
-.home { gap: 18px; }
+.home { gap: 22px; }
 .mode-card {
   display: flex; gap: 14px; align-items: flex-start; text-align: left; width: 100%;
   border: 0; border-radius: 14px; padding: 18px 18px 16px; cursor: pointer; color: var(--ink);
@@ -197,8 +197,7 @@ main { flex: 1; display: flex; flex-direction: column; }
   background: var(--ink); color: var(--yellow); padding: 4px 9px 2px; border-radius: 6px;
 }
 .mode-card.turun .mode-status { background: var(--white); color: var(--green); }
-.mode-rule { font-size: 16.5px; line-height: 1.25; font-weight: 900; margin-top: 8px; }
-.mode-goal { font-size: 14px; line-height: 1.4; font-weight: 600; margin-top: 2px; opacity: 0.85; }
+.mode-rule { font-size: 17px; line-height: 1.3; font-weight: 800; margin-top: 8px; }
 
 /* how to play: white info panel, like the blue/white guide signs next to the green ones */
 .howto {
@@ -212,8 +211,8 @@ main { flex: 1; display: flex; flex-direction: column; }
   border: 0; border-radius: 8px; padding: 7px 12px 5px; cursor: pointer;
   background: var(--ink); color: var(--white); font: inherit; font-size: 13px; font-weight: 800;
 }
-.howto-steps { margin: 10px 0 12px; padding-left: 22px; font-size: 14.5px; line-height: 1.4; }
-.howto-steps li + li { margin-top: 4px; }
+.howto-steps { margin: 12px 0 14px; padding-left: 22px; font-size: 15px; line-height: 1.45; }
+.howto-steps li + li { margin-top: 6px; }
 .howto-steps li::marker { font-weight: 900; }
 .howto-ex { background: var(--white); border: 2px solid #d4dbd6; border-radius: 10px; padding: 10px 12px 8px; }
 .howto-q { font-weight: 800; font-size: 14.5px; margin-bottom: 6px; }
@@ -226,14 +225,6 @@ main { flex: 1; display: flex; flex-direction: column; }
 .howto-ex td { font-weight: 800; color: #4b5650; }
 .howto-ex td.best { color: var(--ink); }
 .howto-ex td.best::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--yellow-deep); margin-right: 6px; vertical-align: 1px; }
-.howto-tier {
-  display: inline-block; margin-left: 7px; padding: 2px 6px 0; border-radius: 5px; vertical-align: 1px;
-  font-size: 10.5px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; color: var(--white); background: var(--t-lazim);
-}
-.howto-tier.biasa { background: var(--t-biasa); }
-.howto-tier.jarang { background: var(--t-jarang); }
-.howto-tier.sejuta { background: var(--yellow); color: var(--ink); }
-.howto-foot { margin: 10px 0 0; font-size: 13.5px; line-height: 1.45; }
 .howto-open {
   align-self: center; border: 2px solid var(--paper); border-radius: 999px; padding: 7px 16px 5px; cursor: pointer;
   background: rgba(14, 21, 17, 0.86); color: var(--white); font: inherit; font-size: 14px; font-weight: 800;
@@ -270,6 +261,25 @@ main { flex: 1; display: flex; flex-direction: column; }
   background: rgba(14, 21, 17, 0.86); color: #ccd6d0; font-size: 13px; text-align: center;
 }
 .home-meta b { color: var(--white); font-variant-numeric: tabular-nums; }
+
+/* ---- result: where today's players landed ---- */
+.spread { padding: 14px 14px 10px; }
+.spread-h { margin: 0 0 12px; display: flex; flex-direction: column; gap: 2px; }
+.spread-h span { font-size: 18px; font-weight: 900; }
+.spread-h small { font-size: 13.5px; font-weight: 700; color: #ccd6d0; }
+.spread-bars { display: flex; align-items: flex-end; gap: 3px; height: 92px; padding-top: 18px; box-sizing: content-box; }
+.spread-bar {
+  position: relative; flex: 1; height: max(var(--h), 3px); border-radius: 3px 3px 0 0;
+  background: #4c5d53; transform-origin: bottom; animation: spread-up 0.6s var(--ease-out) both;
+}
+.spread-bar.you { background: var(--yellow); }
+.spread-bar em {
+  position: absolute; bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%);
+  font-style: normal; font-size: 11.5px; font-weight: 900; color: var(--yellow); white-space: nowrap;
+}
+.spread-axis { display: flex; justify-content: space-between; margin-top: 5px; font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+@keyframes spread-up { from { transform: scaleY(0); } }
+@media (prefers-reduced-motion: reduce) { .spread-bar { animation: none; } }
 
 /* ---- buttons ---- */
 .btn {
@@ -546,8 +556,7 @@ main { flex: 1; display: flex; flex-direction: column; }
   .mode-card { padding: 24px 24px 22px; gap: 18px; }
   .mode-arrow { width: 64px; height: 64px; }
   .mode-name { font-size: 34px; }
-  .mode-goal { font-size: 16px; }
-
+  
   .on-road .top { margin-bottom: 20px; }
 
   /* play: one centred column, HUD wide, question in the middle of the screen */
