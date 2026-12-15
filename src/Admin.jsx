@@ -1349,8 +1349,9 @@ function Schedule({ all, plan, busy, pin, onOpen }) {
   return (
     <main className="adm-page">
       <p className="adm-muted">
-        {PER_DAY} soalan sehari. Pilih soalan untuk mana-mana slot, yang lain diisi auto. Slot yang di-pin tak berubah bila soalan
-        ditambah atau dipadam. Hari ni: pemain yang dah buka set hari ni tak terkesan.
+        {PER_DAY} soalan sehari, sama untuk Naik dan Turun. Setiap kali Terbit, hari yang dah lepas, hari ni dan esok jadi tetap
+        (semua slot di-pin), jadi soalan baru tak ubah set yang pemain dah main. Hari ni dikunci. Hari lain: pilih soalan untuk
+        mana-mana slot, yang lain diisi auto.
       </p>
       <div className="adm-days">
         {days.map((d) => {
@@ -1370,7 +1371,7 @@ function Schedule({ all, plan, busy, pin, onOpen }) {
                       <select
                         className="adm-slot"
                         value={pinned ? id : ''}
-                        disabled={busy}
+                        disabled={busy || d === today}
                         onChange={(e) => pinOne(d, i, e.target.value || null)}
                         aria-label={`Hari ${d} slot ${i + 1}`}
                       >

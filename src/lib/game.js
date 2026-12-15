@@ -1,4 +1,4 @@
-import { MAX_PER_CAT, MIX_FROM } from './categories.js'
+import { MAX_PER_CAT, MIX_FROM, RELATED_GAP, RELATED_OF } from './categories.js'
 
 export const PER_DAY = 7
 export const SECONDS = 20 // answer time, counted from when the answer box appears
@@ -141,21 +141,31 @@ function shuffled(arr, seed) {
   return a
 }
 
-// Each mode gets its own 7 prompts a day so the Turun reveal can't spoil Naik (or the other way).
+// One set of 7 questions a day, played in both modes (Cho, 2026-12-16). Days 1-4 had their own 7
+// for each mode: LEGACY keeps them exactly as served (checked against answer_log), Naik then Turun,
+// so nobody's past or current set changes and the history below is the real one.
 export const TURUN_ENABLED = true
 export const ACTIVE_MODES = TURUN_ENABLED ? ['naik', 'turun'] : ['naik']
-const modesOn = () => ACTIVE_MODES.length
+const LEGACY = {
+  1: ['pakaian', 'manual-kenduri', 'snek', 'manual-sbp', 'mall-kuala-lumpur', 'penyanyi', 'tarian',
+    'realiti', 'menteri', 'kecantikan', 'muzium', 'stesen-ktm', 'skuasy', 'badminton'],
+  2: ['kawasan-kl', 'manual-mamak', 'lagu-siti', 'mee', 'senjata', 'zoo', 'drama',
+    'olimpik', 'menteribesar', 'perayaan', 'agensi-penguatkuasa', 'gelaran', 'ikan', 'bunga'],
+  3: ['sambal', 'manual-kuihraya', 'seram', 'jalan-kl', 'pramlee', 'agensi-kerajaan', 'tasik',
+    'biasiswa', 'permainan', 'kicap-sos', 'peristiwa', 'stesen', 'akhbar', 'kain'],
+  4: ['kuih', 'bantuan', 'manis', 'pantai', 'hospital', 'zoo', 'etnik',
+    'app', 'artis', 'kartun-ejenali', 'pasukan', 'bas', 'pulau', 'kerajaan-lama'],
+}
 
-// Walk the schedule forward from day 1 so it's the same for everyone: every prompt is used once
-// before any repeats (shuffled per cycle), and a day never has two prompts from one topic family
-// ("daerah" and "daerah-johor" share answers). With Turun on, each mode gets its own 7.
-// "manual-" is only where a question was made (scripts/manual), not a topic: each is its own family
+// Questions in one family ("daerah", "daerah-johor") or one RELATED group share answers: never on
+// the same day, and at least RELATED_GAP days apart. "manual-" is only where a question was made
+// (scripts/manual), not a topic: each is its own family.
 const familyOf = (id) => (id.startsWith('manual-') ? id : id.split('-')[0])
-const scheduleCache = new Map()
+const groupsOf = (id) => [`f:${familyOf(id)}`, ...(RELATED_OF[id] || [])]
+const shareGroup = (a, b) => groupsOf(a).some((g) => groupsOf(b).includes(g))
 
-// What the daily schedule needs from index.json. pool = every prompt the walk below runs over,
-// including ones too small to play or deleted, so adding or removing one only touches the days
-// it was on. playable = what can actually be served. pins = admin's slots: day -> [id | null].
+// What the daily schedule needs from index.json. playable = what can be served. pins = admin slots
+// and frozen days from public.schedule: day -> [id | null].
 export function planOf(index) {
   const all = ['prompts', 'hidden', 'deleted'].flatMap((k) => index?.[k] || [])
   const playable = (index?.prompts || []).map((p) => p.id)
@@ -164,81 +174,88 @@ export function planOf(index) {
   return { pool: all.map((p) => p.id), playable, pins: index?.schedule || {}, catOf, sinceOf }
 }
 
-// The day's prompts for a mode: the auto walk, then the admin's pins (Naik slots), then any
-// prompt that can't be played swapped for one that can, the same for everyone.
+// The day's 7 questions. Same for both modes, except on the LEGACY days.
 export function promptsForDay(plan, day, mode) {
-  const out = walk(plan.pool, day, mode, plan.catOf || {}, plan.sinceOf || {})
-  const pins = mode === 'naik' ? plan.pins[day] || [] : []
-  pins.forEach((id, i) => {
-    if (!id || i >= out.length) return
-    const j = out.indexOf(id)
-    if (j !== -1) out[j] = out[i] // pinned prompt was already elsewhere today: swap
-    out[i] = id
-  })
-  const ok = new Set(plan.playable)
-  // A prompt joining later (since > day) can't be a sub before it joins, so adding one never
-  // reshuffles past days' subs.
-  const since = (id) => (plan.sinceOf || {})[id] || 1
-  const live = plan.playable.filter((id) => since(id) <= day)
-  const spare = shuffled(live.sort(), 4409 + day)
-  // A sub never borrows (or shares a family with) the other mode's prompts that day, and avoids
-  // yesterday's and tomorrow's too: the reveal would spoil it.
-  const raw = (d, m) => walk(plan.pool, d, m, plan.catOf || {}, plan.sinceOf || {})
-  const other = mode === 'turun' ? promptsForDay(plan, day, 'naik') : ACTIVE_MODES.includes('turun') ? raw(day, 'turun') : []
-  const near1 = (d) => (d < 1 ? [] : ACTIVE_MODES.flatMap((m) => raw(d, m)))
-  const before = [...near1(day - 1), ...near1(day + 1)]
-  for (let i = 0; i < out.length; i++) {
-    if (ok.has(out[i])) continue
-    const free = (id) => !out.includes(id) && !other.includes(id)
-    const fresh = (id) => free(id) && !before.includes(id)
-    const near = (id) => out.some((t) => familyOf(t) === familyOf(id)) || other.some((t) => familyOf(t) === familyOf(id))
-    const sub = spare.find((id) => fresh(id) && !near(id)) || spare.find((id) => free(id) && !near(id)) || spare.find(free)
-    out[i] = sub
+  if (day < 1) return []
+  const ids = lineups(plan, day)[day]
+  if (ids.length <= PER_DAY) return [...ids]
+  return mode === 'turun' ? ids.slice(PER_DAY) : ids.slice(0, PER_DAY)
+}
+
+// Lineups of days 1..day, built forward once per plan. Each day: its pinned slots (frozen days are
+// fully pinned), the rest filled by the question used longest ago (never used = first), so nothing
+// repeats until everything else has had a turn.
+const lineupCache = new WeakMap()
+function lineups(plan, day) {
+  let st = lineupCache.get(plan)
+  if (!st) lineupCache.set(plan, (st = { days: [null], last: {}, groupLast: {} }))
+  while (st.days.length <= day) {
+    const d = st.days.length
+    const ids = LEGACY[d] ? [...LEGACY[d]] : buildDay(plan, d, st)
+    st.days.push(ids)
+    for (const id of ids) {
+      st.last[id] = d
+      for (const g of groupsOf(id)) st.groupLast[g] = d
+    }
+  }
+  return st.days
+}
+
+function buildDay(plan, d, st) {
+  const since = (id) => plan.sinceOf?.[id] || 1
+  const live = plan.playable.filter((id) => since(id) <= d)
+  const ok = new Set(live)
+  const pins = plan.pins?.[d] || []
+  // Pinned slots stay where they are; a pin that can't be played (hidden, deleted, not joined
+  // yet) or is listed twice is filled like an empty slot.
+  const out = Array.from({ length: PER_DAY }, (_, i) => (ok.has(pins[i]) ? pins[i] : null))
+  out.forEach((id, i) => { if (id && out.indexOf(id) !== i) out[i] = null })
+  const catOf = plan.catOf || {}
+  const tie = Object.fromEntries(live.map((id) => [id, hash(`${id}:${d}`)]))
+  const order = [...live].sort((a, b) => (st.last[a] || 0) - (st.last[b] || 0) || tie[a] - tie[b] || (a < b ? -1 : 1))
+  const recent = (id) => groupsOf(id).some((g) => (st.groupLast[g] || -RELATED_GAP) > d - RELATED_GAP)
+  const sameDay = (id) => out.some((t) => t && shareGroup(t, id))
+  const catFull = (id) => d >= MIX_FROM && catOf[id] && out.filter((t) => t && catOf[t] === catOf[id]).length >= MAX_PER_CAT
+  // Strictest first, loosened only when nothing fits: the gap, then the category mix, then groups.
+  const levels = [
+    (id) => !recent(id) && !sameDay(id) && !catFull(id),
+    (id) => !sameDay(id) && !catFull(id),
+    (id) => !sameDay(id),
+    () => true,
+  ]
+  for (let i = 0; i < PER_DAY; i++) {
+    if (out[i]) continue
+    const free = order.filter((id) => !out.includes(id))
+    let pick = null
+    for (const fits of levels) if ((pick = free.find(fits))) break
+    out[i] = pick
   }
   return out.filter(Boolean)
 }
 
-// sinceOf: a prompt added later joins from its "since" day (scripts/since.json), at the next
-// cycle shuffle, so adding one never changes days that were already scheduled.
-function walk(ids, day, mode, catOf, sinceOf) {
-  const all = [...ids].sort()
-  const key = all.join() + JSON.stringify(all.map((id) => [catOf[id] || '', sinceOf[id] || 1]))
-  if (!scheduleCache.has(key)) scheduleCache.set(key, [])
-  const days = scheduleCache.get(key)
-  const live = (d) => all.filter((id) => (sinceOf[id] || 1) <= d)
-  let cycle = days.cycle || 0
-  let queue = days.queue || shuffled(live(1), 9173 + cycle)
-  while (days.length < day) {
-    const today = []
-    const sorted = live(days.length + 1)
-    const n = sorted.length
-    const perDay = Math.min(PER_DAY, n) * modesOn()
-    let tries = 0
-    while (today.length < perDay && tries++ < n * 4) {
-      if (!queue.length) queue = shuffled(sorted, 9173 + ++cycle)
-      const yesterday = days[days.length - 1] || []
-      // from MIX_FROM: no more than MAX_PER_CAT of one category a day (e.g. not 3 food questions)
-      const mixed = (id) => days.length + 1 < MIX_FROM || !catOf[id] ||
-        today.filter((t) => catOf[t] === catOf[id]).length < MAX_PER_CAT
-      const ok = (id) => !today.includes(id) && !today.some((t) => familyOf(t) === familyOf(id)) && mixed(id)
-      let take = queue.findIndex((id) => ok(id) && !yesterday.includes(id))
-      if (take === -1 && queue.length < n) {
-        // end of a cycle: pull the next cycle in rather than break the rules
-        queue = queue.concat(shuffled(sorted, 9173 + ++cycle))
-        continue
-      }
-      if (take === -1) take = queue.findIndex(ok)
-      if (take === -1) take = queue.findIndex((id) => !today.includes(id))
-      if (take === -1) { queue = []; continue }
-      today.push(queue.splice(take, 1)[0])
-    }
-    days.push(today)
+// FNV-1a: a fixed, evenly spread tie-break, the same on every device.
+function hash(s) {
+  let h = 0x811c9dc5
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 0x01000193)
+  return h >>> 0
+}
+
+// Days that must never change again: every day up to today, plus tomorrow (device clocks drift,
+// and a late Terbit shouldn't move tomorrow). Every publish writes these to public.schedule,
+// worked out from the index.json players have now (live), before uploading a new one. Days already
+// fully pinned are kept as they are. rows = public.schedule rows.
+export const FREEZE_AHEAD = 1
+export function freezeRows(live, rows, today, ahead = FREEZE_AHEAD) {
+  if (!live?.prompts?.length) return []
+  const have = Object.fromEntries(rows.map((r) => [r.day, r.slots || []]))
+  const full = (s) => s?.length === PER_DAY && s.every(Boolean)
+  const plan = planOf({ ...live, schedule: { ...(live.schedule || {}), ...have } })
+  const out = []
+  for (let d = 1; d <= today + ahead; d++) {
+    if (LEGACY[d] || full(have[d])) continue
+    out.push({ day: d, slots: promptsForDay(plan, d, 'naik') })
   }
-  days.cycle = cycle
-  days.queue = queue
-  const today = days[day - 1]
-  const at = ACTIVE_MODES.indexOf(mode)
-  return at === -1 || at >= modesOn() ? [] : today.slice(at * PER_DAY, (at + 1) * PER_DAY)
+  return out
 }
 
 // The daily prompts (both modes) of the next `ahead` days. Random sets skip these so a player who
@@ -269,7 +286,7 @@ export function markSeen(ids) {
 }
 
 // A random practice set: unseen questions first, never today's daily set (exclude), and the same
-// mix rules as the daily schedule (one question per topic family, at most MAX_PER_CAT a category).
+// mix rules as the daily schedule (no two from one family or RELATED group, at most MAX_PER_CAT a category).
 export function practicePrompts(plan, exclude = [], day = todayNumber()) {
   // A question joining later (since > today) stays out of random sets too, not only the daily
   // schedule: index.json lists it as soon as it's in the database (leak found 2026-12-14).
@@ -288,7 +305,7 @@ export function practicePrompts(plan, exclude = [], day = todayNumber()) {
   const out = []
   const fits = (id, strict) =>
     !out.includes(id) &&
-    (!strict || (!out.some((t) => familyOf(t) === familyOf(id)) &&
+    (!strict || (!out.some((t) => shareGroup(t, id)) &&
       (!catOf[id] || out.filter((t) => catOf[t] === catOf[id]).length < MAX_PER_CAT)))
   // Unplayed first, then the fresh round. Each pick takes from the category with the most
   // unplayed questions left, so no category is left clumped at the end of a round. The mix rules

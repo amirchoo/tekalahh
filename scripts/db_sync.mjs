@@ -35,7 +35,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { keyify } from '../src/lib/match.js'
-import { indexFile, promptFile } from '../src/lib/publish.js'
+import { freezeSchedule, indexFile, promptFile } from '../src/lib/publish.js'
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)))
 const DATA = path.join(ROOT, 'public', 'data')
@@ -278,9 +278,24 @@ async function check() {
   console.log(diff ? `${diff} differences` : 'database builds exactly what public/data has')
 }
 
+// The index.json players have now (not the CDN copy). Stops if it can't be read: publishing
+// without it could move days people have already played. Missing = first publish ever.
+async function liveIndex() {
+  const r = await fetch(`${URL_}/storage/v1/object/data/index.json`, { headers: HEAD, cache: 'no-store' })
+  if (r.status === 404 || r.status === 400) return null
+  if (!r.ok) throw new Error(`read live index.json: ${r.status} ${(await r.text()).slice(0, 200)}`)
+  return r.json()
+}
+
 // Upload every file, then mark each prompt published as of the version that was built, so a
 // change made while this runs still shows as not published.
 async function publish() {
+  // fix the days already played (and tomorrow) before index.json changes: see freezeSchedule
+  const frozen = freezeSchedule(await liveIndex(), await readAll('schedule'))
+  if (frozen.rows.length) console.log(`fixing days ${frozen.rows.map((r) => r.day).join(', ')} in schedule${DRY ? ' (dry)' : ''}`)
+  if (frozen.rows.length && !DRY) {
+    await rest('POST', 'schedule?on_conflict=day', frozen.rows.map((r) => ({ day: r.day, slots: r.slots })), { Prefer: 'resolution=merge-duplicates,return=minimal' })
+  }
   const { files, index, prompts } = await build()
   if (DRY) return console.log(`would upload ${Object.keys(files).length} prompt files + index.json`)
   const up = async (name, body) => {

@@ -2,7 +2,7 @@
 // only users listed in public.admins read or write). Publishing builds the game's files with
 // src/lib/publish.js and uploads them to the public "data" bucket. Admin chunk only.
 import { createClient } from '@supabase/supabase-js'
-import { indexFile, promptFile } from './publish.js'
+import { freezeSchedule, indexFile, promptFile } from './publish.js'
 
 const URL_ = import.meta.env.VITE_SUPABASE_URL
 const ANON = import.meta.env.VITE_SUPABASE_ANON_KEY
@@ -160,10 +160,22 @@ export async function publish(ids) {
 }
 
 export async function publishIndex() {
-  const [prompts, counts, schedule] = await Promise.all([
+  const [prompts, counts, schedule, live] = await Promise.all([
     pages('prompts', 'id,q,cat,since,hidden'),
     ok(await sb.rpc('answer_counts')),
     ok(await sb.from('schedule').select('day,slots')),
+    liveIndex(),
   ])
-  await upload('index.json', indexFile(prompts, Object.fromEntries(counts.map((c) => [c.prompt_id, Number(c.n)])), schedule))
+  // fix the days already played (and tomorrow) before index.json changes: see freezeSchedule
+  const frozen = freezeSchedule(live, schedule)
+  if (frozen.rows.length) ok(await sb.from('schedule').upsert(frozen.rows))
+  await upload('index.json', indexFile(prompts, Object.fromEntries(counts.map((c) => [c.prompt_id, Number(c.n)])), frozen.schedule))
+}
+
+// The index.json players have now. If it can't be read, stop: publishing without it could move
+// days people have already played.
+async function liveIndex() {
+  const { data, error } = await sb.storage.from('data').download('index.json', {}, { cache: 'no-store' })
+  if (error) throw new Error(`Tak dapat baca index.json sekarang, cuba Terbit lagi (${error.message})`)
+  return JSON.parse(await data.text())
 }

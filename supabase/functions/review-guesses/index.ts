@@ -91,6 +91,16 @@ async function upload(name: string, body: unknown) {
   if (!r.ok) throw new Error(`upload ${name} ${r.status}: ${(await r.text()).slice(0, 200)}`)
 }
 
+// The game file players have now (not the CDN copy), for auto-accept's publish. Throws if it
+// can't be read, so nothing is published that could move days people have already played.
+async function download(name: string) {
+  const r = await fetch(`${env('SUPABASE_URL')}/storage/v1/object/data/${name}`, {
+    headers: { apikey: KEY, ...(KEY.startsWith('eyJ') ? { Authorization: `Bearer ${KEY}` } : {}) },
+  })
+  if (!r.ok) throw new Error(`download ${name} ${r.status}: ${(await r.text()).slice(0, 200)}`)
+  return r.json()
+}
+
 type Usage = { input: number; output: number }
 
 const CALL_TIMEOUT = 30_000
@@ -207,7 +217,7 @@ async function run() {
 
   let auto = { applied: [] as string[], already: 0, waiting: 0, notes: [] as string[] }
   try {
-    auto = await autoApply(db, upload)
+    auto = await autoApply(db, upload, download)
     notes.push(...auto.notes)
   } catch (e) {
     notes.push(`auto: ${(e as Error).message.slice(0, 200)}`)

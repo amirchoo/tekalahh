@@ -8,7 +8,7 @@
 // Writes go through ai_save_answer (recorded as "AI" in Sejarah, Undo works), then the touched
 // prompts and index.json are rebuilt with the same code the admin uses and uploaded.
 import { buildIndex, findAnswer, keyify } from '../../../src/lib/match.js'
-import { indexFile, promptFile } from '../../../src/lib/publish.js'
+import { freezeSchedule, indexFile, promptFile } from '../../../src/lib/publish.js'
 
 export const AUTO_MIN_PLAYERS = 2
 export const AUTO_SKIP_CATS = new Set(['politik'])
@@ -17,6 +17,7 @@ const AUTO_MAX = 30 // per run, so one bad run can't touch much
 
 type Db = (path: string, init?: RequestInit) => Promise<any>
 type Upload = (name: string, body: unknown) => Promise<void>
+type Download = (name: string) => Promise<unknown>
 type Candidate = { id: number; prompt_id: string; guess: string; verdict: 'new' | 'alias'; name: string | null; alias_of: string | null; players: number; cat: string | null }
 type Row = { id: number; name: string; keys: string[]; tier: number; pinned: boolean; fact: string | null; example: string | null; pos: number; deleted: boolean }
 
@@ -28,7 +29,7 @@ export function eligible(c: Candidate) {
   return Number(c.players) >= AUTO_MIN_PLAYERS && !AUTO_SKIP_CATS.has(c.cat || '')
 }
 
-export async function autoApply(db: Db, upload: Upload) {
+export async function autoApply(db: Db, upload: Upload, download: Download) {
   const all: Candidate[] = (await db('/rpc/auto_candidates', { method: 'POST', body: JSON.stringify({ p_limit: 200 }) })) || []
   const ok = all.filter(eligible)
   const out = { applied: [] as string[], already: 0, waiting: all.length - ok.length, notes: [] as string[] }
@@ -99,7 +100,7 @@ export async function autoApply(db: Db, upload: Upload) {
     }
   }
 
-  if (touched.size) await publish(db, upload, [...touched])
+  if (touched.size) await publish(db, upload, download, [...touched])
   return out
 }
 
@@ -110,19 +111,29 @@ const loadAnswers = async (db: Db, id: string): Promise<Row[]> =>
   (await db(`/answers?select=${ANSWER_COLS}&prompt_id=eq.${id}&deleted=is.false&order=id&limit=5000`)) || []
 
 // Same as publish() in src/lib/adminDb.js, with the service key.
-async function publish(db: Db, upload: Upload, ids: string[]) {
+async function publish(db: Db, upload: Upload, download: Download, ids: string[]) {
   const stamped: { id: string; at: string }[] = []
   for (const id of ids) {
     const [prompt] = await db(`/prompts?select=*&id=eq.${id}`)
     await upload(`p/${id}.json`, promptFile(prompt, await loadAnswers(db, id), await loadDecoys(db, id)))
     stamped.push({ id, at: prompt.updated_at })
   }
-  const [prompts, counts, schedule] = await Promise.all([
+  const [prompts, counts, schedule, live] = await Promise.all([
     db('/prompts?select=id,q,cat,since,hidden&order=id&limit=5000'),
     db('/rpc/answer_counts', { method: 'POST', body: '{}' }),
     db('/schedule?select=day,slots'),
+    download('index.json'),
   ])
-  await upload('index.json', indexFile(prompts, Object.fromEntries((counts as { prompt_id: string; n: number }[]).map((c) => [c.prompt_id, Number(c.n)])), schedule))
+  // fix the days already played (and tomorrow) before index.json changes: see freezeSchedule
+  const frozen = freezeSchedule(live, schedule)
+  if (frozen.rows.length) {
+    await db('/schedule?on_conflict=day', {
+      method: 'POST',
+      headers: { Prefer: 'resolution=merge-duplicates,return=minimal' },
+      body: JSON.stringify(frozen.rows),
+    })
+  }
+  await upload('index.json', indexFile(prompts, Object.fromEntries((counts as { prompt_id: string; n: number }[]).map((c) => [c.prompt_id, Number(c.n)])), frozen.schedule))
   for (const s of stamped) {
     await db(`/prompts?id=eq.${s.id}`, { method: 'PATCH', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ published_at: s.at }) })
   }

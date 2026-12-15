@@ -2,6 +2,8 @@
 // "data" Storage bucket). Pure functions, shared by the admin page (preview and publish) and
 // scripts/db_sync.mjs. This replaces scripts/overrides.py: same tier shape, same file format.
 
+import { freezeRows, todayNumber } from './game.js'
+
 export const TIERS = [10, 30, 60, 85, 100]
 // Prompts with fewer answers than this stay out of the daily list: with ~8 answers, "rare"
 // just means "knows the list". Their files are still written (players mid-round keep working)
@@ -90,4 +92,15 @@ export function indexFile(prompts, counts, schedule) {
     if (slots.length) index.schedule[s.day] = slots
   }
   return index
+}
+
+// Every publish calls this before it uploads a new index.json: the days players have already had
+// (and today, and tomorrow) are worked out from the index.json they have now (live) and saved as
+// full rows of public.schedule, so new or edited questions only ever change days nobody has
+// played. Returns the rows to save and the schedule to build the new index.json from.
+export function freezeSchedule(live, schedule, today = todayNumber()) {
+  const rows = freezeRows(live, schedule, today)
+  const byDay = new Map(schedule.map((r) => [r.day, r]))
+  for (const r of rows) byDay.set(r.day, r)
+  return { rows, schedule: [...byDay.values()] }
 }
