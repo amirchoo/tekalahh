@@ -141,11 +141,17 @@ export default function App() {
     )
   } else if (screen === 'result') {
     const isPractice = !!practice?.results
+    const shownIds = isPractice ? practice.ids : saved[mode].ids
+    // Naik and Turun share one daily set, so a full answer list (every answer with its score) would
+    // give away the other mode's answers. It opens once every mode playing these questions is done.
+    const lockedBy = isPractice ? null : ACTIVE_MODES.find((m) => m !== mode && !isDone(saved[m]) &&
+      (saved[m]?.ids?.length ? saved[m].ids : promptsForDay(plan, day, m)).some((id) => shownIds.includes(id)))
     body = (
       <Result
         mode={mode}
         day={day}
-        ids={isPractice ? practice.ids : saved[mode].ids}
+        lockedBy={lockedBy}
+        ids={shownIds}
         results={isPractice ? practice.results : saved[mode].results}
         practice={isPractice}
         onHome={goHome}
@@ -861,7 +867,7 @@ function Reveal({ mode, prompt, r, sum }) {
       )}
       <p className="reveal-note">
         {best.length > 0 && <>{mode === 'naik' ? 'Antara paling jarang' : 'Antara paling awam'}: <b>{best.map((a) => a.n).join(', ')}</b><br /></>}
-        {prompt.answers.length} jawapan sah. Senarai penuh di hujung permainan.
+        {prompt.answers.length} jawapan sah. Senarai penuh di hujung permainan{ACTIVE_MODES.length > 1 ? ', lepas kedua-dua mod habis' : ''}.
       </p>
       <FeedbackBox
         key={prompt.id}
@@ -875,7 +881,7 @@ function Reveal({ mode, prompt, r, sum }) {
   )
 }
 
-function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
+function Result({ mode, day, ids, results, practice, lockedBy = null, onHome, onPractice }) {
   const M = MODES[mode]
   const sum = total(results)
   const [prompts, setPrompts] = useState({})
@@ -927,7 +933,9 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
       <Ad slot={AD_SLOTS.result} kind="result" />
 
       <div className="catch">
-        <h2 className="catch-h">Semua jawapan <span>Klik soalan untuk senarai penuh</span></h2>
+        <h2 className="catch-h">Semua jawapan <span>{lockedBy
+          ? `Senarai penuh dibuka lepas anda habis ${MODES[lockedBy].name} hari ini`
+          : 'Klik soalan untuk senarai penuh'}</span></h2>
         <ul className="recap">
           {ids.map((id, i) => {
             const r = results[i] || { s: 0 }
@@ -935,15 +943,15 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
             const isOpen = open === id
             return (
               <li key={id} className={isOpen ? 'open' : ''}>
-                <button className="recap-row" aria-expanded={isOpen} disabled={!p} onClick={() => { sfx.tap(); setOpen(isOpen ? null : id) }}>
+                <button className="recap-row" aria-expanded={lockedBy ? undefined : isOpen} disabled={!p || !!lockedBy} onClick={() => { sfx.tap(); setOpen(isOpen ? null : id) }}>
                   <span className={`chip ${M.tiers[r.s].cls}`}>{r.s}</span>
                   <span className="recap-txt">
                     <span className="rq">{p?.q || '…'}</span>
                     <span className="ra">{r.n || 'Tak Sempat'}</span>
                   </span>
-                  <span className="recap-more" aria-hidden="true">{isOpen ? '−' : '+'}</span>
+                  {!lockedBy && <span className="recap-more" aria-hidden="true">{isOpen ? '−' : '+'}</span>}
                 </button>
-                {isOpen && p && <AnswerList mode={mode} prompt={p} mine={r.n} />}
+                {isOpen && p && !lockedBy && <AnswerList mode={mode} prompt={p} mine={r.n} />}
               </li>
             )
           })}
