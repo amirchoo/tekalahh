@@ -451,6 +451,12 @@ function Home({ day, saved, promptCount, onOpen }) {
         )
       })}
 
+      {/* Today's daily-set rank stays here, so playing random sets 2 and 3 doesn't lose it */}
+      {ACTIVE_MODES.filter((m) => isDone(saved[m])).map((m) => (
+        <Spread key={m} mode={m} day={day} score={total(saved[m].results)} wait={0}
+          label={ACTIVE_MODES.length > 1 ? MODES[m].name : null} />
+      ))}
+
       <p className="home-meta">
         {allDone ? <Countdown /> : 'Set baharu 12 tengah malam'}
         <span aria-hidden="true"> · </span>{promptCount} topik
@@ -956,13 +962,13 @@ function Result({ mode, day, ids, results, practice, onHome, onPractice }) {
 // Where today's players landed in this mode, and where you are among them. Daily sets only (random
 // sets aren't logged). Asked a moment after the result shows, so your own last answer is counted.
 const SPREAD_MIN = 3 // fewer finished players than this: no graph, it would say nothing
-function Spread({ mode, day, score }) {
+function Spread({ mode, day, score, wait = 1200, label = null }) {
   const [d, setD] = useState(null)
   useEffect(() => {
     let live = true
-    const t = setTimeout(() => scoreSpread(day, mode, score).then((x) => live && setD(x)), 1200)
+    const t = setTimeout(() => scoreSpread(day, mode, score).then((x) => live && setD(x)), wait)
     return () => { live = false; clearTimeout(t) }
-  }, [day, mode, score])
+  }, [day, mode, score, wait])
   if (!d || d.players < SPREAD_MIN) return null
   const n = Math.max(d.players, d.above + d.below + 1) // you, even if your logs haven't landed
   const rank = d.above + 1
@@ -974,7 +980,7 @@ function Spread({ mode, day, score }) {
   return (
     <section className="spread panel" aria-labelledby="spread-h">
       <h2 id="spread-h" className="spread-h">
-        <span>#{rank} daripada {n} pemain</span>
+        <span>{label && `${label} · `}#{rank} daripada {n} pemain</span>
         <small>{beat > 0 ? `Lebih baik daripada ${beat}% pemain hari ini` : 'Pemain hari ini'}</small>
       </h2>
       <div className="spread-bars" role="img"
