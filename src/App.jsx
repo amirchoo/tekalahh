@@ -426,6 +426,8 @@ function Home({ day, saved, promptCount, onOpen }) {
         <div className="sign-facts"><span>{PER_DAY} Soalan</span><span>{SECONDS} Saat</span><span>Percuma</span></div>
       </div>
 
+      <p className="shoutout"><span className="shoutout-q" aria-hidden="true">“</span>Shoutout Unc G <b>@tintagpita</b> on TikTok!</p>
+
       <HowTo open={howto} onToggle={toggleHowto} />
 
       {ACTIVE_MODES.map((m) => {
