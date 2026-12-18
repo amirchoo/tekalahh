@@ -422,11 +422,13 @@ function Home({ day, saved, promptCount, onOpen }) {
         <span className="shield">{dateOf(day)}</span>
         <h1>Tekalahh</h1>
         <div className="sign-sub">Trivia harian Malaysia</div>
+        <p className="shoutout">
+          <span className="shoutout-q" aria-hidden="true">“</span>Shoutout Unc G{' '}
+          <a href="https://www.tiktok.com/@tintagempita" target="_blank" rel="noopener noreferrer">@tintagempita</a> on TikTok!
+        </p>
         <div className="sign-rule" />
         <div className="sign-facts"><span>{PER_DAY} Soalan</span><span>{SECONDS} Saat</span><span>Percuma</span></div>
       </div>
-
-      <p className="shoutout"><span className="shoutout-q" aria-hidden="true">“</span>Shoutout Unc G <b>@tintagpita</b> on TikTok!</p>
 
       <HowTo open={howto} onToggle={toggleHowto} />
 

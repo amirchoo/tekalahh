@@ -261,15 +261,15 @@ main { flex: 1; display: flex; flex-direction: column; }
   background: rgba(14, 21, 17, 0.86); color: #ccd6d0; font-size: 13px; text-align: center;
 }
 .home-meta b { color: var(--white); font-variant-numeric: tabular-nums; }
-/* small shoutout plate tucked under the big home sign */
+/* shoutout line inside the big home sign, under the subtitle */
 .shoutout {
-  align-self: center; margin: -10px 0 0; padding: 7px 14px 5px 12px; border-radius: 8px;
-  display: inline-flex; align-items: baseline; gap: 6px;
-  background: rgba(14, 21, 17, 0.86); color: #ccd6d0; font-size: 13.5px; font-weight: 700; text-align: center;
-  box-shadow: inset 3px 0 0 var(--yellow);
+  display: inline-flex; align-items: baseline; gap: 5px; margin: 10px 0 0; padding: 5px 12px 3px;
+  border-radius: 7px; background: var(--sign-deep); color: #e3f1e9; font-size: 13px; font-weight: 700;
 }
-.shoutout b { color: var(--yellow); font-weight: 900; }
-.shoutout-q { color: var(--yellow); font-weight: 900; font-size: 20px; line-height: 0; transform: translateY(5px); }
+.shoutout a { color: var(--yellow); font-weight: 900; text-decoration: none; }
+.shoutout a:hover { text-decoration: underline; }
+.shoutout-q { color: var(--yellow); font-weight: 900; font-size: 18px; line-height: 0; transform: translateY(4px); }
+@media (min-width: 900px) { .home-sign .shoutout { font-size: 15px; margin-top: 14px; } }
 
 /* ---- result: where today's players landed ---- */
 .spread { padding: 14px 14px 10px; }
