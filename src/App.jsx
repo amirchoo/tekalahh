@@ -65,6 +65,9 @@ export default function App() {
       .catch(() => setError('Alamak, Data Tekalahh dah habis! Cuba reload page ini'))
   }, [])
 
+  // A new screen starts at the top (the archive opens from the bottom of the long home page).
+  useEffect(() => { window.scrollTo(0, 0) }, [screen])
+
   const ids = useMemo(() => (index ? index.prompts.map((p) => p.id) : []), [index])
   const plan = useMemo(() => planOf(index), [index])
 
