@@ -1,7 +1,7 @@
 import { MAX_PER_CAT, MIX_FROM } from './categories.js'
 
 export const PER_DAY = 7
-export const SECONDS = 20 // answer time, counted from when the answer box appears
+export const SECONDS = 25 // answer time (Cho, 2026-12-23: 20 -> 25), counted from when the answer box appears
 export const READ_SECONDS = 3 // the question shows alone first (Cho, 2026-12-11)
 export const MAX = PER_DAY * 100
 // Day 1 = 13 Dec 2026, Malaysia time. Reset from 8 Dec on 2026-12-13 (Cho): the schedule starts over
