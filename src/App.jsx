@@ -1105,7 +1105,7 @@ function useCountUp(target, ms = 900) {
     const t0 = performance.now()
     let raf, last = -1
     const step = (t) => {
-      const p = Math.min(1, (t - t0) / ms)
+      const p = Math.max(0, Math.min(1, (t - t0) / ms)) // a frame stamped before t0 would count below 0
       const n = Math.round(target * (1 - Math.pow(1 - p, 3)))
       setV(n)
       const bucket = Math.floor(n / 25)
