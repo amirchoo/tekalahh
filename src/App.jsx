@@ -9,8 +9,9 @@ import { buildIndex, findAnswer, norm, suggestAnswer } from './lib/match'
 import { logAnswer, playerCount, scoreSpread, sendFeedback } from './lib/log'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, READ_SECONDS, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
-  altOf, countExtra, dateOf, extrasLeft, markSeen, upcomingDaily, markUsedToday, usedToday, placeAt, placeParts, practicePrompts, recordFinish, saveDay, shareText, todayNumber, total,
+  altOf, dateOf, placeAt, placeParts, recordFinish, saveDay, shareText, todayNumber, total,
 } from './lib/game'
+import { archiveDays, archiveLineup } from './lib/archive'
 
 // Shown in the contact panel on the home page.
 const CREATOR_EMAIL = 'amirhazif7711@gmail.com'
@@ -47,9 +48,9 @@ function loadPrompt(id) {
 export default function App() {
   const [index, setIndex] = useState(null)
   const [error, setError] = useState(null)
-  const [screen, setScreen] = useState('home') // home | play | practice | result
+  const [screen, setScreen] = useState('home') // home | play | archive | practice | result
   const [mode, setMode] = useState('naik')
-  const [practice, setPractice] = useState(null) // { ids, results }
+  const [practice, setPractice] = useState(null) // an archive run: { ids, results, day }. Never saved or logged.
   const [live, setLive] = useState(0) // running score, drives the camera
   const [ride, setRide] = useState(null) // lift ride after an answer (World draws it)
   const [asking, setAsking] = useState(false) // a question is open: the header shows Keluar
@@ -64,40 +65,33 @@ export default function App() {
       .catch(() => setError('Alamak, Data Tekalahh dah habis! Cuba reload page ini'))
   }, [])
 
+  // A new screen starts at the top (the archive opens from the bottom of the long home page).
+  useEffect(() => { window.scrollTo(0, 0) }, [screen])
+
   const ids = useMemo(() => (index ? index.prompts.map((p) => p.id) : []), [index])
   const plan = useMemo(() => planOf(index), [index])
 
-  const startPractice = (m) => {
+  // Arkib (Cho, 2026-12-23): past days, play only. Replaces the 2 extra random sets a day.
+  const startArchive = (m, d) => {
+    const set = archiveLineup(plan, d, m)
+    if (!set.length) return
     setMode(m)
-    if (!extrasLeft(m, day)) return // 3 plays a day per mode: the daily set + 2 random sets
-    // not today's daily questions, not any question already shown today, not the next few days'
-    // daily questions (so the daily set stays fresh), and unseen ones first
-    const today = ACTIVE_MODES.flatMap((x) => saved[x]?.ids?.length ? saved[x].ids : promptsForDay(plan, day, x))
-    const skip = [...today, ...usedToday(day)]
-    const ahead = upcomingDaily(plan, day)
-    // only skip ahead if enough questions are left for a full set without them
-    const room = plan.playable.filter((id) => (plan.sinceOf[id] || 1) <= day && !skip.includes(id) && !ahead.includes(id)).length
-    const set = practicePrompts(plan, room >= PER_DAY ? [...skip, ...ahead] : skip, day)
-    markSeen(set)
-    markUsedToday(day, set)
-    countExtra(m, day)
-    setPractice({ ids: set, results: null })
+    setPractice({ ids: set, results: null, day: d })
     setLive(0)
     setScreen('practice')
   }
+  const openArchive = () => { setPractice(null); setScreen('archive') }
   const openMode = (m) => {
     setMode(m)
     const s = saved[m]
     const todays = s?.ids?.length ? s.ids : promptsForDay(plan, day, m)
-    markSeen(todays)
-    markUsedToday(day, todays)
     setDayIds(todays)
     setLive(s ? total(s.results) : 0)
     setScreen(isDone(s) ? 'result' : 'play')
   }
   const goHome = () => { setPractice(null); setScreen('home') }
 
-  const camera = screen === 'home' ? CAMERA.home : CAMERA[mode](live / MAX)
+  const camera = screen === 'home' || screen === 'archive' ? CAMERA.home : CAMERA[mode](live / MAX)
 
   let body
   if (error) body = <p className="note panel">{error}</p>
@@ -125,10 +119,12 @@ export default function App() {
         onAsking={setAsking}
       />
     )
+  } else if (screen === 'archive') {
+    body = <Archive today={day} plan={plan} onPlay={startArchive} onHome={goHome} />
   } else if (screen === 'practice') {
     body = (
       <Play
-        key={`practice-${practice.ids.join()}`}
+        key={`archive-${practice.day}-${practice.ids.join()}`}
         mode={mode}
         ids={practice.ids}
         initial={[]}
@@ -149,17 +145,17 @@ export default function App() {
     body = (
       <Result
         mode={mode}
-        day={day}
+        day={isPractice ? practice.day : day}
         lockedBy={lockedBy}
         ids={shownIds}
         results={isPractice ? practice.results : saved[mode].results}
-        practice={isPractice}
+        archive={isPractice}
         onHome={goHome}
-        onPractice={() => startPractice(mode)}
+        onArchive={openArchive}
       />
     )
   } else {
-    body = <Home day={day} saved={saved} promptCount={ids.length} onOpen={openMode} />
+    body = <Home day={day} saved={saved} promptCount={ids.length} onOpen={openMode} onArchive={openArchive} />
   }
 
   const playing = screen === 'play' || screen === 'practice'
@@ -190,7 +186,7 @@ export default function App() {
           </div>
           <div className="top-right">
             {playing && asking && <button className="quit" onClick={quit}>Keluar</button>}
-            {screen !== 'home' && ACTIVE_MODES.length > 1 && (
+            {screen !== 'home' && screen !== 'archive' && ACTIVE_MODES.length > 1 && (
               <span className={`route ${mode}`}><SignArrow dir={MODES[mode].dir} size={14} />{MODES[mode].name}</span>
             )}
             {screen === 'home' && <ContactButton />}
@@ -408,7 +404,7 @@ function HowTo({ open, onToggle }) {
   )
 }
 
-function Home({ day, saved, promptCount, onOpen }) {
+function Home({ day, saved, promptCount, onOpen, onArchive }) {
   const allDone = ACTIVE_MODES.every((m) => isDone(saved[m]))
   const [players, setPlayers] = useState(null)
   // Open for first-timers (never finished a game, never closed it); a small button after that.
@@ -428,6 +424,8 @@ function Home({ day, saved, promptCount, onOpen }) {
         <span className="shield">{dateOf(day)}</span>
         <h1>Tekalahh</h1>
         <div className="sign-sub">Trivia harian Malaysia</div>
+        {/* 500 players since day 1 (13 Dec): 557 by 23 Dec in answer_log (Cho, 2026-12-23) */}
+        <p className="thanks">Terima kasih <b>500+</b> pemain! Korang memang terbaik.</p>
         <div className="sign-rule" />
         <div className="sign-facts"><span>{PER_DAY} Soalan</span><span>{SECONDS} Saat</span><span>Percuma</span></div>
       </div>
@@ -457,6 +455,20 @@ function Home({ day, saved, promptCount, onOpen }) {
         )
       })}
 
+      {/* Today's daily-set rank stays here, so playing archive days doesn't lose it */}
+      {ACTIVE_MODES.filter((m) => isDone(saved[m])).map((m) => (
+        <Spread key={m} mode={m} day={day} score={total(saved[m].results)} wait={0}
+          label={ACTIVE_MODES.length > 1 ? MODES[m].name : null} />
+      ))}
+
+      {day > 1 && (
+        <button type="button" className="archive-open" onClick={() => { sfx.tap(); onArchive() }}>
+          <span className="archive-open-t">Arkib</span>
+          <span className="archive-open-s">Main soalan {day - 1} hari lepas</span>
+          <span className="archive-open-go" aria-hidden="true">›</span>
+        </button>
+      )}
+
       <p className="home-meta">
         {allDone ? <Countdown /> : 'Set baharu 12 tengah malam'}
         <span aria-hidden="true"> · </span>{promptCount} topik
@@ -469,6 +481,40 @@ function Home({ day, saved, promptCount, onOpen }) {
         title="Cadang soalan baharu"
         placeholder="Contoh: Namakan satu jenis sambal"
       />
+    </section>
+  )
+}
+
+// Arkib: every past day, newest first. Play only: nothing saved, logged or counted.
+const HARI = ['Ahad', 'Isnin', 'Selasa', 'Rabu', 'Khamis', 'Jumaat', 'Sabtu']
+const weekdayOf = (d) => HARI[new Date(Date.UTC(2026, 11, 13) + (d - 1) * 86400000).getUTCDay()]
+function Archive({ today, plan, onPlay, onHome }) {
+  const days = archiveDays(today)
+  return (
+    <section className="archive">
+      <div className="sign">
+        <span className="shield">Arkib</span>
+        <h2>Soalan hari lepas</h2>
+        <div className="sign-sub">Main mana-mana hari. Markah tak disimpan dan tak masuk ranking.</div>
+      </div>
+      <ul className="archive-list">
+        {days.map((d) => (
+          <li key={d} className="archive-row">
+            <span className="archive-date"><b>{dateOf(d)}</b><small>{weekdayOf(d)}</small></span>
+            <span className="archive-btns">
+              {ACTIVE_MODES.map((m) => (
+                <button key={m} type="button" className={`archive-btn ${m}`}
+                  disabled={!archiveLineup(plan, d, m).length}
+                  aria-label={`${MODES[m].name}, ${dateOf(d)}`}
+                  onClick={() => { sfx.tap(); onPlay(m, d) }}>
+                  <SignArrow dir={MODES[m].dir} size={13} />{MODES[m].name}
+                </button>
+              ))}
+            </span>
+          </li>
+        ))}
+      </ul>
+      <button className="btn ghost" onClick={onHome}>Kembali</button>
     </section>
   )
 }
@@ -881,7 +927,7 @@ function Reveal({ mode, prompt, r, sum }) {
   )
 }
 
-function Result({ mode, day, ids, results, practice, lockedBy = null, onHome, onPractice }) {
+function Result({ mode, day, ids, results, archive, lockedBy = null, onHome, onArchive }) {
   const M = MODES[mode]
   const sum = total(results)
   const [prompts, setPrompts] = useState({})
@@ -893,7 +939,6 @@ function Result({ mode, day, ids, results, practice, lockedBy = null, onHome, on
   }, [ids])
   const text = shareText(mode, day, results)
   const shown = useCountUp(sum)
-  const left = extrasLeft(mode, day)
 
   async function share() {
     if (navigator.share) {
@@ -906,7 +951,7 @@ function Result({ mode, day, ids, results, practice, lockedBy = null, onHome, on
   return (
     <section className="result">
       <div className="sign big">
-        <span className="shield">{practice ? 'Main Lagi!' : dateOf(day)}</span>
+        <span className="shield">{archive ? `Arkib · ${dateOf(day)}` : dateOf(day)}</span>
         <div className="total">{shown}<small>/{MAX}</small></div>
         <h1>{M.band(sum)}</h1>
         <div className="sign-sub">{M.reach(sum)}</div>
@@ -915,18 +960,19 @@ function Result({ mode, day, ids, results, practice, lockedBy = null, onHome, on
         </div>
       </div>
 
-      {!practice && <Spread mode={mode} day={day} score={sum} />}
+      {!archive && <Spread mode={mode} day={day} score={sum} />}
 
       <div className="actions">
-      {!practice && (
+      {!archive && (
         <>
           <a className="btn wa" href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noreferrer">Kongsi ke WhatsApp</a>
           <button className="btn with-icon" onClick={share}><Share size={18} />{copied ? 'Telah disalin' : 'Kongsi atau salin'}</button>
         </>
       )}
-      {left > 0
-        ? <button className="btn" onClick={() => { sfx.tap(); onPractice() }}>Main lagi{ACTIVE_MODES.length > 1 ? ` ${M.name}` : ''} · {left} set lagi</button>
-        : <p className="note">Dah habis main untuk hari ini. <Countdown /></p>}
+      {archive
+        ? <p className="note">Main arkib: markah tak disimpan dan tak masuk ranking.</p>
+        : <p className="note"><Countdown /></p>}
+      <button className="btn" onClick={() => { sfx.tap(); onArchive() }}>{archive ? 'Main hari lain' : 'Main arkib · soalan hari lepas'}</button>
       <button className="btn ghost" onClick={onHome}>Kembali</button>
       </div>
 
@@ -964,13 +1010,13 @@ function Result({ mode, day, ids, results, practice, lockedBy = null, onHome, on
 // Where today's players landed in this mode, and where you are among them. Daily sets only (random
 // sets aren't logged). Asked a moment after the result shows, so your own last answer is counted.
 const SPREAD_MIN = 3 // fewer finished players than this: no graph, it would say nothing
-function Spread({ mode, day, score }) {
+function Spread({ mode, day, score, wait = 1200, label = null }) {
   const [d, setD] = useState(null)
   useEffect(() => {
     let live = true
-    const t = setTimeout(() => scoreSpread(day, mode, score).then((x) => live && setD(x)), 1200)
+    const t = setTimeout(() => scoreSpread(day, mode, score).then((x) => live && setD(x)), wait)
     return () => { live = false; clearTimeout(t) }
-  }, [day, mode, score])
+  }, [day, mode, score, wait])
   if (!d || d.players < SPREAD_MIN) return null
   const n = Math.max(d.players, d.above + d.below + 1) // you, even if your logs haven't landed
   const rank = d.above + 1
@@ -982,7 +1028,7 @@ function Spread({ mode, day, score }) {
   return (
     <section className="spread panel" aria-labelledby="spread-h">
       <h2 id="spread-h" className="spread-h">
-        <span>#{rank} daripada {n} pemain</span>
+        <span>{label && `${label} · `}#{rank} daripada {n} pemain</span>
         <small>{beat > 0 ? `Lebih baik daripada ${beat}% pemain hari ini` : 'Pemain hari ini'}</small>
       </h2>
       <div className="spread-bars" role="img"
@@ -1067,7 +1113,7 @@ function useCountUp(target, ms = 900) {
     const t0 = performance.now()
     let raf, last = -1
     const step = (t) => {
-      const p = Math.min(1, (t - t0) / ms)
+      const p = Math.max(0, Math.min(1, (t - t0) / ms)) // a frame stamped before t0 would count below 0
       const n = Math.round(target * (1 - Math.pow(1 - p, 3)))
       setV(n)
       const bucket = Math.floor(n / 25)

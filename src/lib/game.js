@@ -1,7 +1,7 @@
 import { MAX_PER_CAT, MIX_FROM, RELATED_GAP, RELATED_OF } from './categories.js'
 
 export const PER_DAY = 7
-export const SECONDS = 20 // answer time, counted from when the answer box appears
+export const SECONDS = 25 // answer time (Cho, 2026-12-23: 20 -> 25), counted from when the answer box appears
 export const READ_SECONDS = 3 // the question shows alone first (Cho, 2026-12-11)
 export const MAX = PER_DAY * 100
 // Day 1 = 13 Dec 2026, Malaysia time. Reset from 8 Dec on 2026-12-13 (Cho): the schedule starts over
@@ -141,9 +141,11 @@ function shuffled(arr, seed) {
   return a
 }
 
-// One set of 7 questions a day, played in both modes (Cho, 2026-12-16). Days 1-4 had their own 7
-// for each mode: LEGACY keeps them exactly as served (checked against answer_log), Naik then Turun,
-// so nobody's past or current set changes and the history below is the real one.
+// One set of 7 questions a day, played in both modes (Cho, 2026-12-16). Days 1-12 (13-24 Dec) ran on
+// the old picker with their own 7 for each mode: LEGACY keeps them exactly as served (the lineup most
+// players got in answer_log, in the order played; day 12 read on 24 Dec 02:15 MYT, mid-day), Naik
+// then Turun, so nobody's past or current set changes, Arkib shows what was played, and the history
+// below is the real one.
 export const TURUN_ENABLED = true
 export const ACTIVE_MODES = TURUN_ENABLED ? ['naik', 'turun'] : ['naik']
 const LEGACY = {
@@ -155,6 +157,22 @@ const LEGACY = {
     'biasiswa', 'permainan', 'kicap-sos', 'peristiwa', 'stesen', 'akhbar', 'kain'],
   4: ['kuih', 'bantuan', 'manis', 'pantai', 'hospital', 'zoo', 'etnik',
     'app', 'artis', 'kartun-ejenali', 'pasukan', 'bas', 'pulau', 'kerajaan-lama'],
+  5: ['politik', 'lagu-ajl', 'haiwan', 'sungai', 'buah', 'airport', 'kereta',
+    'parti', 'kumpulan', 'airport', 'masjid', 'pasaraya', 'parlimen', 'brand'],
+  6: ['brand', 'filem', 'manual-slang', 'gunung', 'lauk', 'glc', 'pelancongan',
+    'kelabbola', 'pantai', 'politik', 'stesen-ktm', 'bank', 'daerah', 'gelaran'],
+  7: ['kartun', 'bola', 'daerah', 'nasi', 'hantu', 'tokoh', 'kementerian',
+    'alatmuzik', 'haiwan', 'tokoh', 'bola', 'rnr', 'kota', 'ulam'],
+  8: ['parlimen', 'lagu-raya', 'kumpulan', 'ulam', 'airterjun', 'panggilan', 'lebuhraya',
+    'kementerian', 'stesen-ktm', 'bas', 'rempah', 'politik', 'kawasan-parlimen', 'pulau'],
+  9: ['saluran-tv', 'pasaraya', 'gua', 'makanan-borneo', 'kota', 'uni', 'masjid',
+    'ulam', 'makanan-borneo', 'tasik', 'lauk', 'motosikal', 'bantuan', 'lebuhraya'],
+  10: ['kartun-boboiboy', 'pengarah-filem', 'kelabbola', 'taman-negara', 'rempah', 'alatmuzik', 'mrsm',
+    'agensi-penguatkuasa', 'menteri', 'bahasa', 'parti', 'airterjun', 'kementerian', 'olimpik'],
+  11: ['parti', 'lagu-rakyat', 'radio', 'pramlee-lagu', 'bahasa', 'motosikal', 'stadium',
+    'daerah', 'pasaraya', 'pantai', 'restoran', 'ikan', 'pelancongan', 'muzium'],
+  12: ['manual-mamak', 'lagu-ajl', 'alatmuzik', 'panggilan', 'mall-kuala-lumpur', 'kecantikan', 'app',
+    'zoo', 'bola', 'sungai', 'kota', 'menteribesar', 'manual-kenduri', 'taman-negara'],
 }
 
 // Questions in one family ("daerah", "daerah-johor") or one RELATED group share answers: never on

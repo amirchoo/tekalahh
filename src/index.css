@@ -261,6 +261,49 @@ main { flex: 1; display: flex; flex-direction: column; }
   background: rgba(14, 21, 17, 0.86); color: #ccd6d0; font-size: 13px; text-align: center;
 }
 .home-meta b { color: var(--white); font-variant-numeric: tabular-nums; }
+/* 500-player thank-you inside the big home sign, under the subtitle (replaced the Unc G shoutout) */
+.thanks {
+  display: inline-block; margin: 10px 0 0; padding: 5px 12px 3px;
+  border-radius: 7px; background: var(--sign-deep); color: #e3f1e9; font-size: 13px; font-weight: 700;
+}
+.thanks b { color: var(--yellow); font-weight: 900; }
+@media (min-width: 900px) { .home-sign .thanks { font-size: 15px; margin-top: 14px; } }
+
+/* ---- arkib: past days, play only ---- */
+.archive-open {
+  display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; cursor: pointer;
+  border: 2px solid var(--line); border-radius: 12px; padding: 14px 16px 12px;
+  background: rgba(14, 21, 17, 0.9); color: var(--white); font: inherit;
+  transition: border-color 0.15s, transform 0.15s var(--ease-out);
+}
+.archive-open:hover { border-color: #557060; transform: translateY(-1px); }
+.archive-open-t {
+  font-weight: 900; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase;
+  background: var(--paper); color: var(--ink); padding: 4px 9px 2px; border-radius: 6px;
+}
+.archive-open-s { flex: 1; font-weight: 800; font-size: 16px; }
+.archive-open-go { font-size: 26px; font-weight: 900; line-height: 1; color: var(--muted); }
+.archive { display: flex; flex-direction: column; gap: 16px; }
+.archive-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.archive-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 10px 12px 8px; border-radius: 10px; background: rgba(14, 21, 17, 0.9); border: 1px solid var(--line);
+}
+.archive-date { display: flex; flex-direction: column; gap: 1px; }
+.archive-date b { font-size: 16px; font-weight: 900; }
+.archive-date small { font-size: 12.5px; color: var(--muted); font-weight: 700; }
+.archive-btns { display: flex; gap: 8px; flex: none; }
+.archive-btn {
+  display: inline-flex; align-items: center; gap: 5px; cursor: pointer; border: 0; font: inherit;
+  font-weight: 900; font-size: 13px; letter-spacing: 0.03em; text-transform: uppercase;
+  padding: 8px 11px 6px; min-height: 38px; border-radius: 8px;
+  background: var(--yellow); color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink);
+  transition: transform 0.12s var(--ease-out);
+}
+.archive-btn.turun { background: var(--green); color: var(--white); box-shadow: inset 0 0 0 2px var(--white); }
+.archive-btn:active { transform: scale(0.95); }
+.archive-btn:disabled { opacity: 0.4; cursor: default; }
+.archive-btn svg { margin-top: -2px; }
 
 /* ---- result: where today's players landed ---- */
 .spread { padding: 14px 14px 10px; }
