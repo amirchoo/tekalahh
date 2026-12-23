@@ -171,10 +171,11 @@ const LEGACY = {
     'agensi-penguatkuasa', 'menteri', 'bahasa', 'parti', 'airterjun', 'kementerian', 'olimpik'],
   11: ['parti', 'lagu-rakyat', 'radio', 'pramlee-lagu', 'bahasa', 'motosikal', 'stadium',
     'daerah', 'pasaraya', 'pantai', 'restoran', 'ikan', 'pelancongan', 'muzium'],
-  // Day 12 (24 Dec): Turun switched mid-day to Naik's 7 (Cho, 2026-12-24 02:32 MYT). Players who
-  // had already started the old Turun (zoo, bola, sungai, kota, menteribesar, manual-kenduri,
-  // taman-negara) keep it from their saved game.
-  12: ['manual-mamak', 'lagu-ajl', 'alatmuzik', 'panggilan', 'mall-kuala-lumpur', 'kecantikan', 'app'],
+  // Day 12 (24 Dec): replaced mid-day with questions few players had seen (Cho, 2026-12-24 02:47
+  // MYT), the same 7 for both modes. Players who had already started a mode keep the set they had
+  // from their saved game: Naik manual-mamak, lagu-ajl, alatmuzik, panggilan, mall-kuala-lumpur,
+  // kecantikan, app; Turun zoo, bola, sungai, kota, menteribesar, manual-kenduri, taman-negara.
+  12: ['kuih', 'penyanyi', 'hospital', 'kereta', 'airport', 'glc', 'filem'],
 }
 
 // Questions in one family ("daerah", "daerah-johor") or one RELATED group share answers: never on
