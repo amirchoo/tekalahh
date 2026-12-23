@@ -171,11 +171,18 @@ const LEGACY = {
     'agensi-penguatkuasa', 'menteri', 'bahasa', 'parti', 'airterjun', 'kementerian', 'olimpik'],
   11: ['parti', 'lagu-rakyat', 'radio', 'pramlee-lagu', 'bahasa', 'motosikal', 'stadium',
     'daerah', 'pasaraya', 'pantai', 'restoran', 'ikan', 'pelancongan', 'muzium'],
-  // Day 12 (24 Dec): replaced mid-day with questions few players had seen (Cho, 2026-12-24 02:47
-  // MYT), the same 7 for both modes. Players who had already started a mode keep the set they had
-  // from their saved game: Naik manual-mamak, lagu-ajl, alatmuzik, panggilan, mall-kuala-lumpur,
-  // kecantikan, app; Turun zoo, bola, sungai, kota, menteribesar, manual-kenduri, taman-negara.
-  12: ['kuih', 'penyanyi', 'hospital', 'kereta', 'airport', 'glc', 'filem'],
+  // Day 12 (24 Dec): replaced twice mid-day (Cho, 2026-12-24 MYT) and now holds 7 questions that
+  // had never been asked since day 1, the same 7 for both modes. Players who had already started a
+  // mode keep the set from their saved game (ALSO_PLAYED below).
+  12: ['komik-gempakstarz', 'pelawak', 'penulis', 'spm-subjek', 'telco', 'bola-import', 'minuman'],
+}
+
+// Sets some players got on a day that its lineup no longer shows. They count as used that day, so
+// the picker doesn't bring them back as if they had never been asked.
+const ALSO_PLAYED = {
+  12: ['manual-mamak', 'lagu-ajl', 'alatmuzik', 'panggilan', 'mall-kuala-lumpur', 'kecantikan', 'app',
+    'zoo', 'bola', 'sungai', 'kota', 'menteribesar', 'manual-kenduri', 'taman-negara',
+    'kuih', 'penyanyi', 'hospital', 'kereta', 'airport', 'glc', 'filem'],
 }
 
 // Questions in one family ("daerah", "daerah-johor") or one RELATED group share answers: never on
@@ -214,7 +221,7 @@ function lineups(plan, day) {
     const d = st.days.length
     const ids = LEGACY[d] ? [...LEGACY[d]] : buildDay(plan, d, st)
     st.days.push(ids)
-    for (const id of ids) {
+    for (const id of [...ids, ...(ALSO_PLAYED[d] || [])]) {
       st.last[id] = d
       for (const g of groupsOf(id)) st.groupLast[g] = d
     }

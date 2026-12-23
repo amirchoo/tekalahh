@@ -45,6 +45,8 @@ export const RELATED = [
   ['kawasan-kl', 'jalan-kl'],
   ['lebuhraya', 'rnr'],
   ['pantai', 'pulau'],
+  ['penulis', 'novel'],
+  ['seram', 'hantu'],
 ]
 // id -> its group names
 export const RELATED_OF = {}
