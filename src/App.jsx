@@ -147,6 +147,7 @@ export default function App() {
         mode={mode}
         day={isPractice ? practice.day : day}
         lockedBy={lockedBy}
+        onPlayOther={lockedBy ? () => openMode(lockedBy) : null}
         ids={shownIds}
         results={isPractice ? practice.results : saved[mode].results}
         archive={isPractice}
@@ -927,7 +928,7 @@ function Reveal({ mode, prompt, r, sum }) {
   )
 }
 
-function Result({ mode, day, ids, results, archive, lockedBy = null, onHome, onArchive }) {
+function Result({ mode, day, ids, results, archive, lockedBy = null, onPlayOther = null, onHome, onArchive }) {
   const M = MODES[mode]
   const sum = total(results)
   const [prompts, setPrompts] = useState({})
@@ -963,6 +964,11 @@ function Result({ mode, day, ids, results, archive, lockedBy = null, onHome, onA
       {!archive && <Spread mode={mode} day={day} score={sum} />}
 
       <div className="actions">
+      {lockedBy && onPlayOther && (
+        <button className="btn primary with-icon" onClick={() => { sfx.tap(); onPlayOther() }}>
+          <SignArrow dir={MODES[lockedBy].dir} size={18} />Main {MODES[lockedBy].name} · buka senarai jawapan
+        </button>
+      )}
       {!archive && (
         <>
           <a className="btn wa" href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noreferrer">Kongsi ke WhatsApp</a>
@@ -979,9 +985,15 @@ function Result({ mode, day, ids, results, archive, lockedBy = null, onHome, onA
       <Ad slot={AD_SLOTS.result} kind="result" />
 
       <div className="catch">
-        <h2 className="catch-h">Semua jawapan <span>{lockedBy
-          ? `Senarai penuh dibuka lepas anda habis ${MODES[lockedBy].name} hari ini`
-          : 'Klik soalan untuk senarai penuh'}</span></h2>
+        <h2 className="catch-h">Semua jawapan <span>{lockedBy ? 'Terkunci' : 'Klik soalan untuk senarai penuh'}</span></h2>
+        {lockedBy && (
+          <div className="lock-note">
+            <p><b>Senarai penuh dibuka lepas anda habis {MODES[lockedBy].name}.</b> {MODES[lockedBy].name} hari ini guna 7 soalan yang sama, jadi senarai ini akan bocorkan jawapannya.</p>
+            {onPlayOther && (
+              <button className="btn primary small" onClick={() => { sfx.tap(); onPlayOther() }}>Main {MODES[lockedBy].name} sekarang</button>
+            )}
+          </div>
+        )}
         <ul className="recap">
           {ids.map((id, i) => {
             const r = results[i] || { s: 0 }
