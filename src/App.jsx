@@ -6,7 +6,8 @@ import { LogoMark, Mail, Music, SignArrow, Sound, Share } from './Icons'
 import { CAT_LABEL } from './lib/categories'
 import { isMuted, isMusicOn, onMusicChange, onMuteChange, setMusicOn, setMuted, sfx } from './lib/sfx'
 import { buildIndex, findAnswer, norm, suggestAnswer } from './lib/match'
-import { logAnswer, playerCount, scoreSpread, sendFeedback } from './lib/log'
+import { foundAnswers, logAnswer, playerCount, scoreSpread, sendFeedback } from './lib/log'
+import { oneSejuta, sejutaCandidates } from './lib/sejuta'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, READ_SECONDS, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
   altOf, dateOf, placeAt, placeParts, recordFinish, saveDay, shareText, todayNumber, total,
@@ -35,11 +36,25 @@ async function loadData(file) {
   return r.json()
 }
 
-const cache = new Map()
-function loadPrompt(id) {
-  if (!cache.has(id)) {
+const files = new Map() // the published files, as loaded
+function loadFile(id) {
+  if (!files.has(id)) {
     const p = loadData(`p/${id}.json`)
-    p.catch(() => cache.delete(id)) // let a retry fetch again
+    p.catch(() => files.delete(id)) // let a retry fetch again
+    files.set(id, p)
+  }
+  return files.get(id)
+}
+
+// The file with its one Satu dalam Sejuta picked (see lib/sejuta.js). fresh = ask again which
+// answers are found: each new round does, so a find in Naik already counts for Turun. The result
+// screen reuses the round's copy, so it shows the answers as they were when the round started.
+const cache = new Map()
+function loadPrompt(id, fresh = false) {
+  if (fresh) cache.delete(id)
+  if (!cache.has(id)) {
+    const p = loadFile(id).then(async (raw) => oneSejuta(raw, await foundAnswers(id, sejutaCandidates(raw))))
+    p.catch(() => cache.delete(id))
     cache.set(id, p)
   }
   return cache.get(id)
@@ -556,7 +571,12 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
   const nextRef = useRef(null)
   useEffect(() => { if (phase === 'reveal') nextRef.current?.focus() }, [phase])
 
-  useEffect(() => { ids.forEach((id) => loadPrompt(id).catch(() => {})) }, [ids])
+  const freshRef = useRef(true) // the first load of a round asks again which answers are found
+  useEffect(() => {
+    const fresh = freshRef.current
+    freshRef.current = false
+    ids.forEach((id) => loadPrompt(id, fresh).catch(() => {}))
+  }, [ids])
   useEffect(() => { onScore(total(results)) }, [results, onScore])
   useEffect(() => { onAsking(phase === 'asking') }, [phase, onAsking])
   useEffect(() => () => onAsking(false), [onAsking])

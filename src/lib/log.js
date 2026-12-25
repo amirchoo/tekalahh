@@ -78,3 +78,26 @@ export async function sendFeedback({ kind, promptId = null, body }) {
     return false
   }
 }
+
+// Which of these answers some player has already found (see supabase/migrations/*_found_answers.sql).
+// Resolves [] if unknown (no network, slow server): never holds up a question for more than 2.5 s.
+export async function foundAnswers(promptId, names) {
+  if (!URL || !KEY || !names.length) return []
+  const ctl = new AbortController()
+  const t = setTimeout(() => ctl.abort(), 2500)
+  try {
+    const r = await fetch(`${URL}/rest/v1/rpc/found_answers`, {
+      method: 'POST',
+      signal: ctl.signal,
+      headers: { apikey: KEY, Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ p_prompt_id: promptId, p_names: names }),
+    })
+    if (!r.ok) return []
+    const d = await r.json()
+    return Array.isArray(d) ? d : []
+  } catch {
+    return []
+  } finally {
+    clearTimeout(t)
+  }
+}
