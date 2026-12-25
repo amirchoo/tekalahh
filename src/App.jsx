@@ -914,7 +914,11 @@ function Climb({ mode, r, from }) {
 function Reveal({ mode, prompt, r, sum }) {
   const M = MODES[mode]
   const tier = M.tiers[r.s]
-  const best = prompt.answers.filter((a) => M.score(a.t) === 100 && a.n !== r.n).slice(0, 3)
+  // Naik never names the question's one Satu dalam Sejuta here (it stays hidden until someone finds
+  // it, see lib/sejuta.js): it names Genius answers from the less rare end, away from the next picks.
+  const best = mode === 'naik'
+    ? prompt.answers.filter((a) => a.t === 85 && a.n !== r.n).slice(0, 3)
+    : prompt.answers.filter((a) => M.score(a.t) === 100 && a.n !== r.n).slice(0, 3)
   return (
     <div className={`reveal ${r.s ? '' : 'missed'}`} aria-live="polite">
       <div className={`verdict ${tier.cls} ${r.s >= 100 ? 'best' : ''}`}>{tier.name}</div>
