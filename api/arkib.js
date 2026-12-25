@@ -39,7 +39,7 @@ function questionBlock(file, entry, hidden) {
     const group = file.answers.filter((a) => a.t === t)
     if (!group.length) continue
     out += `<h3>${esc(tierName(t))} · ${group.length}</h3>\n<ul class="ans">\n`
-    for (const a of group) out += `<li><b>${esc(a.n)}</b>${a.f ? ` <span class="f">: ${esc(a.f)}</span>` : ''}</li>\n`
+    for (const a of group) out += `<li><b>${esc(a.n)}</b>${a.f ? `<span class="f">: ${esc(a.f)}</span>` : ''}</li>\n`
     out += '</ul>\n'
   }
   return out
