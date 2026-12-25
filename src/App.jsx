@@ -212,6 +212,8 @@ export default function App() {
         <main>{body}</main>
         {!playing && (
           <footer className="foot">
+            <a className="foot-link" href="/arkib">Arkib soalan &amp; jawapan</a>
+            <span aria-hidden="true"> · </span>
             <button type="button" className="foot-link" onClick={() => { sfx.tap(); setAbout(true) }}>Tentang &amp; privasi</button>
             <span aria-hidden="true"> · </span>Jawapan daripada Wikipedia (CC BY-SA) dan sumber lain yang dipercayai.
           </footer>

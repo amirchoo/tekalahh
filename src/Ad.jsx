@@ -4,8 +4,10 @@ import { useEffect, useRef } from 'react'
 // then paste its data-ad-slot number here. An empty slot renders nothing.
 const CLIENT = 'ca-pub-6742850526123350'
 export const AD_SLOTS = {
-  play: '2151848476',   // fixed banner under the HUD while playing (320x50 phone, 728x90 desktop)
-  result: '2372561516', // responsive unit on the results screen
+  // Off (Cho, 2026-12-25): AdSense refused ads on game and results screens ("screens without
+  // publisher content"). Was play 2151848476 (banner under the HUD), result 2372561516.
+  play: '',
+  result: '',
 }
 
 // One <ins> per mount: AdSense fills it once. Keep it mounted for the whole screen rather than
