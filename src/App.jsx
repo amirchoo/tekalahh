@@ -968,7 +968,8 @@ function Result({ mode, day, ids, results, archive, lockedBy = null, onHome, onA
   const otherMode = ACTIVE_MODES.find((m) => m !== mode)
   const otherSave = !archive && otherMode ? loadDay(otherMode, day) : null
   const other = otherSave && isDone(otherSave) ? { mode: otherMode, results: otherSave.results } : null
-  const shareOpts = { rank, other }
+  // Rank goes in the share only from the top half: "#28 daripada 41" makes people not share.
+  const shareOpts = { rank: rank && rank.rank <= Math.ceil(rank.n / 2) ? rank : null, other }
   const waText = shareText(mode, day, results, { ...shareOpts, channel: 'wa' })
   const shown = useCountUp(sum)
 
