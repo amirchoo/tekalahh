@@ -101,3 +101,43 @@ export async function foundAnswers(promptId, names) {
     clearTimeout(t)
   }
 }
+
+// Share tracking (see supabase/migrations/*_share_log.sql). Fire-and-forget like logAnswer.
+//   kind 'share':  a player pressed a share button (channel 'wa' WhatsApp, 'sh' share sheet, 'copy')
+//   kind 'arrive': someone opened a shared link (?k=wa or ?k=sh); isNew = this browser had never
+//                  played before, which is the number that says whether sharing brings new players.
+function logShareRow(kind, channel, day, mode, isNew) {
+  if (!URL || !KEY) return
+  try {
+    fetch(`${URL}/rest/v1/rpc/log_share`, {
+      method: 'POST',
+      keepalive: true,
+      headers: { apikey: KEY, Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        p_kind: kind, p_channel: channel, p_day: day, p_mode: mode, p_new: isNew, p_player: playerId(),
+      }),
+    }).catch(() => {})
+  } catch {
+    /* logging must never affect play */
+  }
+}
+
+export function logShare(channel, day, mode) {
+  logShareRow('share', channel, day, mode, null)
+}
+
+// Call once at start-up, before anything else makes the player id. Drops ?k= from the address bar
+// afterwards, so a refresh or a re-share of the page doesn't count again.
+export function trackArrival() {
+  try {
+    const url = new window.URL(location.href)
+    const k = url.searchParams.get('k')
+    if (k !== 'wa' && k !== 'sh') return
+    const isNew = !localStorage.getItem('tekalahh:player')
+    logShareRow('arrive', k, null, null, isNew)
+    url.searchParams.delete('k')
+    history.replaceState(history.state, '', url.pathname + url.search + url.hash)
+  } catch {
+    /* ignore */
+  }
+}

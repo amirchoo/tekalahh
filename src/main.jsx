@@ -5,6 +5,7 @@ import './index.css'
 import App from './App.jsx'
 import { ambience } from './lib/sfx.js'
 import { resetForEpoch } from './lib/game.js'
+import { trackArrival } from './lib/log.js'
 
 const root = createRoot(document.getElementById('root'))
 const render = (Page) => root.render(<StrictMode><Page /></StrictMode>)
@@ -14,6 +15,7 @@ const render = (Page) => root.render(<StrictMode><Page /></StrictMode>)
 if (location.pathname.startsWith('/admin')) {
   import('./Admin.jsx').then((m) => render(m.default))
 } else {
+  trackArrival() // before anything makes the player id: tells new players from returning ones
   resetForEpoch() // before App reads today's saves
   ambience.init()
   render(App)

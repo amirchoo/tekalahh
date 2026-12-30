@@ -376,13 +376,28 @@ export function markUsedToday(day, ids) {
 
 export const total = (rs) => rs.reduce((a, r) => a + (r?.s || 0), 0)
 
-export function shareText(mode, day, results) {
-  const m = MODES[mode]
-  const sum = total(results)
-  // Square grid like other daily games: the one place colour blocks stay, because it's plain text in WhatsApp.
-  const grid = results.map((r) => m.tiers[r?.s || 0].sq).join('')
-  const label = ACTIVE_MODES.length > 1 ? m.name : 'Main' // one mode live: it's just "Main"
-  return `Tekalahh #${day} · ${label} · ${sum}/${MAX}\n${m.reach(sum)}\n${grid}\n${location.origin}`
+// The text a player shares (WhatsApp, share sheet, copy). Built to pull a friend in: score and rank,
+// the colour grid, a brag line for Satu dalam Sejuta finds, the other mode if it's done today too,
+// and a challenge with the link. No answer names: they would hand the friend free points today.
+// channel tags the link (?k=wa / ?k=sh) so visits from shared links can be counted (lib/log.js).
+export function shareText(mode, day, results, { rank = null, other = null, channel = 'sh' } = {}) {
+  const one = ACTIVE_MODES.length === 1
+  const block = (m, rs, rk) => {
+    const M = MODES[m]
+    const sum = total(rs)
+    const grid = rs.map((r) => M.tiers[r?.s || 0].sq).join('')
+    const lines = [`${one ? 'Main' : M.name} ${sum}/${MAX}`]
+    if (rk) lines.push(`#${rk.rank} daripada ${rk.n} pemain hari ini`)
+    lines.push(grid)
+    // Naik's yellow is a Satu dalam Sejuta answer, worth a brag. Turun's yellow is "Awam": nothing to boast.
+    const sejuta = m === 'naik' ? rs.filter((r) => r?.s === 100).length : 0
+    if (sejuta) lines.push(`${sejuta} jawapan Satu dalam Sejuta!`)
+    return lines.join('\n')
+  }
+  const parts = [`Tekalahh #${day} · ${dateOf(day)}`, block(mode, results, rank)]
+  if (other) parts.push('', block(other.mode, other.results, null))
+  parts.push('', `Boleh lawan? ${location.origin}/?k=${channel}`)
+  return parts.join('\n')
 }
 
 // ---- storage ----

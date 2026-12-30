@@ -6,7 +6,7 @@ import { LogoMark, Mail, Music, SignArrow, Sound, Share } from './Icons'
 import { CAT_LABEL } from './lib/categories'
 import { isMuted, isMusicOn, onMusicChange, onMuteChange, setMusicOn, setMuted, sfx } from './lib/sfx'
 import { buildIndex, findAnswer, norm, suggestAnswer } from './lib/match'
-import { foundAnswers, logAnswer, playerCount, scoreSpread, sendFeedback } from './lib/log'
+import { foundAnswers, logAnswer, logShare, playerCount, scoreSpread, sendFeedback } from './lib/log'
 import { oneSejuta, sejutaCandidates } from './lib/sejuta'
 import {
   ACTIVE_MODES, MAX, MODES, PER_DAY, READ_SECONDS, SECONDS, isDone, loadDay, loadStats, msToNextDay, planOf, promptsForDay,
@@ -963,15 +963,31 @@ function Result({ mode, day, ids, results, archive, lockedBy = null, onHome, onA
     Promise.all(ids.map((id) => loadPrompt(id).catch(() => null)))
       .then((ps) => setPrompts(Object.fromEntries(ps.filter(Boolean).map((p) => [p.id, p]))))
   }, [ids])
-  const text = shareText(mode, day, results)
+  const [rank, setRank] = useState(null) // {rank, n} from the Spread panel, once it loads
+  // The other mode, if it's finished today too, goes in the same share.
+  const otherMode = ACTIVE_MODES.find((m) => m !== mode)
+  const otherSave = !archive && otherMode ? loadDay(otherMode, day) : null
+  const other = otherSave && isDone(otherSave) ? { mode: otherMode, results: otherSave.results } : null
+  const shareOpts = { rank, other }
+  const waText = shareText(mode, day, results, { ...shareOpts, channel: 'wa' })
   const shown = useCountUp(sum)
 
   async function share() {
+    const text = shareText(mode, day, results, { ...shareOpts, channel: 'sh' })
     if (navigator.share) {
-      try { await navigator.share({ text }); return } catch { /* cancelled */ }
+      try {
+        await navigator.share({ text })
+        logShare('sh', day, mode)
+        return
+      } catch (e) {
+        if (e?.name === 'AbortError') return // closed the share sheet
+      }
     }
-    await navigator.clipboard.writeText(text)
-    setCopied(true)
+    try {
+      await navigator.clipboard.writeText(text)
+      logShare('copy', day, mode)
+      setCopied(true)
+    } catch { /* no clipboard */ }
   }
 
   return (
@@ -986,15 +1002,16 @@ function Result({ mode, day, ids, results, archive, lockedBy = null, onHome, onA
         </div>
       </div>
 
-      {!archive && <Spread mode={mode} day={day} score={sum} />}
-
       <div className="actions">
       {!archive && (
         <>
-          <a className="btn wa" href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noreferrer">Kongsi ke WhatsApp</a>
+          <p className="share-h">Cabar kawan anda. Siapa dapat lebih tinggi?</p>
+          <a className="btn wa" href={`https://wa.me/?text=${encodeURIComponent(waText)}`} target="_blank" rel="noreferrer"
+            onClick={() => logShare('wa', day, mode)}>Kongsi ke WhatsApp</a>
           <button className="btn with-icon" onClick={share}><Share size={18} />{copied ? 'Telah disalin' : 'Kongsi atau salin'}</button>
         </>
       )}
+      {!archive && <Spread mode={mode} day={day} score={sum} onRank={setRank} />}
       {archive
         ? <p className="note">Main arkib: markah tak disimpan dan tak masuk ranking.</p>
         : <p className="note"><Countdown /></p>}
@@ -1036,16 +1053,20 @@ function Result({ mode, day, ids, results, archive, lockedBy = null, onHome, onA
 // Where today's players landed in this mode, and where you are among them. Daily sets only (random
 // sets aren't logged). Asked a moment after the result shows, so your own last answer is counted.
 const SPREAD_MIN = 3 // fewer finished players than this: no graph, it would say nothing
-function Spread({ mode, day, score, wait = 1200, label = null }) {
+const rankOf = (d) => ({ rank: d.above + 1, n: Math.max(d.players, d.above + d.below + 1) }) // you, even if your logs haven't landed
+function Spread({ mode, day, score, wait = 1200, label = null, onRank = null }) {
   const [d, setD] = useState(null)
   useEffect(() => {
     let live = true
-    const t = setTimeout(() => scoreSpread(day, mode, score).then((x) => live && setD(x)), wait)
+    const t = setTimeout(() => scoreSpread(day, mode, score).then((x) => {
+      if (!live) return
+      setD(x)
+      if (onRank && x && x.players >= SPREAD_MIN) onRank(rankOf(x))
+    }), wait)
     return () => { live = false; clearTimeout(t) }
-  }, [day, mode, score, wait])
+  }, [day, mode, score, wait, onRank])
   if (!d || d.players < SPREAD_MIN) return null
-  const n = Math.max(d.players, d.above + d.below + 1) // you, even if your logs haven't landed
-  const rank = d.above + 1
+  const { n, rank } = rankOf(d)
   const beat = Math.round((d.below / Math.max(n - 1, 1)) * 100)
   const mine = Math.min(Math.floor(score / 50), 13)
   // your own logs may not have landed yet: count you in your bar so it never reads empty
