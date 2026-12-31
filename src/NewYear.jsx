@@ -31,6 +31,7 @@ export function Fireworks({ shot }) {
     const rockets = [], sparks = []
     const end = performance.now() + SHOW_MS
     let nextLaunch = 0, raf = 0, last = performance.now()
+    // open with two rockets at once so the show starts with a bang
     const launch = () => rockets.push({
       x: w * (0.15 + Math.random() * 0.7), y: h + 4,
       vy: -(h * 0.9 + Math.random() * h * 0.35), // px/s
@@ -38,8 +39,8 @@ export function Fireworks({ shot }) {
       c: COLORS[(Math.random() * COLORS.length) | 0],
     })
     const burst = (x, y, c) => {
-      const n = 36 + ((Math.random() * 20) | 0)
-      const sp = 90 + Math.random() * 90
+      const n = 56 + ((Math.random() * 24) | 0)
+      const sp = 150 + Math.random() * 110
       for (let i = 0; i < n; i++) {
         const a = (i / n) * Math.PI * 2 + Math.random() * 0.2
         const v = sp * (0.6 + Math.random() * 0.5)
@@ -49,7 +50,7 @@ export function Fireworks({ shot }) {
     const frame = (t) => {
       const dt = Math.min((t - last) / 1000, 0.05)
       last = t
-      if (t < end && t >= nextLaunch) { launch(); nextLaunch = t + 450 + Math.random() * 650 }
+      if (t < end && t >= nextLaunch) { launch(); nextLaunch = t + 300 + Math.random() * 450 }
       ctx.clearRect(0, 0, w, h)
       ctx.globalCompositeOperation = 'lighter'
       for (let i = rockets.length - 1; i >= 0; i--) {
@@ -64,11 +65,11 @@ export function Fireworks({ shot }) {
         const s = sparks[i]
         s.x += s.vx * dt; s.y += s.vy * dt
         s.vx *= 0.97; s.vy = s.vy * 0.97 + 60 * dt
-        s.life -= dt * 0.75
+        s.life -= dt * 0.6
         if (s.life <= 0) { sparks.splice(i, 1); continue }
         ctx.globalAlpha = s.life
         ctx.fillStyle = s.c
-        ctx.fillRect(s.x - 1.5, s.y - 1.5, 3, 3) // square sparks, to match the pixel city
+        ctx.fillRect(s.x - 2, s.y - 2, 4, 4) // square sparks, to match the pixel city
       }
       ctx.globalAlpha = 1
       ctx.globalCompositeOperation = 'source-over'
@@ -80,6 +81,7 @@ export function Fireworks({ shot }) {
       else { last = performance.now(); raf = requestAnimationFrame(frame) }
     }
     document.addEventListener('visibilitychange', onVis)
+    launch(); launch()
     raf = requestAnimationFrame(frame)
     return () => {
       cancelAnimationFrame(raf)
