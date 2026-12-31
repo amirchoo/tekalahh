@@ -267,6 +267,21 @@ main { flex: 1; display: flex; flex-direction: column; }
   border-radius: 7px; background: var(--sign-deep); color: #e3f1e9; font-size: 13px; font-weight: 700;
 }
 .thanks b { color: var(--yellow); font-weight: 900; }
+/* New year greeting (1-3 Jan 2027 MYT, see NewYear.jsx): a yellow plate on the sign, tap for more fireworks */
+.ny {
+  display: flex; flex-direction: column; align-items: center; gap: 2px; margin: 14px auto 0;
+  padding: 8px 16px 6px; border: 0; border-radius: 9px; cursor: pointer; font: inherit;
+  background: var(--yellow); color: var(--ink);
+  box-shadow: inset 0 0 0 2.5px var(--ink), 0 0 0 2.5px var(--yellow);
+  animation: ny-pop 0.6s var(--ease-spring) 0.2s both;
+}
+.ny:active { transform: scale(0.97); }
+.ny-big { font-weight: 900; font-size: 21px; line-height: 1.05; letter-spacing: -0.01em; }
+.ny-year { font-weight: 900; font-size: 13px; letter-spacing: 0.3em; padding-left: 0.3em; color: var(--sign-deep); }
+@keyframes ny-pop { from { transform: scale(0.6); opacity: 0; } }
+.ny + .thanks { margin-top: 10px; }
+.fireworks { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 5; pointer-events: none; }
+@media (min-width: 900px) { .ny-big { font-size: 26px; } }
 @media (min-width: 900px) { .home-sign .thanks { font-size: 15px; margin-top: 14px; } }
 
 /* ---- arkib: past days, play only ---- */

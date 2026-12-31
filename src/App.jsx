@@ -13,6 +13,7 @@ import {
   altOf, dateOf, placeAt, placeParts, recordFinish, saveDay, shareText, todayNumber, total,
 } from './lib/game'
 import { archiveDays, archiveLineup } from './lib/archive'
+import { Fireworks, isNewYear } from './NewYear'
 
 // Shown in the contact panel on the home page.
 const CREATOR_EMAIL = 'amirhazif7711@gmail.com'
@@ -435,13 +436,23 @@ function Home({ day, saved, promptCount, onOpen, onArchive }) {
     if (!v) try { localStorage.setItem(HOWTO_KEY, '1') } catch { /* private mode */ }
   }
   useEffect(() => { playerCount().then(setPlayers) }, [])
+  const [newYear] = useState(() => isNewYear())
+  const [shot, setShot] = useState(0)
   return (
     <section className="home">
+      {newYear && <Fireworks shot={shot} />}
       <div className="sign big home-sign">
         <span className="shield">{dateOf(day)}</span>
         <h1>Tekalahh</h1>
         <div className="sign-sub">Trivia harian Malaysia</div>
         {/* 500 players since day 1 (13 Dec): 557 by 23 Dec in answer_log (Cho, 2026-12-23) */}
+        {newYear && (
+          <button type="button" className="ny" onClick={() => { sfx.tap(); setShot((n) => n + 1) }}
+            aria-label="Selamat Tahun Baru 2027">
+            <span className="ny-big">Selamat Tahun Baru!!</span>
+            <span className="ny-year">2027</span>
+          </button>
+        )}
         <p className="thanks">Terima kasih <b>500+</b> pemain! Korang memang terbaik.</p>
         <div className="sign-rule" />
         <div className="sign-facts"><span>{PER_DAY} Soalan</span><span>{SECONDS} Saat</span><span>Percuma</span></div>
