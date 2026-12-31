@@ -560,6 +560,9 @@ function Countdown() {
   return <span>Set baharu dalam <b>{pad(h)}:{pad(m)}:{pad(s)}</b></span>
 }
 
+const DOCK_MS = 420 // the answer box's rise, .dock-in in index.css
+const reduceMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+
 function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRide, logDay = null }) {
   const M = MODES[mode]
   const [results, setResults] = useState(initial) // finished prompts only
@@ -579,6 +582,8 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
   const inputRef = useRef(null)
   const textRef = useRef(null)
   const plateRef = useRef(null)
+  const signRef = useRef(null)
+  const signTop = useRef(null) // where the question sat in the reading window, for the glide down
   const indexRef = useRef(null)
   const lastSecond = useRef(SECONDS)
   const nextRef = useRef(null)
@@ -622,14 +627,27 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
     if (phase !== 'asking' || !reading) return
     const t = setTimeout(() => {
       deadline.current = performance.now() + SECONDS * 1000
+      signTop.current = signRef.current?.getBoundingClientRect().top ?? null
       setReading(false)
     }, READ_SECONDS * 1000)
     return () => clearTimeout(t)
   }, [phase, reading, idx])
 
+  // When the answer box rises, the question glides from the middle down to its place above it
+  // instead of jumping there.
+  useLayoutEffect(() => {
+    const el = signRef.current
+    const from = signTop.current
+    signTop.current = null
+    if (reading || from == null || !el || reduceMotion()) return
+    const dy = from - el.getBoundingClientRect().top
+    if (Math.abs(dy) > 1) el.animate([{ transform: `translateY(${dy}px)` }, { transform: 'none' }], { duration: DOCK_MS, easing: 'cubic-bezier(0.16, 1, 0.3, 1)' })
+  }, [reading])
+
   useEffect(() => {
     if (phase !== 'asking' || reading) return
-    inputRef.current?.focus()
+    // Focus once the box has risen, so the phone keyboard doesn't open mid-slide.
+    const f = setTimeout(() => inputRef.current?.focus({ preventScroll: true }), reduceMotion() ? 0 : DOCK_MS)
     const t = setInterval(() => {
       const l = Math.max(0, (deadline.current - performance.now()) / 1000)
       setLeft(l)
@@ -640,7 +658,7 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
       }
       if (l <= 0) finish({ t: 0, s: 0, n: null, input: '' })
     }, 100)
-    return () => clearInterval(t)
+    return () => { clearTimeout(f); clearInterval(t) }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [phase, reading])
 
@@ -816,8 +834,8 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
 
       {ready && phase === 'asking' && (
         <>
-          <div className={`stage ${reading ? 'reading' : ''}`}>
-            <div className="sign q-sign" key={idx}>
+          <div className={`stage ${reading ? 'reading' : ''}`} style={{ '--read': `${READ_SECONDS}s` }}>
+            <div className="sign q-sign" key={idx} ref={signRef}>
               {CAT_LABEL[prompt.cat] && <span className="sign-cat">{CAT_LABEL[prompt.cat]}</span>}
               <h2>{prompt.q}</h2>
               <div className="sign-sub goal">
@@ -854,7 +872,6 @@ function Play({ mode, ids, initial, onScore, onProgress, onDone, onAsking, onRid
                 </div>
                 <input
                   ref={inputRef}
-                  autoFocus
                   aria-label="Jawapan"
                   value={input}
                   onChange={(e) => type(e.target.value)}

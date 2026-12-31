@@ -2,7 +2,7 @@ import { MAX_PER_CAT, MIX_FROM, RELATED_GAP, RELATED_OF } from './categories.js'
 
 export const PER_DAY = 7
 export const SECONDS = 25 // answer time (Cho, 2026-12-23: 20 -> 25), counted from when the answer box appears
-export const READ_SECONDS = 3 // the question shows alone first (Cho, 2026-12-11)
+export const READ_SECONDS = 5 // the question shows alone first, not counted in SECONDS (Cho, 2026-12-11: 3; 2027-01-01: 5)
 export const MAX = PER_DAY * 100
 // Day 1 = 13 Dec 2026, Malaysia time. Reset from 8 Dec on 2026-12-13 (Cho): the schedule starts over
 // clean, with every question in from day 1. Keep in step with game_day() in Supabase.

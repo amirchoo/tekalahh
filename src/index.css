@@ -410,12 +410,23 @@ main { flex: 1; display: flex; flex-direction: column; }
 .pip.now { background: var(--white); box-shadow: none; }
 .stage { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; gap: 10px; padding-top: 8px; }
 .dock { display: flex; flex-direction: column; gap: 10px; }
-/* reading window: the question hovers alone in the middle, then the answer box rises in */
+/* reading window (--read, READ_SECONDS): the question hovers alone in the middle, gives a small
+   shake just before the end, then the answer box slides up from the bottom (DOCK_MS in App.jsx) */
 .stage.reading { justify-content: center; }
 .q-sign { animation: none; } /* it enters during the reading window; no second pop when the box appears */
-.stage.reading .q-sign { animation: sign-in 0.42s var(--ease-out), hover 1.6s ease-in-out 0.42s infinite alternate; }
+.stage.reading .q-sign {
+  animation: sign-in 0.42s var(--ease-out), hover 1.6s ease-in-out 0.42s infinite alternate,
+    nudge 0.5s ease-in-out calc(var(--read, 5s) - 0.65s);
+}
 @keyframes hover { to { transform: translateY(-6px); } }
-.dock-in { animation: rise 0.25s var(--ease-out); }
+@keyframes nudge {
+  15% { transform: translateX(-6px) rotate(-1.4deg); }
+  35% { transform: translateX(6px) rotate(1.4deg); }
+  55% { transform: translateX(-4px) rotate(-0.8deg); }
+  75% { transform: translateX(2px) rotate(0.3deg); }
+}
+.dock-in { animation: dock-up 0.42s var(--ease-spring); }
+@keyframes dock-up { from { opacity: 0; transform: translateY(calc(100% + 28px)); } }
 .q-sign { padding-top: 20px; }
 .q-sign .sign-cat { margin-top: 0; }
 .stage > .wrong { margin: 0; }
